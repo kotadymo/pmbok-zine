@@ -5,7 +5,7 @@ Bloggerタイトル: 【PMBOK】何をどの順番で届けますか？｜ロー
 検索向け説明文: 馬木まきと支援AIがロードマップとリリースを火星救出の仮想ケースで解説。
 ラベル: PMBOK, PMP, CAPM, ロードマップとリリース
 slug: pmbok-product-roadmap-release
-ステータス: drafted（第2稿・レビュー待ち）
+ステータス: drafted（第3稿・構成改稿、レビュー待ち）
 アイキャッチ案: 管制室の馬木まきと支援AI、ROAD-01を題材にした横長16:9の独自イラスト。
 対応ECO: P-II-3,C1-2,C4-4,C4-5（編集上の対応、公式ECO照合）
 共通資料版: v1.1
@@ -19,11 +19,9 @@ CSSは blog/css/blogger-dialogue.css をBloggerのテーマ追加CSSに設定。
   <!-- アイキャッチ挿入位置 -->
   <p>今回はロードマップとリリースを学びます。地上支援ソフトの試作を通じて、変化への対応と品質の両立を考えます。</p>
   <p class="pmbok-note"><small>映画『オデッセイ』の内容に触れます。馬木まきと支援AIの会話および管理資料は教材用の架空設定です。</small></p>
-  <p><strong>映画との接点：</strong>作品では地球側と火星側が共通の目的に向かいます。成果の提供順を共有すると、各関係者が期待を調整しやすくなります。 以下の管理資料・会話は映画本編ではなく独自教材です。</p>
-  <h2>今回の学習目標</h2>
-  <ul><li>ロードマップとリリースの基本を説明できる。</li><li>ROAD-01を用いて判断の根拠を説明できる。</li></ul>
-  <h2>何をどの順番で届けますか？</h2>
-  <p>以下は映画に着想を得た架空の場面です。スポンサーがソフトをいつ確認できるのか質問しました。まきは細かなバックログをそのまま見せようとします。</p>
+  <p><strong>物語の背景：</strong>作品では地球側と火星側が共通の目的に向かいます。成果の提供順を共有すると、各関係者が期待を調整しやすくなります。</p>
+  
+  <h2>物語：いつ、何が利用できるようになる？</h2><p>利用者がまきに、画面をいつ使えるのか尋ねました。まきは活動Dが終わる日12を答えようとしますが、Dの内部試作はまだEの統合検証やFの引渡しを終えていません。利用者が試作を見られる時点と、正式に使える時点を混同すれば、期待の食い違いが起きます。まきは提供する成果を段階ごとに整理することにしました。</p>
   <div class="dialogue" role="group" aria-label="馬木まきと管制室の支援AIの会話">
     <div class="dialogue-line dialogue-line--maki">
       <img class="dialogue-avatar" src="https://raw.githubusercontent.com/kotadymo/pmbok-zine/main/blog/assets/characters/maki-icon.png" alt="馬木まきのアイコン" width="66" height="66" loading="lazy" decoding="async">
@@ -47,25 +45,30 @@ CSSは blog/css/blogger-dialogue.css をBloggerのテーマ追加CSSに設定。
     </div>
     <div class="dialogue-line dialogue-line--ai">
       <img class="dialogue-avatar" src="https://raw.githubusercontent.com/kotadymo/pmbok-zine/main/blog/assets/characters/ai-icon.png" alt="支援AIのアイコン" width="66" height="66" loading="lazy" decoding="async">
-      <div class="dialogue-bubble"><p class="dialogue-message"><strong>支援AI：</strong>対象者と受入条件を明示しましょう。</p></div>
-    </div>
-  </div>
+      <div class="dialogue-bubble"><p class="dialogue-message"><strong>支援AI：</strong>対象者と受入条件を明示しましょう。</p></div></div>
+<div class="dialogue-line dialogue-line--maki"><img class="dialogue-avatar" src="https://raw.githubusercontent.com/kotadymo/pmbok-zine/main/blog/assets/characters/maki-icon.png" alt="馬木まきのアイコン" width="66" height="66" loading="lazy" decoding="async"><div class="dialogue-bubble"><p class="dialogue-message"><strong>馬木まき：</strong>試作を見せる予定と正式提供の予定は違うんですね。</p></div></div>
+<div class="dialogue-line dialogue-line--ai"><img class="dialogue-avatar" src="https://raw.githubusercontent.com/kotadymo/pmbok-zine/main/blog/assets/characters/ai-icon.png" alt="支援AIのアイコン" width="66" height="66" loading="lazy" decoding="async"><div class="dialogue-bubble"><p class="dialogue-message"><strong>支援AI：</strong>はい。それぞれの段階の目的、成果、利用条件を共有します。</p></div></div></div>
   <h2>ロードマップとリリースとは？</h2>
   <p>製品ロードマップ（Product Roadmap）は、製品が目指す価値や方向性、主要な提供段階を示す資料です。将来の不確実性があるため、すべての機能や日付を確約するものではありません。リリース計画（Release Plan）はどの成果をどの提供機会に届けるかを具体化します。バックログは個々の作業の順序、反復計画は短い期間の目標と作業に焦点を当てます。</p>
-  <h3>判断と実践のポイント</h3>
+  <h3>考え方の基本</h3>
   <p>ロードマップでは利用者のニーズ、製品目標、依存関係、利用可能な資源、規制や承認条件を確認します。BAは要求とニーズの関係を整理し、POは価値に基づく判断を担います。予測型のマイルストーンと適応型の提供目標を関連付けられますが、予測の日付と承認済みの基準は区別します。見通しが変わったら根拠を共有し、基準変更が必要かを評価します。</p>
-  <h2>火星救出プロジェクトに適用する</h2>
+  <h2>ロードマップが示すもの</h2><p>製品ロードマップ（Product Roadmap）は製品が目指す方向や、主要な価値の提供段階を示す資料です。細かな作業の順序ではなく、何を実現するためにどの成果を届けるのかを関係者と共有します。例えば最初は状況情報を確認できる試作を用意し、次の段階では必要な検証を経て利用可能な成果物を提供する、と整理します。将来の提供時期は新しい情報に応じて見直される場合があります。</p>
+<h2>リリース計画と反復計画</h2><p>リリース計画（Release Plan）は各提供機会にどの成果を含め、どの条件を満たす必要があるかを具体化します。反復計画はさらに短い期間の目標と作業を扱います。ロードマップで示した価値の方向性からリリースの範囲を考え、バックログや反復の計画に落とし込みます。反復が終わることとリリースすることは同じではありません。完成条件を満たした増分でも、別の承認や統合検証が必要な場合があります。</p>
+<h2>製品管理とプロジェクト管理</h2><p>製品管理は製品の価値、利用者、将来の改善などに重点を置きます。プロジェクト管理は期限のある取り組みの目的、範囲、日程、費用などを扱います。製品の改善がプロジェクト終了後も続くなら、運用側がロードマップや便益の測定を引き継ぐことがあります。BAは利用者のニーズを明らかにし、POは製品価値とバックログを管理します。まきは両方の計画の整合を確認します。</p>
+<h2>本ケースの提供条件を考える</h2><p>Dの内部試作を第一の提供段階とし、Eで統合検証、Fで文書のレビューや引渡し準備を行います。B0の日程案ではDは日8〜12ですが、日12に正式利用できるとは限りません。第二の提供段階には必要な受入と独立確認が伴います。提供予定日と実際の承認状態を区別し、変更があれば関係者に伝えます。</p>
+<h2>火星救出プロジェクトに適用する</h2>
   <p>まきはROAD-01を整理します。以下は学習用の例です。</p>
   <div class="table-scroll" role="region" aria-label="ROAD-01" tabindex="0">
     <table><caption>ROAD-01（架空）</caption><thead><tr><th scope="col">項目</th><th scope="col">内容</th></tr></thead><tbody><tr><th scope="row">製品目標</th><td>必要な状況情報を確認できる</td></tr><tr><th scope="row">第1リリース</th><td>活動Dの内部試作、学習用に限定</td></tr><tr><th scope="row">第2リリース</th><td>Eの統合検証と必要な受入を経た成果物</td></tr><tr><th scope="row">引渡し準備</th><td>Fの文書レビューと引継ぎ</td></tr><tr><th scope="row">管理</th><td>ROAD-01・BL-01・B0の関連付け</td></tr></tbody></table>
   </div>
   <p>B0のDは日8〜12、Eは日12〜16、Fは日16〜18です。ROAD-01は二段階の提供案であり、第2リリースの予定は実際の運用許可を意味しません。正式な利用は必須要求と独立確認、スポンサー受入などの条件を満たした後です。まきは各段階で利用者が得られるものと未完了の確認事項を示します。</p>
-  <h3>もう一歩：判断の根拠をつくる</h3>
+  <h3>資料を使うときの注意点</h3>
   <p>ロードマップは製品目標や主要な提供段階を示し、リリース計画は各提供機会に含める成果と条件を具体化します。反復の計画はさらに短い期間の目標と作業を扱います。BAは利用者のニーズを各提供段階の価値と関連付け、POはバックログの順序を管理します。本編ではDの内部試作が第1の提供段階で、正式利用にはEの統合検証とFの引継ぎ、必要な承認が伴います。製品管理計画は運用後の改善まで含み得る一方、プロジェクト計画は期限のある取り組みの管理に重点を置きます。将来の提供日は新情報で更新し、承認済み基準と区別します。</p>
   <div class="table-scroll" role="region" aria-label="実践の整理" tabindex="0"><table><caption>まきの確認メモ（教材用）</caption><tbody><tr><th scope="row">製品目標</th><td>方向性</td></tr><tr><th scope="row">ロードマップ</th><td>主要な提供段階</td></tr><tr><th scope="row">リリース計画</th><td>成果と条件</td></tr><tr><th scope="row">反復計画</th><td>短期の作業</td></tr></tbody></table></div>
-  <h2>実務ではどう使う？</h2>
+  <h2>実際の仕事では？</h2>
   <p>社内システムで一部の利用者に試作を提供し、意見を反映して正式版を展開する場合、ロードマップには対象者、価値、提供条件を示します。機能の細かな順序はバックログで管理します。</p>
-  <h2>PMP・CAPM試験のポイント</h2>
+  <p>社内システムの刷新では、一部利用者向けの試用と全社公開の目的、対象者、利用条件を分けます。ロードマップを使って期待を共有し、詳細な作業は別の計画で管理します。</p>
+<h2>PMP・CAPM試験のポイント</h2>
   <p><strong>PMP（2026年7月版ECO）：</strong>価値提供の順序を共有し不確実性と依存関係を管理する。</p>
   <p><strong>CAPM（2023年版ECO）：</strong>ロードマップ・リリース計画・バックログ・反復計画の違いを理解する。</p>
   <h2>理解度チェック</h2>
@@ -85,7 +88,7 @@ CSSは blog/css/blogger-dialogue.css をBloggerのテーマ追加CSSに設定。
   <!-- 前後記事・目次へのリンクは公開URL確定後に追加 -->
   <aside>
     <h3>参考資料</h3>
-    <p>第2稿の学習範囲確認：<a href="https://www.pmi.org/-/media/pmi/documents/public/pdf/certifications/new-pmp-examination-content-outline-2026.pdf">PMP ECO 2026</a>、<a href="https://www.pmi.org/-/media/pmi/documents/public/pdf/certifications/capm-exam-content-outline-english.pdf">CAPM ECO 2023</a>（P-II-3,C1-2,C4-4,C4-5、P=PMP、C=CAPM）。<a href="https://www.20thcenturystudios.com/movies/the-martian">映画公式紹介</a>。PMBOK第8版のプロセス詳細は原典を参照してください。</p>
+    <p>学習範囲の参考資料：<a href="https://www.pmi.org/-/media/pmi/documents/public/pdf/certifications/new-pmp-examination-content-outline-2026.pdf">PMP ECO 2026</a>、<a href="https://www.pmi.org/-/media/pmi/documents/public/pdf/certifications/capm-exam-content-outline-english.pdf">CAPM ECO 2023</a>（P-II-3,C1-2,C4-4,C4-5、P=PMP、C=CAPM）。<a href="https://www.20thcenturystudios.com/movies/the-martian">映画公式紹介</a>。PMBOK第8版のプロセス詳細は原典を参照してください。</p>
     <ul><li><a href="https://www.pmi.org/standards/pmbok" target="_blank" rel="noopener noreferrer">PMI：PMBOK Guide</a></li><li><a href="https://www.pmi.org/certifications/project-management-pmp/new-exam" target="_blank" rel="noopener noreferrer">PMI：PMP試験</a></li><li><a href="https://www.pmi.org/certifications/certified-associate-capm" target="_blank" rel="noopener noreferrer">PMI：CAPM試験</a></li><li><a href="https://agilemanifesto.org/iso/en/principles.html">アジャイル宣言の原則</a></li><li><a href="https://scrumguides.org/scrum-guide">Scrum Guide 2020</a></li><li><a href="https://www.pmi.org/microsites/disciplined-agile/use-whatever-agile-method-works">PMI：アジャイル方式の比較</a></li></ul>
     <p>PMI原典・ECO詳細との照合は公開前に実施。アジャイル宣言・スクラムガイドの公開情報を参照。</p>
     <p><small>本記事は非公式の学習記事です。映画の権利者およびPMIによる公認・監修を受けたものではありません。</small></p>
