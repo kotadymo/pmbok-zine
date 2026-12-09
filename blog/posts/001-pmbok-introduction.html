@@ -5,11 +5,11 @@ Bloggerタイトル: 【PMBOK】馬木まき、火星救出プロジェクトに
 検索向け説明文: 映画『オデッセイ』を題材にPMBOK第8版の基本を解説。馬木まきと支援AIの会話で、プロジェクトと定常業務の違い、PMP・CAPMの位置づけを学びます。
 ラベル: PMBOK, PMP, CAPM, プロジェクトマネジメント入門
 slug: pmbok-introduction
-ステータス: drafted（試作・レビュー待ち）
+ステータス: drafted（第2稿・レビュー待ち）
 アイキャッチ案: 火星を映す地上管制室で宇宙服風の馬木まきと小型浮遊型支援AIが救出計画の資料を見つめる。横長16:9、橙・白・紺。公式ロゴ・映画画像なし。
-対応ECO: CAPM 1-1（主）／PMP Business Environmentへの導入（詳細タスクは後続回）
+対応ECO: C1-1, P-II-1（編集上の対応、公式ECO照合）
 共通資料版: v1.0（憲章承認前）
-出典確認日: 2026-12-09
+出典確認日: 2026-12-09（公式公開情報・ECO。原典本文の詳細照合は保留）
 公開前にアイキャッチ・目次リンク・配信画像URLを確認する。
 CSSは blog/css/blogger-dialogue.css をBloggerのテーマ追加CSSに設定。
 吹き出しはITIL 5編のDOMを踏襲。画像URLは登録済みGitHub rawを試作用に採用、公開前にBlogger配信URLへ差替え可能。
@@ -19,6 +19,7 @@ CSSは blog/css/blogger-dialogue.css をBloggerのテーマ追加CSSに設定。
   <!-- アイキャッチ挿入位置 -->
   <p>火星に一人取り残された宇宙飛行士を、どうやって地球へ連れ戻すのでしょうか。優秀な技術者や最新の設備があっても、全員が別々の方向に動いていたら救出は難しくなります。今回から、映画『オデッセイ』に着想を得た物語を通して、プロジェクトマネジメントを学んでいきます。専門知識がなくても大丈夫。地上管制室に配属された馬木まきと一緒に、PMBOKの世界へ踏み出しましょう。</p>
   <p class="pmbok-note"><small>映画『オデッセイ』の内容に触れます。馬木まきと支援AIの会話および管理資料は教材用の架空設定です。</small></p>
+  <p><strong>映画との接点：</strong>火星で孤立した宇宙飛行士を地球側が救おうとする作品の設定から、期限と目的のある取り組みを見つけてみましょう。 以下の管理資料・会話は映画本編ではなく独自教材です。</p>
   <h2>今回の学習目標</h2>
   <ul><li>PMBOK GuideとPMP・CAPMの違いを説明できる。</li><li>プロジェクトと定常業務を区別し、プログラム・ポートフォリオとの関係を理解できる。</li></ul>
   <h2>馬木まき、地上管制室に配属される！</h2>
@@ -63,6 +64,9 @@ CSSは blog/css/blogger-dialogue.css をBloggerのテーマ追加CSSに設定。
     <div class="dialogue-line dialogue-line--maki"><img class="dialogue-avatar" src="https://raw.githubusercontent.com/kotadymo/pmbok-zine/main/blog/assets/characters/maki-icon.png" alt="馬木まきのアイコン" width="66" height="66" loading="lazy" decoding="async"><div class="dialogue-bubble"><p class="dialogue-message"><strong>馬木まき：</strong>まずは救出と日常業務の資料を分けて、救出計画の目的を確認してきます！</p></div></div>
     <div class="dialogue-line dialogue-line--ai"><img class="dialogue-avatar" src="https://raw.githubusercontent.com/kotadymo/pmbok-zine/main/blog/assets/characters/ai-icon.png" alt="支援AIのアイコン" width="66" height="66" loading="lazy" decoding="async"><div class="dialogue-bubble"><p class="dialogue-message"><strong>支援AI：</strong>いいですね。計画表を埋める前に、何を実現する仕事なのかを明確にしましょう。</p></div></div>
   </div>
+  <h3>もう一歩：判断の根拠をつくる</h3>
+  <p>第8版では、原則は行動の指針、パフォーマンス領域は管理上注目する対象、フォーカスエリアは活動の目的に応じた分類、プロセスは実践を整理する手段です。これらを同じ分類だと考えると、例えば「リスク」は領域なのか作業段階なのか分からなくなります。開始・計画・実行・監視とコントロール・終結は順番に一度だけ通る工程ではなく、反復して必要になる活動でもあります。40プロセスを全案件に一律適用するのではなく、価値に向けて選択します。</p>
+  <div class="table-scroll" role="region" aria-label="実践の整理" tabindex="0"><table><caption>まきの確認メモ（教材用）</caption><tbody><tr><th scope="row">原則</th><td>判断の姿勢</td></tr><tr><th scope="row">領域</th><td>管理対象</td></tr><tr><th scope="row">フォーカスエリア</th><td>活動の目的</td></tr><tr><th scope="row">プロセス</th><td>具体的な管理活動</td></tr></tbody></table></div>
   <h2>実務ではどう使う？</h2>
   <p>会社で新しい勤怠システムを導入する仕事を考えてみましょう。要件の整理、製品選定、移行、利用者への引継ぎは期限と固有の成果を持つプロジェクトです。一方、導入後の毎月の勤怠集計や問い合わせ対応は定常業務です。導入プロジェクトが終わってもサービスは続きます。ITILが扱うサービスの継続的な提供・改善と、PMBOKが扱うプロジェクトの管理は、互いに補完し合う関係です。</p>
   <h2>PMP・CAPM試験のポイント</h2>
@@ -90,6 +94,7 @@ CSSは blog/css/blogger-dialogue.css をBloggerのテーマ追加CSSに設定。
   <!-- 前後記事・目次へのリンクは公開URL確定後に追加 -->
   <aside>
     <h3>参考資料</h3>
+    <p>第2稿の学習範囲確認：<a href="https://www.pmi.org/-/media/pmi/documents/public/pdf/certifications/new-pmp-examination-content-outline-2026.pdf">PMP ECO 2026</a>、<a href="https://www.pmi.org/-/media/pmi/documents/public/pdf/certifications/capm-exam-content-outline-english.pdf">CAPM ECO 2023</a>（C1-1, P-II-1、P=PMP、C=CAPM）。<a href="https://www.20thcenturystudios.com/movies/the-martian">映画公式紹介</a>。PMBOK第8版のプロセス詳細は原典を参照してください。</p>
     <ul><li><a href="https://www.pmi.org/standards/pmbok" target="_blank" rel="noopener noreferrer">PMI：PMBOK Guide</a></li><li><a href="https://www.pmi.org/certifications/project-management-pmp/new-exam" target="_blank" rel="noopener noreferrer">PMI：PMP試験</a></li><li><a href="https://www.pmi.org/certifications/certified-associate-capm" target="_blank" rel="noopener noreferrer">PMI：CAPM試験</a></li></ul>
     <p>公式公開情報確認日：2026年12月9日。第8版の公式紹介、PMPの2026年7月改訂案内、<a href="https://www.pmi.org/certifications/certified-associate-capm/exam-prep" target="_blank" rel="noopener noreferrer">CAPM公式試験準備情報</a>を参照。映画参考：『オデッセイ』（The Martian、2015年、監督リドリー・スコット）。</p>
     <p><small>本記事は非公式の学習記事です。映画の権利者およびPMIによる公認・監修を受けたものではありません。</small></p>

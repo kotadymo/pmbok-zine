@@ -5,11 +5,11 @@ Bloggerタイトル: 【PMBOK】成功って、地球に帰ればいいんです
 検索向け説明文: 映画『オデッセイ』に着想を得たケースで価値重視の原則を解説。馬木まきと支援AIとともにアウトプット・アウトカム・便益、価値提供システム、成功基準を学びます。
 ラベル: PMBOK, PMP, CAPM, 価値重視の原則
 slug: pmbok-value
-ステータス: drafted（レビュー待ち）
+ステータス: drafted（第2稿・レビュー待ち）
 アイキャッチ案: 管制室で馬木まきと支援AIが成功指標案を確認する。16:9、公式画像なし。
-対応ECO: 詳細対応はdocs/coverage-matrix.md参照
+対応ECO: P-I-1, P-II-3, C1-4（編集上の対応、公式ECO照合）
 共通資料版: v1.1（憲章承認前）
-出典確認日: 原典詳細照合待ち
+出典確認日: 2026-12-09（公式公開情報・ECO。原典本文の詳細照合は保留）
 公開前に原典・表示・画像・リンクを確認。
 CSSは blog/css/blogger-dialogue.css をBloggerのテーマ追加CSSに設定。
 吹き出しはITIL 5編のDOMを踏襲。画像URLは登録済みGitHub rawを試作用に採用、公開前にBlogger配信URLへ差替え可能。
@@ -19,6 +19,7 @@ CSSは blog/css/blogger-dialogue.css をBloggerのテーマ追加CSSに設定。
   <!-- アイキャッチ挿入位置 -->
   <p>救出計画の成功は、設備を完成させることだけで測れるのでしょうか。今回は価値重視の原則を学び、成果物と成果、便益を区別します。</p>
   <p class="pmbok-note"><small>映画『オデッセイ』の内容に触れます。馬木まきと支援AIの会話および管理資料は教材用の架空設定です。</small></p>
+  <p><strong>映画との接点：</strong>作品の救出という目的に照らすと、技術的に完成した設備も、それだけで目的の達成を意味しません。 以下の管理資料・会話は映画本編ではなく独自教材です。</p>
   <h2>今回の学習目標</h2>
   <ul><li>価値重視の原則の意味を説明できる。</li><li>成功指標案を用いて判断の根拠を説明できる。</li></ul>
   <h2>成功って、地球に帰ればいいんですか？</h2>
@@ -59,6 +60,9 @@ CSSは blog/css/blogger-dialogue.css をBloggerのテーマ追加CSSに設定。
     <table><caption>成功指標案（教材用）</caption><thead><tr><th scope="col">観点</th><th scope="col">内容</th></tr></thead><tbody><tr><th scope="row">成果物</th><td>検証済み地上支援画面</td></tr><tr><th scope="row">成果</th><td>救出チームが必要な情報を確認できる</td></tr><tr><th scope="row">便益</th><td>判断に必要な情報を探す負担の低減</td></tr><tr><th scope="row">受入指標案</th><td>必須要求100％受入、未解決重大欠陥0、独立安全確認、スポンサー受入</td></tr></tbody></table>
   </div>
   <p>画面の機能数を増やすのではなく、利用者が必要な情報を取得できるかを確認します。上記は憲章承認前の提案であり、地上支援成果物の受入と宇宙飛行士の帰還そのものは区別します。</p>
+  <h3>もう一歩：判断の根拠をつくる</h3>
+  <p>価値の仮説を検証するには、成果物を使う人、利用前の状態、期待する変化、測定時期を先に整理します。例えば地上支援画面の導入前に模擬情報を探す時間を測り、同じ条件で試作後にも測ります。平均時間だけでは、一部の利用者が情報を見つけられない問題が隠れるため、必須項目の発見可否も確認します。共通ビジョンは関係者に一度説明して終わりではなく、判断が食い違った際に背景を聞き、目的が今も妥当かを再確認します。便益の数値は未測定なら仮説として記録します。</p>
+  <div class="table-scroll" role="region" aria-label="実践の整理" tabindex="0"><table><caption>まきの確認メモ（教材用）</caption><tbody><tr><th scope="row">成果物</th><td>画面</td></tr><tr><th scope="row">利用後の成果</th><td>情報を確認できる</td></tr><tr><th scope="row">便益</th><td>探索負担が減る</td></tr><tr><th scope="row">測定</th><td>同条件で比較</td></tr></tbody></table></div>
   <h2>実務ではどう使う？</h2>
   <p>社内ポータルの刷新なら、ページ公開数ではなく、社員が必要な手順を探せる割合や問い合わせの減少を測ります。導入前の値を取得し、誰が導入後に測定するか決めておけば、成果物の完成と便益の実現を別々に評価できます。</p>
   <h2>PMP・CAPM試験のポイント</h2>
@@ -66,9 +70,9 @@ CSSは blog/css/blogger-dialogue.css をBloggerのテーマ追加CSSに設定。
   <p><strong>CAPM（2023年版ECO）：</strong>成果物、成果、便益の違いと、ビジネスニーズを理解する。</p>
   <h2>理解度チェック</h2>
   <div class="pmbok-quiz">
-    <p><strong>問題1：</strong>支援画面が完成したが利用者が必要な情報を探せない。最初に何を確認する？</p>
-    <ol type="A"><li>画面の色を変更する</li><li>開発者の人数</li><li>追加機能の数</li><li>合意した利用者のニーズと成功基準</li></ol>
-    <details><summary>正解と解説を見る</summary><p><strong>正解：</strong>D</p><p>Aは原因未確認の変更、CとBは価値の直接的な指標ではありません。Dにより目的と実際の成果の差を把握できます。</p></details>
+    <p><strong>問題1：</strong>試作の機能は計画通りだが、利用者の探索時間は改善しなかった。PMOが最初に提案すべきことは？</p>
+    <ol type="A"><li>正式受入後まで便益の問題を検討しない</li><li>予定通り完成した機能数で便益を評価する</li><li>操作研修を追加することを直ちに決める</li><li>利用者と期待する成果・測定条件を再確認し、原因を分析する</li></ol>
+    <details><summary>正解と解説を見る</summary><p><strong>正解：</strong>D</p><p>Dは仮説と実測の差を確認する。Bは成果物の指標。Cは原因確認前の対策。Aは早期学習の機会を失う。</p></details>
   </div>
   <div class="pmbok-quiz">
     <p><strong>問題2：</strong>便益に最も近い例は？</p>
@@ -81,6 +85,7 @@ CSSは blog/css/blogger-dialogue.css をBloggerのテーマ追加CSSに設定。
   <!-- 前後記事・目次へのリンクは公開URL確定後に追加 -->
   <aside>
     <h3>参考資料</h3>
+    <p>第2稿の学習範囲確認：<a href="https://www.pmi.org/-/media/pmi/documents/public/pdf/certifications/new-pmp-examination-content-outline-2026.pdf">PMP ECO 2026</a>、<a href="https://www.pmi.org/-/media/pmi/documents/public/pdf/certifications/capm-exam-content-outline-english.pdf">CAPM ECO 2023</a>（P-I-1, P-II-3, C1-4、P=PMP、C=CAPM）。<a href="https://www.20thcenturystudios.com/movies/the-martian">映画公式紹介</a>。PMBOK第8版のプロセス詳細は原典を参照してください。</p>
     <ul><li><a href="https://www.pmi.org/standards/pmbok" target="_blank" rel="noopener noreferrer">PMI：PMBOK Guide</a></li><li><a href="https://www.pmi.org/certifications/project-management-pmp/new-exam" target="_blank" rel="noopener noreferrer">PMI：PMP試験</a></li><li><a href="https://www.pmi.org/certifications/certified-associate-capm" target="_blank" rel="noopener noreferrer">PMI：CAPM試験</a></li></ul>
     <p>参照先は上記PMI公式資料。第8版原典・ECO詳細との照合および確認日の記録は公開前レビューで実施する。</p>
     <p><small>本記事は非公式の学習記事です。映画の権利者およびPMIによる公認・監修を受けたものではありません。</small></p>

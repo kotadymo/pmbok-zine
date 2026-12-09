@@ -5,11 +5,11 @@ Bloggerタイトル: 【PMBOK】火星と地球は一つのチーム？｜全体
 検索向け説明文: 映画『オデッセイ』に着想を得たケースで全体視点の原則を解説。馬木まきと支援AIとともにシステム思考、相互依存、トレードオフ、7領域の関係を学びます。
 ラベル: PMBOK, PMP, CAPM, 全体視点の原則
 slug: pmbok-systems-thinking
-ステータス: drafted（レビュー待ち）
+ステータス: drafted（第2稿・レビュー待ち）
 アイキャッチ案: 管制室で馬木まきと支援AIが関係図を確認する。16:9、公式画像なし。
-対応ECO: 詳細対応はdocs/coverage-matrix.md参照
+対応ECO: P-II-1, P-II-9（編集上の対応、公式ECO照合）
 共通資料版: v1.1（憲章承認前）
-出典確認日: 原典詳細照合待ち
+出典確認日: 2026-12-09（公式公開情報・ECO。原典本文の詳細照合は保留）
 公開前に原典・表示・画像・リンクを確認。
 CSSは blog/css/blogger-dialogue.css をBloggerのテーマ追加CSSに設定。
 吹き出しはITIL 5編のDOMを踏襲。画像URLは登録済みGitHub rawを試作用に採用、公開前にBlogger配信URLへ差替え可能。
@@ -19,6 +19,7 @@ CSSは blog/css/blogger-dialogue.css をBloggerのテーマ追加CSSに設定。
   <!-- アイキャッチ挿入位置 -->
   <p>それぞれの班が目標を達成しても、プロジェクト全体が成功するとは限りません。今回は全体視点の原則と、作業間の相互依存を考えます。</p>
   <p class="pmbok-note"><small>映画『オデッセイ』の内容に触れます。馬木まきと支援AIの会話および管理資料は教材用の架空設定です。</small></p>
+  <p><strong>映画との接点：</strong>地球の科学者と火星の宇宙飛行士が離れていても救出という目的ではつながっています。局所的な改善が全体に与える影響を考える入口です。 以下の管理資料・会話は映画本編ではなく独自教材です。</p>
   <h2>今回の学習目標</h2>
   <ul><li>全体視点の原則の意味を説明できる。</li><li>関係図を用いて判断の根拠を説明できる。</li></ul>
   <h2>火星と地球は一つのチーム？</h2>
@@ -59,6 +60,9 @@ CSSは blog/css/blogger-dialogue.css をBloggerのテーマ追加CSSに設定。
     <table><caption>相互依存の整理表（教材用）</caption><thead><tr><th scope="col">観点</th><th scope="col">内容</th></tr></thead><tbody><tr><th scope="row">設計→構築</th><td>仕様変更が実装負荷を変える</td></tr><tr><th scope="row">調達→統合検証</th><td>外部データの適合性が検証工数を左右</td></tr><tr><th scope="row">資源→日程</th><td>兼務が並行作業を制限</td></tr><tr><th scope="row">品質→価値</th><td>欠陥が利用可能性を損なう</td></tr></tbody></table>
   </div>
   <p>単純な因果関係の一覧から始め、未確認の関係は仮説と明記します。個別班の成績を責めるのではなく、全体の目的と制約を共有して選択肢を比べます。</p>
+  <h3>もう一歩：判断の根拠をつくる</h3>
+  <p>例えば外部データの費用を3 CU下げられる一方、変換作業が4 CU増えるという独立した仮定なら、直接の差額だけで全体費用は1 CU増えます。さらに統合試験の期間や利用者の操作負担も変わる可能性があります。システム思考では、相互依存を見えるようにしたうえで根拠と仮説を分け、どこに影響が及ぶかを共同で検討します。フィードバックも重要です。試験で得た欠陥情報が設計を改善し、次の試験負担を変えるように、一方向の因果関係だけでは捉えきれないからです。</p>
+  <div class="table-scroll" role="region" aria-label="実践の整理" tabindex="0"><table><caption>まきの確認メモ（教材用）</caption><tbody><tr><th scope="row">調達費−3 CU</th><td>変換費＋4 CU</td></tr><tr><th scope="row">差額</th><td>＋1 CU（別例）</td></tr><tr><th scope="row">追加評価</th><td>日程・品質・利用者負担</td></tr></tbody></table></div>
   <h2>実務ではどう使う？</h2>
   <p>社内システムの改修で開発部門だけが速度を追うと、運用部門に手作業が残ることがあります。開発費だけでなく保守、教育、利用者への影響まで確認すると全体最適に近づきます。</p>
   <h2>PMP・CAPM試験のポイント</h2>
@@ -66,9 +70,9 @@ CSSは blog/css/blogger-dialogue.css をBloggerのテーマ追加CSSに設定。
   <p><strong>CAPM（2023年版ECO）：</strong>プロジェクトの各活動と制約の相互関係を説明できるようにする。</p>
   <h2>理解度チェック</h2>
   <div class="pmbok-quiz">
-    <p><strong>問題1：</strong>調達費が下がる案で統合試験の工数が増える。どう判断する？</p>
-    <ol type="A"><li>調達費のみで承認</li><li>試験を削除</li><li>調達担当の判断だけに任せる</li><li>全体費用・日程・品質への影響を比較</li></ol>
-    <details><summary>正解と解説を見る</summary><p><strong>正解：</strong>D</p><p>AとCは局所最適、Bは品質を損なう可能性があります。Dは全体の影響を比較する行動です。</p></details>
+    <p><strong>問題1：</strong>調達担当が費用3 CUを削減する案を出した。変換工数の増加はまだ見積もれていない。次に行うべきことは？</p>
+    <ol type="A"><li>別の部門の費用なので現行の評価から除く</li><li>調達の目標を達成するために先に採用する</li><li>品質指標を一つ追加して採用を決定する</li><li>調達・設計・検証担当で影響範囲と根拠を整理する</li></ol>
+    <details><summary>正解と解説を見る</summary><p><strong>正解：</strong>D</p><p>Dは全体の影響を評価する。Bは局所最適。Cは費用や日程が未評価。Aは組織内の影響を除外している。</p></details>
   </div>
   <div class="pmbok-quiz">
     <p><strong>問題2：</strong>システム思考の説明として適切なのは？</p>
@@ -81,6 +85,7 @@ CSSは blog/css/blogger-dialogue.css をBloggerのテーマ追加CSSに設定。
   <!-- 前後記事・目次へのリンクは公開URL確定後に追加 -->
   <aside>
     <h3>参考資料</h3>
+    <p>第2稿の学習範囲確認：<a href="https://www.pmi.org/-/media/pmi/documents/public/pdf/certifications/new-pmp-examination-content-outline-2026.pdf">PMP ECO 2026</a>、<a href="https://www.pmi.org/-/media/pmi/documents/public/pdf/certifications/capm-exam-content-outline-english.pdf">CAPM ECO 2023</a>（P-II-1, P-II-9、P=PMP、C=CAPM）。<a href="https://www.20thcenturystudios.com/movies/the-martian">映画公式紹介</a>。PMBOK第8版のプロセス詳細は原典を参照してください。</p>
     <ul><li><a href="https://www.pmi.org/standards/pmbok" target="_blank" rel="noopener noreferrer">PMI：PMBOK Guide</a></li><li><a href="https://www.pmi.org/certifications/project-management-pmp/new-exam" target="_blank" rel="noopener noreferrer">PMI：PMP試験</a></li><li><a href="https://www.pmi.org/certifications/certified-associate-capm" target="_blank" rel="noopener noreferrer">PMI：CAPM試験</a></li></ul>
     <p>参照先は上記PMI公式資料。第8版原典・ECO詳細との照合および確認日の記録は公開前レビューで実施する。</p>
     <p><small>本記事は非公式の学習記事です。映画の権利者およびPMIによる公認・監修を受けたものではありません。</small></p>

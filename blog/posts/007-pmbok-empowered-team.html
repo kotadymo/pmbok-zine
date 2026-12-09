@@ -5,11 +5,11 @@ Bloggerタイトル: 【PMBOK】指示がないと動けないチーム？｜チ
 検索向け説明文: 馬木まきと支援AIがチーム文化と権限付与の原則を火星救出の仮想ケースで学ぶPMBOK入門。
 ラベル: PMBOK, PMP, CAPM, チーム文化と権限付与の原則
 slug: pmbok-empowered-team
-ステータス: drafted（レビュー待ち）
+ステータス: drafted（第2稿・レビュー待ち）
 アイキャッチ案: 管制室の馬木まきと支援AI、チーム規範案を題材にした横長16:9の独自イラスト。
-対応ECO: docs/coverage-matrix.md参照（詳細照合待ち）
+対応ECO: P-I-2, P-I-3, C1-3（編集上の対応、公式ECO照合）
 共通資料版: v1.1
-出典確認日: 公式概要2026-12-09確認、原典詳細照合待ち
+出典確認日: 2026-12-09（公式公開情報・ECO。原典本文の詳細照合は保留）
 公開前に原典・表示・画像・リンクを確認。
 CSSは blog/css/blogger-dialogue.css をBloggerのテーマ追加CSSに設定。
 吹き出しはITIL 5編のDOMを踏襲。画像URLは登録済みGitHub rawを試作用に採用、公開前にBlogger配信URLへ差替え可能。
@@ -19,6 +19,7 @@ CSSは blog/css/blogger-dialogue.css をBloggerのテーマ追加CSSに設定。
   <!-- アイキャッチ挿入位置 -->
   <p>火星救出を支える地上チームの仕事から、今回はチーム文化と権限付与の原則を学びます。確認事項がすべてPMの承認待ちになり、簡単な資料修正さえ進まなくなりました。</p>
   <p class="pmbok-note"><small>映画『オデッセイ』の内容に触れます。馬木まきと支援AIの会話および管理資料は教材用の架空設定です。</small></p>
+  <p><strong>映画との接点：</strong>遠く離れた場所で問題に向き合う人物たちを手がかりに、現場が判断できる範囲と組織が統制する範囲を考えます。 以下の管理資料・会話は映画本編ではなく独自教材です。</p>
   <h2>今回の学習目標</h2>
   <ul><li>チーム文化と権限付与の原則の基本を説明できる。</li><li>チーム規範案を使って適切な判断を考えられる。</li></ul>
   <h2>指示がないと動けないチーム？</h2>
@@ -59,6 +60,9 @@ CSSは blog/css/blogger-dialogue.css をBloggerのテーマ追加CSSに設定。
     <table><caption>チーム規範案（架空）</caption><thead><tr><th scope="col">項目</th><th scope="col">内容</th></tr></thead><tbody><tr><th scope="row">日常の資料修正</th><td>担当者が修正し履歴を残す</td></tr><tr><th scope="row">要求変更</th><td>影響を整理し権限者に申請</td></tr><tr><th scope="row">安全上の懸念</th><td>直ちに指定経路へ報告</td></tr><tr><th scope="row">不明点</th><td>質問・相談を奨励</td></tr><tr><th scope="row">チーム内改善</th><td>合意して小さく試す</td></tr></tbody></table>
   </div>
   <p>まきは誤字修正のような軽微な作業と、基準に影響する変更を区別しました。チーム規範案には、意見を述べた人を責めず、事実を確認することも書きます。最終的な権限範囲はPMとスポンサーが合意します。</p>
+  <h3>もう一歩：判断の根拠をつくる</h3>
+  <p>権限委譲では、決めてよい事項と相談すべき事項、結果を報告する時期を事前に合意します。試作の表示順など、合意済みの受入条件を変えない改善なら開発班が判断できる一方、資金上限や必須試験の変更は権限者に相談します。多様な経験や技能を生かすため、会議で発言しやすい時間・方法を用意し、少数意見も根拠とともに記録します。チーム規範に違反があれば、個人攻撃ではなく具体的行動を確認し、合意したルールに沿って是正します。</p>
+  <div class="table-scroll" role="region" aria-label="実践の整理" tabindex="0"><table><caption>まきの確認メモ（教材用）</caption><tbody><tr><th scope="row">現場判断</th><td>実装方法</td></tr><tr><th scope="row">相談</th><td>他班への影響</td></tr><tr><th scope="row">承認</th><td>基準や必須条件</td></tr><tr><th scope="row">改善</th><td>規範の振り返り</td></tr></tbody></table></div>
   <h2>実務ではどう使う？</h2>
   <p>開発チームならコードの改善は担当者間のレビューで進め、顧客との契約範囲を変える事項は正式承認を受けます。自律性とガバナンスを組み合わせることで待ち時間を減らせます。</p>
   <h2>PMP・CAPM試験のポイント</h2>
@@ -81,6 +85,7 @@ CSSは blog/css/blogger-dialogue.css をBloggerのテーマ追加CSSに設定。
   <!-- 前後記事・目次へのリンクは公開URL確定後に追加 -->
   <aside>
     <h3>参考資料</h3>
+    <p>第2稿の学習範囲確認：<a href="https://www.pmi.org/-/media/pmi/documents/public/pdf/certifications/new-pmp-examination-content-outline-2026.pdf">PMP ECO 2026</a>、<a href="https://www.pmi.org/-/media/pmi/documents/public/pdf/certifications/capm-exam-content-outline-english.pdf">CAPM ECO 2023</a>（P-I-2, P-I-3, C1-3、P=PMP、C=CAPM）。<a href="https://www.20thcenturystudios.com/movies/the-martian">映画公式紹介</a>。PMBOK第8版のプロセス詳細は原典を参照してください。</p>
     <ul><li><a href="https://www.pmi.org/standards/pmbok" target="_blank" rel="noopener noreferrer">PMI：PMBOK Guide</a></li><li><a href="https://www.pmi.org/certifications/project-management-pmp/new-exam" target="_blank" rel="noopener noreferrer">PMI：PMP試験</a></li><li><a href="https://www.pmi.org/certifications/certified-associate-capm" target="_blank" rel="noopener noreferrer">PMI：CAPM試験</a></li></ul>
     <p>PMI公式公開ページ（概要確認：2026年12月9日）。本記事の具体的な用語・ECO詳細は公開前に原典と照合する。</p>
     <p><small>本記事は非公式の学習記事です。映画の権利者およびPMIによる公認・監修を受けたものではありません。</small></p>
