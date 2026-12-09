@@ -5,70 +5,57 @@ Bloggerタイトル: 【PMBOK】救出計画を正式に始めます！｜ビジ
 検索向け説明文: 馬木まきと支援AIがビジネスケースと憲章を火星救出の仮想ケースで学ぶPMBOK入門。
 ラベル: PMBOK, PMP, CAPM, ビジネスケースと憲章
 slug: pmbok-project-charter
-ステータス: drafted（第2稿・レビュー待ち）
+ステータス: drafted（第3稿・全面改稿、レビュー待ち）
 アイキャッチ案: 管制室の馬木まきと支援AI、CH-01を題材にした横長16:9の独自イラスト。
 対応ECO: P-I-1,P-II-1,P-III-1,C1-2,C1-4（編集上の対応、公式ECO照合）
 共通資料版: v1.1
-出典確認日: 2026-12-09（公式公開情報・ECO。原典本文の詳細照合は保留）
+出典確認日: 2026-12-10（PMI公開概要を再確認、原典詳細照合は保留）
 公開前に原典・表示・画像・リンクを確認。
 CSSは blog/css/blogger-dialogue.css をBloggerのテーマ追加CSSに設定。
 吹き出しはITIL 5編のDOMを踏襲。画像URLは登録済みGitHub rawを試作用に採用、公開前にBlogger配信URLへ差替え可能。
 アイキャッチは完成後にfigureを挿入。未確定リンクや画像URLを公開しない。
 -->
 <article class="pmbok-series-article">
-  <!-- アイキャッチ挿入位置 -->
-  <p>火星救出を支える地上チームの仕事から、今回はビジネスケースと憲章を学びます。まきは救出のための地上支援を正式なプロジェクトとして始める資料を準備します。</p>
-  <p class="pmbok-note"><small>映画『オデッセイ』の内容に触れます。馬木まきと支援AIの会話および管理資料は教材用の架空設定です。</small></p>
-  <p><strong>映画との接点：</strong>映画の帰還という目標から逆算して、架空の地上準備プロジェクトの目的を明確にします。 以下の管理資料・会話は映画本編ではなく独自教材です。</p>
-  <h2>今回の学習目標</h2>
-  <ul><li>ビジネスケースと憲章の基本を説明できる。</li><li>CH-01を使って適切な判断を考えられる。</li></ul>
-  <h2>救出計画を正式に始めます！</h2>
-  <p>以下は映画に着想を得た架空の場面です。まきは救出のための地上支援を正式なプロジェクトとして始める資料を準備します。</p>
-  <div class="dialogue" role="group" aria-label="馬木まきと管制室の支援AIの会話">
-    <div class="dialogue-line dialogue-line--maki">
-      <img class="dialogue-avatar" src="https://raw.githubusercontent.com/kotadymo/pmbok-zine/main/blog/assets/characters/maki-icon.png" alt="馬木まきのアイコン" width="66" height="66" loading="lazy" decoding="async">
-      <div class="dialogue-bubble"><p class="dialogue-message"><strong>馬木まき：</strong>作業一覧を作ればプロジェクトを開始できますか？</p></div>
-    </div>
-    <div class="dialogue-line dialogue-line--ai">
-      <img class="dialogue-avatar" src="https://raw.githubusercontent.com/kotadymo/pmbok-zine/main/blog/assets/characters/ai-icon.png" alt="支援AIのアイコン" width="66" height="66" loading="lazy" decoding="async">
-      <div class="dialogue-bubble"><p class="dialogue-message"><strong>支援AI：</strong>まず何のための仕事か、誰が責任を持つかを明確にしましょう。</p></div>
-    </div>
-    <div class="dialogue-line dialogue-line--maki">
-      <img class="dialogue-avatar" src="https://raw.githubusercontent.com/kotadymo/pmbok-zine/main/blog/assets/characters/maki-icon.png" alt="馬木まきのアイコン" width="66" height="66" loading="lazy" decoding="async">
-      <div class="dialogue-bubble"><p class="dialogue-message"><strong>馬木まき：</strong>ビジネスケースと憲章は同じ資料ですか？</p></div>
-    </div>
-    <div class="dialogue-line dialogue-line--ai">
-      <img class="dialogue-avatar" src="https://raw.githubusercontent.com/kotadymo/pmbok-zine/main/blog/assets/characters/ai-icon.png" alt="支援AIのアイコン" width="66" height="66" loading="lazy" decoding="async">
-      <div class="dialogue-bubble"><p class="dialogue-message"><strong>支援AI：</strong>ビジネスケースは実施する根拠、憲章は正式な承認と概要を示す資料です。</p></div>
-    </div>
-    <div class="dialogue-line dialogue-line--maki">
-      <img class="dialogue-avatar" src="https://raw.githubusercontent.com/kotadymo/pmbok-zine/main/blog/assets/characters/maki-icon.png" alt="馬木まきのアイコン" width="66" height="66" loading="lazy" decoding="async">
-      <div class="dialogue-bubble"><p class="dialogue-message"><strong>馬木まき：</strong>地上支援の目標は日18、資金上限115 CUという案ですね。</p></div>
-    </div>
-    <div class="dialogue-line dialogue-line--ai">
-      <img class="dialogue-avatar" src="https://raw.githubusercontent.com/kotadymo/pmbok-zine/main/blog/assets/characters/ai-icon.png" alt="支援AIのアイコン" width="66" height="66" loading="lazy" decoding="async">
-      <div class="dialogue-bubble"><p class="dialogue-message"><strong>支援AI：</strong>これは教材上の目標と上限です。詳細な基準は計画で確定します。</p></div>
-    </div>
-  </div>
-  <h2>ビジネスケースと憲章とは？</h2>
-  <p>ビジネスケース（Business Case）は、なぜ取り組みを実施する価値があるか、選択肢、期待される成果、費用やリスクなどを示す判断材料です。プロジェクト憲章（Project Charter）は、プロジェクトを正式に承認し、PMが組織の資源を適用する権限を与える文書です。詳細なスケジュールや予算計画をすべて確定する文書ではありません。</p>
-  <h3>判断と実践のポイント</h3>
-  <p>制約（Constraint）は守るべき限界や条件、前提条件（Assumption）は計画時に真であると仮定する事項です。前提が外れればリスクや計画への影響が発生します。便益実現の計画では、誰がいつ何を測るかを考えます。憲章の承認と詳細基準の承認は区別します。</p>
-  <h2>火星救出プロジェクトに適用する</h2>
-  <p>まきはCH-01を整理します。以下は学習用の例です。</p>
-  <div class="table-scroll" role="region" aria-label="CH-01" tabindex="0">
-    <table><caption>CH-01（架空）</caption><thead><tr><th scope="col">項目</th><th scope="col">内容</th></tr></thead><tbody><tr><th scope="row">目的</th><td>検証済み地上支援成果物を救出チームへ引渡す</td></tr><tr><th scope="row">成功条件</th><td>必須要求受入100％、重大欠陥0、独立安全確認、スポンサー受入</td></tr><tr><th scope="row">目標・上限</th><td>日18、115 CU（架空）</td></tr><tr><th scope="row">対象外</th><td>実際の飛行・医療・宇宙船設計・長期運用</td></tr><tr><th scope="row">前提・制約</th><td>並行作業要員確保、安全確認省略不可</td></tr></tbody></table>
-  </div>
-  <p>CH-01はこの教材の地上準備サブプロジェクトの憲章です。PMが起案し、まきは資料を整理、スポンサーが承認します。日18や115 CUは実際の宇宙開発の所要日数・費用ではありません。第029話で詳細基準を整理します。</p>
-  <h3>もう一歩：判断の根拠をつくる</h3>
-  <p>ビジネスケースは投資や実施を正当化する判断材料で、憲章は実施を正式に認める文書です。プロジェクトマネジメント計画は範囲、日程、費用、資源、品質、リスクなどの管理方法と相互関係を定めます。一方、製品管理計画は利用者、製品目標、ロードマップ、利用後の改善など製品の価値に重点を置き、プロジェクト終了後も更新されることがあります。便益実現の計画には測定者と測定時期を含めます。日18と上限115 CUを憲章で示しても、個々の作業費や正式な基準が確定したわけではありません。</p>
-  <div class="table-scroll" role="region" aria-label="実践の整理" tabindex="0"><table><caption>まきの確認メモ（教材用）</caption><tbody><tr><th scope="row">ビジネスケース</th><td>なぜ実施するか</td></tr><tr><th scope="row">憲章</th><td>開始の権限</td></tr><tr><th scope="row">統合計画</th><td>実行と管理</td></tr><tr><th scope="row">製品管理計画</th><td>製品の価値と将来</td></tr></tbody></table></div>
-  <h2>実務ではどう使う？</h2>
-  <p>新しい社内システム導入で、業務課題と期待される効果をビジネスケースに、目的、責任者、予算上限、重要な制約を憲章に整理します。機能の詳細は後続の要求分析で決めます。</p>
-  <h2>PMP・CAPM試験のポイント</h2>
-  <p><strong>PMP（2026年7月版ECO）：</strong>目的・価値と正式な承認を確認し、前提や制約を関係者と共有する。</p>
-  <p><strong>CAPM（2023年版ECO）：</strong>憲章、ビジネスケース、プロジェクト計画の目的を区別する。</p>
-  <h2>理解度チェック</h2>
+<!-- アイキャッチ挿入位置 -->
+<p>「明日からこのプロジェクトを始めてください」と言われたら、まず何を確認しますか。担当者の一覧や細かい予定表を作ることも大切ですが、何のために始めるのか、誰が責任を持つのかが分からなければ、途中で仕事の方向が変わってしまうかもしれません。今回はビジネスケースとプロジェクト憲章を学びます。</p>
+<p class="pmbok-note"><small>映画『オデッセイ』に着想を得た架空の地上準備事例です。会話、管理資料、数値は独自教材です。</small></p>
+<h2>物語：救出準備を正式なプロジェクトにする日</h2>
+<p>映画『オデッセイ』では、火星に取り残された宇宙飛行士を救うため、地球側の人々が協力します。本連載では、その目的を支える架空の地上準備サブプロジェクトを扱っています。これまで馬木まきは、価値、品質、役割分担、判断の仕組みなどを検討してきました。いよいよ正式に仕事を始めるための会議が開かれます。</p>
+<p>まきは、支援画面の設計、外部データの調達、検証、資料作成といった作業候補を並べた紙を持ってきました。しかしスポンサーからは、作業の一覧ではなく、なぜこの取り組みが必要で、どこまでを担当するのかを説明してほしいと言われました。</p>
+<div class="dialogue" role="group" aria-label="馬木まきと支援AIの会話"><div class="dialogue-line dialogue-line--maki"><img class="dialogue-avatar" src="https://raw.githubusercontent.com/kotadymo/pmbok-zine/main/blog/assets/characters/maki-icon.png" alt="馬木まきのアイコン" width="66" height="66" loading="lazy" decoding="async"><div class="dialogue-bubble"><p class="dialogue-message"><strong>馬木まき：</strong>必要そうな作業を全部並べました！ これで開始の承認をもらえますよね？</p></div></div>
+<div class="dialogue-line dialogue-line--ai"><img class="dialogue-avatar" src="https://raw.githubusercontent.com/kotadymo/pmbok-zine/main/blog/assets/characters/ai-icon.png" alt="支援AIのアイコン" width="66" height="66" loading="lazy" decoding="async"><div class="dialogue-bubble"><p class="dialogue-message"><strong>支援AI：</strong>それは後で詳しい計画を作るときに役立ちます。今はまず、組織がこの仕事に資源を使う理由を説明しましょう。</p></div></div>
+<div class="dialogue-line dialogue-line--maki"><img class="dialogue-avatar" src="https://raw.githubusercontent.com/kotadymo/pmbok-zine/main/blog/assets/characters/maki-icon.png" alt="馬木まきのアイコン" width="66" height="66" loading="lazy" decoding="async"><div class="dialogue-bubble"><p class="dialogue-message"><strong>馬木まき：</strong>救出するため、だけでは足りないんですか？</p></div></div>
+<div class="dialogue-line dialogue-line--ai"><img class="dialogue-avatar" src="https://raw.githubusercontent.com/kotadymo/pmbok-zine/main/blog/assets/characters/ai-icon.png" alt="支援AIのアイコン" width="66" height="66" loading="lazy" decoding="async"><div class="dialogue-bubble"><p class="dialogue-message"><strong>支援AI：</strong>救出全体の目的と、まきさんの担当する地上準備が提供する成果を区別する必要があります。ほかのチームの仕事まで引き受けてしまうと、責任や範囲が曖昧になります。</p></div></div></div>
+<p>まきは作業一覧の上に、「救出チームが必要な情報を確認できるように、検証済みの地上支援成果物を引き渡す」と書きました。</p>
+<div class="dialogue" role="group" aria-label="馬木まきと支援AIの会話"><div class="dialogue-line dialogue-line--maki"><img class="dialogue-avatar" src="https://raw.githubusercontent.com/kotadymo/pmbok-zine/main/blog/assets/characters/maki-icon.png" alt="馬木まきのアイコン" width="66" height="66" loading="lazy" decoding="async"><div class="dialogue-bubble"><p class="dialogue-message"><strong>馬木まき：</strong>なるほど。どうして実施するのかを説明したら、そのまま正式に始めてよいですか？</p></div></div>
+<div class="dialogue-line dialogue-line--ai"><img class="dialogue-avatar" src="https://raw.githubusercontent.com/kotadymo/pmbok-zine/main/blog/assets/characters/ai-icon.png" alt="支援AIのアイコン" width="66" height="66" loading="lazy" decoding="async"><div class="dialogue-bubble"><p class="dialogue-message"><strong>支援AI：</strong>実施の根拠を整理するビジネスケースと、プロジェクトの開始を正式に認める憲章は、役割が異なります。</p></div></div>
+<div class="dialogue-line dialogue-line--maki"><img class="dialogue-avatar" src="https://raw.githubusercontent.com/kotadymo/pmbok-zine/main/blog/assets/characters/maki-icon.png" alt="馬木まきのアイコン" width="66" height="66" loading="lazy" decoding="async"><div class="dialogue-bubble"><p class="dialogue-message"><strong>馬木まき：</strong>日18までに、資金上限115 CUで進める案も憲章に書くんですね。でも、まだ詳しい予定表は作っていません。</p></div></div>
+<div class="dialogue-line dialogue-line--ai"><img class="dialogue-avatar" src="https://raw.githubusercontent.com/kotadymo/pmbok-zine/main/blog/assets/characters/ai-icon.png" alt="支援AIのアイコン" width="66" height="66" loading="lazy" decoding="async"><div class="dialogue-bubble"><p class="dialogue-message"><strong>支援AI：</strong>大丈夫です。憲章は高水準の目的と条件を示します。詳細な日程や費用は後の計画で具体化し、必要な承認を得ます。</p></div></div></div>
+<h2>ビジネスケースとは？ なぜ実施するのかを説明する</h2>
+<p>ビジネスケース（Business Case）は、ある取り組みを実施する理由や期待する価値、費用、リスク、選択肢などを整理する判断材料です。「新しいシステムが欲しい」という要望があっても、それだけで組織の資源を使う理由が明確になるわけではありません。</p>
+<p>例えば地上準備では、複数の資料から情報を探す負担があり、必要な情報を確認しやすくしたいというニーズがあります。新しい画面を作る方法だけでなく、既存資料の整理や既存ツールの改良で対応できないかも検討します。各案が目的に合うか、必要な時間や資源はどの程度か、どんな不確実性があるかを比較して、実施の根拠を示します。</p>
+<p>価値は金銭的な利益だけではありません。救出という題材では、必要な情報を確実に確認できることや担当者の負担を減らすことも重要です。ただし、期待する効果を実測済みの便益として報告してはいけません。評価方法や前提を明示して判断します。</p>
+<p>ビジネスケースは開始時の判断だけでなく、前提が大きく変わった際にも参照されます。例えば必要とされていた機能が別の仕組みで提供できるようになれば、当初の案件を続ける価値があるか再評価することもあります。作成や承認の責任者は組織によって異なります。</p>
+<h2>プロジェクト憲章とは？ 正式に始めるための文書</h2>
+<p>プロジェクト憲章（Project Charter）は、プロジェクトの存在を正式に認め、PMが組織の資源を用いて活動する権限を与える文書です。憲章によって、目的、主要な成果、責任者、重要な条件などを関係者が共通に理解できます。</p>
+<p>例えば担当者が開発部門に協力を依頼するとき、単に「便利な画面を作りたい」と言うより、承認された目的と責任者、必要な成果を示せるほうが組織として調整しやすくなります。ただし憲章が承認されたからといって、上限内のすべての費用を自由に使えるわけではありません。組織で定められた権限や調達手続などは引き続き適用されます。</p>
+<p>憲章の記載内容は組織や案件に応じて調整します。一般には目的、高水準の要求や範囲、成功条件、重要なマイルストーン、資金に関する情報、主なリスクや前提、PMと承認者などを整理します。細かな画面の仕様や各作業の詳細見積りまで完成させることが目的ではありません。</p>
+<h2>前提条件と制約を区別しよう</h2>
+<p>前提条件（Assumption）とは、計画を考える時点で真であると仮定する事項です。例えば並行作業に必要な人員が確保されると考えて日程を検討する場合、人員が確保できることが前提です。実際に確保されたという事実ではありません。確認する担当者や期限を決め、前提が外れた場合の影響も考えます。</p>
+<p>制約（Constraint）とは、活動を制限する条件です。例えば資金上限や必須の安全確認などが該当します。前提と違い、守るべき限界や条件として扱います。変更できる制約であっても、担当者が独断で変更するのではなく、所定の判断が必要です。</p>
+<h2>火星救出への適用：憲章CH-01</h2>
+<p>まきはPMの起案を支援し、スポンサーの承認に必要な情報を整理します。以下は架空の地上準備サブプロジェクトの憲章の要約です。</p>
+<div class="table-scroll" role="region" aria-label="CH-01 プロジェクト憲章（教材用）" tabindex="0"><table><caption>CH-01 プロジェクト憲章（教材用）</caption><thead><tr><th scope="col">項目</th><th scope="col">内容</th></tr></thead><tbody><tr><th scope="row">目的</th><td>検証済みの地上支援成果物を救出チームに引き渡す</td></tr><tr><th scope="row">全体の目的</th><td>宇宙飛行士の安全な帰還に貢献する</td></tr><tr><th scope="row">成功条件</th><td>必須要求の受入100％・未解決重大欠陥0・独立安全確認・スポンサー受入</td></tr><tr><th scope="row">当初目標</th><td>日18までに地上準備を完了</td></tr><tr><th scope="row">資金上限</th><td>115 CU（架空の予算単位）</td></tr><tr><th scope="row">対象外</th><td>実際の飛行・医療・宇宙船設計・帰還後の長期運用</td></tr><tr><th scope="row">前提</th><td>並行作業に必要な要員が確保される</td></tr><tr><th scope="row">制約</th><td>安全確認は省略不可</td></tr><tr><th scope="row">起案・支援・承認</th><td>PMが起案、PMOが支援、スポンサーが承認</td></tr></tbody></table></div>
+<p>日18とは、地上準備を開始する日0から数えた教材上の目標です。火星までの飛行期間を表す数字ではありません。また、115 CUは実際の宇宙開発の費用ではなく、架空の資金上限です。この段階では個別作業の見積りや正式な日程・コスト基準はまだ確定していません。後の第029話で日程と費用の基準を承認する流れを扱います。</p>
+<p>まきは受入条件と便益を分けて記録します。必須の受入条件を満たすことは引渡しの判断に必要ですが、情報探索の負担が減ったかという長期的な効果は、引渡し後に測る場合があります。測定時期と責任者を決めることも必要です。</p>
+<h2>ビジネスケース、憲章、計画の違い</h2>
+<p>憲章の後に具体的な進め方を整理するのがプロジェクトマネジメント計画（Project Management Plan）です。範囲、日程、費用、資源、品質、リスクなどをどのように管理するか、相互にどう整合させるかを考えます。</p>
+<p>一方、製品管理計画（Product Management Plan）は、製品が利用者に届ける価値、製品目標、ロードマップ、利用後の改善などに重点を置きます。プロジェクトが終了しても製品の管理は続く場合があります。便益実現の計画では期待する便益、測定方法、測定時期、責任者を整理します。</p>
+<div class="table-scroll" role="region" aria-label="文書の目的の違い" tabindex="0"><table><caption>文書の目的の違い</caption><thead><tr><th scope="col">文書</th><th scope="col">答える問い</th></tr></thead><tbody><tr><th scope="row">ビジネスケース</th><td>なぜ実施する価値があるのか？</td></tr><tr><th scope="row">憲章</th><td>何を正式に始め、誰が責任を持つのか？</td></tr><tr><th scope="row">プロジェクトマネジメント計画</th><td>どのように進め、管理するのか？</td></tr><tr><th scope="row">製品管理計画</th><td>製品の価値と将来をどう考えるのか？</td></tr><tr><th scope="row">便益実現の計画</th><td>どの効果をいつ誰が確認するのか？</td></tr></tbody></table></div>
+<h2>実際の仕事では？ 社内システムの導入</h2>
+<p>例えば社内の問い合わせ管理を改善する案件なら、まず現状の問題と期待する効果を調べ、既存の方法の改善と新規システム導入を比較します。実施する案が決まったら、目的、責任者、対象範囲、重要な制約などを憲章に整理します。担当者が便利そうな機能を思いつくたびに対象を広げるのではなく、正式な目的に照らして必要性を検討します。</p>
+<p>PMPでは目的と価値、承認の状態、前提と制約を確認する行動が大切です。CAPMでは各文書の目的を混同しないようにしましょう。</p>
+<h2>理解度チェック</h2>
   <div class="pmbok-quiz">
     <p><strong>問題1：</strong>憲章の主な役割は？</p>
     <ol type="A"><li>プロジェクトの正式承認と概要を示す</li><li>全作業の詳細日程を確定</li><li>全不確実性をなくす</li><li>日報を作る</li></ol>
@@ -79,15 +66,4 @@ CSSは blog/css/blogger-dialogue.css をBloggerのテーマ追加CSSに設定。
     <ol type="A"><li>前提条件</li><li>実績コスト</li><li>受入済み成果物</li><li>変更承認</li></ol>
     <details><summary>正解と解説を見る</summary><p><strong>正解：</strong>A</p><p>Aは計画上の仮定です。B・C・Dは異なる管理情報で、要員確保の仮定を指しません。</p></details>
   </div>
-  <h2>今回のまとめ</h2>
-  <ul><li>ビジネスケース（Business Case）は、なぜ取り組みを実施する価値があるか、選択肢、期待される成果、費用やリスクなどを示す判断材料です。</li><li>CH-01はこの教材の地上準備サブプロジェクトの憲章です。</li></ul>
-  <p>次回は「NASAだけでは救えない？」。ステークホルダー特定を学びます。</p>
-  <!-- 前後記事・目次へのリンクは公開URL確定後に追加 -->
-  <aside>
-    <h3>参考資料</h3>
-    <p>第2稿の学習範囲確認：<a href="https://www.pmi.org/-/media/pmi/documents/public/pdf/certifications/new-pmp-examination-content-outline-2026.pdf">PMP ECO 2026</a>、<a href="https://www.pmi.org/-/media/pmi/documents/public/pdf/certifications/capm-exam-content-outline-english.pdf">CAPM ECO 2023</a>（P-I-1,P-II-1,P-III-1,C1-2,C1-4、P=PMP、C=CAPM）。<a href="https://www.20thcenturystudios.com/movies/the-martian">映画公式紹介</a>。PMBOK第8版のプロセス詳細は原典を参照してください。</p>
-    <ul><li><a href="https://www.pmi.org/standards/pmbok" target="_blank" rel="noopener noreferrer">PMI：PMBOK Guide</a></li><li><a href="https://www.pmi.org/certifications/project-management-pmp/new-exam" target="_blank" rel="noopener noreferrer">PMI：PMP試験</a></li><li><a href="https://www.pmi.org/certifications/certified-associate-capm" target="_blank" rel="noopener noreferrer">PMI：CAPM試験</a></li></ul>
-    <p>PMI公式公開ページ（概要確認：2026年12月9日）。本記事の具体的な用語・ECO詳細は公開前に原典と照合する。</p>
-    <p><small>本記事は非公式の学習記事です。映画の権利者およびPMIによる公認・監修を受けたものではありません。</small></p>
-  </aside>
-</article>
+  <h2>まとめ：目的と権限を明確にして始めよう</h2><ul><li>ビジネスケースは実施の根拠、憲章は正式な開始と権限を示します。</li><li>前提条件は仮定、制約は守るべき限界や条件です。</li><li>詳細な計画と基準は後で具体化します。</li></ul><p>PMの起案した憲章はスポンサーの承認を得ました。まきは次の準備に取りかかります。次回は「NASAだけでは救えない？」。ステークホルダー特定を学びます。</p><aside><h3>参考情報</h3><ul><li><a href="https://www.pmi.org/standards/pmbok">PMI：PMBOK Guide（第8版公開概要）</a></li><li><a href="https://www.pmi.org/learning/library/project-governance-critical-success-9945">PMI：プロジェクトガバナンスに関する解説（旧版に基づく参考記事）</a></li><li><a href="https://www.20thcenturystudios.com/movies/the-martian">映画公式紹介</a></li><li><a href="https://www.pmi.org/certifications/project-management-pmp/new-exam">PMP試験</a></li><li><a href="https://www.pmi.org/certifications/certified-associate-capm">CAPM試験</a></li></ul><p><small>非公式の独自学習記事です。映画の権利者・PMIの公認や監修を受けていません。原典の詳細は公式資料で確認してください。</small></p></aside></article>

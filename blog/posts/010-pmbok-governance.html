@@ -5,70 +5,57 @@ Bloggerタイトル: 【PMBOK】誰が救出を決めるんですか？｜ガバ
 検索向け説明文: 馬木まきと支援AIがガバナンスを火星救出の仮想ケースで学ぶPMBOK入門。
 ラベル: PMBOK, PMP, CAPM, ガバナンス
 slug: pmbok-governance
-ステータス: drafted（第2稿・レビュー待ち）
+ステータス: drafted（第3稿・全面改稿、レビュー待ち）
 アイキャッチ案: 管制室の馬木まきと支援AI、権限表を題材にした横長16:9の独自イラスト。
 対応ECO: P-III-1,P-II-1,C1-3（編集上の対応、公式ECO照合）
 共通資料版: v1.1
-出典確認日: 2026-12-09（公式公開情報・ECO。原典本文の詳細照合は保留）
+出典確認日: 2026-12-10（PMI公開概要を再確認、原典詳細照合は保留）
 公開前に原典・表示・画像・リンクを確認。
 CSSは blog/css/blogger-dialogue.css をBloggerのテーマ追加CSSに設定。
 吹き出しはITIL 5編のDOMを踏襲。画像URLは登録済みGitHub rawを試作用に採用、公開前にBlogger配信URLへ差替え可能。
 アイキャッチは完成後にfigureを挿入。未確定リンクや画像URLを公開しない。
 -->
 <article class="pmbok-series-article">
-  <!-- アイキャッチ挿入位置 -->
-  <p>火星救出を支える地上チームの仕事から、今回はガバナンスを学びます。設計資料に複数の承認欄があり、誰の署名で実行に移ってよいのかまきには分かりません。</p>
-  <p class="pmbok-note"><small>映画『オデッセイ』の内容に触れます。馬木まきと支援AIの会話および管理資料は教材用の架空設定です。</small></p>
-  <p><strong>映画との接点：</strong>救出を目指す人々が同じ目的を持っていても、全員がすべての判断を承認できるわけではありません。 以下の管理資料・会話は映画本編ではなく独自教材です。</p>
-  <h2>今回の学習目標</h2>
-  <ul><li>ガバナンスの基本を説明できる。</li><li>権限表を使って適切な判断を考えられる。</li></ul>
-  <h2>誰が救出を決めるんですか？</h2>
-  <p>以下は映画に着想を得た架空の場面です。設計資料に複数の承認欄があり、誰の署名で実行に移ってよいのかまきには分かりません。</p>
-  <div class="dialogue" role="group" aria-label="馬木まきと管制室の支援AIの会話">
-    <div class="dialogue-line dialogue-line--maki">
-      <img class="dialogue-avatar" src="https://raw.githubusercontent.com/kotadymo/pmbok-zine/main/blog/assets/characters/maki-icon.png" alt="馬木まきのアイコン" width="66" height="66" loading="lazy" decoding="async">
-      <div class="dialogue-bubble"><p class="dialogue-message"><strong>馬木まき：</strong>皆が賛成なら承認されたと考えていいですか？</p></div>
-    </div>
-    <div class="dialogue-line dialogue-line--ai">
-      <img class="dialogue-avatar" src="https://raw.githubusercontent.com/kotadymo/pmbok-zine/main/blog/assets/characters/ai-icon.png" alt="支援AIのアイコン" width="66" height="66" loading="lazy" decoding="async">
-      <div class="dialogue-bubble"><p class="dialogue-message"><strong>支援AI：</strong>賛成と正式な意思決定は違います。誰にどの権限があるか確認します。</p></div>
-    </div>
-    <div class="dialogue-line dialogue-line--maki">
-      <img class="dialogue-avatar" src="https://raw.githubusercontent.com/kotadymo/pmbok-zine/main/blog/assets/characters/maki-icon.png" alt="馬木まきのアイコン" width="66" height="66" loading="lazy" decoding="async">
-      <div class="dialogue-bubble"><p class="dialogue-message"><strong>馬木まき：</strong>私は比較資料を作って、PMに判断してもらえばいいですね。</p></div>
-    </div>
-    <div class="dialogue-line dialogue-line--ai">
-      <img class="dialogue-avatar" src="https://raw.githubusercontent.com/kotadymo/pmbok-zine/main/blog/assets/characters/ai-icon.png" alt="支援AIのアイコン" width="66" height="66" loading="lazy" decoding="async">
-      <div class="dialogue-bubble"><p class="dialogue-message"><strong>支援AI：</strong>範囲内の判断はPM、重要な基準変更はスポンサーというように境界を明確にしましょう。</p></div>
-    </div>
-    <div class="dialogue-line dialogue-line--maki">
-      <img class="dialogue-avatar" src="https://raw.githubusercontent.com/kotadymo/pmbok-zine/main/blog/assets/characters/maki-icon.png" alt="馬木まきのアイコン" width="66" height="66" loading="lazy" decoding="async">
-      <div class="dialogue-bubble"><p class="dialogue-message"><strong>馬木まき：</strong>安全確認は予算の承認とは別なんですね。</p></div>
-    </div>
-    <div class="dialogue-line dialogue-line--ai">
-      <img class="dialogue-avatar" src="https://raw.githubusercontent.com/kotadymo/pmbok-zine/main/blog/assets/characters/ai-icon.png" alt="支援AIのアイコン" width="66" height="66" loading="lazy" decoding="async">
-      <div class="dialogue-bubble"><p class="dialogue-message"><strong>支援AI：</strong>はい。独立した確認が必要な条件を、他の承認で代替しません。</p></div>
-    </div>
-  </div>
-  <h2>ガバナンスとは？</h2>
-  <p>ガバナンス（Governance）は、組織の目的や方針に沿ってプロジェクトを方向づけ、意思決定、監視、説明責任を支える仕組みです。マネジメントが計画や実行の調整を担うのに対し、ガバナンスは誰が何を決め、どの条件で監督するかを定めます。両者は相互に関係します。</p>
-  <h3>判断と実践のポイント</h3>
-  <p>スポンサーは資源や支援を確保し重要な判断を担うことがあります。PMは統合的な管理、BAはニーズ・要求の分析、PMOは支援や標準化などを担当します。権限の閾値（Threshold）やエスカレーション経路、承認の証拠を定めておくと、判断の遅延と無断変更を防ぎやすくなります。具体的役割は組織により異なります。</p>
-  <h2>火星救出プロジェクトに適用する</h2>
-  <p>まきは権限表を整理します。以下は学習用の例です。</p>
-  <div class="table-scroll" role="region" aria-label="権限表" tabindex="0">
-    <table><caption>権限表（架空）</caption><thead><tr><th scope="col">項目</th><th scope="col">内容</th></tr></thead><tbody><tr><th scope="row">スポンサー</th><td>憲章・重要な予算や基準変更</td></tr><tr><th scope="row">PM</th><td>委任範囲の調整・統合計画</td></tr><tr><th scope="row">PMO</th><td>判断材料と記録、提案</td></tr><tr><th scope="row">BA</th><td>ニーズと要求分析</td></tr><tr><th scope="row">安全責任者</th><td>独立した検証確認</td></tr></tbody></table>
-  </div>
-  <p>まきは承認者と相談先を分けた権限表を作成し、未承認の案は未承認と表示します。重要な安全上の懸念は定められた経路に報告し、権限者の判断を待ちます。第011話で憲章を承認にかけます。</p>
-  <h3>もう一歩：判断の根拠をつくる</h3>
-  <p>ガバナンスの実践では、誰が、何を、どの条件で判断するかを明文化します。判断閾値は費用・期限の変動、リスクの重大性、契約変更などで設定できますが、具体値は組織が定めます。まきの例では日程基準への変更をスポンサーに上げる一方、承認範囲内の作業順の調整はPMと担当者が扱います。独立安全確認は別の責任であり、スポンサーの資金承認とは代替できません。会議記録には判断事項、比較案、決裁者、日付、条件、担当者を残し、保留も明示します。</p>
-  <div class="table-scroll" role="region" aria-label="実践の整理" tabindex="0"><table><caption>まきの確認メモ（教材用）</caption><tbody><tr><th scope="row">日常調整</th><td>PM・担当者</td></tr><tr><th scope="row">基準変更</th><td>所定の承認者</td></tr><tr><th scope="row">安全条件</th><td>独立確認</td></tr><tr><th scope="row">記録</th><td>判断根拠と条件</td></tr></tbody></table></div>
-  <h2>実務ではどう使う？</h2>
-  <p>社内システムの変更で、担当者が画面の文言を直すことと、予算や契約を変更することは同じ権限ではありません。承認基準と例外時の相談先を事前に合意します。</p>
-  <h2>PMP・CAPM試験のポイント</h2>
-  <p><strong>PMP（2026年7月版ECO）：</strong>組織のガバナンス、コンプライアンス、意思決定権限に従って対応する。</p>
-  <p><strong>CAPM（2023年版ECO）：</strong>スポンサー、PM、PMO、BAの役割とエスカレーションを理解する。</p>
-  <h2>理解度チェック</h2>
+<!-- アイキャッチ挿入位置 -->
+<p>会議で全員が賛成していたのに、実際には誰も正式な承認をしていなかった。そんな状況では、仕事を進める人も困ります。今回は、プロジェクトを方向づけ、誰が何を決めるのかを明確にするガバナンスを学びます。</p>
+<p class="pmbok-note"><small>映画『オデッセイ』に着想を得た架空の地上準備事例です。会話、管理資料、数値は独自教材です。</small></p>
+<h2>物語：署名があるのに、作業を始められない？</h2>
+<p>地上準備チームでは、支援画面の進め方に関する提案書ができました。馬木まきは確認欄に技術担当者の署名があるのを見つけ、これで作業を開始できると考えます。ところが財務担当者からは費用の確認が済んでいないと言われ、安全担当者からも検証条件について確認したい事項が届きました。</p>
+<p>まきは会議を開き、提案を説明しました。参加者は方向性に賛成しています。しかし、誰がこの案を正式に承認するのか、どの条件が満たされたら次の段階へ進めるのか、資料には書かれていません。ある担当者は「技術的には実現できるという意味で署名しただけです」と説明します。</p>
+<div class="dialogue" role="group" aria-label="馬木まきと支援AIの会話"><div class="dialogue-line dialogue-line--maki"><img class="dialogue-avatar" src="https://raw.githubusercontent.com/kotadymo/pmbok-zine/main/blog/assets/characters/maki-icon.png" alt="馬木まきのアイコン" width="66" height="66" loading="lazy" decoding="async"><div class="dialogue-bubble"><p class="dialogue-message"><strong>馬木まき：</strong>みんなが賛成しているのに、まだ始められないんですか？</p></div></div>
+<div class="dialogue-line dialogue-line--ai"><img class="dialogue-avatar" src="https://raw.githubusercontent.com/kotadymo/pmbok-zine/main/blog/assets/characters/ai-icon.png" alt="支援AIのアイコン" width="66" height="66" loading="lazy" decoding="async"><div class="dialogue-bubble"><p class="dialogue-message"><strong>支援AI：</strong>技術的に可能だという確認、費用を使ってよいという承認、正式な実施判断は、それぞれ意味が違います。</p></div></div>
+<div class="dialogue-line dialogue-line--maki"><img class="dialogue-avatar" src="https://raw.githubusercontent.com/kotadymo/pmbok-zine/main/blog/assets/characters/maki-icon.png" alt="馬木まきのアイコン" width="66" height="66" loading="lazy" decoding="async"><div class="dialogue-bubble"><p class="dialogue-message"><strong>馬木まき：</strong>じゃあ、一番偉い人に全部の署名をしてもらえば解決しませんか？</p></div></div>
+<div class="dialogue-line dialogue-line--ai"><img class="dialogue-avatar" src="https://raw.githubusercontent.com/kotadymo/pmbok-zine/main/blog/assets/characters/ai-icon.png" alt="支援AIのアイコン" width="66" height="66" loading="lazy" decoding="async"><div class="dialogue-bubble"><p class="dialogue-message"><strong>支援AI：</strong>資金を承認できる人が、専門的な安全確認まで代わりにできるとは限りません。必要な権限と責任を分けて考えましょう。</p></div></div></div>
+<p>まきは署名欄の横に、署名が示す意味を書き込もうとしました。さらに、どんな変更なら担当者が調整でき、どんな変更なら上位の判断が必要なのかを整理します。</p>
+<div class="dialogue" role="group" aria-label="馬木まきと支援AIの会話"><div class="dialogue-line dialogue-line--maki"><img class="dialogue-avatar" src="https://raw.githubusercontent.com/kotadymo/pmbok-zine/main/blog/assets/characters/maki-icon.png" alt="馬木まきのアイコン" width="66" height="66" loading="lazy" decoding="async"><div class="dialogue-bubble"><p class="dialogue-message"><strong>馬木まき：</strong>第007話で小さな判断は担当者に任せることを学びました。でも、大きな判断との境界はどう決めるんですか？</p></div></div>
+<div class="dialogue-line dialogue-line--ai"><img class="dialogue-avatar" src="https://raw.githubusercontent.com/kotadymo/pmbok-zine/main/blog/assets/characters/ai-icon.png" alt="支援AIのアイコン" width="66" height="66" loading="lazy" decoding="async"><div class="dialogue-bubble"><p class="dialogue-message"><strong>支援AI：</strong>組織の方針と影響の大きさに合わせ、判断できる範囲と相談経路を定めます。</p></div></div>
+<div class="dialogue-line dialogue-line--maki"><img class="dialogue-avatar" src="https://raw.githubusercontent.com/kotadymo/pmbok-zine/main/blog/assets/characters/maki-icon.png" alt="馬木まきのアイコン" width="66" height="66" loading="lazy" decoding="async"><div class="dialogue-bubble"><p class="dialogue-message"><strong>馬木まき：</strong>誰が決めるかだけでなく、どの条件なら決められるかも必要なんですね。</p></div></div>
+<div class="dialogue-line dialogue-line--ai"><img class="dialogue-avatar" src="https://raw.githubusercontent.com/kotadymo/pmbok-zine/main/blog/assets/characters/ai-icon.png" alt="支援AIのアイコン" width="66" height="66" loading="lazy" decoding="async"><div class="dialogue-bubble"><p class="dialogue-message"><strong>支援AI：</strong>はい。プロジェクトを方向づけ、適切な意思決定と監督ができる仕組みをガバナンスと呼びます。</p></div></div></div>
+<h2>PMBOKのガバナンスとは？</h2>
+<p>ガバナンス（Governance）は、組織の目的や方針に沿ってプロジェクトを方向づけ、意思決定、監督、説明責任を支える仕組みです。PMBOK第8版では七つのパフォーマンス領域の一つとして扱われます。</p>
+<p>例えば企業が新システムの導入を進める場合、開発担当者が便利な機能を考えることは大切です。しかし、その製品に投資する価値があるか、個人情報の扱いが組織の方針に合うか、重要な変更を誰が承認するかといった判断も必要になります。こうした判断を行う仕組みがなければ、個々の仕事が進んでも組織として適切な結果にならない可能性があります。</p>
+<p>ガバナンスは単に承認欄を増やすことではありません。必要な人が必要な時点で判断し、その結果を確認できるようにすることが目的です。すべての判断を上位者に集中させると仕事が止まりやすくなります。一方で、何の統制もなければ重要な契約や品質条件が無断で変わるかもしれません。</p>
+<h2>ガバナンスとマネジメントの違い</h2>
+<p>マネジメント（Management）は、目的達成に向けて仕事を計画し、担当者や資源を調整し、進捗と課題を管理する活動です。ガバナンスは、どのような方針と権限で仕事を進め、誰が結果を監督し、重要な判断を行うかという仕組みに重点があります。</p>
+<div class="table-scroll" role="region" aria-label="ガバナンスとマネジメントの例" tabindex="0"><table><caption>ガバナンスとマネジメントの例</caption><thead><tr><th scope="col">観点</th><th scope="col">地上準備での問い</th></tr></thead><tbody><tr><th scope="row">ガバナンス</th><td>追加費用は誰がどの条件で承認するか？</td></tr><tr><th scope="row">マネジメント</th><td>追加作業に何人と何日が必要か？</td></tr><tr><th scope="row">ガバナンス</th><td>正式な引渡しにはどの承認が必要か？</td></tr><tr><th scope="row">マネジメント</th><td>必要な試験と引継ぎをどう進めるか？</td></tr></tbody></table></div>
+<p>両者は切り離せません。例えばPMが計画を作っても、資金利用の承認が得られていなければ実施できないことがあります。反対に、スポンサーが方針を示しても、PMが具体的な活動に落とし込まなければ目的を達成できません。決める仕組みと実行する仕組みをつなぐ必要があります。</p>
+<h2>誰がどの判断を担当する？</h2>
+<p>プロジェクトスポンサー（Project Sponsor）は、案件を支援し、必要な資源の確保や重要な判断を行う役割を持つ場合があります。PMは全体の計画や実行を調整します。ビジネスアナリスト（Business Analyst：BA）は利用者や組織のニーズを明らかにし、要求を分析する役割です。PMOは判断材料の整理や管理の支援を行います。</p>
+<p>まきの架空の案件には、安全責任者による独立確認もあります。これはスポンサーの資金承認とは目的が違います。例えば資金が確保できても、必要な試験が未完了なら、それだけで引渡しを承認できません。複数の役割が、それぞれ必要な条件を確認します。</p>
+<div class="table-scroll" role="region" aria-label="地上準備の権限表（架空）" tabindex="0"><table><caption>地上準備の権限表（架空）</caption><thead><tr><th scope="col">役割</th><th scope="col">担当する判断・活動</th></tr></thead><tbody><tr><th scope="row">スポンサー</th><td>憲章や重要な予算・基準変更、正式受入</td></tr><tr><th scope="row">PM</th><td>委任範囲での調整・統合管理、必要事項の上申</td></tr><tr><th scope="row">PMO（まき）</th><td>情報・比較案・記録の整理、判断支援</td></tr><tr><th scope="row">BA</th><td>ニーズ・要求分析、利用者との認識確認</td></tr><tr><th scope="row">技術班</th><td>専門的な設計・構築・試験実行</td></tr><tr><th scope="row">安全責任者</th><td>必要な独立安全確認</td></tr></tbody></table></div>
+<p>これは実際のNASAの権限表ではなく、本連載の教材上の分担です。現実のプロジェクトでは、組織の規程や契約、役割定義などに従って責任と権限を確認します。</p>
+<h2>閾値とエスカレーション：どこから上位の判断が必要？</h2>
+<p>閾値（Threshold）は、ある条件がどの範囲を超えたら別の対応や判断を求めるかを定める境界です。例えば費用や日程の変動が一定の範囲に収まる場合はPMが調整し、それを超える場合にはスポンサーへ相談する、といった取り決めが考えられます。</p>
+<p>ただし金額が小さくても、契約や安全の必須条件に関わる変更なら特別な承認が必要な場合があります。金額だけで判断範囲を決めるのではなく、影響の種類や重要性も確認しましょう。具体的な閾値は組織が定めるため、PMBOKが一律の金額を指定しているわけではありません。</p>
+<p>エスカレーション（Escalation）とは、自分の権限や能力だけでは解決できない問題を、適切な権限や責任を持つ相手へ引き上げることです。問題を他人に丸投げするのではありません。何が起きたか、どのような影響があるか、どんな選択肢があるかを整理して伝えると、受け取った人は判断しやすくなります。重大な安全上の懸念は通常の会議を待たず、定められた経路で速やかに扱います。</p>
+<h2>火星救出への適用：承認の意味を明確にする</h2>
+<p>まきは提案書を、技術的な確認、費用に関する判断、実施の承認という異なる項目に分けました。まだ決まっていない事項には未承認と表示します。会議で方向性が合意された場合でも、正式な承認が必要な事項は、承認者と記録を確認するまで実施済みとして扱いません。</p>
+<p>後の地上準備では、日程や費用の基準が正式に承認されます。例えばその日程基準を変更する提案はスポンサーへ上げる一方、合意された範囲内の作業順調整はPMと担当者で扱えるようにします。どちらの場合も、影響する関係者への連絡は必要です。</p>
+<p>判断記録には、判断事項、比較した案、未確認の情報、承認者、日付、判断理由、条件、次に行う仕事を記載します。保留や却下も判断結果の一つです。以前の記録を消さずに残しておくことで、後から経緯を確認できます。必要な記録の量は判断の重要性に応じて調整します。</p>
+<h2>実際の仕事では？ システム変更の承認</h2>
+<p>会社の業務システムで、説明文の修正と、顧客データの利用範囲を変更することを同じ手続で扱う必要はないでしょう。前者は日常のレビューで確認できる場合がありますが、後者には情報管理や法務などの専門的な確認が必要な場合があります。判断する人、基準、記録、例外時の相談経路を事前に合意しておくと、適切な判断を速く行いやすくなります。</p>
+<p>PMPやCAPMでは、PMがすべての権限を持つと決めつけず、組織のガバナンス、役割分担、エスカレーション経路を確認する視点を身につけましょう。</p>
+<h2>理解度チェック</h2>
   <div class="pmbok-quiz">
     <p><strong>問題1：</strong>予算基準を変更する案が出た。PMOの適切な行動は？</p>
     <ol type="A"><li>勝手に承認</li><li>AIに決裁させる</li><li>記録を消す</li><li>影響を整理し所定の承認者に提出</li></ol>
@@ -79,15 +66,4 @@ CSSは blog/css/blogger-dialogue.css をBloggerのテーマ追加CSSに設定。
     <ol type="A"><li>全員に同じ作業をさせる</li><li>会議回数を増やす</li><li>意思決定と監督の仕組みを明確にする</li><li>全リスクを消す</li></ol>
     <details><summary>正解と解説を見る</summary><p><strong>正解：</strong>C</p><p>A・Bは目的ではなく、Dは実現不可能な目標です。Cが適切です。</p></details>
   </div>
-  <h2>今回のまとめ</h2>
-  <ul><li>ガバナンス（Governance）は、組織の目的や方針に沿ってプロジェクトを方向づけ、意思決定、監視、説明責任を支える仕組みです。</li><li>まきは承認者と相談先を分けた権限表を作成し、未承認の案は未承認と表示します。</li></ul>
-  <p>次回は「救出計画を正式に始めます！」。ビジネスケースと憲章を学びます。</p>
-  <!-- 前後記事・目次へのリンクは公開URL確定後に追加 -->
-  <aside>
-    <h3>参考資料</h3>
-    <p>第2稿の学習範囲確認：<a href="https://www.pmi.org/-/media/pmi/documents/public/pdf/certifications/new-pmp-examination-content-outline-2026.pdf">PMP ECO 2026</a>、<a href="https://www.pmi.org/-/media/pmi/documents/public/pdf/certifications/capm-exam-content-outline-english.pdf">CAPM ECO 2023</a>（P-III-1,P-II-1,C1-3、P=PMP、C=CAPM）。<a href="https://www.20thcenturystudios.com/movies/the-martian">映画公式紹介</a>。PMBOK第8版のプロセス詳細は原典を参照してください。</p>
-    <ul><li><a href="https://www.pmi.org/standards/pmbok" target="_blank" rel="noopener noreferrer">PMI：PMBOK Guide</a></li><li><a href="https://www.pmi.org/certifications/project-management-pmp/new-exam" target="_blank" rel="noopener noreferrer">PMI：PMP試験</a></li><li><a href="https://www.pmi.org/certifications/certified-associate-capm" target="_blank" rel="noopener noreferrer">PMI：CAPM試験</a></li></ul>
-    <p>PMI公式公開ページ（概要確認：2026年12月9日）。本記事の具体的な用語・ECO詳細は公開前に原典と照合する。</p>
-    <p><small>本記事は非公式の学習記事です。映画の権利者およびPMIによる公認・監修を受けたものではありません。</small></p>
-  </aside>
-</article>
+  <h2>まとめ：賛成と承認は同じではない</h2><ul><li>ガバナンスは方向づけ・意思決定・監督を支える仕組みです。</li><li>権限の範囲と相談経路を明確にします。</li><li>資金承認と独立した安全確認を混同しません。</li></ul><p>まきは権限表を作り、承認の意味を確認できるようにしました。次回は「救出計画を正式に始めます！」。ビジネスケースと憲章を学びます。</p><aside><h3>参考情報</h3><ul><li><a href="https://www.pmi.org/standards/pmbok">PMI：PMBOK Guide（第8版公開概要）</a></li><li><a href="https://www.pmi.org/learning/library/project-governance-critical-success-9945">PMI：プロジェクトガバナンスに関する解説（旧版に基づく参考記事）</a></li><li><a href="https://www.20thcenturystudios.com/movies/the-martian">映画公式紹介</a></li><li><a href="https://www.pmi.org/certifications/project-management-pmp/new-exam">PMP試験</a></li><li><a href="https://www.pmi.org/certifications/certified-associate-capm">CAPM試験</a></li></ul><p><small>非公式の独自学習記事です。映画の権利者・PMIの公認や監修を受けていません。原典の詳細は公式資料で確認してください。</small></p></aside></article>
