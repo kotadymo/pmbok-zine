@@ -5,89 +5,57 @@ Bloggerタイトル: 【PMBOK】指示がないと動けないチーム？｜チ
 検索向け説明文: 馬木まきと支援AIがチーム文化と権限付与の原則を火星救出の仮想ケースで学ぶPMBOK入門。
 ラベル: PMBOK, PMP, CAPM, チーム文化と権限付与の原則
 slug: pmbok-empowered-team
-ステータス: drafted（第2稿・レビュー待ち）
+ステータス: drafted（第3稿・全面改稿、レビュー待ち）
 アイキャッチ案: 管制室の馬木まきと支援AI、チーム規範案を題材にした横長16:9の独自イラスト。
 対応ECO: P-I-2, P-I-3, C1-3（編集上の対応、公式ECO照合）
 共通資料版: v1.1
-出典確認日: 2026-12-09（公式公開情報・ECO。原典本文の詳細照合は保留）
+出典確認日: 2026-12-10（PMI・映画公式公開概要、原典詳細照合は保留）
 公開前に原典・表示・画像・リンクを確認。
 CSSは blog/css/blogger-dialogue.css をBloggerのテーマ追加CSSに設定。
 吹き出しはITIL 5編のDOMを踏襲。画像URLは登録済みGitHub rawを試作用に採用、公開前にBlogger配信URLへ差替え可能。
 アイキャッチは完成後にfigureを挿入。未確定リンクや画像URLを公開しない。
 -->
 <article class="pmbok-series-article">
-  <!-- アイキャッチ挿入位置 -->
-  <p>火星救出を支える地上チームの仕事から、今回はチーム文化と権限付与の原則を学びます。確認事項がすべてPMの承認待ちになり、簡単な資料修正さえ進まなくなりました。</p>
-  <p class="pmbok-note"><small>映画『オデッセイ』の内容に触れます。馬木まきと支援AIの会話および管理資料は教材用の架空設定です。</small></p>
-  <p><strong>映画との接点：</strong>遠く離れた場所で問題に向き合う人物たちを手がかりに、現場が判断できる範囲と組織が統制する範囲を考えます。 以下の管理資料・会話は映画本編ではなく独自教材です。</p>
-  <h2>今回の学習目標</h2>
-  <ul><li>チーム文化と権限付与の原則の基本を説明できる。</li><li>チーム規範案を使って適切な判断を考えられる。</li></ul>
-  <h2>指示がないと動けないチーム？</h2>
-  <p>以下は映画に着想を得た架空の場面です。確認事項がすべてPMの承認待ちになり、簡単な資料修正さえ進まなくなりました。</p>
-  <div class="dialogue" role="group" aria-label="馬木まきと管制室の支援AIの会話">
-    <div class="dialogue-line dialogue-line--maki">
-      <img class="dialogue-avatar" src="https://raw.githubusercontent.com/kotadymo/pmbok-zine/main/blog/assets/characters/maki-icon.png" alt="馬木まきのアイコン" width="66" height="66" loading="lazy" decoding="async">
-      <div class="dialogue-bubble"><p class="dialogue-message"><strong>馬木まき：</strong>表の誤字を直すのにもPMの許可が必要なんですか？</p></div>
-    </div>
-    <div class="dialogue-line dialogue-line--ai">
-      <img class="dialogue-avatar" src="https://raw.githubusercontent.com/kotadymo/pmbok-zine/main/blog/assets/characters/ai-icon.png" alt="支援AIのアイコン" width="66" height="66" loading="lazy" decoding="async">
-      <div class="dialogue-bubble"><p class="dialogue-message"><strong>支援AI：</strong>重要な変更と日常の判断を区別する必要があります。</p></div>
-    </div>
-    <div class="dialogue-line dialogue-line--maki">
-      <img class="dialogue-avatar" src="https://raw.githubusercontent.com/kotadymo/pmbok-zine/main/blog/assets/characters/maki-icon.png" alt="馬木まきのアイコン" width="66" height="66" loading="lazy" decoding="async">
-      <div class="dialogue-bubble"><p class="dialogue-message"><strong>馬木まき：</strong>じゃあ、全部自分たちで決めれば早いですよね？</p></div>
-    </div>
-    <div class="dialogue-line dialogue-line--ai">
-      <img class="dialogue-avatar" src="https://raw.githubusercontent.com/kotadymo/pmbok-zine/main/blog/assets/characters/ai-icon.png" alt="支援AIのアイコン" width="66" height="66" loading="lazy" decoding="async">
-      <div class="dialogue-bubble"><p class="dialogue-message"><strong>支援AI：</strong>自律性は放任ではありません。目的、権限の範囲、報告方法が必要です。</p></div>
-    </div>
-    <div class="dialogue-line dialogue-line--maki">
-      <img class="dialogue-avatar" src="https://raw.githubusercontent.com/kotadymo/pmbok-zine/main/blog/assets/characters/maki-icon.png" alt="馬木まきのアイコン" width="66" height="66" loading="lazy" decoding="async">
-      <div class="dialogue-bubble"><p class="dialogue-message"><strong>馬木まき：</strong>担当者が判断できる範囲を整理し、迷ったら相談できるようにします。</p></div>
-    </div>
-    <div class="dialogue-line dialogue-line--ai">
-      <img class="dialogue-avatar" src="https://raw.githubusercontent.com/kotadymo/pmbok-zine/main/blog/assets/characters/ai-icon.png" alt="支援AIのアイコン" width="66" height="66" loading="lazy" decoding="async">
-      <div class="dialogue-bubble"><p class="dialogue-message"><strong>支援AI：</strong>懸念や失敗を安心して共有できる文化も大切です。</p></div>
-    </div>
-  </div>
-  <h2>チーム文化と権限付与の原則とは？</h2>
-  <p>チームの権限付与（Empowerment）は、必要な情報、能力、資源、判断権限を与え、メンバーが主体的に成果を出せるようにすることです。権限委譲は特定の判断や作業を他者に任せる行為であり、責任の所在を曖昧にすることではありません。リーダーはチームが自律できる条件を整えます。</p>
-  <h3>判断と実践のポイント</h3>
-  <p>心理的安全性（Psychological Safety）は、疑問や懸念、失敗を率直に伝えても対人的な不利益を恐れにくい状態です。何でも許されることや品質基準を下げることとは異なります。チーム憲章や作業上の合意で、判断範囲、相談経路、相互尊重、異常の報告を定めます。適応型でも自律チームが組織のガバナンスや制約を無視できるわけではありません。</p>
-  <h2>火星救出プロジェクトに適用する</h2>
-  <p>まきはチーム規範案を整理します。以下は学習用の例です。</p>
-  <div class="table-scroll" role="region" aria-label="チーム規範案" tabindex="0">
-    <table><caption>チーム規範案（架空）</caption><thead><tr><th scope="col">項目</th><th scope="col">内容</th></tr></thead><tbody><tr><th scope="row">日常の資料修正</th><td>担当者が修正し履歴を残す</td></tr><tr><th scope="row">要求変更</th><td>影響を整理し権限者に申請</td></tr><tr><th scope="row">安全上の懸念</th><td>直ちに指定経路へ報告</td></tr><tr><th scope="row">不明点</th><td>質問・相談を奨励</td></tr><tr><th scope="row">チーム内改善</th><td>合意して小さく試す</td></tr></tbody></table>
-  </div>
-  <p>まきは誤字修正のような軽微な作業と、基準に影響する変更を区別しました。チーム規範案には、意見を述べた人を責めず、事実を確認することも書きます。最終的な権限範囲はPMとスポンサーが合意します。</p>
-  <h3>もう一歩：判断の根拠をつくる</h3>
-  <p>権限委譲では、決めてよい事項と相談すべき事項、結果を報告する時期を事前に合意します。試作の表示順など、合意済みの受入条件を変えない改善なら開発班が判断できる一方、資金上限や必須試験の変更は権限者に相談します。多様な経験や技能を生かすため、会議で発言しやすい時間・方法を用意し、少数意見も根拠とともに記録します。チーム規範に違反があれば、個人攻撃ではなく具体的行動を確認し、合意したルールに沿って是正します。</p>
-  <div class="table-scroll" role="region" aria-label="実践の整理" tabindex="0"><table><caption>まきの確認メモ（教材用）</caption><tbody><tr><th scope="row">現場判断</th><td>実装方法</td></tr><tr><th scope="row">相談</th><td>他班への影響</td></tr><tr><th scope="row">承認</th><td>基準や必須条件</td></tr><tr><th scope="row">改善</th><td>規範の振り返り</td></tr></tbody></table></div>
-  <h2>実務ではどう使う？</h2>
-  <p>開発チームならコードの改善は担当者間のレビューで進め、顧客との契約範囲を変える事項は正式承認を受けます。自律性とガバナンスを組み合わせることで待ち時間を減らせます。</p>
-  <h2>PMP・CAPM試験のポイント</h2>
-  <p><strong>PMP（2026年7月版ECO）：</strong>チームが問題を解決できる環境を整え、必要な権限と制約を明確にする。</p>
-  <p><strong>CAPM（2023年版ECO）：</strong>リーダーシップ、チームの役割、協働の基本を区別する。</p>
-  <h2>理解度チェック</h2>
-  <div class="pmbok-quiz">
-    <p><strong>問題1：</strong>チームの自律性を高めるには？</p>
-    <ol type="A"><li>全承認をPMに集中</li><li>権限範囲と相談経路を明確にする</li><li>安全条件を撤廃</li><li>報告を禁止</li></ol>
-    <details><summary>正解と解説を見る</summary><p><strong>正解：</strong>B</p><p>Aは待ち時間を増やし、C・Dは統制と透明性を損ないます。Bは自律性を支えます。</p></details>
-  </div>
-  <div class="pmbok-quiz">
-    <p><strong>問題2：</strong>心理的安全性の例は？</p>
-    <ol type="A"><li>誤りの指摘を禁止</li><li>何でも承認</li><li>懸念を率直に共有できる</li><li>品質基準をなくす</li></ol>
-    <details><summary>正解と解説を見る</summary><p><strong>正解：</strong>C</p><p>Aは発言を抑え、B・Dは品質と責任を混同しています。Cが適切です。</p></details>
-  </div>
-  <h2>今回のまとめ</h2>
-  <ul><li>チームの権限付与（Empowerment）は、必要な情報、能力、資源、判断権限を与え、メンバーが主体的に成果を出せるようにすることです。</li><li>まきは誤字修正のような軽微な作業と、基準に影響する変更を区別しました。</li></ul>
-  <p>次回は「火星でも同じ計画でいいですか？」。ライフサイクルとテーラリングを学びます。</p>
-  <!-- 前後記事・目次へのリンクは公開URL確定後に追加 -->
-  <aside>
-    <h3>参考資料</h3>
-    <p>第2稿の学習範囲確認：<a href="https://www.pmi.org/-/media/pmi/documents/public/pdf/certifications/new-pmp-examination-content-outline-2026.pdf">PMP ECO 2026</a>、<a href="https://www.pmi.org/-/media/pmi/documents/public/pdf/certifications/capm-exam-content-outline-english.pdf">CAPM ECO 2023</a>（P-I-2, P-I-3, C1-3、P=PMP、C=CAPM）。<a href="https://www.20thcenturystudios.com/movies/the-martian">映画公式紹介</a>。PMBOK第8版のプロセス詳細は原典を参照してください。</p>
-    <ul><li><a href="https://www.pmi.org/standards/pmbok" target="_blank" rel="noopener noreferrer">PMI：PMBOK Guide</a></li><li><a href="https://www.pmi.org/certifications/project-management-pmp/new-exam" target="_blank" rel="noopener noreferrer">PMI：PMP試験</a></li><li><a href="https://www.pmi.org/certifications/certified-associate-capm" target="_blank" rel="noopener noreferrer">PMI：CAPM試験</a></li></ul>
-    <p>PMI公式公開ページ（概要確認：2026年12月9日）。本記事の具体的な用語・ECO詳細は公開前に原典と照合する。</p>
-    <p><small>本記事は非公式の学習記事です。映画の権利者およびPMIによる公認・監修を受けたものではありません。</small></p>
-  </aside>
-</article>
+<!-- アイキャッチ挿入位置 -->
+<p>上司の承認がなければ、簡単な資料の修正すら進まない職場を想像してみてください。反対に、誰もが好きなように変更を行い、互いの仕事を知らない職場ならどうでしょう。どちらも協力して成果を出すのは難しそうです。今回はPMBOKの、権限を付与されたチーム文化を築く原則を学びます。</p>
+<p class="pmbok-note"><small>映画『オデッセイ』に着想を得た架空の地上管制室です。承認や権限の分担は独自の学習例です。</small></p>
+<h2>物語：小さな修正まで、承認待ちになってしまった！</h2>
+<p>地上準備チームでは支援画面の検討資料が次々に作られています。ある朝、馬木まきは進捗の確認表を開いて驚きました。何人もの担当者が「承認待ち」と記録していたのです。詳しく聞いてみると、資料の誤字を直す、説明文をわかりやすくする、試作の表示順を調整するといった比較的小さな作業まで、PMの確認を待っていました。</p>
+<p>PMは重要な会議に出席しており、すぐには回答できません。まきは承認の依頼をまとめて送ろうとしました。しかし別の技術者から、依頼事項が多すぎて、本当に重要な判断が埋もれてしまうのではないかと言われます。さらに新人の担当者は、自分の判断で修正して怒られることを心配し、疑問があっても資料をそのままにしていました。</p>
+<div class="dialogue" role="group" aria-label="馬木まきと支援AIの会話"><div class="dialogue-line dialogue-line--maki"><img class="dialogue-avatar" src="https://raw.githubusercontent.com/kotadymo/pmbok-zine/main/blog/assets/characters/maki-icon.png" alt="馬木まきのアイコン" width="66" height="66" loading="lazy" decoding="async"><div class="dialogue-bubble"><p class="dialogue-message"><strong>馬木まき：</strong>これでは何も進みません！　全部PMの許可が必要なら、PMが休んだ日は仕事が止まっちゃいますよね？</p></div></div>
+<div class="dialogue-line dialogue-line--ai"><img class="dialogue-avatar" src="https://raw.githubusercontent.com/kotadymo/pmbok-zine/main/blog/assets/characters/ai-icon.png" alt="支援AIのアイコン" width="66" height="66" loading="lazy" decoding="async"><div class="dialogue-bubble"><p class="dialogue-message"><strong>支援AI：</strong>そうですね。判断の影響が小さなものまで同じ承認を求めると、重要な判断に使う時間も減ってしまいます。</p></div></div>
+<div class="dialogue-line dialogue-line--maki"><img class="dialogue-avatar" src="https://raw.githubusercontent.com/kotadymo/pmbok-zine/main/blog/assets/characters/maki-icon.png" alt="馬木まきのアイコン" width="66" height="66" loading="lazy" decoding="async"><div class="dialogue-bubble"><p class="dialogue-message"><strong>馬木まき：</strong>じゃあ、みんなが自由に修正できるようにしましょう。承認をなくせば早くなりますよね？</p></div></div>
+<div class="dialogue-line dialogue-line--ai"><img class="dialogue-avatar" src="https://raw.githubusercontent.com/kotadymo/pmbok-zine/main/blog/assets/characters/ai-icon.png" alt="支援AIのアイコン" width="66" height="66" loading="lazy" decoding="async"><div class="dialogue-bubble"><p class="dialogue-message"><strong>支援AI：</strong>それでは別の問題が起きます。必須の受入条件や予算を誰かが勝手に変えてしまったらどうでしょう。</p></div></div></div>
+<p>まきは、資料の誤字修正と、必須の確認項目の削除を同じように扱うのはおかしいと気づきました。何を自分で決めてよいのかが分かれば、担当者はもっと安心して働けるかもしれません。</p>
+<div class="dialogue" role="group" aria-label="馬木まきと支援AIの会話"><div class="dialogue-line dialogue-line--maki"><img class="dialogue-avatar" src="https://raw.githubusercontent.com/kotadymo/pmbok-zine/main/blog/assets/characters/maki-icon.png" alt="馬木まきのアイコン" width="66" height="66" loading="lazy" decoding="async"><div class="dialogue-bubble"><p class="dialogue-message"><strong>馬木まき：</strong>重要な変更と日常的な判断を分ければいいんですね。迷ったときは相談先がわかるようにしたいです。</p></div></div>
+<div class="dialogue-line dialogue-line--ai"><img class="dialogue-avatar" src="https://raw.githubusercontent.com/kotadymo/pmbok-zine/main/blog/assets/characters/ai-icon.png" alt="支援AIのアイコン" width="66" height="66" loading="lazy" decoding="async"><div class="dialogue-bubble"><p class="dialogue-message"><strong>支援AI：</strong>はい。権限だけでなく、必要な情報、知識、資源も用意しましょう。判断するように言われても、材料がなければ困りますから。</p></div></div>
+<div class="dialogue-line dialogue-line--maki"><img class="dialogue-avatar" src="https://raw.githubusercontent.com/kotadymo/pmbok-zine/main/blog/assets/characters/maki-icon.png" alt="馬木まきのアイコン" width="66" height="66" loading="lazy" decoding="async"><div class="dialogue-bubble"><p class="dialogue-message"><strong>馬木まき：</strong>それと、新人さんが質問できずに困っているのも気になります。間違いを報告したら怒られる雰囲気だと、問題が隠れちゃいそうです。</p></div></div>
+<div class="dialogue-line dialogue-line--ai"><img class="dialogue-avatar" src="https://raw.githubusercontent.com/kotadymo/pmbok-zine/main/blog/assets/characters/ai-icon.png" alt="支援AIのアイコン" width="66" height="66" loading="lazy" decoding="async"><div class="dialogue-bubble"><p class="dialogue-message"><strong>支援AI：</strong>その通りです。主体的に判断できることと、率直に相談できる文化は、チームが力を発揮するための大切な条件です。</p></div></div></div>
+<h2>PMBOKのチーム文化と権限付与の原則とは？</h2>
+<p>PMBOK第8版の原則には、権限を付与された文化を築くこと（Build an Empowered Culture）があります。チームのメンバーが共通の目的を理解し、必要な情報や資源、能力、判断権限を持って、主体的に仕事を進められる環境を整える考え方です。</p>
+<p>権限付与（Empowerment）は、単に仕事を任せることではありません。例えば「自分で決めてよい」と伝えても、予算の状況が分からず、どの条件を守るべきかも知らなければ、適切な判断は難しいでしょう。逆に、判断できる範囲が明確で、必要な情報にアクセスでき、困ったときに相談できるなら、担当者は自分の知識を生かして仕事を進められます。</p>
+<p>この考え方は第005話の責任あるリーダーシップとも関係しています。リーダーはすべてを自分で決める人ではなく、チームが目的に沿って判断できる条件を整える人でもあります。メンバーも判断の根拠を説明し、必要なときに関係者へ情報を伝えます。</p>
+<h2>権限委譲と放任は何が違うのか</h2>
+<p>権限委譲（Delegation）は、決められた仕事や判断を別の人に任せることです。例えば、資料の文言を修正する権限を作成担当者に委ねるとします。その際、対象とする資料、修正できる範囲、変更履歴の残し方を共有しておけば、担当者は迷いにくくなります。</p>
+<p>放任は、必要な目的、条件、支援を示さずに仕事を任せきりにする状態です。「自分で考えて」と言っておきながら、後から不明確な基準で責められるなら、担当者は自主的な判断を避けるようになるかもしれません。任せる側は、期待する成果と制約を明確にし、必要な支援を行い、結果を確認します。</p>
+<div class="table-scroll" role="region" aria-label="権限付与を支える条件" tabindex="0"><table><caption>権限付与を支える条件</caption><thead><tr><th scope="col">条件</th><th scope="col">具体的な意味</th></tr></thead><tbody><tr><th scope="row">目的</th><td>何を実現する仕事か共有している</td></tr><tr><th scope="row">権限</th><td>自分で判断できる範囲が分かる</td></tr><tr><th scope="row">情報</th><td>判断に必要な資料を確認できる</td></tr><tr><th scope="row">能力・資源</th><td>必要な技能や作業環境がある</td></tr><tr><th scope="row">相談経路</th><td>困ったときに適切な相手へ相談できる</td></tr><tr><th scope="row">説明責任</th><td>判断の理由と結果を共有できる</td></tr></tbody></table></div>
+<p>例えば経験の浅い担当者には、最初から難しい判断をすべて任せるのではなく、経験のある担当者と一緒に確認する方法があります。経験を積み、自分で判断できる範囲が広がれば、委譲する内容を見直すこともできます。自律性を高めることは、全員を一律に扱うことではありません。</p>
+<h2>心理的安全性：疑問や失敗を隠さないために</h2>
+<p>心理的安全性（Psychological Safety）とは、質問、懸念、間違い、異なる意見などを伝えたときに、対人的な不利益を過度に恐れず発言できる状態です。例えば新人が資料の矛盾に気づいたとき、「そんなことも分からないのか」と言われることを恐れて黙ってしまえば、誤りが後の作業に伝わってしまうかもしれません。</p>
+<p>反対に、疑問を伝えた人に感謝し、何が問題なのかを一緒に確認する文化なら、早い段階で改善の機会を見つけやすくなります。失敗を隠さずに共有し、原因を調べることは、第004話の品質の作り込みにもつながります。</p>
+<p>ただし心理的安全性は、すべての意見を正しいと認めることや、品質基準を下げることではありません。意見は尊重しながら、事実や根拠に基づいて評価します。約束したルールに反する行動があれば、その行動と影響を確認し、必要な是正を行います。率直に話せることと、責任を持って仕事をすることは両立します。</p>
+<h2>チーム憲章と作業上の合意</h2>
+<p>チーム文化を具体的な行動へつなげるために役立つのが、チーム憲章（Team Charter）などの作業上の合意です。仕事の目的、連絡方法、意思決定、会議での振る舞い、対立が起きた場合の扱いなどをチームで話し合い、共有します。正式なプロジェクト開始を認めるプロジェクト憲章とは役割が異なります。チーム憲章については第043話で詳しく学びます。</p>
+<p>例えば会議では、発言が多い人だけで決めず、別の専門性を持つ人や発言しにくい人にも確認します。口頭で説明しづらい場合は事前に意見を書いてもらう方法もあります。異なる経験や知識を持つ人の参加は、見落としていた問題を見つけるきっかけになります。チーム規範も作って終わりではなく、実際に使いながら見直します。</p>
+<h2>火星救出への適用：まきが整理した判断範囲</h2>
+<p>まきは、日常的な判断、関係者との相談が必要な判断、正式な承認が必要な判断を分ける案を作りました。例えば未承認の検討資料の誤字を直すことと、合意した要求や試験条件を変えることでは、影響の大きさが異なります。</p>
+<div class="table-scroll" role="region" aria-label="地上準備チームの判断範囲案（架空）" tabindex="0"><table><caption>地上準備チームの判断範囲案（架空）</caption><thead><tr><th scope="col">判断の種類</th><th scope="col">例</th><th scope="col">扱い</th></tr></thead><tbody><tr><th scope="row">日常の作業</th><td>検討資料の誤字修正</td><td>担当者が確認し履歴を残す</td></tr><tr><th scope="row">チーム内の改善</th><td>合意済み条件を変えない試作の表示順</td><td>関係する担当者が調整する</td></tr><tr><th scope="row">他班への影響</th><td>データ形式の変更案</td><td>関連担当者と影響を確認して相談</td></tr><tr><th scope="row">正式な変更</th><td>資金上限・必須試験条件の変更</td><td>所定の権限者に申請する</td></tr><tr><th scope="row">重大な懸念</th><td>安全上の問題の疑い</td><td>定められた経路で速やかに報告</td></tr></tbody></table></div>
+<p>この表は正式な権限を決定するものではなく、PMやスポンサーが合意するための案です。まきは個々の判断で何を記録するか、誰に共有するかも整理します。例えば誤字修正は簡潔な履歴で十分かもしれませんが、試験条件の変更なら影響分析と承認記録が必要になります。</p>
+<p>適応型の開発ではチームの自己管理が重視されますが、自律的に作業を進めることと、組織の規程や必須の受入条件を無視することは別です。自律性とガバナンスを組み合わせることで、適切な人が適切な時点で判断できるようにします。</p>
+<h2>実際の仕事では？　開発チームの承認待ちを減らす</h2>
+<p>社内システムの開発で、ちょっとしたコード改善にも部長の承認が必要になっているとします。すべての変更を同じ扱いにするのではなく、影響の小さな実装改善は合意したコードレビューで確認し、顧客との契約条件や予算に関わる変更は所定の承認を求めるなど、判断範囲を整理できます。</p>
+<p>また、担当者が不明点を早期に相談できるよう、会議やチャットで質問を受け付ける方法を決めます。改善後には承認待ちの時間だけでなく、誤りの発生や必要な報告が適切に行われたかも確認します。PMPの状況判断では、問題の解決をすべてPMに集中させず、チームが主体的に働く条件を整えることが重要です。CAPMでは権限、責任、リーダーシップとチームの協働を区別しましょう。</p>
+<h2>理解度チェック</h2><div class="pmbok-quiz"><p><strong>問題1：</strong>小さな資料修正もすべてPMの承認待ちになっています。適切な改善案は？</p><ol type="A"><li>PMの承認をさらに増やす</li><li>判断範囲と相談経路を合意し、日常の判断を委譲する</li><li>すべての変更を担当者の自由にする</li><li>変更履歴を残さないようにする</li></ol><details><summary>正解と解説を見る</summary><p><strong>正解：</strong>B</p><p>Bは自律性と統制を両立します。Aは待ち時間を増やし、Cは重要な変更も対象にしてしまい、Dは判断経緯を確認できなくします。</p></details></div><div class="pmbok-quiz"><p><strong>問題2：</strong>心理的安全性が高いチームの行動として適切なのは？</p><ol type="A"><li>他者の誤りを指摘しない</li><li>すべての提案を採用する</li><li>懸念を率直に伝え、根拠を確認して対応する</li><li>品質基準を担当者ごとに自由に変更する</li></ol><details><summary>正解と解説を見る</summary><p><strong>正解：</strong>C</p><p>Cは発言しやすさと責任ある行動を両立しています。Aは問題の共有を妨げ、Bは根拠による判断を省き、Dは合意済みの品質基準を損ないます。</p></details></div>
+<h2>まとめ：自分で判断でき、困ったら相談できるチームへ</h2><ul><li>権限付与には判断権限だけでなく、目的、情報、能力、資源も必要です。</li><li>自律性と放任は異なり、判断の範囲と説明責任を明確にします。</li><li>心理的安全性は率直な質問や懸念の共有を支え、品質基準の撤廃ではありません。</li></ul><p>まきは小さな修正のための承認待ちを減らしながら、重要な判断が埋もれない仕組みを提案しました。次回は「火星でも同じ計画でいいですか？」。ライフサイクルとテーラリングを学びます。</p>
+<!-- 前後記事・目次へのリンクは公開URL確定後に追加 -->
+<aside><h3>参考情報</h3><ul><li><a href="https://www.pmi.org/standards/pmbok">PMI：PMBOK Guide（第8版の原則・公開概要）</a></li><li><a href="https://www.20thcenturystudios.com/movies/the-martian">映画『オデッセイ』公式紹介</a></li><li><a href="https://www.pmi.org/certifications/project-management-pmp/new-exam">PMI：PMP試験</a></li><li><a href="https://www.pmi.org/certifications/certified-associate-capm">PMI：CAPM試験</a></li></ul><p><small>非公式の学習記事です。映画の権利者・PMIの公認や監修は受けていません。公式公開概要を参照した独自解説であり、原典の詳細は公式資料で確認してください。</small></p></aside></article>

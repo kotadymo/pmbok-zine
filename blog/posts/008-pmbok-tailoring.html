@@ -5,91 +5,61 @@ Bloggerタイトル: 【PMBOK】火星でも同じ計画でいいですか？｜
 検索向け説明文: 馬木まきと支援AIがライフサイクルとテーラリングを火星救出の仮想ケースで学ぶPMBOK入門。
 ラベル: PMBOK, PMP, CAPM, ライフサイクルとテーラリング
 slug: pmbok-tailoring
-ステータス: drafted（第2稿・レビュー待ち）
+ステータス: drafted（第3稿・全面改稿、レビュー待ち）
 アイキャッチ案: 管制室の馬木まきと支援AI、方式比較表（暫定）を題材にした横長16:9の独自イラスト。
 対応ECO: P-II-1,C1-1,C2-1,C3-1（編集上の対応、公式ECO照合）
 共通資料版: v1.1
-出典確認日: 2026-12-09（公式公開情報・ECO。原典本文の詳細照合は保留）
+出典確認日: 2026-12-10（PMI・映画公式公開概要、原典詳細照合は保留）
 公開前に原典・表示・画像・リンクを確認。
 CSSは blog/css/blogger-dialogue.css をBloggerのテーマ追加CSSに設定。
 吹き出しはITIL 5編のDOMを踏襲。画像URLは登録済みGitHub rawを試作用に採用、公開前にBlogger配信URLへ差替え可能。
 アイキャッチは完成後にfigureを挿入。未確定リンクや画像URLを公開しない。
 -->
 <article class="pmbok-series-article">
-  <!-- アイキャッチ挿入位置 -->
-  <p>火星救出を支える地上チームの仕事から、今回はライフサイクルとテーラリングを学びます。まきは前任務の管理手順をそのままコピーしようとしました。しかし地上支援ソフトと安全確認では、不確実性や求められる証拠が違います。</p>
-  <p class="pmbok-note"><small>映画『オデッセイ』の内容に触れます。馬木まきと支援AIの会話および管理資料は教材用の架空設定です。</small></p>
-  <p><strong>映画との接点：</strong>火星の現場と地球の支援組織では、利用可能な情報と資源が異なります。状況に合わせるという発想を管理にも適用します。 以下の管理資料・会話は映画本編ではなく独自教材です。</p>
-  <h2>今回の学習目標</h2>
-  <ul><li>ライフサイクルとテーラリングの基本を説明できる。</li><li>方式比較表（暫定）を使って適切な判断を考えられる。</li></ul>
-  <h2>火星でも同じ計画でいいですか？</h2>
-  <p>以下は映画に着想を得た架空の場面です。まきは前任務の管理手順をそのままコピーしようとしました。しかし地上支援ソフトと安全確認では、不確実性や求められる証拠が違います。</p>
-  <div class="dialogue" role="group" aria-label="馬木まきと管制室の支援AIの会話">
-    <div class="dialogue-line dialogue-line--maki">
-      <img class="dialogue-avatar" src="https://raw.githubusercontent.com/kotadymo/pmbok-zine/main/blog/assets/characters/maki-icon.png" alt="馬木まきのアイコン" width="66" height="66" loading="lazy" decoding="async">
-      <div class="dialogue-bubble"><p class="dialogue-message"><strong>馬木まき：</strong>前のプロジェクトの計画書を全部コピーすればよいですか？</p></div>
-    </div>
-    <div class="dialogue-line dialogue-line--ai">
-      <img class="dialogue-avatar" src="https://raw.githubusercontent.com/kotadymo/pmbok-zine/main/blog/assets/characters/ai-icon.png" alt="支援AIのアイコン" width="66" height="66" loading="lazy" decoding="async">
-      <div class="dialogue-bubble"><p class="dialogue-message"><strong>支援AI：</strong>組織のルールを守りながら、今回に合う方式を選びましょう。</p></div>
-    </div>
-    <div class="dialogue-line dialogue-line--maki">
-      <img class="dialogue-avatar" src="https://raw.githubusercontent.com/kotadymo/pmbok-zine/main/blog/assets/characters/maki-icon.png" alt="馬木まきのアイコン" width="66" height="66" loading="lazy" decoding="async">
-      <div class="dialogue-bubble"><p class="dialogue-message"><strong>馬木まき：</strong>要求が変わりやすい画面は小さく試作できそうです。</p></div>
-    </div>
-    <div class="dialogue-line dialogue-line--ai">
-      <img class="dialogue-avatar" src="https://raw.githubusercontent.com/kotadymo/pmbok-zine/main/blog/assets/characters/ai-icon.png" alt="支援AIのアイコン" width="66" height="66" loading="lazy" decoding="async">
-      <div class="dialogue-bubble"><p class="dialogue-message"><strong>支援AI：</strong>一方、独立した検証や承認は計画的に管理する必要があります。</p></div>
-    </div>
-    <div class="dialogue-line dialogue-line--maki">
-      <img class="dialogue-avatar" src="https://raw.githubusercontent.com/kotadymo/pmbok-zine/main/blog/assets/characters/maki-icon.png" alt="馬木まきのアイコン" width="66" height="66" loading="lazy" decoding="async">
-      <div class="dialogue-bubble"><p class="dialogue-message"><strong>馬木まき：</strong>両方の方式を組み合わせてもよいんですね！</p></div>
-    </div>
-    <div class="dialogue-line dialogue-line--ai">
-      <img class="dialogue-avatar" src="https://raw.githubusercontent.com/kotadymo/pmbok-zine/main/blog/assets/characters/ai-icon.png" alt="支援AIのアイコン" width="66" height="66" loading="lazy" decoding="async">
-      <div class="dialogue-bubble"><p class="dialogue-message"><strong>支援AI：</strong>はい。なぜ選んだか、いつ見直すかも記録してください。</p></div>
-    </div>
-  </div>
-  <h2>ライフサイクルとテーラリングとは？</h2>
-  <p>プロジェクト・ライフサイクル（Project Life Cycle）は開始から終結までのフェーズのまとまりです。予測型・適応型・ハイブリッドは開発アプローチの分類として扱い、ライフサイクルそのものと区別します。予測型（Predictive）は早期に範囲や計画を具体化し、適応型（Adaptive）は反復的に学習し計画を更新します。ハイブリッド（Hybrid）は両者を組み合わせます。製品ライフサイクルはプロジェクトの終了後の運用・廃止まで含むことがあり、区別が必要です。</p>
-  <h3>判断と実践のポイント</h3>
-  <p>テーラリング（Tailoring）はプロジェクトの特性や組織の条件に応じて手法、プロセス、成果物を調整することです。EEF（Enterprise Environmental Factors）は組織文化、規制、市場などの環境要因、OPA（Organizational Process Assets）は組織の手順、テンプレート、過去の教訓などです。始動、計画、実行、監視・制御、終結というフォーカスエリアは相互に関連し、必ず一度ずつ直列に進む工程ではありません。</p>
-  <h2>火星救出プロジェクトに適用する</h2>
-  <p>まきは方式比較表（暫定）を整理します。以下は学習用の例です。</p>
-  <div class="table-scroll" role="region" aria-label="方式比較表（暫定）" tabindex="0">
-    <table><caption>方式比較表（暫定）（架空）</caption><thead><tr><th scope="col">項目</th><th scope="col">内容</th></tr></thead><tbody><tr><th scope="row">予測型</th><td>統合検証・承認の条件を計画</td></tr><tr><th scope="row">適応型</th><td>利用者の意見が変わる画面を反復で試作</td></tr><tr><th scope="row">ハイブリッド</th><td>地上支援全体の統制とソフト試作を組み合わせる</td></tr><tr><th scope="row">共通条件</th><td>安全・法令・承認の必須ルールは保持</td></tr></tbody></table>
-  </div>
-  <p>方式比較表は暫定です。変更頻度、技術的不確実性、検証の必要性、チーム能力、契約条件を確認し、第048話で具体化します。手順の削除自体を目的にしません。</p>
-  <h3>もう一歩：判断の根拠をつくる</h3>
-  <p>テーラリングは方式の初期選択、組織条件への適合、案件固有の調整、継続的改善という流れで考えます。企業環境要因（EEF）は組織文化、規制、インフラなど活動に影響する条件、組織のプロセス資産（OPA）は既存の手順、テンプレート、教訓など再利用できる資産です。例えば遠隔チームだから適応型に決まるわけではなく、情報共有の仕組み、権限、要求の安定性を比較します。製品ライフサイクルは利用・保守・廃棄を含み、プロジェクトの終了後も続き得ます。提供頻度も一括、複数回、継続などから選びます。</p>
-  <div class="table-scroll" role="region" aria-label="実践の整理" tabindex="0"><table><caption>まきの確認メモ（教材用）</caption><tbody><tr><th scope="row">初期選択</th><td>要求の不確実性</td></tr><tr><th scope="row">組織適合</th><td>規程・権限</td></tr><tr><th scope="row">案件調整</th><td>規模・リスク</td></tr><tr><th scope="row">改善</th><td>レビューで見直す</td></tr></tbody></table></div>
-  <p>フォーカスエリアの例：始動では目的と憲章、計画ではWBSと日程・費用、実行では成果物の構築と情報共有、監視とコントロールでは実績評価と変更、終結では受入・引継ぎを扱います。活動の整理例であって、一律に同じ順序で実施するという意味ではありません。CAPMの参考文献には従来のプロセスグループを扱う実践ガイドも含まれます。</p>
-  <h2>実務ではどう使う？</h2>
-  <p>社内システムならデータ移行や法定期限は計画的に管理し、操作画面は利用者の反応を見ながら改善できます。組織のセキュリティ手順は両方に適用します。</p>
-  <h2>PMP・CAPM試験のポイント</h2>
-  <p><strong>PMP（2026年7月版ECO）：</strong>手法の好みで選ぶのではなく、状況、価値、制約に適した開発アプローチを選択する。</p>
-  <p><strong>CAPM（2023年版ECO）：</strong>予測型・適応型・ハイブリッド、EEFとOPAの違いを理解する。</p>
-  <h2>理解度チェック</h2>
-  <div class="pmbok-quiz">
-    <p><strong>問題1：</strong>要求が変化しやすい画面と厳密な承認が必要な検証がある。適切な方式は？</p>
-    <ol type="A"><li>全活動を無計画に実施</li><li>前回の方式を無条件にコピー</li><li>全承認を廃止</li><li>両者の特性に応じ方式を組み合わせる</li></ol>
-    <details><summary>正解と解説を見る</summary><p><strong>正解：</strong>D</p><p>A・Cは統制不足、Bは状況を無視します。Dはテーラリングの例です。</p></details>
-  </div>
-  <div class="pmbok-quiz">
-    <p><strong>問題2：</strong>OPAの例は？</p>
-    <ol type="A"><li>外部の法規制</li><li>市場の変化</li><li>組織内の過去の教訓台帳</li><li>為替環境</li></ol>
-    <details><summary>正解と解説を見る</summary><p><strong>正解：</strong>C</p><p>A・B・Dは環境要因の例です。Cは組織のプロセス資産です。</p></details>
-  </div>
-  <h2>今回のまとめ</h2>
-  <ul><li>ライフサイクル（Life Cycle）は開始から終結までの活動のまとまりです。</li><li>方式比較表は暫定です。</li></ul>
-  <p>次回は「私の上司は一体誰なんですか！？」。組織構造とPMOを学びます。</p>
-  <!-- 前後記事・目次へのリンクは公開URL確定後に追加 -->
-  <aside>
-    <h3>参考資料</h3>
-    <p><a href="https://www.nttdata.com/global/en/-/media/nttdataglobal/1_files/insights/focus/021/the-evolution-of-the-pmbok-guide-introducing-the-8th-edition-by-kelly-heuer.pdf#page=22">PMI担当者の第8版解説</a>（確認日：2026年12月9日）</p>
-    <p>第2稿の学習範囲確認：<a href="https://www.pmi.org/-/media/pmi/documents/public/pdf/certifications/new-pmp-examination-content-outline-2026.pdf">PMP ECO 2026</a>、<a href="https://www.pmi.org/-/media/pmi/documents/public/pdf/certifications/capm-exam-content-outline-english.pdf">CAPM ECO 2023</a>（P-II-1,C1-1,C2-1,C3-1、P=PMP、C=CAPM）。<a href="https://www.20thcenturystudios.com/movies/the-martian">映画公式紹介</a>。PMBOK第8版のプロセス詳細は原典を参照してください。</p>
-    <ul><li><a href="https://www.pmi.org/standards/pmbok" target="_blank" rel="noopener noreferrer">PMI：PMBOK Guide</a></li><li><a href="https://www.pmi.org/certifications/project-management-pmp/new-exam" target="_blank" rel="noopener noreferrer">PMI：PMP試験</a></li><li><a href="https://www.pmi.org/certifications/certified-associate-capm" target="_blank" rel="noopener noreferrer">PMI：CAPM試験</a></li></ul>
-    <p>PMI公式公開ページ（概要確認：2026年12月9日）。本記事の具体的な用語・ECO詳細は公開前に原典と照合する。</p>
-    <p><small>本記事は非公式の学習記事です。映画の権利者およびPMIによる公認・監修を受けたものではありません。</small></p>
-  </aside>
-</article>
+<!-- アイキャッチ挿入位置 -->
+<p>以前うまくいったプロジェクトの手順を、そのまま新しいプロジェクトに使えば成功するでしょうか。毎回同じ形式の計画書を作っても、仕事の性質が違えば役に立たない場合があります。今回はプロジェクト・ライフサイクルと開発アプローチ、状況に合わせて管理方法を調整するテーラリングを学びます。</p>
+<p class="pmbok-note"><small>映画『オデッセイ』の設定に着想を得た架空の地上準備チームの物語です。以下の計画や会話は独自教材です。</small></p>
+<h2>物語：前の任務の計画書をコピーすれば安心？</h2>
+<p>地上準備の管理方法を決めることになった馬木まきは、過去の任務で使われた計画書を見つけました。要求、設計、構築、検証、引渡しという順番がきれいに整理されています。まきは「前の計画書があるなら、これを使えば大丈夫」と考えました。</p>
+<p>しかし利用者の意見を聞いてみると、新しい支援画面の使いやすい配置は、試してみなければ分からないようです。初めからすべてを決めると、完成時に期待との違いが見つかるかもしれません。一方、検証担当者は、必要な確認の対象と受入条件を事前に明確にしておきたいと考えています。二つの仕事は、同じ進め方が最適とは限らないようです。</p>
+<div class="dialogue" role="group" aria-label="馬木まきと支援AIの会話"><div class="dialogue-line dialogue-line--maki"><img class="dialogue-avatar" src="https://raw.githubusercontent.com/kotadymo/pmbok-zine/main/blog/assets/characters/maki-icon.png" alt="馬木まきのアイコン" width="66" height="66" loading="lazy" decoding="async"><div class="dialogue-bubble"><p class="dialogue-message"><strong>馬木まき：</strong>過去の計画書に従って、最初に画面の設計を全部決めてしまえばいいですよね？</p></div></div>
+<div class="dialogue-line dialogue-line--ai"><img class="dialogue-avatar" src="https://raw.githubusercontent.com/kotadymo/pmbok-zine/main/blog/assets/characters/ai-icon.png" alt="支援AIのアイコン" width="66" height="66" loading="lazy" decoding="async"><div class="dialogue-bubble"><p class="dialogue-message"><strong>支援AI：</strong>利用者が実際に画面を使ってみるまで、どんな配置が必要か分からない場合はどうしますか？</p></div></div>
+<div class="dialogue-line dialogue-line--maki"><img class="dialogue-avatar" src="https://raw.githubusercontent.com/kotadymo/pmbok-zine/main/blog/assets/characters/maki-icon.png" alt="馬木まきのアイコン" width="66" height="66" loading="lazy" decoding="async"><div class="dialogue-bubble"><p class="dialogue-message"><strong>馬木まき：</strong>完成してからやり直すのは大変です。小さな試作を見せて、早いうちに意見を聞けばよさそうですね。</p></div></div>
+<div class="dialogue-line dialogue-line--ai"><img class="dialogue-avatar" src="https://raw.githubusercontent.com/kotadymo/pmbok-zine/main/blog/assets/characters/ai-icon.png" alt="支援AIのアイコン" width="66" height="66" loading="lazy" decoding="async"><div class="dialogue-bubble"><p class="dialogue-message"><strong>支援AI：</strong>はい。一方で、引渡しに必要な独立検証や承認は、条件を明確にして計画的に管理する必要があります。</p></div></div></div>
+<p>まきは、画面の試作を担当する人と、正式な検証を担当する人が求める計画が異なる理由を理解し始めました。</p>
+<div class="dialogue" role="group" aria-label="馬木まきと支援AIの会話"><div class="dialogue-line dialogue-line--maki"><img class="dialogue-avatar" src="https://raw.githubusercontent.com/kotadymo/pmbok-zine/main/blog/assets/characters/maki-icon.png" alt="馬木まきのアイコン" width="66" height="66" loading="lazy" decoding="async"><div class="dialogue-bubble"><p class="dialogue-message"><strong>馬木まき：</strong>じゃあ、どちらか一つの方式を選ぶのではなく、画面は小さく試作して、全体の検証は計画に沿って進めてもよいんですか？</p></div></div>
+<div class="dialogue-line dialogue-line--ai"><img class="dialogue-avatar" src="https://raw.githubusercontent.com/kotadymo/pmbok-zine/main/blog/assets/characters/ai-icon.png" alt="支援AIのアイコン" width="66" height="66" loading="lazy" decoding="async"><div class="dialogue-bubble"><p class="dialogue-message"><strong>支援AI：</strong>そうです。異なる進め方を組み合わせる方法もあります。ただし、試作の成果をいつ、どんな条件で検証へ渡すかは合意してください。</p></div></div>
+<div class="dialogue-line dialogue-line--maki"><img class="dialogue-avatar" src="https://raw.githubusercontent.com/kotadymo/pmbok-zine/main/blog/assets/characters/maki-icon.png" alt="馬木まきのアイコン" width="66" height="66" loading="lazy" decoding="async"><div class="dialogue-bubble"><p class="dialogue-message"><strong>馬木まき：</strong>方法を変えるのは、好きなルールだけを選ぶことじゃないんですね。</p></div></div>
+<div class="dialogue-line dialogue-line--ai"><img class="dialogue-avatar" src="https://raw.githubusercontent.com/kotadymo/pmbok-zine/main/blog/assets/characters/ai-icon.png" alt="支援AIのアイコン" width="66" height="66" loading="lazy" decoding="async"><div class="dialogue-bubble"><p class="dialogue-message"><strong>支援AI：</strong>はい。状況に適した進め方を選び、必要な統制を保ち、うまく機能するか確認することをテーラリングと呼びます。</p></div></div></div>
+<h2>プロジェクト・ライフサイクルとは？</h2>
+<p>プロジェクト・ライフサイクル（Project Life Cycle）とは、プロジェクトの開始から終了までのフェーズのまとまりです。例えば地上準備を、要求を整理する段階、設計や構築を行う段階、成果物を検証して引き渡す段階として捉えることができます。実際にどのようなフェーズを設けるかは、プロジェクトの目的と特性によって異なります。</p>
+<p>ここで、プロジェクト・ライフサイクルと製品ライフサイクル（Product Life Cycle）を区別しましょう。支援画面を構築して引き渡すプロジェクトが終わった後も、製品としての画面は利用され、保守や改善が行われ、やがて廃止されるかもしれません。製品の生涯は一つのプロジェクトより長くなる場合があります。第006話で学んだ維持費や長期的な影響は、製品ライフサイクルにも関係します。</p>
+<h2>三つの開発アプローチを比較しよう</h2>
+<p>開発アプローチ（Development Approach）は、成果物をどのように作り、提供していくかという進め方です。ここでは予測型、適応型、ハイブリッドの違いを学びます。ライフサイクルと関連しますが、フェーズのまとまりそのものと同じ意味ではありません。</p>
+<h3>1. 予測型：先に計画を具体化する</h3>
+<p>予測型（Predictive）は、要求や成果物の内容を早い段階で具体化し、計画を基に仕事を進める方式です。例えば必須の検証条件が比較的明確で、他の活動との依存関係が強い場合には、必要な日程や担当を事前に整理することが役立ちます。</p>
+<p>予測型でも変更は起こります。承認済みの範囲や日程に影響する場合は、影響を分析し、所定の変更手続を行います。最初に決めた計画を何があっても守るという意味ではありません。</p>
+<h3>2. 適応型：小さく作って学びながら進める</h3>
+<p>適応型（Adaptive）は、不確実性が高く、利用者の意見などを得ながら要求を明確にしていくような場合に適した進め方です。例えば支援画面の表示方法をいくつか試し、利用者が必要な情報を見つけられるか確認して次の作業へ反映します。</p>
+<p>適応型も計画を必要とします。短い周期で何を実現するか、どの条件を満たすかを決め、成果を確認しながら更新します。アジャイルの価値や反復、スクラムなどは第048話以降で詳しく学びます。適応型だから要求がなくても作れる、品質を確認しなくてよい、というわけではありません。</p>
+<h3>3. ハイブリッド：特性に応じて組み合わせる</h3>
+<p>ハイブリッド（Hybrid）は、予測型と適応型などを組み合わせる方式です。まきの例なら、全体の費用や統合検証・引渡しの条件を計画的に管理し、画面の試作は利用者の意見を得ながら進める方法が考えられます。ただし両者を別々に管理するだけでは、試作が正式な検証に間に合わないといった問題が起きる可能性があります。成果物の受渡し条件や変更の扱いを明確にしましょう。</p>
+<div class="table-scroll" role="region" aria-label="開発アプローチの違い" tabindex="0"><table><caption>開発アプローチの違い</caption><thead><tr><th scope="col">方式</th><th scope="col">適した状況の例</th><th scope="col">注意点</th></tr></thead><tbody><tr><th scope="row">予測型</th><td>要求が比較的安定し依存関係を先に整理できる</td><td>新しい情報を取り込む仕組みが必要</td></tr><tr><th scope="row">適応型</th><td>要求が不明確で早い学習が重要</td><td>利用者の参加やチームの能力が必要</td></tr><tr><th scope="row">ハイブリッド</th><td>仕事ごとに不確実性や統制条件が異なる</td><td>方式の境界・受渡し条件の整合が必要</td></tr></tbody></table></div>
+<h2>テーラリングとは、状況に合わせて考え方を選ぶこと</h2>
+<p>テーラリング（Tailoring）は、プロジェクトの規模、目的、リスク、関係者、組織の条件などに合わせ、手法やプロセス、成果物、管理方法を調整することです。例えば短い試作のために何十ページもの報告書を毎日作る必要はないかもしれません。一方、重要な承認や検証の証拠を残すべき場面では、必要な記録を省くと困ります。</p>
+<p>調整の出発点になる情報として、企業環境要因（Enterprise Environmental Factors：EEF）と組織のプロセス資産（Organizational Process Assets：OPA）を区別します。EEFは組織文化、法規制、インフラ、市場など、プロジェクトに影響する環境条件です。OPAは組織が持つ手順、テンプレート、過去の教訓、記録など、仕事に活用できる資産です。</p>
+<p>まきが見つけた過去の計画書は、再利用できるOPAの一例です。一方、現在の組織の意思決定の仕組みや利用可能な設備などは、今回の進め方に影響するEEFの例です。過去の計画書は参考になりますが、今の条件と合うかは確認が必要です。組織の規程や法令など必須の条件は、手順を簡略化したいという理由だけで取り除けません。</p>
+<h2>五つのフォーカスエリアとの関係</h2>
+<p>PMBOK第8版は、管理活動を始動、計画、実行、監視とコントロール、終結という五つのフォーカスエリアで整理します。これは、例えば目的を明確にする活動、計画を考える活動、作業を進める活動、結果を確認して調整する活動、引渡しと終結の活動を分類するためのものです。</p>
+<p>フェーズは仕事の進行上のまとまりであり、フォーカスエリアは管理活動の目的を整理する考え方です。例えば実行中に新しい情報が分かれば、再び計画を考え直します。反復的に開発する場合にも、計画、実行、確認などの活動が繰り返されます。これらを必ず一度ずつ進む固定的な工程と考えないようにしましょう。CAPMを学ぶ場合は、従来のプロセスグループを扱う参考資料も確認します。</p>
+<h2>火星救出への適用：まきの方式選択案</h2>
+<p>まきは、まず成果物の性質を整理します。利用者の反応を確認しないと画面の詳細が決めにくいこと、統合検証と引渡しには守るべき条件があることを区別しました。次に、組織の規程、利用可能な設備、担当者の能力、契約条件などを確認し、どの進め方が可能か検討します。</p>
+<p>この段階では、画面の試作を小さく進め、検証や引渡しを計画的に管理するハイブリッドの候補をPMに提案します。具体的な方式の確定は第048話で扱います。提供の頻度も、完成品の一括提供、複数回の提供、継続的な提供などから、利用者や成果物の性質に応じて選びます。内部の試作を見せることと、正式な利用を開始することは区別します。</p>
+<p>テーラリングは一度で終わりません。利用者が予定どおり試作レビューに参加できないなら、意見を得る方法を見直す必要があります。採用した方法によってどんな問題が起きたかを確認し、組織の承認が必要な変更は所定の手続で行います。</p>
+<h2>実際の仕事では？　社内システム導入の進め方</h2>
+<p>社内ポータルを更新する際、既存データの移行や切替日は他の業務と調整して計画的に管理し、利用者向けの画面は小さく試して改善する方法が考えられます。両者に共通するセキュリティや情報管理の規程は維持します。過去の移行手順や教訓を再利用しながら、新しい製品や現在の組織の条件に合うよう調整します。</p>
+<p>PMPの状況判断問題では、予測型と適応型のどちらが優れているかを一律に決めず、要求の不確実性、関係者、制約、価値に照らして適切な進め方を考えます。CAPMでは三つの方式とEEF・OPAを具体例で区別できるようにしましょう。</p>
+<h2>理解度チェック</h2><div class="pmbok-quiz"><p><strong>問題1：</strong>利用者の反応によって画面の要求が変わりやすい一方、正式な検証と引渡しの条件は厳密です。適切な管理方法は？</p><ol type="A"><li>最初の画面仕様を一切変更できないようにする</li><li>以前の案件と同じ方式を無条件で使う</li><li>適応型を選んで正式な検証を省略する</li><li>それぞれの特性に合う方式を組み合わせ、受渡し条件を明確にする</li></ol><details><summary>正解と解説を見る</summary><p><strong>正解：</strong>D</p><p>Dは状況に合わせて方式を選ぶ例です。Aは学習を妨げ、Bは現在の条件を未評価、Cは必要な検証を省略しています。</p></details></div><div class="pmbok-quiz"><p><strong>問題2：</strong>次のうち組織のプロセス資産（OPA）の例は？</p><ol type="A"><li>外部の法規制</li><li>市場の変化</li><li>組織内で保存された過去案件の教訓</li><li>為替の動向</li></ol><details><summary>正解と解説を見る</summary><p><strong>正解：</strong>C</p><p>Cは組織が再利用できる知識資産です。A、B、Dはプロジェクトに影響する環境要因（EEF）の例です。</p></details></div>
+<h2>まとめ：方法を目的に合わせて選ぼう</h2><ul><li>プロジェクト・ライフサイクル、製品ライフサイクル、開発アプローチは区別します。</li><li>予測型・適応型・ハイブリッドは状況と制約に合わせて選びます。</li><li>EEFとOPAを確認し、必須条件を守りながらテーラリングを継続します。</li></ul><p>まきは以前の計画書をコピーする代わりに、今回の仕事に合う進め方を考え始めました。次回は「私の上司は一体誰なんですか！？」。組織構造とPMOの役割を学びます。</p>
+<!-- 前後記事・目次へのリンクは公開URL確定後に追加 -->
+<aside><h3>参考情報</h3><ul><li><a href="https://www.pmi.org/standards/pmbok">PMI：PMBOK Guide（第8版の原則・公開概要）</a></li><li><a href="https://www.20thcenturystudios.com/movies/the-martian">映画『オデッセイ』公式紹介</a></li><li><a href="https://www.pmi.org/certifications/project-management-pmp/new-exam">PMI：PMP試験</a></li><li><a href="https://www.pmi.org/certifications/certified-associate-capm">PMI：CAPM試験</a></li></ul><p><small>非公式の学習記事です。映画の権利者・PMIの公認や監修は受けていません。公式公開概要を参照した独自解説であり、原典の詳細は公式資料で確認してください。</small></p></aside></article>
