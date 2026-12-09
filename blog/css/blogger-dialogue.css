@@ -103,3 +103,22 @@
 .pmbok-series-article .table-scroll th { color: #262c35; }
 .pmbok-series-article figure { margin: 1em 0; }
 .pmbok-series-article figure img { max-width: 100%; height: auto; }
+
+/* 第2稿の独自図解。表示テストはBlogger公開前に行う。 */
+.pmbok-series-article .pmbok-visual{border:1px solid #a3a3a3;border-radius:8px;padding:1em;margin:1.25em 0;box-sizing:border-box;}
+.pmbok-series-article .pmbok-visual figcaption{font-weight:700;margin-bottom:.8em;}
+.pmbok-series-article .pmbok-visual-row{display:grid;grid-template-columns:minmax(3.5em,5.5em) minmax(0,1fr) auto;align-items:center;gap:.5em;margin:.5em 0;}
+.pmbok-series-article .pmbok-visual-label,.pmbok-series-article .pmbok-visual-value{font-size:.9em;overflow-wrap:anywhere;}
+.pmbok-series-article .pmbok-track{display:block;background:#e2e8f0;border-radius:3px;min-height:.9em;overflow:hidden;}
+.pmbok-series-article .pmbok-meter{display:block;height:.9em;background:#345d83;border-radius:3px;}
+.pmbok-series-article .pmbok-meter--alt{background:#b65a1a;}
+.pmbok-series-article .pmbok-meter--reserve{background:#607d70;}
+.pmbok-series-article .pmbok-stack{display:flex;height:1.5em;border-radius:4px;overflow:hidden;}
+.pmbok-series-article .pmbok-stack span{display:block;background:#345d83;}
+.pmbok-series-article .pmbok-stack .pmbok-meter--alt{background:#b65a1a;}
+.pmbok-series-article .pmbok-stack .pmbok-meter--reserve{background:#607d70;}
+.pmbok-series-article .pmbok-axis{display:flex;justify-content:space-between;font-size:.85em;}
+.pmbok-series-article .pmbok-path{border-left:4px solid #345d83;padding:.5em .75em;overflow-wrap:anywhere;}
+.pmbok-series-article .pmbok-path--alt{border-color:#b65a1a;}
+.pmbok-series-article .pmbok-tree ul{margin-left:1em;border-left:1px solid #a3a3a3;}
+@media(max-width:400px){.pmbok-series-article .pmbok-visual{padding:.65em;}.pmbok-series-article .pmbok-visual-row{grid-template-columns:minmax(2.5em,4em) minmax(0,1fr) auto;gap:.35em;}}
