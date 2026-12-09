@@ -1,11 +1,13 @@
 <!--
 Blogger投稿管理メモ（公開時は削除）
 記事番号: 020
+ファイル名: 020-pmbok-wbs.html
+パーマリンク: 020-pmbok-wbs
 Bloggerタイトル: 【PMBOK】巨大な計画を小さく分ける！｜WBS
 検索向け説明文: 馬木まきと支援AIがWBSを火星救出の仮想ケースで解説。
 ラベル: PMBOK, PMP, CAPM, WBS
-slug: pmbok-wbs
-ステータス: drafted（第3稿・校正校閲反映、公開前確認待ち）
+slug: 020-pmbok-wbs
+ステータス: drafted（第4稿・公開前確認待ち）
 アイキャッチ案: 管制室の馬木まきと支援AI、WP-A〜Fを題材にした横長16:9の独自イラスト。
 対応ECO: P-II-2,C2-2（編集上の対応、公式ECO照合）
 共通資料版: v1.1
@@ -22,6 +24,7 @@ CSSは blog/css/blogger-dialogue.css をBloggerのテーマ追加CSSに設定。
   <p><strong>映画との接点：</strong>大きな救出という目標を考えると、必要な仕事を管理できる単位に分ける意義が分かります。</p>
   
   <h2>物語：大きな仕事をそのまま渡しても進まない！</h2>
+<p class="pmbok-note"><strong>映画との接点：</strong>救出には複数の成果が必要です。教材では地上準備の成果物を階層的に分けます。以下は本連載の架空事例です。</p>
 <p>まきは予定表に地上支援成果物を準備する、と書きました。しかし技術班は何を見積もればよいか分からず、調達班はいつ何を手配するのか尋ねています。検証担当者も、何を受け取って試験するのかが見えません。一行で表せる目標でも、実際の仕事は多くの成果物からできています。まきは大きな仕事を小さなまとまりに分けることを考えます。</p>
 <p>机には大きな付箋が一枚だけ貼られていました。「地上準備を完了」。まきはその下に小さな付箋を貼り始めます。設計担当と調達担当が同じデータ仕様の確認をそれぞれ見積もろうとしていた一方、操作説明を準備する人はまだ決まっていませんでした。</p>
   <div class="dialogue" role="group" aria-label="馬木まきと管制室の支援AIの会話">
@@ -57,6 +60,7 @@ CSSは blog/css/blogger-dialogue.css をBloggerのテーマ追加CSSに設定。
   <h2>分解と100％ルール</h2><p>WBS（Work Breakdown Structure）はプロジェクトのスコープを階層的に分解するものです。一番上に全体の成果を置き、その下に要求合意、支援設計、外部調達、試作・構築、統合検証、引渡し準備などのまとまりを置きます。100％ルールとは親の範囲を子の要素が漏れなくカバーし重複して数えないという考え方です。100％は進捗率ではありません。検証を構築と引渡しの両方で費用計上すると重複します。引継ぎを誰の範囲にも入れなければ漏れが生じます。</p>
 <h2>ワークパッケージとWBS辞書</h2><p>WBSの最下位で管理するまとまりをワークパッケージ（Work Package）と呼びます。担当者が成果と範囲を理解でき、見積りや管理を行える程度まで分解します。細かくするほど優れているわけではありません。作業の特性やリスクに応じて粒度を選びます。WBS辞書には各要素の内容、境界、担当、受入条件などを補足できます。例えば統合検証に何を含めるか明記しておけば、開発担当と検証担当の認識を合わせやすくなります。</p>
 <h2>WBSと活動一覧・スケジュールの違い</h2><p>WBSは何を提供するための仕事かを整理する構造です。活動一覧はそれを実現するための具体的な作業、スケジュールは活動の順序や期間を示します。本教材では簡略化のため各ワークパッケージに一つの活動A〜Fを対応させますが、実際は複数活動に分けることもあります。WBS番号順が実行順ではありません。外部調達と支援設計は要求合意後に並行できる可能性があります。</p>
+<figure style="padding:1em;border:1px solid currentColor;border-radius:8px"><figcaption>成果物の階層構造（部分例）</figcaption><div style="text-align:center;border:1px solid currentColor;padding:.5em">地上支援システム</div><div style="text-align:center">↓ 分解 ↓</div><div style="display:flex;flex-wrap:wrap;gap:.5em"><div style="flex:1;min-width:120px;border:1px solid currentColor;padding:.5em">監視機能<ul><li>状況表示</li><li>警報表示</li></ul></div><div style="flex:1;min-width:120px;border:1px solid currentColor;padding:.5em">利用準備<ul><li>操作手順</li><li>教育資料</li></ul></div></div><p>階層は時間順ではありません。実際のWBSでは承認範囲全体を網羅します。</p></figure>
 <h2>火星救出プロジェクトに適用する</h2>
   <p>まきが作成した教材用の管理資料を、内容ごとに見てみましょう。</p>
   <div class="table-scroll" role="region" aria-label="WP-A〜F" tabindex="0">
@@ -89,7 +93,8 @@ CSSは blog/css/blogger-dialogue.css をBloggerのテーマ追加CSSに設定。
     <ol type="A"><li>作業の依存順序を確定するだけ</li><li>成果物志向で全体範囲を分解する</li><li>実績費用だけを集計する</li><li>変更を自動承認する</li></ol>
     <details><summary>正解と解説を見る</summary><p><strong>正解：</strong>B</p><p>Aはネットワーク計画、Cはコスト管理、Dは承認権限です。Bが適切です。</p></details>
   </div>
-  <h2>今回のまとめ</h2>
+  <div class="pmbok-quiz"><p><strong>問題3（応用）：</strong>WBSに時系列の作業だけを書いた。次に確認するのは？</p><ol type="A"><li>開始日</li><li>担当者名</li><li>成果物の分解が承認範囲全体を重複なく含むか</li><li>日報への転記</li></ol><details><summary>正解と解説を見る</summary><p><strong>正解：</strong>C</p><p>WBSは範囲を階層分解します。活動の順序や期間はスケジュール計画で扱います。</p></details></div>
+<h2>今回のまとめ</h2>
 <ul><li>WBSは成果物を中心に全体範囲を階層的に分解する。</li><li>100％ルールで漏れ・重複を防ぎ、WBS辞書で完了条件を補う。</li><li>ワークパッケージを基に活動を定義し、順序や期間は別に計画する。</li></ul>
   <p>次回は「要求がどこかへ消えました！」。要求トレーサビリティを学びます。</p>
   <!-- 前後記事・目次へのリンクは公開URL確定後に追加 -->

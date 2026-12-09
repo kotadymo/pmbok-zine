@@ -1,11 +1,13 @@
 <!--
 Blogger投稿管理メモ（公開時は削除）
 記事番号: 023
+ファイル名: 023-pmbok-critical-path.html
+パーマリンク: 023-pmbok-critical-path
 Bloggerタイトル: 【PMBOK】火星までの時間が足りません！｜クリティカルパス
 検索向け説明文: 馬木まきと支援AIがクリティカルパスを火星救出の仮想ケースで解説。
 ラベル: PMBOK, PMP, CAPM, クリティカルパス
-slug: pmbok-critical-path
-ステータス: drafted（第3稿・校正校閲反映、公開前確認待ち）
+slug: 023-pmbok-critical-path
+ステータス: drafted（第4稿・公開前確認待ち）
 アイキャッチ案: 管制室の馬木まきと支援AI、SCH-01（CPM）を題材にした横長16:9の独自イラスト。
 対応ECO: P-II-8,C2-2（編集上の対応、公式ECO照合）
 共通資料版: v1.1
@@ -21,7 +23,8 @@ CSSは blog/css/blogger-dialogue.css をBloggerのテーマ追加CSSに設定。
   <p class="pmbok-note"><small>映画『オデッセイ』の内容に触れます。馬木まきと支援AIの会話および管理資料は教材用の架空設定です。</small></p>
   <p><strong>映画との接点：</strong>映画の救出には時間的な制約があります。ここでは架空の18日計画で、どの作業が全体の完了日に影響するかを計算します。</p>
   
-  <h2>物語：一番遅れてはいけない作業はどれ？</h2><p>まきは依存図を眺め、外部調達Cが4日、支援設計Bが5日という数字を見比べています。調達担当者が早く終えられそうだと聞き、これなら地上準備も早く終わると思いました。しかし検証担当者は、外部データが届いても構築Dが終わらなければ試験できないと説明します。まきは作業を短くすることと、全体の完了を早めることが別だと気づき、二つの経路を紙に書き出しました。</p>
+  <h2>物語：一番遅れてはいけない作業はどれ？</h2>
+<p class="pmbok-note"><strong>映画との接点：</strong>救出機会を逃さないために複数の準備が間に合う必要があります。どの遅れが全体に影響するか考えます。以下は本連載の架空事例です。</p><p>まきは依存図を眺め、外部調達Cが4日、支援設計Bが5日という数字を見比べています。調達担当者が早く終えられそうだと聞き、これなら地上準備も早く終わると思いました。しかし検証担当者は、外部データが届いても構築Dが終わらなければ試験できないと説明します。まきは作業を短くすることと、全体の完了を早めることが別だと気づき、二つの経路を紙に書き出しました。</p>
 <p>二つの経路を指でたどるうち、まきは六つの作業をすべて足す必要はないと気づきました。しかし設計と調達は並行できます。統合検証が始められるのは、早く終わった班の報告が来たときではなく、必要な成果が両方そろったときです。</p>
   <div class="dialogue" role="group" aria-label="馬木まきと管制室の支援AIの会話">
     <div class="dialogue-line dialogue-line--maki">
@@ -57,6 +60,7 @@ CSSは blog/css/blogger-dialogue.css をBloggerのテーマ追加CSSに設定。
 <h2>順方向計算を一つずつ追う</h2><p>AはES（最早開始）0、EF（最早終了）0＋3＝3です。BはES3、EF8、CはES3、EF7です。DはBの終了後なのでES8、EF12。EはCのEF7とDのEF12の大きいほうを待つためES12、EF16です。FはES16、EF18になります。Eの開始を7とすると、Dの成果がない状態で試験を始めることになるため誤りです。</p>
 <h2>逆方向計算と余裕</h2><p>FのLF（最遅終了）を18とすると、LS（最遅開始）は18−2＝16です。EのLFは16、LS12。DのLFは12、LS8、BのLFは8、LS3です。CもEが始まる12までに終了すればよいのでLF12、LS8となります。Aの後続はBとCなので、遅くとも小さいほうのLS3までに終了する必要があります。総余裕はLS−ESまたはLF−EFで求め、Cは8−3＝5日です。この例では後続Eの最早開始を遅らせない自由余裕も5日です。</p>
 <h2>余裕は自由に使える予備期間ではない</h2><p>Cが5日遅れて日12に終わるなら、他条件が同じ場合Eの開始は変わりません。しかし6日遅れると日13終了になり、E以降も1日遅れます。余裕を使う判断は他の活動や資源の状態も確認して行います。複数の案件で同じ担当者を利用する場合、期間だけで計算したクリティカルパスと実際に実行できる日程が異なることがあります。計算は判断の入口です。</p>
+<figure><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 160" role="img" aria-label="A B D E Fの18日経路、A C E Fの13日経路" style="width:100%;max-width:640px;height:auto"><defs><marker id="cp4-arrow" markerWidth="7" markerHeight="7" refX="6" refY="3" orient="auto"><path d="M0 0 L6 3 L0 6Z" fill="currentColor"/></marker></defs><g fill="none" stroke="currentColor" stroke-width="2" marker-end="url(#cp4-arrow)"><path d="M50 78 L75 38"/><path d="M119 38 H142"/><path d="M186 38 L218 78"/><path d="M262 78 H284"/><path d="M50 82 L142 125" stroke-dasharray="4 3"/><path d="M186 125 L218 82" stroke-dasharray="4 3"/></g><g fill="none" stroke="currentColor"><rect x="6" y="60" width="44" height="36" rx="4"/><rect x="75" y="20" width="44" height="36" rx="4"/><rect x="142" y="20" width="44" height="36" rx="4"/><rect x="142" y="107" width="44" height="36" rx="4"/><rect x="218" y="60" width="44" height="36" rx="4"/><rect x="284" y="60" width="44" height="36" rx="4"/></g><g fill="currentColor" font-size="11" text-anchor="middle"><text x="28" y="74">A</text><text x="28" y="87">3日</text><text x="97" y="34">B</text><text x="97" y="47">5日</text><text x="164" y="34">D</text><text x="164" y="47">4日</text><text x="164" y="121">C</text><text x="164" y="134">4日</text><text x="240" y="74">E</text><text x="240" y="87">4日</text><text x="306" y="74">F</text><text x="306" y="87">2日</text></g></svg><figcaption>実線：18日。破線を含む経路：13日。EはCとDの両方の完了を待つ。</figcaption></figure>
 <h2>火星救出プロジェクトに適用する</h2>
   <p>まきが作成した教材用の管理資料を、内容ごとに見てみましょう。</p>
   <div class="table-scroll" role="region" aria-label="SCH-01（CPM）" tabindex="0">
@@ -65,7 +69,7 @@ CSSは blog/css/blogger-dialogue.css をBloggerのテーマ追加CSSに設定。
   <p>日0開始、全FS、リード・ラグなし、資源制約なしのSCH-01です。EのESはmax(7,12)＝12、CのLFはEのLS＝12なのでLS＝8となります。経路A-B-D-E-Fの18日が計画期間、A-C-E-Fは13日です。これは実際の火星救出期間ではありません。</p>
   <figure class="pmbok-visual"><figcaption>依存ネットワークの2経路（同じA・E・Fを共有）</figcaption><p class="pmbok-path"><strong>クリティカル経路：</strong>A（3） → B（5） → D（4） → E（4） → F（2）＝18日</p><p class="pmbok-path pmbok-path--alt"><strong>並行経路：</strong>A（3） → C（4） → E（4） → F（2）＝13日</p><p>EはCとDが両方終了してから開始。Cの総余裕は5日です。</p></figure>
   <h3>総余裕と自由余裕の使い分け</h3>
-  <p>順方向計算では各活動の最早開始ESを先行活動の最早終了EFの最大値とし、ESに活動期間を加えてEFを求めます。逆方向計算では最遅終了LFを後続活動の最遅開始LSの最小値とし、期間を引いてLSを求めます。自由余裕は後続活動の最早開始を遅らせずに活動を遅らせられる時間で、総余裕は全体の基準完了を遅らせない時間です。本例のCは後続がEだけなので、自由余裕も12−7＝5日になります。別のネットワークでは両者が異なる場合があります。資源制約や日程変更でクリティカルパスが変わることにも注意します。</p>
+  <p>EがCとDの両方を待つことを確認します。片方の担当者だけに完了予定を聞いても、Eの開始予測は決められません。遅れの報告では、活動名と後続への影響、残った余裕を示します。</p>
   <div class="table-scroll" role="region" aria-label="実践の整理" tabindex="0"><table><caption>まきの確認メモ（教材用）</caption><tbody><tr><th scope="row">最長経路</th><td>A・B・D・E・F、18日</td></tr><tr><th scope="row">並行経路</th><td>A・C・E・F、13日</td></tr><tr><th scope="row">EのES</th><td>max(7,12)=12</td></tr><tr><th scope="row">Cの自由余裕</th><td>12−7=5日</td></tr></tbody></table></div>
   <h2>余裕を使うと何が起こるか</h2>
 <p>総余裕と自由余裕の違いは、後続活動が複数つながるネットワークで特に重要です。例えば別の活動が2日後に始まる予定で、その先に3日の余裕があれば、先行活動を3日遅らせても全体の完了日は維持できる場合があります。しかし直後の活動は1日遅れるため、他の担当者との調整が必要です。本編ではCの両方の余裕が偶然同じ5日になっています。</p>
@@ -88,7 +92,8 @@ CSSは blog/css/blogger-dialogue.css をBloggerのテーマ追加CSSに設定。
     <ol type="A"><li>0日</li><li>2日</li><li>4日</li><li>5日</li></ol>
     <details><summary>正解と解説を見る</summary><p><strong>正解：</strong>D</p><p>LS8−ES3＝5日です。A・B・Cはいずれも計算結果と一致しません。</p></details>
   </div>
-  <h2>今回のまとめ</h2>
+  <div class="pmbok-quiz"><p><strong>問題3（応用）：</strong>Cが4日遅れ、Dは日12に完了する。他条件が同じ場合の全体完了予測は？</p><ol type="A"><li>日18のまま</li><li>日22</li><li>日14</li><li>日19</li></ol><details><summary>正解と解説を見る</summary><p><strong>正解：</strong>A</p><p>Cは日7から日11になります。Eは日12まで待つので全体は日18のままですが、Cの余裕は1日になります。</p></details></div>
+<h2>今回のまとめ</h2>
 <ul><li>本編の最長経路A-B-D-E-Fは18日、並行経路は13日。</li><li>順方向計算と逆方向計算で活動Cの総余裕・自由余裕はともに5日と求められる。</li><li>依存関係、資源、期間が変われば再計算して完了見込みを評価する。</li></ul>
   <p>次回は「その見積り、信用できますか？」。期間・工数見積りを学びます。</p>
   <!-- 前後記事・目次へのリンクは公開URL確定後に追加 -->
