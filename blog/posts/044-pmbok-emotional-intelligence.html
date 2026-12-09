@@ -5,11 +5,11 @@ Bloggerタイトル: 【PMBOK】正しいことを言えば動きますか？｜
 検索向け説明文: 馬木まきと支援AIがEQと心理的安全性を火星救出の仮想ケースで解説。
 ラベル: PMBOK, PMP, CAPM, EQと心理的安全性
 slug: pmbok-emotional-intelligence
-ステータス: drafted（レビュー待ち）
+ステータス: drafted（第2稿・レビュー待ち）
 アイキャッチ案: 管制室の馬木まきと支援AI、TEAM-02を題材にした横長16:9の独自イラスト。
-対応ECO: docs/coverage-matrix.md参照（詳細照合待ち）
+対応ECO: P-I-3,P-I-2,C1-3（編集上の対応、公式ECO照合）
 共通資料版: v1.1
-出典確認日: 原典詳細照合待ち
+出典確認日: 2026-12-09（公式公開情報・ECO。原典本文の詳細照合は保留）
 公開前に原典・表示・画像・リンクを確認。
 CSSは blog/css/blogger-dialogue.css をBloggerのテーマ追加CSSに設定。
 吹き出しはITIL 5編のDOMを踏襲。画像URLは登録済みGitHub rawを試作用に採用、公開前にBlogger配信URLへ差替え可能。
@@ -19,6 +19,7 @@ CSSは blog/css/blogger-dialogue.css をBloggerのテーマ追加CSSに設定。
   <!-- アイキャッチ挿入位置 -->
   <p>今回はEQと心理的安全性を学びます。地上支援のチームが共通目的に向かうための方法を考えます。</p>
   <p class="pmbok-note"><small>映画『オデッセイ』の内容に触れます。馬木まきと支援AIの会話および管理資料は教材用の架空設定です。</small></p>
+  <p><strong>映画との接点：</strong>救出という緊張した状況では、意見を伝えることにも負担がかかります。架空のチームで感情と判断の関係を考えます。 以下の管理資料・会話は映画本編ではなく独自教材です。</p>
   <h2>今回の学習目標</h2>
   <ul><li>EQと心理的安全性の基本を説明できる。</li><li>TEAM-02を用いて判断の根拠を説明できる。</li></ul>
   <h2>正しいことを言えば動きますか？</h2>
@@ -59,17 +60,16 @@ CSSは blog/css/blogger-dialogue.css をBloggerのテーマ追加CSSに設定。
     <table><caption>TEAM-02（架空）</caption><thead><tr><th scope="col">項目</th><th scope="col">内容</th></tr></thead><tbody><tr><th scope="row">自己認識</th><td>自分の焦りと反応に気づく</td></tr><tr><th scope="row">自己調整</th><td>即座に非難せず事実を確認</td></tr><tr><th scope="row">共感・傾聴</th><td>発言しづらかった理由を聞く</td></tr><tr><th scope="row">フィードバック</th><td>観察した行動と影響を具体化</td></tr><tr><th scope="row">心理的安全性</th><td>懸念を歓迎し対応結果を共有</td></tr></tbody></table>
   </div>
   <p>TEAM-02では会議での発言ルールを改善します。まきは担当者へ謝意を示し、異常の内容を必要な関係者へ報告します。懸念の技術的評価は専門担当に委ね、発言者が新人かどうかで証拠の価値を決めません。</p>
+  <h3>もう一歩：判断の根拠をつくる</h3>
+  <p>感情知能を活用するときは、相手の感情を推測して決めつけるのではなく、質問して認識を確認します。例えば報告が遅れた担当者に「何が報告を難しくしましたか」と聞けば、情報不足や会議の雰囲気など改善可能な原因が見える場合があります。具体的なフィードバックでは、いつ、どの行動があり、どんな影響が生じたかを示し、次の行動を合意します。心理的安全性が高いチームでも、重大な懸念は正式経路で迅速に報告し、専門家が評価します。安心して発言できる環境と、成果物の品質基準を守ることは別の条件です。</p>
+  <div class="table-scroll" role="region" aria-label="実践の整理" tabindex="0"><table><caption>まきの確認メモ（教材用）</caption><tbody><tr><th scope="row">自己認識</th><td>自身の焦り</td></tr><tr><th scope="row">傾聴</th><td>相手の事情</td></tr><tr><th scope="row">フィードバック</th><td>行動と影響</td></tr><tr><th scope="row">改善</th><td>報告経路と再確認</td></tr></tbody></table></div>
   <h2>実務ではどう使う？</h2>
   <p>障害対応の振り返りで「なぜあなたは失敗したのか」ではなく、当時の情報、判断条件、改善可能な仕組みを確認すると、再発防止の議論がしやすくなります。</p>
   <h2>PMP・CAPM試験のポイント</h2>
   <p><strong>PMP（2026年7月版ECO）：</strong>チームの感情と懸念を把握し、尊重と透明性に基づく対話を行う。</p>
   <p><strong>CAPM（2023年版ECO）：</strong>EQ、傾聴、心理的安全性の意味と行動例を理解する。</p>
   <h2>理解度チェック</h2>
-  <div class="pmbok-quiz">
-    <p><strong>問題1：</strong>新人が懸念を言い出せなかった。まず適切な対応は？</p>
-    <ol type="A"><li>発言しなかったことだけを責める</li><li>品質基準を下げる</li><li>問題の記録を削除</li><li>理由を聞き懸念を確認する</li></ol>
-    <details><summary>正解と解説を見る</summary><p><strong>正解：</strong>D</p><p>Aは発言を抑え、Cは透明性を損ない、Bは安全性と心理的安全性を混同します。Dが正解です。</p></details>
-  </div>
+  <div class="pmbok-quiz"><p><strong>問題1：</strong>新人が未確認の欠陥を報告した。会議の時間は限られているが直ちに危険があるとの情報はない。PMの次の対応は？</p><ol type="A"><li>全作業を一律停止すると直ちに決める</li><li>予定通り議題を進め次回会議まで確認しない</li><li>新人に全証拠が揃うまで報告を控えるよう求める</li><li>報告内容を聞き、必要な確認を担当者と決め、結果を追跡する</li></ol><details><summary>正解と解説を見る</summary><p><strong>正解：</strong>D</p><p>Dは報告を尊重し、事実確認と行動を結ぶ。BとCは早期確認を妨げる。Aは与えられた情報から一律の停止を判断できない。</p></details></div>
   <div class="pmbok-quiz">
     <p><strong>問題2：</strong>具体的なフィードバックは？</p>
     <ol type="A"><li>人格を評価する</li><li>曖昧に叱る</li><li>行動と影響を示して改善を話し合う</li><li>何も伝えない</li></ol>
@@ -81,6 +81,7 @@ CSSは blog/css/blogger-dialogue.css をBloggerのテーマ追加CSSに設定。
   <!-- 前後記事・目次へのリンクは公開URL確定後に追加 -->
   <aside>
     <h3>参考資料</h3>
+    <p>第2稿の学習範囲確認：<a href="https://www.pmi.org/-/media/pmi/documents/public/pdf/certifications/new-pmp-examination-content-outline-2026.pdf">PMP ECO 2026</a>、<a href="https://www.pmi.org/-/media/pmi/documents/public/pdf/certifications/capm-exam-content-outline-english.pdf">CAPM ECO 2023</a>（P-I-3,P-I-2,C1-3、P=PMP、C=CAPM）。<a href="https://www.20thcenturystudios.com/movies/the-martian">映画公式紹介</a>。PMBOK第8版のプロセス詳細は原典を参照してください。</p>
     <ul><li><a href="https://www.pmi.org/standards/pmbok" target="_blank" rel="noopener noreferrer">PMI：PMBOK Guide</a></li><li><a href="https://www.pmi.org/certifications/project-management-pmp/new-exam" target="_blank" rel="noopener noreferrer">PMI：PMP試験</a></li><li><a href="https://www.pmi.org/certifications/certified-associate-capm" target="_blank" rel="noopener noreferrer">PMI：CAPM試験</a></li></ul>
     <p>参照先は上記PMI公式資料。具体的な用語・ECO詳細は公開前に原典と照合し確認日を記録する。</p>
     <p><small>本記事は非公式の学習記事です。映画の権利者およびPMIによる公認・監修を受けたものではありません。</small></p>
