@@ -12,7 +12,7 @@ slug: 032-pmbok-resource-planning-raci
 対応ECO: P-I-3,P-II-4,C1-2（編集上の対応、公式ECO照合）
 共通資料版: v1.1
 出典確認日: 2026-12-09（公式公開情報・ECO。原典本文の詳細照合は保留）
-公開前に原典・表示・画像・リンクを確認。
+有償原典との逐文照合は対象外。公開前に表示・画像・リンクを確認。
 CSSは blog/css/blogger-dialogue.css をBloggerのテーマ追加CSSに設定。
 吹き出しはITIL 5編のDOMを踏襲。画像URLは登録済みGitHub rawを試作用に採用、公開前にBlogger配信URLへ差替え可能。
 アイキャッチは完成後にfigureを挿入。未確定リンクや画像URLを公開しない。
@@ -50,8 +50,8 @@ CSSは blog/css/blogger-dialogue.css をBloggerのテーマ追加CSSに設定。
     <div class="dialogue-line dialogue-line--ai">
       <img class="dialogue-avatar" src="https://raw.githubusercontent.com/kotadymo/pmbok-zine/main/blog/assets/characters/ai-icon.png" alt="支援AIのアイコン" width="66" height="66" loading="lazy" decoding="async">
       <div class="dialogue-bubble"><p class="dialogue-message"><strong>支援AI：</strong>はい。この事例の権限表と一致させましょう。</p></div></div>
-<div class="dialogue-line dialogue-line--maki"><img class="dialogue-avatar" src="https://raw.githubusercontent.com/kotadymo/pmbok-zine/main/blog/assets/characters/maki-icon.png" alt="馬木まきのアイコン" width="66" height="66" loading="lazy" decoding="async"><div class="dialogue-bubble"><p class="dialogue-message"><strong>馬木まき：</strong>担当者の名前だけでは計画にならないんですね。</p></div></div>
-<div class="dialogue-line dialogue-line--ai"><img class="dialogue-avatar" src="https://raw.githubusercontent.com/kotadymo/pmbok-zine/main/blog/assets/characters/ai-icon.png" alt="支援AIのアイコン" width="66" height="66" loading="lazy" decoding="async"><div class="dialogue-bubble"><p class="dialogue-message"><strong>支援AI：</strong>そうです。必要な技能や数量、利用できる時期、責任と権限を確認します。</p></div></div></div>
+<div class="dialogue-line dialogue-line--maki"><img class="dialogue-avatar" src="https://raw.githubusercontent.com/kotadymo/pmbok-zine/main/blog/assets/characters/maki-icon.png" alt="馬木まきのアイコン" width="66" height="66" loading="lazy" decoding="async"><div class="dialogue-bubble"><p class="dialogue-message"><strong>馬木まき：</strong>RACIに名前を書いても、その人が別の案件で手いっぱいなら作業できませんね。</p></div></div>
+<div class="dialogue-line dialogue-line--ai"><img class="dialogue-avatar" src="https://raw.githubusercontent.com/kotadymo/pmbok-zine/main/blog/assets/characters/ai-icon.png" alt="支援AIのアイコン" width="66" height="66" loading="lazy" decoding="async"><div class="dialogue-bubble"><p class="dialogue-message"><strong>支援AI：</strong>役割を明確にすると同時に、実際の稼働可能時間を部門責任者と調整しましょう。</p></div></div></div>
   <h2>資源計画とRACIとは？</h2>
   <p>資源管理（Resource Management）は、人員、設備、材料など必要な資源を計画し、確保、育成、管理する活動です。資源要求では人数や数量だけでなく、技能、利用可能時期、稼働率、設備の制約を確認します。資源カレンダーは利用可能な日時を示します。外部調達や部門間の交渉が必要な場合もあります。</p>
   <h3>基本の考え方</h3>
@@ -61,7 +61,7 @@ CSSは blog/css/blogger-dialogue.css をBloggerのテーマ追加CSSに設定。
 <h2>RACIの四つの文字</h2><p>R（Responsible）は実行する人、A（Accountable）は結果に最終的な責任を持つ人、C（Consulted）は相談して意見を得る人、I（Informed）は報告を受ける人です。例えば統合計画ではまきが資料をまとめるR、PMがA、技術やBA、財務がC、スポンサーがIという分担です。Aが曖昧だと誰も判断しない場合があり、CとIを混同すると相談すべき人に事後報告するだけになってしまいます。通常、一つの項目のAを明確にしておくと責任が分かりやすくなります。</p>
 <h2>資源の確保と解放</h2><p>計画に載せるだけでは確保したことにはなりません。まきは所属長や調達担当と利用可能な時期を確認し、兼務があれば日程への影響を検討します。仕事が完了したら資源を返却・解放し、必要に応じ次の案件に引き継ぎます。人員の増減は費用や品質にも影響するため、統合計画と整合させます。</p>
 <div class="table-scroll" role="region" aria-label="RACIの小さな独立例" tabindex="0"><table><caption>RACIの小さな独立例</caption><thead><tr><th scope="col">活動</th><th scope="col">PM</th><th scope="col">技術担当</th><th scope="col">利用担当</th><th scope="col">安全担当</th></tr></thead><tbody><tr><th scope="row">画面設計</th><td>A</td><td>R</td><td>C</td><td>C</td></tr><tr><th scope="row">利用手順確認</th><td>A</td><td>C</td><td>R</td><td>I</td></tr><tr><th scope="row">安全審査</th><td>I</td><td>C</td><td>C</td><td>A/R</td></tr></tbody></table></div><p>Aは説明責任・最終責任、Rは実行責任。A/Rは同一の役割が両方を担う例です。実際の権限は組織の規程に従います。</p>
-<h2>火星救出プロジェクトに適用する</h2>
+<h2>役割と資源の確保を分けて考える</h2>
   <p>まきが作成した教材用の管理資料を、内容ごとに見てみましょう。</p>
   <div class="table-scroll" role="region" aria-label="RES-01" tabindex="0">
     <table><caption>RES-01（架空）</caption><thead><tr><th scope="col">項目</th><th scope="col">内容</th></tr></thead><tbody><tr><th scope="row">CH-01</th><td>R:PM、A:スポンサー、C:PMO・安全、I:全班</td></tr><tr><th scope="row">統合計画</th><td>R:PMO、A:PM、C:技術・BA・財務、I:スポンサー</td></tr><tr><th scope="row">検証記録</th><td>R:技術班、A:安全責任者、C:PM・BA、I:PMO</td></tr><tr><th scope="row">CR-01</th><td>R:PMO、A:スポンサー、C:PM・安全・財務、I:全班</td></tr><tr><th scope="row">引渡し</th><td>R:PM、A:スポンサー、C:安全・利用者、I:全班</td></tr></tbody></table>

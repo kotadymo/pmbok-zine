@@ -12,7 +12,7 @@ slug: 041-pmbok-risk-response
 対応ECO: P-III-5,P-III-4,C1-4（編集上の対応、公式ECO照合）
 共通資料版: v1.1
 出典確認日: 2026-12-09（公式公開情報・ECO。原典本文の詳細照合は保留）
-公開前に原典・表示・画像・リンクを確認。
+有償原典との逐文照合は対象外。公開前に表示・画像・リンクを確認。
 CSSは blog/css/blogger-dialogue.css をBloggerのテーマ追加CSSに設定。
 吹き出しはITIL 5編のDOMを踏襲。画像URLは登録済みGitHub rawを試作用に採用、公開前にBlogger配信URLへ差替え可能。
 アイキャッチは完成後にfigureを挿入。未確定リンクや画像URLを公開しない。
@@ -50,8 +50,8 @@ CSSは blog/css/blogger-dialogue.css をBloggerのテーマ追加CSSに設定。
     <div class="dialogue-line dialogue-line--ai">
       <img class="dialogue-avatar" src="https://raw.githubusercontent.com/kotadymo/pmbok-zine/main/blog/assets/characters/ai-icon.png" alt="支援AIのアイコン" width="66" height="66" loading="lazy" decoding="async">
       <div class="dialogue-bubble"><p class="dialogue-message"><strong>支援AI：</strong>対応の効果と新たなリスクを継続して監視しましょう。</p></div></div>
-<div class="dialogue-line dialogue-line--maki"><img class="dialogue-avatar" src="https://raw.githubusercontent.com/kotadymo/pmbok-zine/main/blog/assets/characters/maki-icon.png" alt="馬木まきのアイコン" width="66" height="66" loading="lazy" decoding="async"><div class="dialogue-bubble"><p class="dialogue-message"><strong>馬木まき：</strong>対策を書いたら、実際に誰がいつ行ったかも追跡するんですね。</p></div></div>
-<div class="dialogue-line dialogue-line--ai"><img class="dialogue-avatar" src="https://raw.githubusercontent.com/kotadymo/pmbok-zine/main/blog/assets/characters/ai-icon.png" alt="支援AIのアイコン" width="66" height="66" loading="lazy" decoding="async"><div class="dialogue-bubble"><p class="dialogue-message"><strong>支援AI：</strong>はい。対応後に残る不確実性や、対策によって新たに生じるリスクも確認します。</p></div></div></div>
+<div class="dialogue-line dialogue-line--maki"><img class="dialogue-avatar" src="https://raw.githubusercontent.com/kotadymo/pmbok-zine/main/blog/assets/characters/maki-icon.png" alt="馬木まきのアイコン" width="66" height="66" loading="lazy" decoding="async"><div class="dialogue-bubble"><p class="dialogue-message"><strong>馬木まき：</strong>予備機を置いても同じ電源で止まるなら、対策の効果をもう一度確認しないといけませんね。</p></div></div>
+<div class="dialogue-line dialogue-line--ai"><img class="dialogue-avatar" src="https://raw.githubusercontent.com/kotadymo/pmbok-zine/main/blog/assets/characters/ai-icon.png" alt="支援AIのアイコン" width="66" height="66" loading="lazy" decoding="async"><div class="dialogue-bubble"><p class="dialogue-message"><strong>支援AI：</strong>対応が新しいリスクを生む場合もあります。担当者と残留リスクを追跡しましょう。</p></div></div></div>
   <h2>リスク対応と監視とは？</h2>
   <p>脅威への対応戦略には、回避（Avoid：脅威をなくすよう計画を変える）、軽減（Mitigate：確率や影響を下げる）、転嫁（Transfer：契約などで一部の責任や影響を第三者へ移す）、受容（Accept：認識したうえで対応を選ぶ）、エスカレーション（Escalate：権限外の事項を適切な責任者へ上げる）などがあります。転嫁しても責任や影響の全てが消えるとは限りません。</p>
   <h3>基本の考え方</h3>
@@ -60,7 +60,7 @@ CSSは blog/css/blogger-dialogue.css をBloggerのテーマ追加CSSに設定。
 <h2>機会への対応戦略</h2><p>活用（Exploit）は機会が実現するように働きかけること、強化（Enhance）は発生可能性や望ましい影響を高めること、共有（Share）は機会を実現できる相手と協力すること、受容は機会が起きたとき利用すること、エスカレーションは権限外の機会を適切な相手に渡すことです。資料再利用R-03では、利用可能な資料を確認し、必要な許可を得て再利用できるようにします。</p>
 <h2>所有者・トリガー・残留リスク</h2><p>リスク所有者（Risk Owner）は対応と監視を担う人です。トリガー（Trigger）は事象の発生や対応を開始する兆候・条件です。例えば供給者から納期変更の通知が来た場合は、所定の連絡を行って影響を確認します。対策後にも残るリスクは残留リスク、対策の結果生じる別のリスクは二次リスクと呼ばれます。軽減したから確率がゼロになったとは限りません。</p>
 <h2>対応を実施して監視する</h2><p>まきはR-01の条件確認、R-02の供給者進捗確認、R-03の資料再利用の確認を担当者と合意します。対応した証拠、結果、残る不確実性を記録し、変更が必要なら所定の判断を求めます。R-01が実際に発生するのは第057話なので、今はリスクとして扱います。発生時には課題ログと連携し、費用を二重に計上しないようにします。</p>
-<h2>火星救出プロジェクトに適用する</h2>
+<h2>対応後のリスクも追跡する</h2>
   <p>まきが作成した教材用の管理資料を、内容ごとに見てみましょう。</p>
   <div class="table-scroll" role="region" aria-label="RISK-RESP" tabindex="0">
     <table><caption>RISK-RESP（架空）</caption><thead><tr><th scope="col">項目</th><th scope="col">内容</th></tr></thead><tbody><tr><th scope="row">R-01</th><td>軽減。技術責任者が模擬試験の条件と証拠を早期確認</td></tr><tr><th scope="row">R-02</th><td>軽減。調達担当が供給者の進捗と遅延兆候を確認</td></tr><tr><th scope="row">R-03</th><td>活用。PMOが再利用可能な資料を確認し適切な承認を得る</td></tr><tr><th scope="row">監視</th><td>状態・確率・影響・対応効果を更新</td></tr><tr><th scope="row">予備</th><td>5 CU、使用は所定の権限に従う</td></tr></tbody></table>

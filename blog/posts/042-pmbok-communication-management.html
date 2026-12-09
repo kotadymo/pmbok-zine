@@ -12,7 +12,7 @@ slug: 042-pmbok-communication-management
 対応ECO: P-I-8,P-I-4,P-I-6,C4-2,C1-4（編集上の対応、公式ECO照合）
 共通資料版: v1.1
 出典確認日: 2026-12-09（公式公開情報・ECO。原典本文の詳細照合は保留）
-公開前に原典・表示・画像・リンクを確認。
+有償原典との逐文照合は対象外。公開前に表示・画像・リンクを確認。
 CSSは blog/css/blogger-dialogue.css をBloggerのテーマ追加CSSに設定。
 吹き出しはITIL 5編のDOMを踏襲。画像URLは登録済みGitHub rawを試作用に採用、公開前にBlogger配信URLへ差替え可能。
 アイキャッチは完成後にfigureを挿入。未確定リンクや画像URLを公開しない。
@@ -50,8 +50,8 @@ CSSは blog/css/blogger-dialogue.css をBloggerのテーマ追加CSSに設定。
     <div class="dialogue-line dialogue-line--ai">
       <img class="dialogue-avatar" src="https://raw.githubusercontent.com/kotadymo/pmbok-zine/main/blog/assets/characters/ai-icon.png" alt="支援AIのアイコン" width="66" height="66" loading="lazy" decoding="async">
       <div class="dialogue-bubble"><p class="dialogue-message"><strong>支援AI：</strong>はい。版管理と報告経路も決めておきます。</p></div></div>
-<div class="dialogue-line dialogue-line--maki"><img class="dialogue-avatar" src="https://raw.githubusercontent.com/kotadymo/pmbok-zine/main/blog/assets/characters/maki-icon.png" alt="馬木まきのアイコン" width="66" height="66" loading="lazy" decoding="async"><div class="dialogue-bubble"><p class="dialogue-message"><strong>馬木まき：</strong>メールを送っただけでは、伝わったことにならないんですね。</p></div></div>
-<div class="dialogue-line dialogue-line--ai"><img class="dialogue-avatar" src="https://raw.githubusercontent.com/kotadymo/pmbok-zine/main/blog/assets/characters/ai-icon.png" alt="支援AIのアイコン" width="66" height="66" loading="lazy" decoding="async"><div class="dialogue-bubble"><p class="dialogue-message"><strong>支援AI：</strong>はい。相手が必要な情報を受け取り、理解し、行動できるかまで考えます。</p></div></div></div>
+<div class="dialogue-line dialogue-line--maki"><img class="dialogue-avatar" src="https://raw.githubusercontent.com/kotadymo/pmbok-zine/main/blog/assets/characters/maki-icon.png" alt="馬木まきのアイコン" width="66" height="66" loading="lazy" decoding="async"><div class="dialogue-bubble"><p class="dialogue-message"><strong>馬木まき：</strong>重要な変更をメールで送っただけでは、読んだかどうか分かりません。確認方法も決めておきます。</p></div></div>
+<div class="dialogue-line dialogue-line--ai"><img class="dialogue-avatar" src="https://raw.githubusercontent.com/kotadymo/pmbok-zine/main/blog/assets/characters/ai-icon.png" alt="支援AIのアイコン" width="66" height="66" loading="lazy" decoding="async"><div class="dialogue-bubble"><p class="dialogue-message"><strong>支援AI：</strong>情報の重要度に応じて手段と受信・理解の確認を選ぶとよいでしょう。</p></div></div></div>
   <h2>コミュニケーションとは？</h2>
   <p>コミュニケーションマネジメントは、関係者の情報ニーズを把握し、必要な情報を適切な時期と方法で届け、伝達の効果を確認する活動です。プッシュ型（Push）はメールや通知のように情報を送る方式、プル型（Pull）は共有サイトなどから受け手が取得する方式、双方向型（Interactive）は会話や会議で相互に理解を確認する方式です。機密性、緊急性、複雑さ、時差、アクセシビリティを考慮して選びます。</p>
   <h3>基本の考え方</h3>
@@ -60,7 +60,7 @@ CSSは blog/css/blogger-dialogue.css をBloggerのテーマ追加CSSに設定。
 <h2>三つのコミュニケーション方法</h2><p>プッシュ型（Push）はメールや通知のように情報を送り届ける方式です。プル型（Pull）は共有場所などに情報を置き、必要な人が取りに行く方式です。双方向型（Interactive）は会議や会話のように互いに情報をやり取りする方式です。最新版の所在を共有場所で示し、更新を通知するならプルとプッシュを組み合わせられます。要求の解釈が違うときは双方向の確認が適しています。重要な判断は話し合いだけでなく結果を記録します。</p>
 <h2>情報が伝わる過程を考える</h2><p>送信者が意図した内容と受信者が理解した内容は一致しないことがあります。専門用語、時間差、言葉の曖昧さ、情報量の多さなどが影響します。例えば「確認済み」という表現が、技術的確認なのか正式承認なのか明確でなければ、受信者は異なる行動を取るかもしれません。必要な場合は受け手に内容を要約してもらい、質問と回答を記録します。フィードバックによって認識の違いを発見できます。</p>
 <h2>情報共有の負担も管理する</h2><p>関係者が増えると直接の連絡の組合せも増えます。全員が全員と連絡する単純なモデルでは人数nに対してn(n−1)÷2です。5人なら10、6人なら15の組合せになります。実際にすべての経路を使うわけではありませんが、共通の情報源と連絡責任を明確にする理由になります。まきは旧版の利用や同じ質問の繰返しを監視し、連絡方法を改善します。</p>
-<h2>火星救出プロジェクトに適用する</h2>
+<h2>相手が行動できる情報伝達を設計する</h2>
   <p>まきが作成した教材用の管理資料を、内容ごとに見てみましょう。</p>
   <div class="table-scroll" role="region" aria-label="COM-01" tabindex="0">
     <table><caption>COM-01（架空）</caption><thead><tr><th scope="col">項目</th><th scope="col">内容</th></tr></thead><tbody><tr><th scope="row">日次の進捗</th><td>PMOがPMへ、共有表と短い確認</td></tr><tr><th scope="row">基準文書</th><td>承認版を共有場所で管理、更新時に通知</td></tr><tr><th scope="row">要求の不一致</th><td>BAと利用者の双方向確認</td></tr><tr><th scope="row">安全上の懸念</th><td>指定の独立報告経路へ速やかに連絡</td></tr><tr><th scope="row">スポンサー報告</th><td>差異・選択肢・判断事項を明示</td></tr></tbody></table>

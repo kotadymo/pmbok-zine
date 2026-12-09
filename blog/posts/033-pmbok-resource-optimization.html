@@ -12,7 +12,7 @@ slug: 033-pmbok-resource-optimization
 対応ECO: P-II-4,P-II-8,C2-1（編集上の対応、公式ECO照合）
 共通資料版: v1.1
 出典確認日: 2026-12-09（公式公開情報・ECO。原典本文の詳細照合は保留）
-公開前に原典・表示・画像・リンクを確認。
+有償原典との逐文照合は対象外。公開前に表示・画像・リンクを確認。
 CSSは blog/css/blogger-dialogue.css をBloggerのテーマ追加CSSに設定。
 吹き出しはITIL 5編のDOMを踏襲。画像URLは登録済みGitHub rawを試作用に採用、公開前にBlogger配信URLへ差替え可能。
 アイキャッチは完成後にfigureを挿入。未確定リンクや画像URLを公開しない。
@@ -50,8 +50,8 @@ CSSは blog/css/blogger-dialogue.css をBloggerのテーマ追加CSSに設定。
     <div class="dialogue-line dialogue-line--ai">
       <img class="dialogue-avatar" src="https://raw.githubusercontent.com/kotadymo/pmbok-zine/main/blog/assets/characters/ai-icon.png" alt="支援AIのアイコン" width="66" height="66" loading="lazy" decoding="async">
       <div class="dialogue-bubble"><p class="dialogue-message"><strong>支援AI：</strong>その場合は全体日程にも影響します。正式な基準変更とは区別しましょう。</p></div></div>
-<div class="dialogue-line dialogue-line--maki"><img class="dialogue-avatar" src="https://raw.githubusercontent.com/kotadymo/pmbok-zine/main/blog/assets/characters/maki-icon.png" alt="馬木まきのアイコン" width="66" height="66" loading="lazy" decoding="async"><div class="dialogue-bubble"><p class="dialogue-message"><strong>馬木まき：</strong>予定表には余裕があったはずです。そこを利用できないでしょうか？</p></div></div>
-<div class="dialogue-line dialogue-line--ai"><img class="dialogue-avatar" src="https://raw.githubusercontent.com/kotadymo/pmbok-zine/main/blog/assets/characters/ai-icon.png" alt="支援AIのアイコン" width="66" height="66" loading="lazy" decoding="async"><div class="dialogue-bubble"><p class="dialogue-message"><strong>支援AI：</strong>はい。ただし余裕を超える場合は、全体日程への影響も計算して判断します。</p></div></div></div>
+<div class="dialogue-line dialogue-line--maki"><img class="dialogue-avatar" src="https://raw.githubusercontent.com/kotadymo/pmbok-zine/main/blog/assets/characters/maki-icon.png" alt="馬木まきのアイコン" width="66" height="66" loading="lazy" decoding="async"><div class="dialogue-bubble"><p class="dialogue-message"><strong>馬木まき：</strong>余裕がある活動を後ろにずらせば、専門家の取り合いを減らせそうです。全体終了日も再計算します。</p></div></div>
+<div class="dialogue-line dialogue-line--ai"><img class="dialogue-avatar" src="https://raw.githubusercontent.com/kotadymo/pmbok-zine/main/blog/assets/characters/ai-icon.png" alt="支援AIのアイコン" width="66" height="66" loading="lazy" decoding="async"><div class="dialogue-bubble"><p class="dialogue-message"><strong>支援AI：</strong>はい。制約の解消と日程への影響を分けて検証し、必要な承認を得てください。</p></div></div></div>
   <h2>資源最適化とは？</h2>
   <p>資源平準化（Resource Leveling）は資源の利用可能性や上限を満たすよう活動の開始・終了を調整する技法です。クリティカルパスや全体期間が変わることがあります。資源山崩し（Resource Smoothing）は、活動の余裕の範囲内で負荷を調整し、通常クリティカルパスや完了日を変えないようにする技法です。用語の訳は教材によって異なるため英語名も確認します。</p>
   <h3>基本の考え方</h3>
@@ -60,7 +60,7 @@ CSSは blog/css/blogger-dialogue.css をBloggerのテーマ追加CSSに設定。
 <h2>資源平準化と山崩し</h2><p>資源平準化（Resource Leveling）は資源の利用可能性に合わせて活動の開始・終了を調整する方法です。必要な資源が確保できなければ、完了日やクリティカルパスが変わることがあります。資源山崩し（Resource Smoothing）は、総余裕や自由余裕の範囲で調整し、クリティカルパスや完了日を変えない範囲で負荷を整える方法です。必要なすべての競合を解消できるとは限りません。</p>
 <h2>Cの余裕を利用して計算する</h2><p>本編の基準B0ではCは日3〜7、Eは日12から始まります。別演習としてCを日5〜9へ動かせば、終了は日9でDの終了日12より早いため、Eは日12から開始できます。余裕5日のうち2日を使い、3日残ります。Cが日10〜14にしか実施できない場合、Eはmax（14,12）＝14日開始、4日後の日18に終了し、Fは日18〜20になります。全体は2日延びます。</p>
 <h2>調整案の実行可能性を考える</h2><p>まきは余裕の利用だけでなく、別の担当者に依頼できるか、他案件の優先順位を調整できるかも確認します。必要な技能がなければ人数だけ増やしても解決できません。調整によって費用や契約条件、検証に影響する場合は関係者と評価します。この演習では基準B0を変更せず、実際の変更は所定の承認を求めます。</p>
-<h2>火星救出プロジェクトに適用する</h2>
+<h2>日程と資源の制約をすり合わせる</h2>
   <p>まきが作成した教材用の管理資料を、内容ごとに見てみましょう。</p>
   <div class="table-scroll" role="region" aria-label="RES-ALT（別案）" tabindex="0">
     <table><caption>RES-ALT（別案）（架空）</caption><thead><tr><th scope="col">項目</th><th scope="col">内容</th></tr></thead><tbody><tr><th scope="row">基準案</th><td> Cは日3〜7、Eは日12〜16、Fは日16〜18</td></tr><tr><th scope="row">別案1</th><td> Cを日5〜9に調整、Eの日12開始は維持</td></tr><tr><th scope="row">別案2</th><td> Cが日10〜14、Eは日14〜18、Fは日18〜20</td></tr><tr><th scope="row">評価</th><td>別案1は余裕内、別案2は全体2日延長</td></tr></tbody></table>

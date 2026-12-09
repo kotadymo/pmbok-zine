@@ -12,7 +12,7 @@ slug: 031-pmbok-evm-forecasting
 対応ECO: P-II-6,P-II-9,C2-3（編集上の対応、公式ECO照合）
 共通資料版: v1.1
 出典確認日: 2026-12-09（公式公開情報・ECO。原典本文の詳細照合は保留）
-公開前に原典・表示・画像・リンクを確認。
+有償原典との逐文照合は対象外。公開前に表示・画像・リンクを確認。
 CSSは blog/css/blogger-dialogue.css をBloggerのテーマ追加CSSに設定。
 吹き出しはITIL 5編のDOMを踏襲。画像URLは登録済みGitHub rawを試作用に採用、公開前にBlogger配信URLへ差替え可能。
 アイキャッチは完成後にfigureを挿入。未確定リンクや画像URLを公開しない。
@@ -50,8 +50,8 @@ CSSは blog/css/blogger-dialogue.css をBloggerのテーマ追加CSSに設定。
     <div class="dialogue-line dialogue-line--ai">
       <img class="dialogue-avatar" src="https://raw.githubusercontent.com/kotadymo/pmbok-zine/main/blog/assets/characters/ai-icon.png" alt="支援AIのアイコン" width="66" height="66" loading="lazy" decoding="async">
       <div class="dialogue-bubble"><p class="dialogue-message"><strong>支援AI：</strong>TCPIで必要な効率を示し、実現可能性を検討しましょう。</p></div></div>
-<div class="dialogue-line dialogue-line--maki"><img class="dialogue-avatar" src="https://raw.githubusercontent.com/kotadymo/pmbok-zine/main/blog/assets/characters/maki-icon.png" alt="馬木まきのアイコン" width="66" height="66" loading="lazy" decoding="async"><div class="dialogue-bubble"><p class="dialogue-message"><strong>馬木まき：</strong>予算の残りと、残作業に必要な費用は違うんですね。</p></div></div>
-<div class="dialogue-line dialogue-line--ai"><img class="dialogue-avatar" src="https://raw.githubusercontent.com/kotadymo/pmbok-zine/main/blog/assets/characters/ai-icon.png" alt="支援AIのアイコン" width="66" height="66" loading="lazy" decoding="async"><div class="dialogue-bubble"><p class="dialogue-message"><strong>支援AI：</strong>はい。実績を基に、残作業の前提を明示して完了時の見込みを求めます。</p></div></div></div>
+<div class="dialogue-line dialogue-line--maki"><img class="dialogue-avatar" src="https://raw.githubusercontent.com/kotadymo/pmbok-zine/main/blog/assets/characters/maki-icon.png" alt="馬木まきのアイコン" width="66" height="66" loading="lazy" decoding="async"><div class="dialogue-bubble"><p class="dialogue-message"><strong>馬木まき：</strong>もし遅れの原因がもう解消しているなら、今までのCPIをそのまま使う必要はないんですね。</p></div></div>
+<div class="dialogue-line dialogue-line--ai"><img class="dialogue-avatar" src="https://raw.githubusercontent.com/kotadymo/pmbok-zine/main/blog/assets/characters/ai-icon.png" alt="支援AIのアイコン" width="66" height="66" loading="lazy" decoding="async"><div class="dialogue-bubble"><p class="dialogue-message"><strong>支援AI：</strong>そうです。担当者に残作業を再見積りしてもらい、各予測の前提と比較してください。</p></div></div></div>
   <h2>EVM予測とは？</h2>
   <p>EAC（Estimate at Completion：完成時総コスト見積り）は完成までの総費用予測です。ETC（Estimate to Complete：残作業コスト見積り）は残りに必要な費用、VAC（Variance at Completion：完成時差異）はBAC−EACです。既発差異が一時的で残作業が予算どおり進むならEAC＝AC＋(BAC−EV)、現在のコスト効率が継続するならEAC＝BAC/CPIが一つの近似です。日程効率も残作業費用へ影響するという仮定ならAC＋(BAC−EV)/(CPI×SPI)も検討できます。</p>
   <h3>基本の考え方</h3>
@@ -61,7 +61,7 @@ CSSは blog/css/blogger-dialogue.css をBloggerのテーマ追加CSSに設定。
 <h2>TCPIをどう読むか</h2><p>TCPI（To-Complete Performance Index）は、ある費用目標を達成するために残作業で必要となるコスト効率を示します。BAC100 CUを目標にするなら（100−55）÷（100−65）＝45÷35≒1.29です。残りの予算35 CUで45 CU分の仕事を行う必要があります。これまでのCPIが約0.85だったことを考えると、効率の大きな改善が必要です。数値が計算できても実現できると保証されません。</p>
 <h2>予測の結果を報告する</h2><p>現時点の作業費予測118.18 CUは資金上限115 CUを作業費だけで超えます。まきは懸念を隠さず、実績の原因、今後のリスク、残作業の再見積り、選択肢をPMへ伝えます。予備を二重計上しないよう、計測範囲と資金需要を財務担当と確認します。EACは承認済み基準の書き換えではありません。</p>
 <figure style="padding:1em;border:1px solid currentColor;border-radius:8px"><figcaption>日12の3つのEAC（CU、同一データ・異なる仮定）</figcaption><div style="margin:.5em 0">残作業は予算どおり：110<div style="width:78.57142857142857%;height:1em;background:#64748b;border-radius:3px"></div></div><div style="margin:.5em 0">CPI継続：118.18<div style="width:84.41428571428573%;height:1em;background:#64748b;border-radius:3px"></div></div><div style="margin:.5em 0">CPIとSPIの影響継続：132.69<div style="width:94.77857142857142%;height:1em;background:#64748b;border-radius:3px"></div></div><p>比較対象の資金上限は115 CU。短い棒を選ぶのではなく、残作業の条件に合う仮定を選びます。</p></figure>
-<h2>火星救出プロジェクトに適用する</h2>
+<h2>残作業に合った費用予測を選ぶ</h2>
   <p>まきが作成した教材用の管理資料を、内容ごとに見てみましょう。</p>
   <div class="table-scroll" role="region" aria-label="FORECAST-TRAIN" tabindex="0">
     <table><caption>FORECAST-TRAIN（架空）</caption><thead><tr><th scope="col">項目</th><th scope="col">内容</th></tr></thead><tbody><tr><th scope="row">残作業が予算どおり</th><td>65＋45＝110 CU</td></tr><tr><th scope="row">現在のCPI継続</th><td>100/(55/65)≒118.18 CU</td></tr><tr><th scope="row">ETC（CPI継続）</th><td>118.18−65≒53.18 CU</td></tr><tr><th scope="row">VAC（CPI継続）</th><td>100−118.18≒−18.18 CU</td></tr><tr><th scope="row">TCPI（BAC基準）</th><td>45/35≒1.29</td></tr></tbody></table>

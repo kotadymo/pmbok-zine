@@ -12,7 +12,7 @@ slug: 030-pmbok-earned-value-management
 対応ECO: P-I-8,P-II-6,P-II-8,P-II-9,C2-2,C2-3（編集上の対応、公式ECO照合）
 共通資料版: v1.1
 出典確認日: 2026-12-09（公式公開情報・ECO。原典本文の詳細照合は保留）
-公開前に原典・表示・画像・リンクを確認。
+有償原典との逐文照合は対象外。公開前に表示・画像・リンクを確認。
 CSSは blog/css/blogger-dialogue.css をBloggerのテーマ追加CSSに設定。
 吹き出しはITIL 5編のDOMを踏襲。画像URLは登録済みGitHub rawを試作用に採用、公開前にBlogger配信URLへ差替え可能。
 アイキャッチは完成後にfigureを挿入。未確定リンクや画像URLを公開しない。
@@ -50,8 +50,8 @@ CSSは blog/css/blogger-dialogue.css をBloggerのテーマ追加CSSに設定。
     <div class="dialogue-line dialogue-line--ai">
       <img class="dialogue-avatar" src="https://raw.githubusercontent.com/kotadymo/pmbok-zine/main/blog/assets/characters/ai-icon.png" alt="支援AIのアイコン" width="66" height="66" loading="lazy" decoding="async">
       <div class="dialogue-bubble"><p class="dialogue-message"><strong>支援AI：</strong>はい。日程と費用の両方に不利な差異があります。</p></div></div>
-<div class="dialogue-line dialogue-line--maki"><img class="dialogue-avatar" src="https://raw.githubusercontent.com/kotadymo/pmbok-zine/main/blog/assets/characters/maki-icon.png" alt="馬木まきのアイコン" width="66" height="66" loading="lazy" decoding="async"><div class="dialogue-bubble"><p class="dialogue-message"><strong>馬木まき：</strong>使った金額だけでは、どれだけ仕事が終わったか分かりませんね。</p></div></div>
-<div class="dialogue-line dialogue-line--ai"><img class="dialogue-avatar" src="https://raw.githubusercontent.com/kotadymo/pmbok-zine/main/blog/assets/characters/ai-icon.png" alt="支援AIのアイコン" width="66" height="66" loading="lazy" decoding="async"><div class="dialogue-bubble"><p class="dialogue-message"><strong>支援AI：</strong>そのとおりです。計画した仕事の予算価値、完成した仕事の予算価値、実コストを同じ時点で比較します。</p></div></div></div>
+<div class="dialogue-line dialogue-line--maki"><img class="dialogue-avatar" src="https://raw.githubusercontent.com/kotadymo/pmbok-zine/main/blog/assets/characters/maki-icon.png" alt="馬木まきのアイコン" width="66" height="66" loading="lazy" decoding="async"><div class="dialogue-bubble"><p class="dialogue-message"><strong>馬木まき：</strong>費用が計画より少なくても、出来高がもっと少なければ安心できませんね。どの活動で差が出たか調べます。</p></div></div>
+<div class="dialogue-line dialogue-line--ai"><img class="dialogue-avatar" src="https://raw.githubusercontent.com/kotadymo/pmbok-zine/main/blog/assets/characters/ai-icon.png" alt="支援AIのアイコン" width="66" height="66" loading="lazy" decoding="async"><div class="dialogue-bubble"><p class="dialogue-message"><strong>支援AI：</strong>数値は原因そのものではありません。出来高の測定根拠と実コストの計上時期も確認しましょう。</p></div></div></div>
   <h2>EVM基礎とは？</h2>
   <p>アーンド・バリュー・マネジメント（Earned Value Management：EVM）は、スコープ、日程、費用の情報を統合して進捗を評価する手法です。PV（Planned Value：計画価値）は評価時点までに予定された作業の予算額、EV（Earned Value：出来高）は実施した作業を承認済み予算で評価した額、AC（Actual Cost：実コスト）はその作業に実際にかかった費用です。EVは売上や支出額ではありません。</p>
   <h3>基本の考え方</h3>
@@ -61,7 +61,7 @@ CSSは blog/css/blogger-dialogue.css をBloggerのテーマ追加CSSに設定。
 <h2>比率を使うと何が分かる？</h2><p>SPI（Schedule Performance Index）はEV÷PV＝55÷70≒0.79。CPI（Cost Performance Index）はEV÷AC＝55÷65≒0.85です。1より小さい値は、それぞれ計画価値に対する出来高不足、実コストに対する出来高不足を示します。ただしSPIが0.79だから21％の日数遅延と断定できません。実際の日程は残作業と依存関係を用いて再計算します。</p>
 <h2>数字から判断へ</h2><p>悪化した指標は原因を調べるきっかけです。Dの未完了の理由が一時的な障害なのか、見積りの不足なのか、必要な担当者が確保できなかったのかを確認します。原因によって対応案が違います。ここは練習の場面で、日12の本編実績は第056話で扱います。</p>
 <div class="table-scroll" role="region" aria-label="別演習：時点別のPV・EV・AC（CU）" tabindex="0"><table><caption>別演習：時点別のPV・EV・AC（CU）</caption><thead><tr><th scope="col">時点</th><th scope="col">PV</th><th scope="col">EV</th><th scope="col">AC</th><th scope="col">判断</th></tr></thead><tbody><tr><th scope="row">日5</th><td>20</td><td>20</td><td>22</td><td>費用効率低下</td></tr><tr><th scope="row">日10</th><td>50</td><td>40</td><td>45</td><td>日程・費用効率低下</td></tr><tr><th scope="row">日15</th><td>80</td><td>75</td><td>82</td><td>日程差は縮小、費用超過</td></tr></tbody></table></div><p>上表は本編の基準や日12のデータを変更しない独立例です。累積値を同じ時点で比較します。</p>
-<h2>火星救出プロジェクトに適用する</h2>
+<h2>出来高と実コストから差異を見つける</h2>
   <p>まきが作成した教材用の管理資料を、内容ごとに見てみましょう。</p>
   <div class="table-scroll" role="region" aria-label="STAT-TRAIN（B0演習）" tabindex="0">
     <table><caption>STAT-TRAIN（B0演習）（架空）</caption><thead><tr><th scope="col">項目</th><th scope="col">内容</th></tr></thead><tbody><tr><th scope="row">PV</th><td>10＋20＋15＋25＝70 CU</td></tr><tr><th scope="row">EV</th><td>10＋20＋15＋25×0.4＝55 CU</td></tr><tr><th scope="row">AC</th><td>11＋22＋15＋17＝65 CU</td></tr><tr><th scope="row">SV</th><td>55−70＝−15 CU</td></tr><tr><th scope="row">CV</th><td>55−65＝−10 CU</td></tr><tr><th scope="row">SPI</th><td>55/70≒0.79</td></tr><tr><th scope="row">CPI</th><td>55/65≒0.85</td></tr></tbody></table>

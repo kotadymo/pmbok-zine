@@ -12,7 +12,7 @@ slug: 036-pmbok-quality-assurance-control
 対応ECO: P-II-7,C2-2（編集上の対応、公式ECO照合）
 共通資料版: v1.1
 出典確認日: 2026-12-09（公式公開情報・ECO。原典本文の詳細照合は保留）
-公開前に原典・表示・画像・リンクを確認。
+有償原典との逐文照合は対象外。公開前に表示・画像・リンクを確認。
 CSSは blog/css/blogger-dialogue.css をBloggerのテーマ追加CSSに設定。
 吹き出しはITIL 5編のDOMを踏襲。画像URLは登録済みGitHub rawを試作用に採用、公開前にBlogger配信URLへ差替え可能。
 アイキャッチは完成後にfigureを挿入。未確定リンクや画像URLを公開しない。
@@ -50,8 +50,8 @@ CSSは blog/css/blogger-dialogue.css をBloggerのテーマ追加CSSに設定。
     <div class="dialogue-line dialogue-line--ai">
       <img class="dialogue-avatar" src="https://raw.githubusercontent.com/kotadymo/pmbok-zine/main/blog/assets/characters/ai-icon.png" alt="支援AIのアイコン" width="66" height="66" loading="lazy" decoding="async">
       <div class="dialogue-bubble"><p class="dialogue-message"><strong>支援AI：</strong>頻度だけでなく重大性も確認してください。</p></div></div>
-<div class="dialogue-line dialogue-line--maki"><img class="dialogue-avatar" src="https://raw.githubusercontent.com/kotadymo/pmbok-zine/main/blog/assets/characters/maki-icon.png" alt="馬木まきのアイコン" width="66" height="66" loading="lazy" decoding="async"><div class="dialogue-bubble"><p class="dialogue-message"><strong>馬木まき：</strong>欠陥を直すだけでなく、繰り返し発生する理由も調べるんですね。</p></div></div>
-<div class="dialogue-line dialogue-line--ai"><img class="dialogue-avatar" src="https://raw.githubusercontent.com/kotadymo/pmbok-zine/main/blog/assets/characters/ai-icon.png" alt="支援AIのアイコン" width="66" height="66" loading="lazy" decoding="async"><div class="dialogue-bubble"><p class="dialogue-message"><strong>支援AI：</strong>はい。品質管理と品質保証の活動は互いに補い合います。</p></div></div></div>
+<div class="dialogue-line dialogue-line--maki"><img class="dialogue-avatar" src="https://raw.githubusercontent.com/kotadymo/pmbok-zine/main/blog/assets/characters/maki-icon.png" alt="馬木まきのアイコン" width="66" height="66" loading="lazy" decoding="async"><div class="dialogue-bubble"><p class="dialogue-message"><strong>馬木まき：</strong>同じ種類の欠陥が出るなら、修正だけでは追いつかないですね。どの工程で入り込んだか調べます。</p></div></div>
+<div class="dialogue-line dialogue-line--ai"><img class="dialogue-avatar" src="https://raw.githubusercontent.com/kotadymo/pmbok-zine/main/blog/assets/characters/ai-icon.png" alt="支援AIのアイコン" width="66" height="66" loading="lazy" decoding="async"><div class="dialogue-bubble"><p class="dialogue-message"><strong>支援AI：</strong>個人を責めず原因を分析し、再発率などで改善の効果を検証しましょう。</p></div></div></div>
   <h2>品質保証・品質管理とは？</h2>
   <p>品質保証（Quality Assurance：QA）は品質要求を満たすという信頼を得られるようにする活動です。品質管理（Quality Control：QC）は品質要求を満たすための確認や管理に関わります。教材ではQAをプロセスの適切性や予防に重点を置く活動、QCを成果物や測定結果の適合確認に重点を置く活動として比較します。両者は補完関係にあり、組織や適用規格によって具体的な役割は異なります。</p>
   <h3>基本の考え方</h3>
@@ -60,7 +60,7 @@ CSSは blog/css/blogger-dialogue.css をBloggerのテーマ追加CSSに設定。
 <h2>パレート分析で重点を見つける</h2><p>模擬集計では欠陥10件のうち表示漏れが6件なので60％、次の変換エラーを加えると9件で90％です。頻度順に並べて累積割合を示すパレート図（Pareto Chart）は、どの種類の問題が多いか理解する手助けになります。ただし多いから原因だと証明されたわけではありません。1件しかない欠陥でも重大な影響があるなら優先対応が必要です。頻度と重大性を区別します。</p>
 <h2>原因分析と管理図</h2><p>原因分析では、なぜ表示漏れが発生したか、要求の確認、設計、実装、レビューなどの観点から仮説を立て、記録や再現結果で検証します。特性要因図（Fishbone Diagram）やなぜを繰り返す方法も、原因候補を整理する手段です。管理図（Control Chart）は時系列の変動を観察し、統計的な管理限界や連続する傾向から異常の兆候を調べる手法です。管理限界と顧客の仕様限界は異なります。測定の条件やデータの性質を確認して適切な手法を選びます。</p>
 <h2>改善の効果を確認する</h2><p>例えば表示漏れの原因が要求と設計の対応を確認していなかったことだと証拠で確認できれば、設計レビューで要求ごとの対応を確認するよう改善できます。その後、同じような条件で欠陥の発生状況を測り、改善の効果を確認します。効果がなければ仮説や手順を見直します。ここでの欠陥数は別演習であり、本編の検証実績ではありません。</p>
-<h2>火星救出プロジェクトに適用する</h2>
+<h2>欠陥の検出と再発防止を組み合わせる</h2>
   <p>まきが作成した教材用の管理資料を、内容ごとに見てみましょう。</p>
   <div class="table-scroll" role="region" aria-label="QA-03" tabindex="0">
     <table><caption>QA-03（架空）</caption><thead><tr><th scope="col">項目</th><th scope="col">内容</th></tr></thead><tbody><tr><th scope="row">QAの例</th><td>要求レビュー手順の改善、作業手順の監査</td></tr><tr><th scope="row">QCの例</th><td>T-01〜03の模擬試験と結果記録</td></tr><tr><th scope="row">パレート図</th><td>欠陥件数の重点を把握</td></tr><tr><th scope="row">管理図</th><td>時系列変動の異常兆候を確認</td></tr><tr><th scope="row">原因分析</th><td>再発の仕組みを仮説と証拠で検討</td></tr></tbody></table>
