@@ -122,3 +122,7 @@
 .pmbok-series-article .pmbok-path--alt{border-color:#b65a1a;}
 .pmbok-series-article .pmbok-tree ul{margin-left:1em;border-left:1px solid #a3a3a3;}
 @media(max-width:400px){.pmbok-series-article .pmbok-visual{padding:.65em;}.pmbok-series-article .pmbok-visual-row{grid-template-columns:minmax(2.5em,4em) minmax(0,1fr) auto;gap:.35em;}}
+
+/* 固定の明色背景に対して文字色を明示し、暗色テーマ継承時の低コントラストを防ぐ。実際のBloggerテーマでの表示確認は別途行う。 */
+.pmbok-series-article .dialogue-bubble{color:#24303b;}
+.pmbok-series-article .table-scroll th{color:#24303b;}
