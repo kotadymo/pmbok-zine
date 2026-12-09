@@ -5,11 +5,11 @@ Bloggerタイトル: 【PMBOK】救出計画を変更します！｜統合変更
 検索向け説明文: 馬木まきと支援AIが統合変更管理を火星救出の仮想ケースで解説。
 ラベル: PMBOK, PMP, CAPM, 統合変更管理
 slug: pmbok-integrated-change-control
-ステータス: drafted（レビュー待ち）
+ステータス: drafted（第2稿・レビュー待ち）
 アイキャッチ案: 管制室の馬木まきと支援AI、CR-01／B1を題材にした横長16:9の独自イラスト。
-対応ECO: docs/coverage-matrix.md参照（詳細照合待ち）
+対応ECO: P-III-3,P-II-9,C2-3,C4-5（編集上の対応、公式ECO照合）
 共通資料版: v1.1
-出典確認日: 原典詳細照合待ち
+出典確認日: 2026-12-09（公式公開情報・ECO。原典本文の詳細照合は保留）
 公開前に原典・表示・画像・リンクを確認。
 CSSは blog/css/blogger-dialogue.css をBloggerのテーマ追加CSSに設定。
 吹き出しはITIL 5編のDOMを踏襲。画像URLは登録済みGitHub rawを試作用に採用、公開前にBlogger配信URLへ差替え可能。
@@ -19,6 +19,7 @@ CSSは blog/css/blogger-dialogue.css をBloggerのテーマ追加CSSに設定。
   <!-- アイキャッチ挿入位置 -->
   <p>今回は統合変更管理を学びます。地上支援の実行段階で、まきが判断の根拠を整理していきます。</p>
   <p class="pmbok-note"><small>映画『オデッセイ』の内容に触れます。馬木まきと支援AIの会話および管理資料は教材用の架空設定です。</small></p>
+  <p><strong>映画との接点：</strong>救出の方法を状況に合わせて考えるという映画の前提を、変更を評価して承認する管理に結び付けます。 以下の管理資料・会話は映画本編ではなく独自教材です。</p>
   <h2>今回の学習目標</h2>
   <ul><li>統合変更管理の基本を説明できる。</li><li>CR-01／B1を用いて判断の根拠を説明できる。</li></ul>
   <h2>救出計画を変更します！</h2>
@@ -59,17 +60,16 @@ CSSは blog/css/blogger-dialogue.css をBloggerのテーマ追加CSSに設定。
     <table><caption>CR-01／B1（架空）</caption><thead><tr><th scope="col">項目</th><th scope="col">内容</th></tr></thead><tbody><tr><th scope="row">Eの基準期間／予算</th><td>4→6日、20→28 CU</td></tr><tr><th scope="row">全体の基準終了日</th><td>18→20日（変更の純粋な影響）</td></tr><tr><th scope="row">作業BAC</th><td>100→108 CU</td></tr><tr><th scope="row">未配賦コンティンジェンシー</th><td>5→0 CU</td></tr><tr><th scope="row">管理予備</th><td>10→7 CU</td></tr><tr><th scope="row">全体コスト基準／資金上限</th><td>105→108 CU／115 CUのまま</td></tr></tbody></table>
   </div>
   <p>CR-01についてスポンサーが上記の変更と予備移管を承認したという架空設定でB1を作ります。5 CUはコスト基準内部の配賦変更、3 CUは管理予備から基準への承認済み移管です。基準終了日20日はDの既発遅延を含む完成予測ではありません。残期間・費用を再見積りし、資金上限を超える懸念が残れば別の判断を求めます。</p>
+  <h3>もう一歩：判断の根拠をつくる</h3>
+  <p>変更要求は受付、影響分析、審査、決定、実施、確認という流れで管理できます。承認待ちの変更も状態を関係者に伝え、却下や保留の理由を残します。本ケースのCR-01では追加8 CUのうち5 CUを既存のコスト基準内の予備から配賦し、3 CUを基準外の管理予備から移します。従って全体コスト基準の増加は3 CUです。変更後の作業BAC108 CUと残る管理予備7 CUを合わせると資金上限115 CUのままです。実施後は関連する試験証拠、資料、契約やバックログを確認し、変更の完了を追跡します。</p>
+  <div class="table-scroll" role="region" aria-label="実践の整理" tabindex="0"><table><caption>まきの確認メモ（教材用）</caption><tbody><tr><th scope="row">受付</th><td>CR-01、未承認</td></tr><tr><th scope="row">影響分析</th><td>Eに2日・8 CU</td></tr><tr><th scope="row">決定</th><td>スポンサー承認</td></tr><tr><th scope="row">実施</th><td>B1・RTM更新</td></tr><tr><th scope="row">確認</th><td>試験結果と変更履歴</td></tr></tbody></table></div>
   <h2>実務ではどう使う？</h2>
   <p>社内システムで追加のセキュリティ確認が必要になった場合、作業範囲、費用、納期、契約への影響を整理して承認を受けます。承認結果を試験担当や利用者へ共有し、旧基準と履歴を保管します。</p>
   <h2>PMP・CAPM試験のポイント</h2>
   <p><strong>PMP（2026年7月版ECO）：</strong>変更の価値と影響を統合的に評価し、適切な承認と周知を行う。</p>
   <p><strong>CAPM（2023年版ECO）：</strong>変更要求・承認・実施・基準更新の関係を理解する。</p>
   <h2>理解度チェック</h2>
-  <div class="pmbok-quiz">
-    <p><strong>問題1：</strong>B1の全体コスト基準は？</p>
-    <ol type="A"><li>100 CU</li><li>105 CU</li><li>115 CU</li><li>108 CU</li></ol>
-    <details><summary>正解と解説を見る</summary><p><strong>正解：</strong>D</p><p>105＋3＝108です。Aは旧作業BAC、Bは旧全体基準、Cは資金上限です。</p></details>
-  </div>
+  <div class="pmbok-quiz"><p><strong>問題1：</strong>CR-01の追加8 CUについて、コンティンジェンシー5 CUの配賦と管理予備3 CUの移管が承認された。全体コスト基準の扱いは？</p><ol type="A"><li>資金上限を123 CUに増やす</li><li>105 CUから113 CUへ更新し、管理予備10 CUは維持する</li><li>作業BAC100 CUのまま全額を管理予備に計上する</li><li>105 CUから108 CUへ更新し、資金上限115 CUは維持する</li></ol><details><summary>正解と解説を見る</summary><p><strong>正解：</strong>D</p><p>Dは基準内配賦と基準外移管を区別する。Bは予備5 CUを二重に加算。Cは作業予算の変更を反映しない。Aは資金上限の増額が承認されていない。</p></details></div>
   <div class="pmbok-quiz">
     <p><strong>問題2：</strong>変更承認後に過去の遅延記録を消してよいか？</p>
     <ol type="A"><li>常によい</li><li>承認者がいるので不要</li><li>旧基準と実績を保存し予測も更新する</li><li>新基準を実績と呼ぶ</li></ol>
@@ -81,6 +81,7 @@ CSSは blog/css/blogger-dialogue.css をBloggerのテーマ追加CSSに設定。
   <!-- 前後記事・目次へのリンクは公開URL確定後に追加 -->
   <aside>
     <h3>参考資料</h3>
+    <p>第2稿の学習範囲確認：<a href="https://www.pmi.org/-/media/pmi/documents/public/pdf/certifications/new-pmp-examination-content-outline-2026.pdf">PMP ECO 2026</a>、<a href="https://www.pmi.org/-/media/pmi/documents/public/pdf/certifications/capm-exam-content-outline-english.pdf">CAPM ECO 2023</a>（P-III-3,P-II-9,C2-3,C4-5、P=PMP、C=CAPM）。<a href="https://www.20thcenturystudios.com/movies/the-martian">映画公式紹介</a>。PMBOK第8版のプロセス詳細は原典を参照してください。</p>
     <ul><li><a href="https://www.pmi.org/standards/pmbok" target="_blank" rel="noopener noreferrer">PMI：PMBOK Guide</a></li><li><a href="https://www.pmi.org/certifications/project-management-pmp/new-exam" target="_blank" rel="noopener noreferrer">PMI：PMP試験</a></li><li><a href="https://www.pmi.org/certifications/certified-associate-capm" target="_blank" rel="noopener noreferrer">PMI：CAPM試験</a></li></ul>
     <p>参照先は上記PMI公式資料。具体的な用語・ECO詳細は公開前に原典と照合し確認日を記録する。</p>
     <p><small>本記事は非公式の学習記事です。映画の権利者およびPMIによる公認・監修を受けたものではありません。</small></p>

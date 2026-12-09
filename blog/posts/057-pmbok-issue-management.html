@@ -5,11 +5,11 @@ Bloggerタイトル: 【PMBOK】トラブル発生！ これはリスク？｜�
 検索向け説明文: 馬木まきと支援AIが課題管理を火星救出の仮想ケースで解説。
 ラベル: PMBOK, PMP, CAPM, 課題管理
 slug: pmbok-issue-management
-ステータス: drafted（レビュー待ち）
+ステータス: drafted（第2稿・レビュー待ち）
 アイキャッチ案: 管制室の馬木まきと支援AI、I-01を題材にした横長16:9の独自イラスト。
-対応ECO: docs/coverage-matrix.md参照（詳細照合待ち）
+対応ECO: P-III-4,P-III-5,C1-1,C1-5（編集上の対応、公式ECO照合）
 共通資料版: v1.1
-出典確認日: 原典詳細照合待ち
+出典確認日: 2026-12-09（公式公開情報・ECO。原典本文の詳細照合は保留）
 公開前に原典・表示・画像・リンクを確認。
 CSSは blog/css/blogger-dialogue.css をBloggerのテーマ追加CSSに設定。
 吹き出しはITIL 5編のDOMを踏襲。画像URLは登録済みGitHub rawを試作用に採用、公開前にBlogger配信URLへ差替え可能。
@@ -19,6 +19,7 @@ CSSは blog/css/blogger-dialogue.css をBloggerのテーマ追加CSSに設定。
   <!-- アイキャッチ挿入位置 -->
   <p>今回は課題管理を学びます。地上支援の実行段階で、まきが判断の根拠を整理していきます。</p>
   <p class="pmbok-note"><small>映画『オデッセイ』の内容に触れます。馬木まきと支援AIの会話および管理資料は教材用の架空設定です。</small></p>
+  <p><strong>映画との接点：</strong>映画の救出では予想外の事態への対応が重要になります。ここでは架空の試験問題が発生したときの管理を学びます。 以下の管理資料・会話は映画本編ではなく独自教材です。</p>
   <h2>今回の学習目標</h2>
   <ul><li>課題管理の基本を説明できる。</li><li>I-01を用いて判断の根拠を説明できる。</li></ul>
   <h2>トラブル発生！ これはリスク？</h2>
@@ -59,6 +60,9 @@ CSSは blog/css/blogger-dialogue.css をBloggerのテーマ追加CSSに設定。
     <table><caption>I-01（架空）</caption><thead><tr><th scope="col">項目</th><th scope="col">内容</th></tr></thead><tbody><tr><th scope="row">課題ID</th><td>I-01、関連リスクR-01</td></tr><tr><th scope="row">内容</th><td>模擬通信試験の再実施が必要</td></tr><tr><th scope="row">所有者</th><td>技術責任者</td></tr><tr><th scope="row">影響案</th><td>活動Eに2日・8 CUを追加する可能性</td></tr><tr><th scope="row">対応</th><td>原因と再検証条件の整理、PM・安全担当へ報告</td></tr><tr><th scope="row">状態</th><td>変更要求の検討中、未承認</td></tr></tbody></table>
   </div>
   <p>I-01の2日・8 CUは変更案の見積りで、まだB0に反映しません。R-01は顕在化済みと記録し、残留リスクがあれば別途評価します。既に発生していたDの遅れと、これから承認を求めるEの追加作業を区別します。まきは安全確認を省かず、次回の変更審査につなげます。</p>
+  <h3>もう一歩：判断の根拠をつくる</h3>
+  <p>課題の優先順位は影響、緊急度、解消までの時間、依存関係などから決めます。リスクR-01が顕在化したら、課題I-01の所有者を技術責任者とし、関連する要求、必要な証拠、対応期限、判断事項を確認します。既に発生した費用と今後必要になる費用を区別し、リスク側の見積りと二重に計上しません。暫定対策があっても恒久対策の担当と確認を残します。障害を解消したと報告するには、必要な作業が実際に進められるようになったか、再発の懸念があるかを再評価します。</p>
+  <div class="table-scroll" role="region" aria-label="実践の整理" tabindex="0"><table><caption>まきの確認メモ（教材用）</caption><tbody><tr><th scope="row">発生</th><td>I-01を登録</td></tr><tr><th scope="row">影響</th><td>Eに2日・8 CUの案</td></tr><tr><th scope="row">判断</th><td>変更の要否を評価</td></tr><tr><th scope="row">解消</th><td>証拠と残留リスク</td></tr></tbody></table></div>
   <h2>実務ではどう使う？</h2>
   <p>システム移行でデータ変換エラーが発生したら、未発生のリスクだけでなく現在の障害として担当と期限を決めます。復旧対応、原因分析、変更の要否、再発防止を追跡します。</p>
   <h2>PMP・CAPM試験のポイント</h2>
@@ -81,6 +85,7 @@ CSSは blog/css/blogger-dialogue.css をBloggerのテーマ追加CSSに設定。
   <!-- 前後記事・目次へのリンクは公開URL確定後に追加 -->
   <aside>
     <h3>参考資料</h3>
+    <p>第2稿の学習範囲確認：<a href="https://www.pmi.org/-/media/pmi/documents/public/pdf/certifications/new-pmp-examination-content-outline-2026.pdf">PMP ECO 2026</a>、<a href="https://www.pmi.org/-/media/pmi/documents/public/pdf/certifications/capm-exam-content-outline-english.pdf">CAPM ECO 2023</a>（P-III-4,P-III-5,C1-1,C1-5、P=PMP、C=CAPM）。<a href="https://www.20thcenturystudios.com/movies/the-martian">映画公式紹介</a>。PMBOK第8版のプロセス詳細は原典を参照してください。</p>
     <ul><li><a href="https://www.pmi.org/standards/pmbok" target="_blank" rel="noopener noreferrer">PMI：PMBOK Guide</a></li><li><a href="https://www.pmi.org/certifications/project-management-pmp/new-exam" target="_blank" rel="noopener noreferrer">PMI：PMP試験</a></li><li><a href="https://www.pmi.org/certifications/certified-associate-capm" target="_blank" rel="noopener noreferrer">PMI：CAPM試験</a></li></ul>
     <p>参照先は上記PMI公式資料。具体的な用語・ECO詳細は公開前に原典と照合し確認日を記録する。</p>
     <p><small>本記事は非公式の学習記事です。映画の権利者およびPMIによる公認・監修を受けたものではありません。</small></p>
