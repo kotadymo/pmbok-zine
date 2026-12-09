@@ -5,7 +5,7 @@ Bloggerタイトル: 【PMBOK】何をもって合格ですか？｜受入基準
 検索向け説明文: 馬木まきと支援AIが受入基準と妥当性確認を火星救出の仮想ケースで解説。
 ラベル: PMBOK, PMP, CAPM, 受入基準と妥当性確認
 slug: pmbok-acceptance-criteria
-ステータス: drafted（第2稿・レビュー待ち）
+ステータス: drafted（第3稿・構成改稿、レビュー待ち）
 アイキャッチ案: 管制室の馬木まきと支援AI、QA-01/T-01〜04（計画）を題材にした横長16:9の独自イラスト。
 対応ECO: P-II-7,P-II-10,C4-6（編集上の対応、公式ECO照合）
 共通資料版: v1.1
@@ -19,11 +19,10 @@ CSSは blog/css/blogger-dialogue.css をBloggerのテーマ追加CSSに設定。
   <!-- アイキャッチ挿入位置 -->
   <p>今回は受入基準と妥当性確認を学びます。設計担当は画面が表示されれば完成と言い、利用者は必要な項目が全て見えるまで完成ではないと言いました。</p>
   <p class="pmbok-note"><small>映画『オデッセイ』の内容に触れます。馬木まきと支援AIの会話および管理資料は教材用の架空設定です。</small></p>
-  <p><strong>映画との接点：</strong>帰還という重要な目的を考えると、準備ができたという報告には明確な証拠が必要です。 以下の管理資料・会話は映画本編ではなく独自教材です。</p>
-  <h2>今回の学習目標</h2>
-  <ul><li>受入基準と妥当性確認の基本を説明できる。</li><li>QA-01/T-01〜04（計画）を用いて判断の根拠を説明できる。</li></ul>
-  <h2>何をもって合格ですか？</h2>
-  <p>以下は映画に着想を得た架空の場面です。設計担当は画面が表示されれば完成と言い、利用者は必要な項目が全て見えるまで完成ではないと言いました。</p>
+  <p><strong>物語の背景：</strong>帰還という重要な目的を考えると、準備ができたという報告には明確な証拠が必要です。</p>
+  
+  <h2>物語：画面が表示されたのに、合格ではない？</h2>
+<p>支援画面の見本を前に、設計担当者は表示機能の完成を報告しました。利用者は資料を照合しながら首をかしげます。必要な項目の一部が表示されていません。設計担当者は画面が開くことを確認したのに対し、利用者は必要情報がすべて見えることを期待していました。二人とも同じ完成という言葉を使っていますが、確認している条件が異なります。まきは正式な検証の前に合格の意味をそろえる必要があると気づきました。</p>
   <div class="dialogue" role="group" aria-label="馬木まきと管制室の支援AIの会話">
     <div class="dialogue-line dialogue-line--maki">
       <img class="dialogue-avatar" src="https://raw.githubusercontent.com/kotadymo/pmbok-zine/main/blog/assets/characters/maki-icon.png" alt="馬木まきのアイコン" width="66" height="66" loading="lazy" decoding="async">
@@ -52,20 +51,24 @@ CSSは blog/css/blogger-dialogue.css をBloggerのテーマ追加CSSに設定。
   </div>
   <h2>受入基準と妥当性確認とは？</h2>
   <p>受入基準（Acceptance Criteria）は成果物を受け入れるために満たすべき条件です。曖昧な表現では担当者ごとに判断が変わるため、具体的で確認可能な条件を関係者と合意します。検証（Verification）は仕様や要求に適合しているかを確認する活動、妥当性確認（Validation）は利用目的やニーズを満たすかを確認する活動として理解できます。用語の使い分けは適用する標準や対象に従います。</p>
-  <h3>判断と実践のポイント</h3>
+  <h3>考え方の基本</h3>
   <p>要求自体も明確性、整合性、実現可能性、検証可能性を確認します。適合した成果物を得るための検査と、権限を持つ関係者による正式な受入は同じではありません。受入基準、試験ケース、結果、承認者をつなげ、未実施の確認は未実施と記録します。必須の独立安全確認は利用者レビューだけでは代替できません。</p>
-  <h2>火星救出プロジェクトに適用する</h2>
+  <h2>受入基準を確認可能な条件にする</h2><p>「見やすく表示する」という要求は人によって解釈が違います。本ケースでは模擬必須項目10件をすべて表示するという条件を合意します。試験用の入力、期待する出力、実施者、記録する証拠を決めれば結果を比較できます。9件表示できても10件すべてという条件には未達です。部分的な成功を記録することはできますが、必須条件を満たしたとは報告しません。利用目的や安全条件をすべて一つの試験で表せるわけでもありません。</p>
+<h2>検証と妥当性確認の違い</h2><p>検証（Verification）は合意した仕様や要求を満たすかを確かめます。妥当性確認（Validation）は成果物や要求が利用者のニーズや目的に合うかを確かめます。画面が仕様通りでも必要な場面で使えなければ、仕様自体が適切だったかを見直します。要求の記述についても明確で矛盾なく確認できるか、実際のニーズに合うかという二つの観点があります。何を確認しているのかを明示します。</p>
+<h2>正式な受入は誰が判断する？</h2><p>試験担当が合格の証拠を作ったことと、権限者が成果物を正式に受け入れたことは異なります。利用者レビューや独立安全確認など、必要な条件と責任者を定めます。アジャイルの完成の定義は増分の共通品質条件に関係し、個別要求の受入基準とは区別します。受入を急ぐために確認条件を後から緩めることは、必須条件や変更権限を無視して行えません。</p>
+<h2>火星救出プロジェクトに適用する</h2>
   <p>まきはQA-01/T-01〜04（計画）を整理します。以下は学習用の例です。</p>
   <div class="table-scroll" role="region" aria-label="QA-01/T-01〜04（計画）" tabindex="0">
     <table><caption>QA-01/T-01〜04（計画）（架空）</caption><thead><tr><th scope="col">項目</th><th scope="col">内容</th></tr></thead><tbody><tr><th scope="row">REQ-01／T-01</th><td>模擬必須項目10件全て表示</td></tr><tr><th scope="row">REQ-02／T-02</th><td>模擬5ケース全件検出</td></tr><tr><th scope="row">REQ-03／T-03</th><td>模擬3形式全件取込</td></tr><tr><th scope="row">REQ-04／T-04</th><td>利用者レビュー承認</td></tr></tbody></table>
   </div>
   <p>QA-01は試験計画段階の資料です。まだ合格実績ではありません。上記は実際の宇宙工学の安全基準ではなく、地上支援ソフトの架空の確認条件です。受入100％、重大欠陥0、独立安全確認、スポンサー受入を全体条件とします。</p>
-  <h3>もう一歩：判断の根拠をつくる</h3>
+  <h3>資料を使うときの注意点</h3>
   <p>要求の検証では記述が明確で矛盾なく確認できるか、要求の妥当性確認では本当にニーズを満たすかを考えます。成果物の検証・妥当性確認とは対象が違うため、何を確認する場面かを明示します。例えば「必須10項目すべて表示」は合否を判断しやすい一方、利用者が目的の情報にたどり着けるかは別の利用場面で評価します。RTMやバックログで必須要求、試験証拠、承認状態を照合し、未達の条件があれば引渡し可否を権限者に報告します。</p>
   <div class="table-scroll" role="region" aria-label="実践の整理" tabindex="0"><table><caption>まきの確認メモ（教材用）</caption><tbody><tr><th scope="row">要求の品質</th><td>曖昧さを除く</td></tr><tr><th scope="row">成果物の検証</th><td>仕様に適合</td></tr><tr><th scope="row">妥当性確認</th><td>目的に適合</td></tr><tr><th scope="row">正式受入</th><td>権限者の判断</td></tr></tbody></table></div>
-  <h2>実務ではどう使う？</h2>
+  <h2>実際の仕事では？</h2>
   <p>社内申請システムなら、承認ボタンが動くことだけでなく、申請者が必要な承認経路を完了できるかを確認します。受入基準は開発後に初めて決めるのではなく、要求の段階で合意します。</p>
-  <h2>PMP・CAPM試験のポイント</h2>
+  <p>試験前に期待結果を利用者と確認します。試験結果には合格、不合格、未実施を区別して記録します。証拠へのリンクを残すと、後で担当者が変わっても確認できます。</p>
+<h2>PMP・CAPM試験のポイント</h2>
   <p><strong>PMP（2026年7月版ECO）：</strong>品質と価値を早期に確認し、必要な受入や検証を省略しない。</p>
   <p><strong>CAPM（2023年版ECO）：</strong>要求の検証・妥当性確認、受入基準、提供前の確認を理解する。</p>
   <h2>理解度チェック</h2>
@@ -85,7 +88,7 @@ CSSは blog/css/blogger-dialogue.css をBloggerのテーマ追加CSSに設定。
   <!-- 前後記事・目次へのリンクは公開URL確定後に追加 -->
   <aside>
     <h3>参考資料</h3>
-    <p>第2稿の学習範囲確認：<a href="https://www.pmi.org/-/media/pmi/documents/public/pdf/certifications/new-pmp-examination-content-outline-2026.pdf">PMP ECO 2026</a>、<a href="https://www.pmi.org/-/media/pmi/documents/public/pdf/certifications/capm-exam-content-outline-english.pdf">CAPM ECO 2023</a>（P-II-7,P-II-10,C4-6、P=PMP、C=CAPM）。<a href="https://www.20thcenturystudios.com/movies/the-martian">映画公式紹介</a>。PMBOK第8版のプロセス詳細は原典を参照してください。</p>
+    <p>学習範囲の参考資料：<a href="https://www.pmi.org/-/media/pmi/documents/public/pdf/certifications/new-pmp-examination-content-outline-2026.pdf">PMP ECO 2026</a>、<a href="https://www.pmi.org/-/media/pmi/documents/public/pdf/certifications/capm-exam-content-outline-english.pdf">CAPM ECO 2023</a>（P-II-7,P-II-10,C4-6、P=PMP、C=CAPM）。<a href="https://www.20thcenturystudios.com/movies/the-martian">映画公式紹介</a>。PMBOK第8版のプロセス詳細は原典を参照してください。</p>
     <ul><li><a href="https://www.pmi.org/standards/pmbok" target="_blank" rel="noopener noreferrer">PMI：PMBOK Guide</a></li><li><a href="https://www.pmi.org/certifications/project-management-pmp/new-exam" target="_blank" rel="noopener noreferrer">PMI：PMP試験</a></li><li><a href="https://www.pmi.org/certifications/certified-associate-capm" target="_blank" rel="noopener noreferrer">PMI：CAPM試験</a></li></ul>
     <p>参照先は上記PMI公式資料。具体的な用語・ECO詳細は公開前に原典と照合し確認日を記録する。</p>
     <p><small>本記事は非公式の学習記事です。映画の権利者およびPMIによる公認・監修を受けたものではありません。</small></p>
