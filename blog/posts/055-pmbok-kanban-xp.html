@@ -12,7 +12,7 @@ slug: 055-pmbok-kanban-xp
 対応ECO: P-I-3,P-III-4,C3-4,C3-5（編集上の対応、公式ECO照合）
 共通資料版: v1.1
 出典確認日: 2026-12-09（公式公開情報・ECO。原典本文の詳細照合は保留）
-公開前に原典・表示・画像・リンクを確認。
+有償原典との逐文照合は対象外。公開前に表示・画像・リンクを確認。
 CSSは blog/css/blogger-dialogue.css をBloggerのテーマ追加CSSに設定。
 吹き出しはITIL 5編のDOMを踏襲。画像URLは登録済みGitHub rawを試作用に採用、公開前にBlogger配信URLへ差替え可能。
 アイキャッチは完成後にfigureを挿入。未確定リンクや画像URLを公開しない。
@@ -50,8 +50,8 @@ CSSは blog/css/blogger-dialogue.css をBloggerのテーマ追加CSSに設定。
     <div class="dialogue-line dialogue-line--ai">
       <img class="dialogue-avatar" src="https://raw.githubusercontent.com/kotadymo/pmbok-zine/main/blog/assets/characters/ai-icon.png" alt="支援AIのアイコン" width="66" height="66" loading="lazy" decoding="async">
       <div class="dialogue-bubble"><p class="dialogue-message"><strong>支援AI：</strong>必要な実践を選び、チームの制約に合わせます。</p></div></div>
-<div class="dialogue-line dialogue-line--maki"><img class="dialogue-avatar" src="https://raw.githubusercontent.com/kotadymo/pmbok-zine/main/blog/assets/characters/maki-icon.png" alt="馬木まきのアイコン" width="66" height="66" loading="lazy" decoding="async"><div class="dialogue-bubble"><p class="dialogue-message"><strong>馬木まき：</strong>新しい作業を始めるより、途中の仕事を終わらせるほうがよい場合もあるんですね。</p></div></div>
-<div class="dialogue-line dialogue-line--ai"><img class="dialogue-avatar" src="https://raw.githubusercontent.com/kotadymo/pmbok-zine/main/blog/assets/characters/ai-icon.png" alt="支援AIのアイコン" width="66" height="66" loading="lazy" decoding="async"><div class="dialogue-bubble"><p class="dialogue-message"><strong>支援AI：</strong>はい。仕掛かりを制限し、流れと品質を改善する考え方があります。</p></div></div></div>
+<div class="dialogue-line dialogue-line--maki"><img class="dialogue-avatar" src="https://raw.githubusercontent.com/kotadymo/pmbok-zine/main/blog/assets/characters/maki-icon.png" alt="馬木まきのアイコン" width="66" height="66" loading="lazy" decoding="async"><div class="dialogue-bubble"><p class="dialogue-message"><strong>馬木まき：</strong>作業がたくさん始まっていても、レビュー待ちが増えるなら完了は早まりませんね。</p></div></div>
+<div class="dialogue-line dialogue-line--ai"><img class="dialogue-avatar" src="https://raw.githubusercontent.com/kotadymo/pmbok-zine/main/blog/assets/characters/ai-icon.png" alt="支援AIのアイコン" width="66" height="66" loading="lazy" decoding="async"><div class="dialogue-bubble"><p class="dialogue-message"><strong>支援AI：</strong>新規着手を抑え、詰まっている工程の支援を考えましょう。効果は待ち時間や完了率で確認します。</p></div></div></div>
   <h2>Kanban・XP・方式比較とは？</h2>
   <p>Kanban（カンバン）は仕事の流れを可視化し、仕掛作業（Work in Progress：WIP）を管理して流れを改善する考え方です。ボードに未着手、作業中、レビュー中、完了などの状態を示し、WIP制限によって過剰な着手を抑えます。制限の目的は作業者を遊ばせないことではなく、流れと完成を改善することです。ボトルネックで作業が滞れば、チームで原因を調べます。</p>
   <h3>基本の考え方</h3>
@@ -60,7 +60,7 @@ CSSは blog/css/blogger-dialogue.css をBloggerのテーマ追加CSSに設定。
 <h2>リードタイムとサイクルタイム</h2><p>リードタイムは依頼を受けてから成果が提供されるまでの時間、サイクルタイムは作業を開始してから完了するまでの時間として扱うことがあります。定義は組織で合意します。別演習で日0受付、日2着手、日5完了ならリードタイム5日、サイクルタイム3日です。二つの差2日は着手前の待ち時間です。どこで時間がかかっているかを理解すると改善点を探せます。</p>
 <h2>XPとSAFeの違い</h2><p>XP（Extreme Programming）はテスト駆動開発、ペアプログラミング、継続的統合、リファクタリングなど技術的な品質を高める実践を重視します。SAFe（Scaled Agile Framework）は複数チームや組織規模の価値提供を調整する枠組みです。スクラムは反復と検査・適応、カンバンは流れと仕掛管理に重点があります。これらは同じ目的の排他的な方式とは限らず、状況に応じて技術実践や可視化を組み合わせられます。</p>
 <h2>流れを改善する</h2><p>レビュー中のWIP上限が1なら、既に1件あるときに別の仕事を無理に移しません。レビューが滞る原因は担当者不足か、資料不足か、判断待ちかを調べます。品質確認を省いて完了件数を増やすのではなく、必要な確認を行える条件を整えます。</p>
-<h2>火星救出プロジェクトに適用する</h2>
+<h2>仕掛かりと品質を改善する</h2>
   <p>まきが作成した教材用の管理資料を、内容ごとに見てみましょう。</p>
   <div class="table-scroll" role="region" aria-label="FLOW-01" tabindex="0">
     <table><caption>FLOW-01（架空）</caption><thead><tr><th scope="col">項目</th><th scope="col">内容</th></tr></thead><tbody><tr><th scope="row">未着手</th><td>順序付けした項目</td></tr><tr><th scope="row">作業中</th><td>WIP上限2の仮定</td></tr><tr><th scope="row">レビュー中</th><td>WIP上限1の仮定</td></tr><tr><th scope="row">完了</th><td>合意した完成条件を満たした項目</td></tr><tr><th scope="row">改善</th><td>レビュー滞留の原因を調べ、新規着手より完了を優先</td></tr></tbody></table>

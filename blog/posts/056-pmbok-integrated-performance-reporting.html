@@ -12,7 +12,7 @@ slug: 056-pmbok-integrated-performance-reporting
 対応ECO: P-I-8,P-II-6,P-II-8,P-II-9,C2-3,C3-2（編集上の対応、公式ECO照合）
 共通資料版: v1.1
 出典確認日: 2026-12-09（公式公開情報・ECO。原典本文の詳細照合は保留）
-公開前に原典・表示・画像・リンクを確認。
+有償原典との逐文照合は対象外。公開前に表示・画像・リンクを確認。
 CSSは blog/css/blogger-dialogue.css をBloggerのテーマ追加CSSに設定。
 吹き出しはITIL 5編のDOMを踏襲。画像URLは登録済みGitHub rawを試作用に採用、公開前にBlogger配信URLへ差替え可能。
 アイキャッチは完成後にfigureを挿入。未確定リンクや画像URLを公開しない。
@@ -50,8 +50,8 @@ CSSは blog/css/blogger-dialogue.css をBloggerのテーマ追加CSSに設定。
     <div class="dialogue-line dialogue-line--ai">
       <img class="dialogue-avatar" src="https://raw.githubusercontent.com/kotadymo/pmbok-zine/main/blog/assets/characters/ai-icon.png" alt="支援AIのアイコン" width="66" height="66" loading="lazy" decoding="async">
       <div class="dialogue-bubble"><p class="dialogue-message"><strong>支援AI：</strong>はい。反復の完成量も別の観点として使いましょう。</p></div></div>
-<div class="dialogue-line dialogue-line--maki"><img class="dialogue-avatar" src="https://raw.githubusercontent.com/kotadymo/pmbok-zine/main/blog/assets/characters/maki-icon.png" alt="馬木まきのアイコン" width="66" height="66" loading="lazy" decoding="async"><div class="dialogue-bubble"><p class="dialogue-message"><strong>馬木まき：</strong>費用が予定より少ないと書くだけでは、遅れと超過の両方を見落としますね。</p></div></div>
-<div class="dialogue-line dialogue-line--ai"><img class="dialogue-avatar" src="https://raw.githubusercontent.com/kotadymo/pmbok-zine/main/blog/assets/characters/ai-icon.png" alt="支援AIのアイコン" width="66" height="66" loading="lazy" decoding="async"><div class="dialogue-bubble"><p class="dialogue-message"><strong>支援AI：</strong>はい。計測時点と範囲をそろえて差異を分析し、原因と次の判断を報告します。</p></div></div></div>
+<div class="dialogue-line dialogue-line--maki"><img class="dialogue-avatar" src="https://raw.githubusercontent.com/kotadymo/pmbok-zine/main/blog/assets/characters/maki-icon.png" alt="馬木まきのアイコン" width="66" height="66" loading="lazy" decoding="async"><div class="dialogue-bubble"><p class="dialogue-message"><strong>馬木まき：</strong>日程の遅れだけでは判断できません。費用、品質、リスクと一緒に、何を決めてほしいか示します。</p></div></div>
+<div class="dialogue-line dialogue-line--ai"><img class="dialogue-avatar" src="https://raw.githubusercontent.com/kotadymo/pmbok-zine/main/blog/assets/characters/ai-icon.png" alt="支援AIのアイコン" width="66" height="66" loading="lazy" decoding="async"><div class="dialogue-bubble"><p class="dialogue-message"><strong>支援AI：</strong>基準、実績、予測、原因を区別すると、権限者が選択肢を比較しやすくなります。</p></div></div></div>
   <h2>実行監視と統合報告とは？</h2>
   <p>実行監視では承認された計画と実績を同じ評価時点で比較し、差異の原因、今後の予測、対応策を判断します。第030〜031話のEVMを使うと、実コストだけでは見えない作業の進み具合を把握できます。PVは予定した作業の予算価値、EVは完成した作業の予算価値、ACは実コストです。差異CV・SVと効率CPI・SPIを用いますが、測定範囲とEV計上ルールを確認します。</p>
   <h3>基本の考え方</h3>
@@ -60,7 +60,7 @@ CSSは blog/css/blogger-dialogue.css をBloggerのテーマ追加CSSに設定。
 <h2>日12のデータを読む</h2><p>PV70 CU、EV55 CU、AC65 CUなのでSVは−15 CU、CVは−10 CUです。SPIは55÷70≒0.79、CPIは55÷65≒0.85。計画価値に対して出来高が不足し、実際に使った費用に対しても出来高が不足しています。Dの実コスト17 CUに対し出来高は10 CUであり、予定日を過ぎても残りの仕事があります。SPIを遅延日数に置き換えるのではなく、残期間と依存関係を再確認します。</p>
 <h2>予測と承認済み基準を区別する</h2><p>現在のCPIが続く仮定ではEAC＝100÷（55÷65）≒118.18 CUです。作業費だけでも資金上限115 CUを超える懸念があります。まきは原因と残作業を技術担当に確認し、財務担当と資金需要を評価します。予備費の二重計上にも注意します。予測は最新の条件での見込みであり、正式な基準B0を自動的に変更するものではありません。</p>
 <h2>報告書は判断のために作る</h2><p>スポンサー向けには差異と影響、必要な判断、対応の選択肢を簡潔に示します。技術担当には残作業や障害、検証の条件など詳細な情報が必要です。内部反復のポイントとEVMのCUは別の単位なので合算しません。資料には評価日、承認済み基準の版、根拠、責任者を明記し、旧版との混在を防ぎます。</p>
-<h2>火星救出プロジェクトに適用する</h2>
+<h2>実績と今後の判断材料をまとめる</h2>
   <p>まきが作成した教材用の管理資料を、内容ごとに見てみましょう。</p>
   <div class="table-scroll" role="region" aria-label="STAT-01（日12）" tabindex="0">
     <table><caption>STAT-01（日12）（架空）</caption><thead><tr><th scope="col">項目</th><th scope="col">内容</th></tr></thead><tbody><tr><th scope="row">PV</th><td>70 CU（A10＋B20＋C15＋D25）</td></tr><tr><th scope="row">EV</th><td>55 CU（A10＋B20＋C15＋D10）</td></tr><tr><th scope="row">AC</th><td>65 CU（11＋22＋15＋17）</td></tr><tr><th scope="row">CV／SV</th><td>−10 CU／−15 CU</td></tr><tr><th scope="row">CPI／SPI</th><td>55/65≒0.85／55/70≒0.79</td></tr><tr><th scope="row">EAC（同じCPIが継続する仮定）</th><td>100/(55/65)≒118.18 CU</td></tr></tbody></table>
