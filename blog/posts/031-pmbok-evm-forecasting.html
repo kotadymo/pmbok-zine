@@ -5,7 +5,7 @@ Bloggerタイトル: 【PMBOK】このままだと予算はいくら必要？｜
 検索向け説明文: 馬木まきと支援AIがEVM予測を火星救出の仮想ケースで解説。
 ラベル: PMBOK, PMP, CAPM, EVM予測
 slug: pmbok-evm-forecasting
-ステータス: drafted（第2稿・レビュー待ち）
+ステータス: drafted（第3稿・構成改稿、レビュー待ち）
 アイキャッチ案: 管制室の馬木まきと支援AI、FORECAST-TRAINを題材にした横長16:9の独自イラスト。
 対応ECO: P-II-6,P-II-9,C2-3（編集上の対応、公式ECO照合）
 共通資料版: v1.1
@@ -19,11 +19,9 @@ CSSは blog/css/blogger-dialogue.css をBloggerのテーマ追加CSSに設定。
   <!-- アイキャッチ挿入位置 -->
   <p>今回はEVM予測を学びます。計画と実績を区別しながら、地上支援の仕事に応用しましょう。</p>
   <p class="pmbok-note"><small>映画『オデッセイ』の内容に触れます。馬木まきと支援AIの会話および管理資料は教材用の架空設定です。</small></p>
-  <p><strong>映画との接点：</strong>地球側が救出の見通しを考えるという映画の設定を手がかりに、予測には仮定が伴うことを学びます。 以下の管理資料・会話は映画本編ではなく独自教材です。</p>
-  <h2>今回の学習目標</h2>
-  <ul><li>EVM予測の基本を説明できる。</li><li>FORECAST-TRAINを用いて判断の根拠を説明できる。</li></ul>
-  <h2>このままだと予算はいくら必要？</h2>
-  <p>以下は映画に着想を得た架空の場面です。前回の練習データを使い、まきは完成時の費用を予測することになりました。</p>
+  <p><strong>物語の背景：</strong>地球側が救出の見通しを考えるという映画の設定を手がかりに、予測には仮定が伴うことを学びます。</p>
+  
+  <h2>物語：残りの仕事にいくら必要？</h2><p>前回の勉強会の数字を見たまきは、既に65 CUかかっているので、100 CUの作業予算から引けば残り35 CUだと考えました。ところが出来高は55 CUです。まだ45 CU分の予定作業が残っています。この先の効率が今までと同じか、問題を解消して改善するかによって必要な費用は変わります。まきは、同じ状況でも予測が一つとは限らないと知りました。</p>
   <div class="dialogue" role="group" aria-label="馬木まきと管制室の支援AIの会話">
     <div class="dialogue-line dialogue-line--maki">
       <img class="dialogue-avatar" src="https://raw.githubusercontent.com/kotadymo/pmbok-zine/main/blog/assets/characters/maki-icon.png" alt="馬木まきのアイコン" width="66" height="66" loading="lazy" decoding="async">
@@ -47,25 +45,30 @@ CSSは blog/css/blogger-dialogue.css をBloggerのテーマ追加CSSに設定。
     </div>
     <div class="dialogue-line dialogue-line--ai">
       <img class="dialogue-avatar" src="https://raw.githubusercontent.com/kotadymo/pmbok-zine/main/blog/assets/characters/ai-icon.png" alt="支援AIのアイコン" width="66" height="66" loading="lazy" decoding="async">
-      <div class="dialogue-bubble"><p class="dialogue-message"><strong>支援AI：</strong>TCPIで必要な効率を示し、実現可能性を検討しましょう。</p></div>
-    </div>
-  </div>
+      <div class="dialogue-bubble"><p class="dialogue-message"><strong>支援AI：</strong>TCPIで必要な効率を示し、実現可能性を検討しましょう。</p></div></div>
+<div class="dialogue-line dialogue-line--maki"><img class="dialogue-avatar" src="https://raw.githubusercontent.com/kotadymo/pmbok-zine/main/blog/assets/characters/maki-icon.png" alt="馬木まきのアイコン" width="66" height="66" loading="lazy" decoding="async"><div class="dialogue-bubble"><p class="dialogue-message"><strong>馬木まき：</strong>予算の残りと、残作業に必要な費用は違うんですね。</p></div></div>
+<div class="dialogue-line dialogue-line--ai"><img class="dialogue-avatar" src="https://raw.githubusercontent.com/kotadymo/pmbok-zine/main/blog/assets/characters/ai-icon.png" alt="支援AIのアイコン" width="66" height="66" loading="lazy" decoding="async"><div class="dialogue-bubble"><p class="dialogue-message"><strong>支援AI：</strong>はい。実績を基に、残作業の前提を明示して完了時の見込みを求めます。</p></div></div></div>
   <h2>EVM予測とは？</h2>
   <p>EAC（Estimate at Completion：完成時総コスト見積り）は完成までの総費用予測です。ETC（Estimate to Complete：残作業コスト見積り）は残りに必要な費用、VAC（Variance at Completion：完成時差異）はBAC−EACです。既発差異が一時的で残作業が予算通り進むならEAC＝AC＋(BAC−EV)、現在のコスト効率が継続するならEAC＝BAC/CPIが一つの近似です。日程効率も残作業費用へ影響するという仮定ならAC＋(BAC−EV)/(CPI×SPI)も検討できます。</p>
-  <h3>判断と実践のポイント</h3>
+  <h3>考え方の基本</h3>
   <p>TCPI（To-Complete Performance Index：残作業効率指数）は目標達成に必要な残作業のコスト効率です。BACを目標とする場合は(BAC−EV)/(BAC−AC)、承認されたEACを目標に使う場合は(BAC−EV)/(EAC−AC)です。分母が正であることなどを確認し、実行可能性を判断します。CPIやSPIは途中で丸めず、最終値だけを丸めます。数式で得た予測は、残作業の再見積りやリスク評価を置き換えるものではありません。</p>
-  <h2>火星救出プロジェクトに適用する</h2>
+  <h2>EAC・ETC・VACを区別する</h2><p>EAC（Estimate at Completion）は完了時の総費用予測、ETC（Estimate to Complete）はこれから必要な費用の予測です。VAC（Variance at Completion）はBACとEACの差です。今回の演習では作業BAC100 CU、EV55、AC65なので、予算価値で45 CU分の作業が残ります。予算残35 CUは使える金額の計算であって、ETCそのものではありません。</p>
+<h2>予測式を前提に合わせて選ぶ</h2><p>残作業が当初の予算どおりに実施できると仮定すればEAC＝65＋45＝110 CUです。現在のCPI55÷65が続くと考えるならEAC＝100÷（55÷65）≒118.18 CU、ETC＝53.18 CU、VAC＝−18.18 CUです。さらに日程効率も今後の費用に影響すると仮定するならEAC＝65＋45÷（CPI×SPI）≒132.69 CUとなります。丸める前のCPI・SPIを用いることで計算誤差を減らせます。どの式が妥当かは原因と残作業の特性に依存します。</p>
+<h2>TCPIをどう読むか</h2><p>TCPI（To-Complete Performance Index）は、ある費用目標を達成するために残作業で必要となるコスト効率を示します。BAC100 CUを目標にするなら（100−55）÷（100−65）＝45÷35≒1.29です。残りの予算35 CUで45 CU分の仕事を行う必要があります。これまでのCPIが約0.85だったことを考えると、効率の大きな改善が必要です。数値が計算できても実現できると保証されません。</p>
+<h2>予測の結果を報告する</h2><p>現時点の作業費予測118.18 CUは資金上限115 CUを作業費だけで超えます。まきは懸念を隠さず、実績の原因、今後のリスク、残作業の再見積り、選択肢をPMへ伝えます。予備を二重計上しないよう、計測範囲と資金需要を財務担当と確認します。EACは承認済み基準の書き換えではありません。</p>
+<h2>火星救出プロジェクトに適用する</h2>
   <p>まきはFORECAST-TRAINを整理します。以下は学習用の例です。</p>
   <div class="table-scroll" role="region" aria-label="FORECAST-TRAIN" tabindex="0">
     <table><caption>FORECAST-TRAIN（架空）</caption><thead><tr><th scope="col">項目</th><th scope="col">内容</th></tr></thead><tbody><tr><th scope="row">残作業が予算通り</th><td>65＋45＝110 CU</td></tr><tr><th scope="row">現在のCPI継続</th><td>100/(55/65)≒118.18 CU</td></tr><tr><th scope="row">ETC（CPI継続）</th><td>118.18−65≒53.18 CU</td></tr><tr><th scope="row">VAC（CPI継続）</th><td>100−118.18≒−18.18 CU</td></tr><tr><th scope="row">TCPI（BAC基準）</th><td>45/35≒1.29</td></tr></tbody></table>
   </div>
   <p>FORECAST-TRAINは前回と同じ架空演習です。EACの対象は作業BAC100 CUの範囲です。CPI継続時の予測118.18 CUは作業費だけでも資金上限115 CUを約3.18 CU上回るため、資金不足の懸念を報告します。追加の資金需要を評価するときは、未配賦予備と残作業の見積りでリスク対応費を重複計上しないようにします。1.29の効率が達成可能かは原因分析と残作業の見積りで検討します。</p>
-  <h3>もう一歩：判断の根拠をつくる</h3>
+  <h3>資料を使うときの注意点</h3>
   <p>EACを報告する際は、数値だけでなく、過去の非効率が続くのか、一時的な原因なのか、日程遅延が費用にも影響するのかを説明します。日12の独立演習で残作業が予算通りなら110 CU、現在のCPIが継続するなら約118.18 CUです。さらに日程効率も費用に影響し続けるという仮定なら65＋45÷((55/65)×(55/70))≒132.69 CUとなります。式は現実の原因に合うものを選び、積上げによる残作業の再見積りも比較します。TCPI約1.29の達成可能性は過去実績や改善策に照らして検討します。</p>
   <div class="table-scroll" role="region" aria-label="実践の整理" tabindex="0"><table><caption>まきの確認メモ（教材用）</caption><tbody><tr><th scope="row">一時的な差異</th><td>EAC 110</td></tr><tr><th scope="row">CPI継続</th><td>約118.18</td></tr><tr><th scope="row">CPI・SPIが影響</th><td>約132.69</td></tr><tr><th scope="row">判断</th><td>前提と実現可能性を確認</td></tr></tbody></table></div>
-  <h2>実務ではどう使う？</h2>
+  <h2>実際の仕事では？</h2>
   <p>開発費の超過が一度だけの障害なのか、継続的な低効率なのかを確認します。前者と後者では予測式が異なります。報告には数値だけでなく仮定と対策の選択肢を添えます。</p>
-  <h2>PMP・CAPM試験のポイント</h2>
+  <p>社内案件でも一時的な設備障害と継続的な工数超過では見込みが違います。予測値を報告するときは、何が改善されると仮定したのか、実際にその改善が可能かを説明します。</p>
+<h2>PMP・CAPM試験のポイント</h2>
   <p><strong>PMP（2026年7月版ECO）：</strong>予測の仮定を明示し、超過の原因と残作業の実現可能性を評価する。</p>
   <p><strong>CAPM（2023年版ECO）：</strong>EAC・ETC・VACの関係とTCPIの基本計算を理解する。</p>
   <h2>理解度チェック</h2>
@@ -81,7 +84,7 @@ CSSは blog/css/blogger-dialogue.css をBloggerのテーマ追加CSSに設定。
   <!-- 前後記事・目次へのリンクは公開URL確定後に追加 -->
   <aside>
     <h3>参考資料</h3>
-    <p>第2稿の学習範囲確認：<a href="https://www.pmi.org/-/media/pmi/documents/public/pdf/certifications/new-pmp-examination-content-outline-2026.pdf">PMP ECO 2026</a>、<a href="https://www.pmi.org/-/media/pmi/documents/public/pdf/certifications/capm-exam-content-outline-english.pdf">CAPM ECO 2023</a>（P-II-6,P-II-9,C2-3、P=PMP、C=CAPM）。<a href="https://www.20thcenturystudios.com/movies/the-martian">映画公式紹介</a>。PMBOK第8版のプロセス詳細は原典を参照してください。</p>
+    <p>学習範囲の参考資料：<a href="https://www.pmi.org/-/media/pmi/documents/public/pdf/certifications/new-pmp-examination-content-outline-2026.pdf">PMP ECO 2026</a>、<a href="https://www.pmi.org/-/media/pmi/documents/public/pdf/certifications/capm-exam-content-outline-english.pdf">CAPM ECO 2023</a>（P-II-6,P-II-9,C2-3、P=PMP、C=CAPM）。<a href="https://www.20thcenturystudios.com/movies/the-martian">映画公式紹介</a>。PMBOK第8版のプロセス詳細は原典を参照してください。</p>
     <ul><li><a href="https://www.pmi.org/standards/pmbok" target="_blank" rel="noopener noreferrer">PMI：PMBOK Guide</a></li><li><a href="https://www.pmi.org/certifications/project-management-pmp/new-exam" target="_blank" rel="noopener noreferrer">PMI：PMP試験</a></li><li><a href="https://www.pmi.org/certifications/certified-associate-capm" target="_blank" rel="noopener noreferrer">PMI：CAPM試験</a></li></ul>
     <p>参照先は上記PMI公式資料。具体的な用語・ECO詳細は公開前に原典と照合し確認日を記録する。</p>
     <p><small>本記事は非公式の学習記事です。映画の権利者およびPMIによる公認・監修を受けたものではありません。</small></p>
