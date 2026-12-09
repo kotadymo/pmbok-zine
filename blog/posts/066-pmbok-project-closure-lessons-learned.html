@@ -12,7 +12,7 @@ slug: 066-pmbok-project-closure-lessons-learned
 対応ECO: P-I-7,P-II-10,P-III-6,C1-2（編集上の対応、公式ECO照合）
 共通資料版: v1.2（終結実績を追加）
 出典確認日: 2026-12-09（公式公開情報・ECO。原典本文の詳細照合は保留）
-公開前に原典・表示・画像・リンクを確認。
+有償原典との逐文照合は対象外。公開前に表示・画像・リンクを確認。
 CSSは blog/css/blogger-dialogue.css をBloggerのテーマ追加CSSに設定。
 吹き出しはITIL 5編のDOMを踏襲。画像URLは登録済みGitHub rawを試作用に採用、公開前にBlogger配信URLへ差替え可能。
 アイキャッチは完成後にfigureを挿入。未確定リンクや画像URLを公開しない。
@@ -41,7 +41,7 @@ CSSは blog/css/blogger-dialogue.css をBloggerのテーマ追加CSSに設定。
     </div>
     <div class="dialogue-line dialogue-line--ai">
       <img class="dialogue-avatar" src="https://raw.githubusercontent.com/kotadymo/pmbok-zine/main/blog/assets/characters/ai-icon.png" alt="支援AIのアイコン" width="66" height="66" loading="lazy" decoding="async">
-      <div class="dialogue-bubble"><p class="dialogue-message"><strong>支援AI：</strong>資金上限とコスト基準の違いを理解できていますね。</p></div>
+      <div class="dialogue-bubble"><p class="dialogue-message"><strong>支援AI：</strong>資金上限とコスト・ベースラインの違いを理解できていますね。</p></div>
     </div>
     <div class="dialogue-line dialogue-line--maki">
       <img class="dialogue-avatar" src="https://raw.githubusercontent.com/kotadymo/pmbok-zine/main/blog/assets/characters/maki-icon.png" alt="馬木まきのアイコン" width="66" height="66" loading="lazy" decoding="async">
@@ -50,8 +50,8 @@ CSSは blog/css/blogger-dialogue.css をBloggerのテーマ追加CSSに設定。
     <div class="dialogue-line dialogue-line--ai">
       <img class="dialogue-avatar" src="https://raw.githubusercontent.com/kotadymo/pmbok-zine/main/blog/assets/characters/ai-icon.png" alt="支援AIのアイコン" width="66" height="66" loading="lazy" decoding="async">
       <div class="dialogue-bubble"><p class="dialogue-message"><strong>支援AI：</strong>教訓は問題だけでなく、有効だった行動と改善策も残しましょう。</p></div></div>
-<div class="dialogue-line dialogue-line--maki"><img class="dialogue-avatar" src="https://raw.githubusercontent.com/kotadymo/pmbok-zine/main/blog/assets/characters/maki-icon.png" alt="馬木まきのアイコン" width="66" height="66" loading="lazy" decoding="async"><div class="dialogue-bubble"><p class="dialogue-message"><strong>馬木まき：</strong>成功した仕事でも、遅れや費用超過の理由を残すのですね。</p></div></div>
-<div class="dialogue-line dialogue-line--ai"><img class="dialogue-avatar" src="https://raw.githubusercontent.com/kotadymo/pmbok-zine/main/blog/assets/characters/ai-icon.png" alt="支援AIのアイコン" width="66" height="66" loading="lazy" decoding="async"><div class="dialogue-bubble"><p class="dialogue-message"><strong>支援AI：</strong>はい。経験を次の仕事に活用できるようにしましょう。</p></div></div></div>
+<div class="dialogue-line dialogue-line--maki"><img class="dialogue-avatar" src="https://raw.githubusercontent.com/kotadymo/pmbok-zine/main/blog/assets/characters/maki-icon.png" alt="馬木まきのアイコン" width="66" height="66" loading="lazy" decoding="async"><div class="dialogue-bubble"><p class="dialogue-message"><strong>馬木まき：</strong>資金上限を下回ったことだけを報告すると、基準に対して超過した6 CUが見えなくなりますね。</p></div></div>
+<div class="dialogue-line dialogue-line--ai"><img class="dialogue-avatar" src="https://raw.githubusercontent.com/kotadymo/pmbok-zine/main/blog/assets/characters/ai-icon.png" alt="支援AIのアイコン" width="66" height="66" loading="lazy" decoding="async"><div class="dialogue-bubble"><p class="dialogue-message"><strong>支援AI：</strong>両方の事実を残してください。なぜ差が出たかと次回に使える教訓も整理しましょう。</p></div></div></div>
   <h2>終結と教訓とは？</h2>
   <p>プロジェクトの終結（Closure）は、成果物の受入、残作業や義務の整理、財務・契約上の終了、記録の保管、資源の解放、知識の引継ぎなどを通じて活動を正式に終えることです。終結報告には目的、成果、承認された基準と最終実績、差異の理由、変更履歴、未解決事項、便益の測定責任などを記録します。すべての便益が実現するまでプロジェクトを継続する必要があるとは限りません。</p>
   <h3>基本の考え方</h3>
@@ -60,7 +60,7 @@ CSSは blog/css/blogger-dialogue.css をBloggerのテーマ追加CSSに設定。
 <h2>最終実績を計算する</h2><p>実コストはA11＋B22＋C15＋D32＋E26＋F8＝114 CUです。日12のAC65 CUからDの残り15、E26、F8の49 CUが増えました。B1のBAC108 CUとの差はCV＝108−114＝−6 CU、CPI＝108÷114≒0.95です。資金上限115 CUとの差は1 CUですが、基準予算に対しては6 CU超過です。日程は基準日20に対して実績日22で2日遅れました。</p>
 <h2>完了時のSPIの落とし穴</h2><p>全作業完了時にPVとEVがともに108 CUならSPIは1です。しかし実際の終了日は日22です。完了時のSPIだけで納期を守ったとは言えません。B0、B1、最新見込み、最終実績を保存して、基準との差と承認の経緯を説明します。</p>
 <h2>教訓を使える形にする</h2><p>教訓には出来事、原因、対策、効果、次への提案を記録します。文書化しやすい形式知と、経験や判断の背景などの暗黙知では共有方法が異なります。記録だけでなく引継ぎ会や経験者との対話を活用します。例えば再検証の経験は、次の案件で試験条件を早期に確認する際の参考になります。成功した対策も記録し、個人を責めるための振り返りにしないようにします。</p>
-<h2>火星救出プロジェクトに適用する</h2>
+<h2>最終実績と教訓を次の仕事へ残す</h2>
   <p>まきが作成した教材用の管理資料を、内容ごとに見てみましょう。</p>
   <div class="table-scroll" role="region" aria-label="CLOSE-01" tabindex="0">
     <table><caption>CLOSE-01（架空）</caption><thead><tr><th scope="col">項目</th><th scope="col">内容</th></tr></thead><tbody><tr><th scope="row">A／B／C実績費用</th><td>11／22／15 CU</td></tr><tr><th scope="row">D／E／F実績費用</th><td>32／26／8 CU</td></tr><tr><th scope="row">実績費用合計</th><td>114 CU</td></tr><tr><th scope="row">B1比較</th><td>日20→実績日22、作業BAC108→AC114 CU</td></tr><tr><th scope="row">費用差異</th><td>完成時EV108−AC114＝−6 CU</td></tr><tr><th scope="row">資金上限との差</th><td>115−114＝1 CU</td></tr><tr><th scope="row">成果</th><td>必須要求全件受入、重大欠陥0、独立安全確認・スポンサー受入</td></tr></tbody></table>

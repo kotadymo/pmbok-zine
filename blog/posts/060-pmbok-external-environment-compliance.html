@@ -12,7 +12,7 @@ slug: 060-pmbok-external-environment-compliance
 対応ECO: P-III-2,P-III-8,C1-1（編集上の対応、公式ECO照合）
 共通資料版: v1.1
 出典確認日: 2026-12-09（公式公開情報・ECO。原典本文の詳細照合は保留）
-公開前に原典・表示・画像・リンクを確認。
+有償原典との逐文照合は対象外。公開前に表示・画像・リンクを確認。
 CSSは blog/css/blogger-dialogue.css をBloggerのテーマ追加CSSに設定。
 吹き出しはITIL 5編のDOMを踏襲。画像URLは登録済みGitHub rawを試作用に採用、公開前にBlogger配信URLへ差替え可能。
 アイキャッチは完成後にfigureを挿入。未確定リンクや画像URLを公開しない。
@@ -50,8 +50,8 @@ CSSは blog/css/blogger-dialogue.css をBloggerのテーマ追加CSSに設定。
     <div class="dialogue-line dialogue-line--ai">
       <img class="dialogue-avatar" src="https://raw.githubusercontent.com/kotadymo/pmbok-zine/main/blog/assets/characters/ai-icon.png" alt="支援AIのアイコン" width="66" height="66" loading="lazy" decoding="async">
       <div class="dialogue-bubble"><p class="dialogue-message"><strong>支援AI：</strong>組織間の文化や情報共有の違いにも配慮してください。</p></div></div>
-<div class="dialogue-line dialogue-line--maki"><img class="dialogue-avatar" src="https://raw.githubusercontent.com/kotadymo/pmbok-zine/main/blog/assets/characters/maki-icon.png" alt="馬木まきのアイコン" width="66" height="66" loading="lazy" decoding="async"><div class="dialogue-bubble"><p class="dialogue-message"><strong>馬木まき：</strong>外部の変更は、自分たちで止められなくても管理できるんですね。</p></div></div>
-<div class="dialogue-line dialogue-line--ai"><img class="dialogue-avatar" src="https://raw.githubusercontent.com/kotadymo/pmbok-zine/main/blog/assets/characters/ai-icon.png" alt="支援AIのアイコン" width="66" height="66" loading="lazy" decoding="async"><div class="dialogue-bubble"><p class="dialogue-message"><strong>支援AI：</strong>はい。正式な情報を確認し、影響と対応を評価します。</p></div></div></div>
+<div class="dialogue-line dialogue-line--maki"><img class="dialogue-avatar" src="https://raw.githubusercontent.com/kotadymo/pmbok-zine/main/blog/assets/characters/maki-icon.png" alt="馬木まきのアイコン" width="66" height="66" loading="lazy" decoding="async"><div class="dialogue-bubble"><p class="dialogue-message"><strong>馬木まき：</strong>規制の変更を聞いても、私だけで適用範囲を決めてはいけませんね。専門担当に確認します。</p></div></div>
+<div class="dialogue-line dialogue-line--ai"><img class="dialogue-avatar" src="https://raw.githubusercontent.com/kotadymo/pmbok-zine/main/blog/assets/characters/ai-icon.png" alt="支援AIのアイコン" width="66" height="66" loading="lazy" decoding="async"><div class="dialogue-bubble"><p class="dialogue-message"><strong>支援AI：</strong>確認した条件と証拠を記録し、必要な変更を権限者に提案しましょう。</p></div></div></div>
   <h2>外部環境とコンプライアンスとは？</h2>
   <p>外部環境の評価では、法令・規制、契約、市場、技術、社会的条件、供給者など、プロジェクトの外側にある変化を把握します。組織内部の方針や文化も活動に影響します。コンプライアンス（Compliance）は適用される法令、規制、契約、方針などを遵守することです。どの要求が適用されるかを専門担当と確認し、責任者、証拠、確認時点を明確にします。</p>
   <h3>基本の考え方</h3>
@@ -60,7 +60,7 @@ CSSは blog/css/blogger-dialogue.css をBloggerのテーマ追加CSSに設定。
 <h2>コンプライアンスの意味</h2><p>コンプライアンス（Compliance）は適用される法令、規制、契約、組織の方針などを遵守することに関係します。例えば機密データを利用するなら、誰がどの目的で扱えるかを確認します。必須条件を守るために必要な専門担当の確認を得ます。個別の法令や契約の適用については、権限を持つ専門担当が判断します。ここで具体的な新法令が成立したという設定ではありません。</p>
 <h2>遵守を確認する方法</h2><p>対象となる要求、根拠、責任者、確認方法、証拠、未達時の対応を整理します。確認済み、未確認、未達を分け、重大な未達をほかの項目の合格で相殺しません。例えば利用条件の適合が未確認なら、その状態を記録し、必要な判断が済むまで承認済みと扱いません。違反の影響には再作業や利用制限などがあり得ますが、実際の条件に照らして評価します。</p>
 <h2>変化への対応案を考える</h2><p>REQ-03のデータ連携、関連する構築・検証、バックログ、費用と日程を調べます。必要に応じ代替データの利用や契約条件の確認を検討し、正式な変更が必要なら所定の手続を行います。この場面ではB1は変更しません。外部環境の監視を継続し、重要性と緊急性に応じて対応します。</p>
-<h2>火星救出プロジェクトに適用する</h2>
+<h2>外部条件の変化を計画に反映する</h2>
   <p>まきが作成した教材用の管理資料を、内容ごとに見てみましょう。</p>
   <div class="table-scroll" role="region" aria-label="ENV-01" tabindex="0">
     <table><caption>ENV-01（架空）</caption><thead><tr><th scope="col">項目</th><th scope="col">内容</th></tr></thead><tbody><tr><th scope="row">外部条件</th><td>外部資料の利用条件変更の可能性</td></tr><tr><th scope="row">確認先</th><td>契約担当・供給者・必要な専門担当</td></tr><tr><th scope="row">影響候補</th><td>REQ-03、調達・構築・検証、費用と日程</td></tr><tr><th scope="row">対応候補</th><td>利用条件の確認、代替データの評価</td></tr><tr><th scope="row">状態</th><td>未確定、B1への変更は未承認</td></tr></tbody></table>

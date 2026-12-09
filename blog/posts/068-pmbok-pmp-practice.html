@@ -12,7 +12,7 @@ slug: 068-pmbok-pmp-practice
 対応ECO: P-I-1,P-I-2,P-II-1,P-II-3,P-III-3,P-III-5（編集上の対応、公式ECO照合）
 共通資料版: v1.2（終結実績を追加）
 出典確認日: 2026-12-10（PMP ECO 2026年7月版 p.5を再確認、原典詳細照合は保留）
-公開前に原典・表示・画像・リンクを確認。
+有償原典との逐文照合は対象外。公開前に表示・画像・リンクを確認。
 CSSは blog/css/blogger-dialogue.css をBloggerのテーマ追加CSSに設定。
 吹き出しはITIL 5編のDOMを踏襲。画像URLは登録済みGitHub rawを試作用に採用、公開前にBlogger配信URLへ差替え可能。
 アイキャッチは完成後にfigureを挿入。未確定リンクや画像URLを公開しない。
@@ -50,8 +50,8 @@ CSSは blog/css/blogger-dialogue.css をBloggerのテーマ追加CSSに設定。
     <div class="dialogue-line dialogue-line--ai">
       <img class="dialogue-avatar" src="https://raw.githubusercontent.com/kotadymo/pmbok-zine/main/blog/assets/characters/ai-icon.png" alt="支援AIのアイコン" width="66" height="66" loading="lazy" decoding="async">
       <div class="dialogue-bubble"><p class="dialogue-message"><strong>支援AI：</strong>公式ECOと照合し、苦手な領域を復習してください。</p></div></div>
-<div class="dialogue-line dialogue-line--maki"><img class="dialogue-avatar" src="https://raw.githubusercontent.com/kotadymo/pmbok-zine/main/blog/assets/characters/maki-icon.png" alt="馬木まきのアイコン" width="66" height="66" loading="lazy" decoding="async"><div class="dialogue-bubble"><p class="dialogue-message"><strong>馬木まき：</strong>最初に行うことと、最終的な対応は違う場合がありますね。</p></div></div>
-<div class="dialogue-line dialogue-line--ai"><img class="dialogue-avatar" src="https://raw.githubusercontent.com/kotadymo/pmbok-zine/main/blog/assets/characters/ai-icon.png" alt="支援AIのアイコン" width="66" height="66" loading="lazy" decoding="async"><div class="dialogue-bubble"><p class="dialogue-message"><strong>支援AI：</strong>はい。問題が求めている行動と、判断のために不足している情報を確認します。</p></div></div></div>
+<div class="dialogue-line dialogue-line--maki"><img class="dialogue-avatar" src="https://raw.githubusercontent.com/kotadymo/pmbok-zine/main/blog/assets/characters/maki-icon.png" alt="馬木まきのアイコン" width="66" height="66" loading="lazy" decoding="async"><div class="dialogue-bubble"><p class="dialogue-message"><strong>馬木まき：</strong>正解の記号だけ覚えるより、なぜ最初にその行動を取るかを説明できるようにします。</p></div></div>
+<div class="dialogue-line dialogue-line--ai"><img class="dialogue-avatar" src="https://raw.githubusercontent.com/kotadymo/pmbok-zine/main/blog/assets/characters/ai-icon.png" alt="支援AIのアイコン" width="66" height="66" loading="lazy" decoding="async"><div class="dialogue-bubble"><p class="dialogue-message"><strong>支援AI：</strong>はい。状況やアプローチが変われば適切な行動も変わります。公式ECOと合わせて復習しましょう。</p></div></div></div>
   <h2>PMP総合演習とは？</h2>
   <p>PMPはプロジェクトを導く実務経験などを前提とする資格です。2026年7月版の試験範囲（ECO）ではPeople（33％）、Process（41％）、Business Environment（26％）の三領域を扱います。割合は公式試験の領域別配分であり、本連載の設問配分ではありません。本連載では、人々の協働、価値提供、計画と実行、ガバナンス、外部環境、変革、AIや持続可能性などを扱ってきました。設問では、どの立場から、どの時点で、何を求められているかを読み取ります。</p>
   <h3>基本の考え方</h3>
@@ -60,7 +60,7 @@ CSSは blog/css/blogger-dialogue.css をBloggerのテーマ追加CSSに設定。
 <h2>役割と時点を読む</h2><p>PMOの資料整理と、スポンサーの重要な変更承認を混同しないようにします。問題がまだ発生していなければリスクを評価し、発生済みなら課題として対応します。原因が不明なら情報を確認することが重要ですが、緊急の安全対応が必要な場合は定められた手続が優先されます。どんな問題にもまず会議を開くという固定的な解法は避けます。</p>
 <h2>開発方式による判断の違い</h2><p>予測型では基準の変更に正式な承認が必要な場合があります。適応型ではバックログを詳細化し、順序や計画を調整します。ただし組織の必須条件や承認済みの資金上限を独断で変更できるわけではありません。試験内容アウトラインの予測型約40％、適応型・混合型約60％という構成を踏まえ、状況を読み取ります。</p>
 <h2>誤答から学ぶ</h2><p>答え合わせでは正解の文字だけでなく、なぜ他の選択肢が適切でないかを説明します。例えば最新の費用見込みを基準へ上書きする選択肢は、予測と承認済み基準を混同しています。上位者へすぐ報告する選択肢でも、必要な情報が整理されていなければ判断を支援できません。</p>
-<h2>火星救出プロジェクトに適用する</h2>
+<h2>状況判断の根拠を説明する</h2>
   <p>まきが作成した教材用の管理資料を、内容ごとに見てみましょう。</p>
   <div class="table-scroll" role="region" aria-label="PMP-REVIEW" tabindex="0">
     <table><caption>PMP-REVIEW（架空）</caption><thead><tr><th scope="col">項目</th><th scope="col">内容</th></tr></thead><tbody><tr><th scope="row">People（人）</th><td>第042〜047話：コミュニケーション、チーム、対立、障害除去</td></tr><tr><th scope="row">Process（プロセス）</th><td>第015〜041話・048〜059話：計画、品質、財務、適応、実行と変更</td></tr><tr><th scope="row">Business Environment（ビジネス環境）</th><td>第009〜014話・060〜066話：ガバナンス、外部環境、変革と便益</td></tr><tr><th scope="row">横断復習</th><td>第002〜008話・062話・067話：価値、原則、AI、統合判断</td></tr></tbody></table>

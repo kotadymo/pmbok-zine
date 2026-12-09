@@ -12,7 +12,7 @@ slug: 059-pmbok-requirements-change-traceability
 対応ECO: P-I-6,P-III-3,C4-3,C4-5,C4-6（編集上の対応、公式ECO照合）
 共通資料版: v1.1
 出典確認日: 2026-12-09（公式公開情報・ECO。原典本文の詳細照合は保留）
-公開前に原典・表示・画像・リンクを確認。
+有償原典との逐文照合は対象外。公開前に表示・画像・リンクを確認。
 CSSは blog/css/blogger-dialogue.css をBloggerのテーマ追加CSSに設定。
 吹き出しはITIL 5編のDOMを踏襲。画像URLは登録済みGitHub rawを試作用に採用、公開前にBlogger配信URLへ差替え可能。
 アイキャッチは完成後にfigureを挿入。未確定リンクや画像URLを公開しない。
@@ -50,8 +50,8 @@ CSSは blog/css/blogger-dialogue.css をBloggerのテーマ追加CSSに設定。
     <div class="dialogue-line dialogue-line--ai">
       <img class="dialogue-avatar" src="https://raw.githubusercontent.com/kotadymo/pmbok-zine/main/blog/assets/characters/ai-icon.png" alt="支援AIのアイコン" width="66" height="66" loading="lazy" decoding="async">
       <div class="dialogue-bubble"><p class="dialogue-message"><strong>支援AI：</strong>バックログと統合検証計画の整合も確認してください。</p></div></div>
-<div class="dialogue-line dialogue-line--maki"><img class="dialogue-avatar" src="https://raw.githubusercontent.com/kotadymo/pmbok-zine/main/blog/assets/characters/maki-icon.png" alt="馬木まきのアイコン" width="66" height="66" loading="lazy" decoding="async"><div class="dialogue-bubble"><p class="dialogue-message"><strong>馬木まき：</strong>要求を満たすための作業や証拠が変わることもあるんですね。</p></div></div>
-<div class="dialogue-line dialogue-line--ai"><img class="dialogue-avatar" src="https://raw.githubusercontent.com/kotadymo/pmbok-zine/main/blog/assets/characters/ai-icon.png" alt="支援AIのアイコン" width="66" height="66" loading="lazy" decoding="async"><div class="dialogue-bubble"><p class="dialogue-message"><strong>支援AI：</strong>はい。要求の変更と、確認方法や計画の変更を区別して追跡します。</p></div></div></div>
+<div class="dialogue-line dialogue-line--maki"><img class="dialogue-avatar" src="https://raw.githubusercontent.com/kotadymo/pmbok-zine/main/blog/assets/characters/maki-icon.png" alt="馬木まきのアイコン" width="66" height="66" loading="lazy" decoding="async"><div class="dialogue-bubble"><p class="dialogue-message"><strong>馬木まき：</strong>旧版の試験合格を残しながら、どこを再試験するか新しい要求からたどってみます。</p></div></div>
+<div class="dialogue-line dialogue-line--ai"><img class="dialogue-avatar" src="https://raw.githubusercontent.com/kotadymo/pmbok-zine/main/blog/assets/characters/ai-icon.png" alt="支援AIのアイコン" width="66" height="66" loading="lazy" decoding="async"><div class="dialogue-bubble"><p class="dialogue-message"><strong>支援AI：</strong>版と変更番号を対応付けると、合格という結論がどの条件に対するものか明確になります。</p></div></div></div>
   <h2>要求変更と追跡更新とは？</h2>
   <p>要求変更の管理では、変更内容が元のニーズと整合するか、どの設計・作業・試験に影響するかを確認します。RTM（要求トレーサビリティマトリクス）は要求と成果物・証拠を関連付ける資料です。構成管理（Configuration Management）は管理対象の識別、版や変更の統制、状態の記録などを通じて、どの構成が正式なものか明確にします。追跡表を作ることと実際の検証を行うことは別です。</p>
   <h3>基本の考え方</h3>
@@ -60,7 +60,7 @@ CSSは blog/css/blogger-dialogue.css をBloggerのテーマ追加CSSに設定。
 <h2>RTMを変更管理に利用する</h2><p>要求トレーサビリティマトリクス（RTM）から、REQ-02に関係する構築D、統合検証E、予定されている証拠T-02をたどります。CR-01の承認に従いT-02Rを関連付け、追加試験の状態を未実施として記録します。REQ-01、03、04のリンクは維持します。古い記録を削除すると、どの条件で何を確認したか分からなくなるため、変更履歴を保存します。</p>
 <h2>予測型と適応型の変更の扱い</h2><p>適応型ではバックログの詳細化や順序の見直しを繰り返しますが、承認済みの資金や必須の受入条件に影響する変更は所定の統制に従います。予測型では基準への影響を分析して変更の承認を求めます。どちらの場合も、提案、承認、実施、確認を混同しないことが大切です。</p>
 <h2>正式な受入まで追跡する</h2><p>まきはRTM-02を技術班、BA、安全担当へ共有し、関連する試験計画や資料が更新されたか確認します。再検証の実施後に証拠を関連付けますが、試験が合格したことと正式な受入は別の判断です。必要な条件と責任者を確認して引渡しへ進みます。</p>
-<h2>火星救出プロジェクトに適用する</h2>
+<h2>変更後の要求を新しい証拠で確かめる</h2>
   <p>まきが作成した教材用の管理資料を、内容ごとに見てみましょう。</p>
   <div class="table-scroll" role="region" aria-label="RTM-02/T-02R" tabindex="0">
     <table><caption>RTM-02/T-02R（架空）</caption><thead><tr><th scope="col">項目</th><th scope="col">内容</th></tr></thead><tbody><tr><th scope="row">REQ-01</th><td>B・D・E／T-01（維持）</td></tr><tr><th scope="row">REQ-02</th><td>D・E／T-02とT-02R（追加）</td></tr><tr><th scope="row">REQ-03</th><td>C・D・E／T-03（維持）</td></tr><tr><th scope="row">REQ-04</th><td>F／T-04（維持）</td></tr><tr><th scope="row">変更元</th><td>CR-01、B1、再検証は未実施</td></tr></tbody></table>

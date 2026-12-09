@@ -12,7 +12,7 @@ slug: 058-pmbok-integrated-change-control
 対応ECO: P-III-3,P-II-9,C2-3,C4-5（編集上の対応、公式ECO照合）
 共通資料版: v1.1
 出典確認日: 2026-12-09（公式公開情報・ECO。原典本文の詳細照合は保留）
-公開前に原典・表示・画像・リンクを確認。
+有償原典との逐文照合は対象外。公開前に表示・画像・リンクを確認。
 CSSは blog/css/blogger-dialogue.css をBloggerのテーマ追加CSSに設定。
 吹き出しはITIL 5編のDOMを踏襲。画像URLは登録済みGitHub rawを試作用に採用、公開前にBlogger配信URLへ差替え可能。
 アイキャッチは完成後にfigureを挿入。未確定リンクや画像URLを公開しない。
@@ -37,11 +37,11 @@ CSSは blog/css/blogger-dialogue.css をBloggerのテーマ追加CSSに設定。
     </div>
     <div class="dialogue-line dialogue-line--maki">
       <img class="dialogue-avatar" src="https://raw.githubusercontent.com/kotadymo/pmbok-zine/main/blog/assets/characters/maki-icon.png" alt="馬木まきのアイコン" width="66" height="66" loading="lazy" decoding="async">
-      <div class="dialogue-bubble"><p class="dialogue-message"><strong>馬木まき：</strong>5 CUの予備と管理予備から3 CUを移す案です。</p></div>
+      <div class="dialogue-bubble"><p class="dialogue-message"><strong>馬木まき：</strong>5 CUの予備とマネジメント予備から3 CUを移す案です。</p></div>
     </div>
     <div class="dialogue-line dialogue-line--ai">
       <img class="dialogue-avatar" src="https://raw.githubusercontent.com/kotadymo/pmbok-zine/main/blog/assets/characters/ai-icon.png" alt="支援AIのアイコン" width="66" height="66" loading="lazy" decoding="async">
-      <div class="dialogue-bubble"><p class="dialogue-message"><strong>支援AI：</strong>管理予備の移管も正式な承認が必要です。</p></div>
+      <div class="dialogue-bubble"><p class="dialogue-message"><strong>支援AI：</strong>マネジメント予備の移管も正式な承認が必要です。</p></div>
     </div>
     <div class="dialogue-line dialogue-line--maki">
       <img class="dialogue-avatar" src="https://raw.githubusercontent.com/kotadymo/pmbok-zine/main/blog/assets/characters/maki-icon.png" alt="馬木まきのアイコン" width="66" height="66" loading="lazy" decoding="async">
@@ -50,25 +50,25 @@ CSSは blog/css/blogger-dialogue.css をBloggerのテーマ追加CSSに設定。
     <div class="dialogue-line dialogue-line--ai">
       <img class="dialogue-avatar" src="https://raw.githubusercontent.com/kotadymo/pmbok-zine/main/blog/assets/characters/ai-icon.png" alt="支援AIのアイコン" width="66" height="66" loading="lazy" decoding="async">
       <div class="dialogue-bubble"><p class="dialogue-message"><strong>支援AI：</strong>既発のDの遅れも消さず、実績と予測を別に報告します。</p></div></div>
-<div class="dialogue-line dialogue-line--maki"><img class="dialogue-avatar" src="https://raw.githubusercontent.com/kotadymo/pmbok-zine/main/blog/assets/characters/maki-icon.png" alt="馬木まきのアイコン" width="66" height="66" loading="lazy" decoding="async"><div class="dialogue-bubble"><p class="dialogue-message"><strong>馬木まき：</strong>変更を承認したからといって、以前の遅れまでなかったことにはならないんですね。</p></div></div>
-<div class="dialogue-line dialogue-line--ai"><img class="dialogue-avatar" src="https://raw.githubusercontent.com/kotadymo/pmbok-zine/main/blog/assets/characters/ai-icon.png" alt="支援AIのアイコン" width="66" height="66" loading="lazy" decoding="async"><div class="dialogue-bubble"><p class="dialogue-message"><strong>支援AI：</strong>そうです。承認した変更の影響と、実績から求める最新予測を区別します。</p></div></div></div>
+<div class="dialogue-line dialogue-line--maki"><img class="dialogue-avatar" src="https://raw.githubusercontent.com/kotadymo/pmbok-zine/main/blog/assets/characters/maki-icon.png" alt="馬木まきのアイコン" width="66" height="66" loading="lazy" decoding="async"><div class="dialogue-bubble"><p class="dialogue-message"><strong>馬木まき：</strong>B1を作ってもDの遅れは残りますね。旧基準と新基準、実績、予測を並べて説明します。</p></div></div>
+<div class="dialogue-line dialogue-line--ai"><img class="dialogue-avatar" src="https://raw.githubusercontent.com/kotadymo/pmbok-zine/main/blog/assets/characters/ai-icon.png" alt="支援AIのアイコン" width="66" height="66" loading="lazy" decoding="async"><div class="dialogue-bubble"><p class="dialogue-message"><strong>支援AI：</strong>それなら変更で増えた分と実行上の差異を区別できます。関連する試験証拠の更新も忘れずに。</p></div></div></div>
   <h2>統合変更管理とは？</h2>
   <p>統合変更管理（Integrated Change Control）は、変更要求を記録し、価値、範囲、日程、費用、品質、リスク、資源、契約などへの影響を評価して承認・却下・保留を決め、承認された変更を実施・追跡する考え方です。変更管理委員会（Change Control Board：CCB）を設ける組織もありますが、権限者や手続は組織と対象に応じて定めます。すべての細かな作業に同じ承認を要求する必要はありません。</p>
   <h3>基本の考え方</h3>
   <p>変更要求と承認結果、実施状況を区別します。承認された場合は影響を受ける基準、要求、試験、契約、関係者への通知を更新します。適応型ではバックログの順序や内容を継続的に調整できますが、予算や契約、必須条件など統制対象の変更は所定の権限に従います。承認済みの基準を変更しても過去の実績差異が消えるわけではありません。</p>
   <h2>統合変更管理の役割</h2><p>統合変更管理（Integrated Change Control）は、変更の提案を受け付け、範囲、日程、費用、品質、資源、リスクなどへの影響を評価し、所定の権限者が判断する仕組みです。変更を拒否するためではなく、価値のある変更を適切な条件で実施するために行います。承認前の提案と承認済み変更を区別し、却下や保留も記録します。</p>
 <h2>日程への純粋な変更影響</h2><p>B0ではEは4日、Fはその後2日で全体18日です。Eに2日を追加すると、他の基準上の条件が同じなら全体は20日になります。ただし現時点でDの作業は既に遅れているため、実際の終了見込みは別途計算します。基準を20日に変更したことは、日20に完了できると保証したことではありません。</p>
-<h2>費用の変更を計算する</h2><p>追加作業8 CUのうち5 CUはB0のコスト基準内にあったコンティンジェンシーから配賦します。残る3 CUは基準外の管理予備から移す承認を得ます。作業BACは100＋8＝108 CU、コスト基準は105＋3＝108 CUです。管理予備は10−3＝7 CUなので資金上限は108＋7＝115 CUのままです。既に基準に含まれていた5 CUをもう一度加えないようにします。</p>
+<h2>費用の変更を計算する</h2><p>追加作業8 CUのうち5 CUはB0のコスト・ベースライン内にあったコンティンジェンシー予備から配賦します。残る3 CUは基準外のマネジメント予備から移す承認を得ます。作業BACは100＋8＝108 CU、コスト・ベースラインは105＋3＝108 CUです。マネジメント予備は10−3＝7 CUなので資金上限は108＋7＝115 CUのままです。既に基準に含まれていた5 CUをもう一度加えないようにします。</p>
 <h2>変更を実施した後の確認</h2><p>スポンサーがCR-01を承認したため、B1を作成します。まきはB0を保存し、変更理由、承認日、変更範囲、関連する要求と試験を記録します。変更が承認されても、追加作業が完了したとは言えません。次回は要求と試験の関係を更新し、その後の実行と確認を追跡します。</p>
 <figure style="padding:1em;border:1px solid currentColor;border-radius:8px;text-align:center"><figcaption>変更要求の判断と実施の流れ（予測型の例）</figcaption><div style="border:1px solid currentColor;padding:.5em;margin:.25em">変更要求の受付・記録</div><div>↓</div><div style="border:1px solid currentColor;padding:.5em;margin:.25em">影響分析：要求・日程・費用・品質・リスク</div><div>↓</div><div style="border:1px solid currentColor;padding:.5em;margin:.25em">権限者による審査：承認／却下／保留</div><div>↓ 承認された場合</div><div style="border:1px solid currentColor;padding:.5em;margin:.25em">関連基準・計画・要求を更新し実施</div><div>↓</div><div style="border:1px solid currentColor;padding:.5em;margin:.25em">検証・記録・関係者への通知</div><p>却下・保留も理由と状態を記録します。緊急時は事前に定めた経路に従います。</p></figure>
-<h2>火星救出プロジェクトに適用する</h2>
+<h2>変更の承認と実績の差異を分ける</h2>
   <p>まきが作成した教材用の管理資料を、内容ごとに見てみましょう。</p>
   <div class="table-scroll" role="region" aria-label="CR-01／B1" tabindex="0">
-    <table><caption>CR-01／B1（架空）</caption><thead><tr><th scope="col">項目</th><th scope="col">内容</th></tr></thead><tbody><tr><th scope="row">Eの基準期間／予算</th><td>4→6日、20→28 CU</td></tr><tr><th scope="row">全体の基準終了日</th><td>18→20日（変更の純粋な影響）</td></tr><tr><th scope="row">作業BAC</th><td>100→108 CU</td></tr><tr><th scope="row">未配賦コンティンジェンシー</th><td>5→0 CU</td></tr><tr><th scope="row">管理予備</th><td>10→7 CU</td></tr><tr><th scope="row">全体コスト基準／資金上限</th><td>105→108 CU／115 CUのまま</td></tr></tbody></table>
+    <table><caption>CR-01／B1（架空）</caption><thead><tr><th scope="col">項目</th><th scope="col">内容</th></tr></thead><tbody><tr><th scope="row">Eの基準期間／予算</th><td>4→6日、20→28 CU</td></tr><tr><th scope="row">全体の基準終了日</th><td>18→20日（変更の純粋な影響）</td></tr><tr><th scope="row">作業BAC</th><td>100→108 CU</td></tr><tr><th scope="row">未配賦コンティンジェンシー予備</th><td>5→0 CU</td></tr><tr><th scope="row">マネジメント予備</th><td>10→7 CU</td></tr><tr><th scope="row">全体コスト・ベースライン／資金上限</th><td>105→108 CU／115 CUのまま</td></tr></tbody></table>
   </div>
-  <p>CR-01についてスポンサーが上記の変更と予備移管を承認したという架空設定でB1を作ります。5 CUはコスト基準内部の配賦変更、3 CUは管理予備から基準への承認済み移管です。基準終了日20日はDの既発遅延を含む完成予測ではありません。残期間・費用を再見積りし、資金上限を超える懸念が残れば別の判断を求めます。</p>
+  <p>CR-01についてスポンサーが上記の変更と予備移管を承認したという架空設定でB1を作ります。5 CUはコスト・ベースライン内部の配賦変更、3 CUはマネジメント予備から基準への承認済み移管です。基準終了日20日はDの既発遅延を含む完成予測ではありません。残期間・費用を再見積りし、資金上限を超える懸念が残れば別の判断を求めます。</p>
   <h3>承認された変更と基準の履歴を管理する</h3>
-  <p>変更要求は受付、影響分析、審査、決定、実施、確認という流れで管理できます。承認待ちの変更も状態を関係者に伝え、却下や保留の理由を残します。本ケースのCR-01では追加8 CUのうち5 CUを既存のコスト基準内の予備から配賦し、3 CUを基準外の管理予備から移します。従って全体コスト基準の増加は3 CUです。変更後の作業BAC108 CUと残る管理予備7 CUを合わせると資金上限115 CUのままです。実施後は関連する試験証拠、資料、契約やバックログを確認し、変更の完了を追跡します。</p>
+  <p>変更要求は受付、影響分析、審査、決定、実施、確認という流れで管理できます。承認待ちの変更も状態を関係者に伝え、却下や保留の理由を残します。本ケースのCR-01では追加8 CUのうち5 CUを既存のコスト・ベースライン内の予備から配賦し、3 CUを基準外のマネジメント予備から移します。従って全体コスト・ベースラインの増加は3 CUです。変更後の作業BAC108 CUと残るマネジメント予備7 CUを合わせると資金上限115 CUのままです。実施後は関連する試験証拠、資料、契約やバックログを確認し、変更の完了を追跡します。</p>
   <div class="table-scroll" role="region" aria-label="実践の整理" tabindex="0"><table><caption>まきの確認メモ（教材用）</caption><tbody><tr><th scope="row">受付</th><td>CR-01、未承認</td></tr><tr><th scope="row">影響分析</th><td>Eに2日・8 CU</td></tr><tr><th scope="row">決定</th><td>スポンサー承認</td></tr><tr><th scope="row">実施</th><td>B1・RTM更新</td></tr><tr><th scope="row">確認</th><td>試験結果と変更履歴</td></tr></tbody></table></div>
   <h2>基準内の配賦と基準外の移管を区別する</h2>
 <p>変更後に試験担当が旧版の受入基準で試験しないよう、まきは変更番号と要求・試験ケースの版を対応付けます。承認された金額を支払えることと、新しい成果物が受入条件を満たすことは別の確認です。変更を完了扱いにする前に、実装、証拠、通知のすべてを確認します。</p>
@@ -81,7 +81,7 @@ CSSは blog/css/blogger-dialogue.css をBloggerのテーマ追加CSSに設定。
   <p><strong>PMP（2026年7月版ECO）：</strong>変更の価値と影響を統合的に評価し、適切な承認と周知を行う。</p>
   <p><strong>CAPM（2023年版ECO）：</strong>変更要求・承認・実施・基準更新の関係を理解する。</p>
   <h2>理解度チェック</h2>
-  <div class="pmbok-quiz"><p><strong>問題1：</strong>CR-01の追加8 CUについて、コンティンジェンシー5 CUの配賦と管理予備3 CUの移管が承認された。全体コスト基準の扱いは？</p><ol type="A"><li>資金上限を123 CUに増やす</li><li>105 CUから113 CUへ更新し、管理予備10 CUは維持する</li><li>作業BAC100 CUのまま全額を管理予備に計上する</li><li>105 CUから108 CUへ更新し、資金上限115 CUは維持する</li></ol><details><summary>正解と解説を見る</summary><p><strong>正解：</strong>D</p><p>Dは基準内配賦と基準外移管を区別する。Bは予備5 CUを二重に加算。Cは作業予算の変更を反映しない。Aは資金上限の増額が承認されていない。</p></details></div>
+  <div class="pmbok-quiz"><p><strong>問題1：</strong>CR-01の追加8 CUについて、コンティンジェンシー予備5 CUの配賦とマネジメント予備3 CUの移管が承認された。全体コスト・ベースラインの扱いは？</p><ol type="A"><li>資金上限を123 CUに増やす</li><li>105 CUから113 CUへ更新し、マネジメント予備10 CUは維持する</li><li>作業BAC100 CUのまま全額をマネジメント予備に計上する</li><li>105 CUから108 CUへ更新し、資金上限115 CUは維持する</li></ol><details><summary>正解と解説を見る</summary><p><strong>正解：</strong>D</p><p>Dは基準内配賦と基準外移管を区別する。Bは予備5 CUを二重に加算。Cは作業予算の変更を反映しない。Aは資金上限の増額が承認されていない。</p></details></div>
   <div class="pmbok-quiz">
     <p><strong>問題2：</strong>変更承認後に過去の遅延記録を消してよいか？</p>
     <ol type="A"><li>常によい</li><li>承認者がいるので不要</li><li>旧基準と実績を保存し予測も更新する</li><li>新基準を実績と呼ぶ</li></ol>
