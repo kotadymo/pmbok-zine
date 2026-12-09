@@ -58,7 +58,7 @@ CSSは blog/css/blogger-dialogue.css をBloggerのテーマ追加CSSに設定。
   <div class="table-scroll" role="region" aria-label="RISK-QUANT" tabindex="0">
     <table><caption>RISK-QUANT（架空）</caption><thead><tr><th scope="col">項目</th><th scope="col">内容</th></tr></thead><tbody><tr><th scope="row">R-01</th><td>0.25×8＝2 CU</td></tr><tr><th scope="row">R-02</th><td>0.20×10＝2 CU</td></tr><tr><th scope="row">R-03</th><td>0.50×(−2)＝−1 CU</td></tr><tr><th scope="row">脅威合計</th><td>4 CU</td></tr><tr><th scope="row">純EMV</th><td>3 CU</td></tr><tr><th scope="row">承認済み予備</th><td>5 CU（別途判断）</td></tr></tbody></table>
   </div>
-  <p>RISK-QUANTでは費用増を正とする符号規約です。脅威と機会を合算する前に、別々の影響も示します。予備5 CUは承認済みの教材値であり純EMV3 CUと同義ではありません。別の決定木演習で、対策費1 CUを払い8 CUの追加費用の発生確率を25％から10％へ下げられると仮定すれば、対策なし2 CU、対策あり1＋0.10×8＝1.8 CUです。差は0.2 CUですが、対策効果の根拠や品質・安全も評価します。</p>
+  <p>RISK-QUANTでは費用増を正とする符号規約です。脅威と機会を合算する前に、別々の影響も示します。予備5 CUは承認済みの教材値であり純EMV3 CUと同義ではありません。なお、期待値の合計は各影響を加算できるモデルに基づく値であり、発生時の最大損失や必要資金の上限ではありません。別の決定木演習で、対策費1 CUを払い8 CUの追加費用の発生確率を25％から10％へ下げられると仮定すれば、対策なし2 CU、対策あり1＋0.10×8＝1.8 CUです。差は0.2 CUですが、対策効果の根拠や品質・安全も評価します。</p>
   <h2>実務ではどう使う？</h2>
   <p>データ移行に再作業が発生する確率と費用を仮定し、対策を行う場合と行わない場合を比較できます。期待値だけでは大きな損失の可能性を表し切れないため、必要に応じて分布や最悪ケースも確認します。</p>
   <h2>PMP・CAPM試験のポイント</h2>
@@ -72,8 +72,8 @@ CSSは blog/css/blogger-dialogue.css をBloggerのテーマ追加CSSに設定。
   </div>
   <div class="pmbok-quiz">
     <p><strong>問題2：</strong>EMVが3 CUなら必要な予備費は必ず3 CUか？</p>
-    <ol type="A"><li>必ずそうなる</li><li>予備費は不要</li><li>他の不確実性や許容度も考慮して判断する</li><li>最大損失も3 CU</li></ol>
-    <details><summary>正解と解説を見る</summary><p><strong>正解：</strong>C</p><p>A・B・Dは期待値を確定額や最大損失と混同しています。Cが適切です。</p></details>
+    <ol type="A"><li>必ずそうなる</li><li>予備費は不要</li><li>最大損失も3 CU</li><li>他の不確実性や許容度も考慮して判断する</li></ol>
+    <details><summary>正解と解説を見る</summary><p><strong>正解：</strong>D</p><p>A・B・Cは期待値を確定額や最大損失と混同しています。Dが適切です。</p></details>
   </div>
   <h2>今回のまとめ</h2>
   <ul><li>定量的リスク分析（Quantitative Risk Analysis）は不確実性の影響を数値で評価する活動です。</li><li>RISK-QUANTでは費用増を正とする符号規約です。</li></ul>
