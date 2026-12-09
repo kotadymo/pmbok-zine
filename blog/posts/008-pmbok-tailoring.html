@@ -1,11 +1,13 @@
 <!--
 Blogger投稿管理メモ（公開時は削除）
 記事番号: 008
+ファイル名: 008-pmbok-tailoring.html
+パーマリンク: 008-pmbok-tailoring
 Bloggerタイトル: 【PMBOK】火星でも同じ計画でいいですか？｜ライフサイクルとテーラリング
 検索向け説明文: 馬木まきと支援AIがライフサイクルとテーラリングを火星救出の仮想ケースで学ぶPMBOK入門。
 ラベル: PMBOK, PMP, CAPM, ライフサイクルとテーラリング
-slug: pmbok-tailoring
-ステータス: drafted（第3稿・校正校閲反映、公開前確認待ち）
+slug: 008-pmbok-tailoring
+ステータス: drafted（第4稿・公開前確認待ち）
 アイキャッチ案: 管制室の馬木まきと支援AI、方式比較表（暫定）を題材にした横長16:9の独自イラスト。
 対応ECO: P-II-1,C1-1,C2-1,C3-1（編集上の対応、公式ECO照合）
 共通資料版: v1.1
@@ -20,6 +22,7 @@ CSSは blog/css/blogger-dialogue.css をBloggerのテーマ追加CSSに設定。
 <p>以前うまくいったプロジェクトの手順を、そのまま新しいプロジェクトに使えば成功するでしょうか。毎回同じ形式の計画書を作っても、仕事の性質が違えば役に立たない場合があります。今回はプロジェクト・ライフサイクルと開発アプローチ、状況に合わせて管理方法を調整するテーラリングを学びます。</p>
 <p class="pmbok-note"><small>映画『オデッセイ』の設定に着想を得た架空の地上準備チームの物語です。以下の計画や会話は独自教材です。</small></p>
 <h2>物語：前の任務の計画書をコピーすれば安心？</h2>
+<p class="pmbok-note"><strong>映画との接点：</strong>火星上の状況と地上の開発環境は異なります。同じ手順を両方に適用するのではなく、変更可能な範囲や不確実性に応じて方法を選ぶ必要があります。以下は本連載の架空事例です。</p>
 <p>地上準備の管理方法を決めることになった馬木まきは、過去の任務で使われた計画書を見つけました。要求、設計、構築、検証、引渡しという順番がきれいに整理されています。まきは「前の計画書があるなら、これを使えば大丈夫」と考えました。</p>
 <p>しかし利用者の意見を聞いてみると、新しい支援画面の使いやすい配置は、試してみなければ分からないようです。初めからすべてを決めると、完成時に期待との違いが見つかるかもしれません。一方、検証担当者は、必要な確認の対象と受入条件を事前に明確にしておきたいと考えています。二つの仕事は、同じ進め方が最適とは限らないようです。</p>
 <div class="dialogue" role="group" aria-label="馬木まきと支援AIの会話"><div class="dialogue-line dialogue-line--maki"><img class="dialogue-avatar" src="https://raw.githubusercontent.com/kotadymo/pmbok-zine/main/blog/assets/characters/maki-icon.png" alt="馬木まきのアイコン" width="66" height="66" loading="lazy" decoding="async"><div class="dialogue-bubble"><p class="dialogue-message"><strong>馬木まき：</strong>過去の計画書に従って、最初に画面の設計を全部決めてしまえばいいですよね？</p></div></div>
@@ -60,6 +63,7 @@ CSSは blog/css/blogger-dialogue.css をBloggerのテーマ追加CSSに設定。
 <p>社内ポータルを更新する際、既存データの移行や切替日は他の業務と調整して計画的に管理し、利用者向けの画面は小さく試して改善する方法が考えられます。両者に共通するセキュリティや情報管理の規程は維持します。過去の移行手順や教訓を再利用しながら、新しい製品や現在の組織の条件に合うよう調整します。</p>
 <p>PMPの状況判断問題では、予測型と適応型のどちらが優れているかを一律に決めず、要求の不確実性、関係者、制約、価値に照らして適切な進め方を考えます。CAPMでは三つの方式とEEF・OPAを具体例で区別できるようにしましょう。</p>
 <h2>理解度チェック</h2><div class="pmbok-quiz"><p><strong>問題1：</strong>利用者の反応によって画面の要求が変わりやすい一方、正式な検証と引渡しの条件は厳密です。適切な管理方法は？</p><ol type="A"><li>最初の画面仕様を一切変更できないようにする</li><li>以前の案件と同じ方式を無条件で使う</li><li>適応型を選んで正式な検証を省略する</li><li>それぞれの特性に合う方式を組み合わせ、受渡し条件を明確にする</li></ol><details><summary>正解と解説を見る</summary><p><strong>正解：</strong>D</p><p>Dは状況に合わせて方式を選ぶ例です。Aは学習を妨げ、Bは現在の条件を未評価、Cは必要な検証を省略しています。</p></details></div><div class="pmbok-quiz"><p><strong>問題2：</strong>次のうち組織のプロセス資産（OPA）の例は？</p><ol type="A"><li>外部の法規制</li><li>市場の変化</li><li>組織内で保存された過去案件の教訓</li><li>為替の動向</li></ol><details><summary>正解と解説を見る</summary><p><strong>正解：</strong>C</p><p>Cは組織が再利用できる知識資産です。A、B、Dはプロジェクトに影響する環境要因（EEF）の例です。</p></details></div>
+<div class="pmbok-quiz"><p><strong>問題3（状況判断）：</strong>法令上の検査は固定だが、利用者画面の要求は変わりやすい。進め方は？</p><ol type="A"><li>検査の承認条件を維持し、画面は短い反復で利用者の意見を得る</li><li>すべてを同じ反復で処理し検査を省く</li><li>画面の変更を一切認めない</li><li>管理方法を決めず作業を始める</li></ol><details><summary>正解と解説を見る</summary><p><strong>正解：</strong>A</p><p>テーラリングは制約を無視することではなく、必要な統制と学習の方法を組み合わせる判断です。</p></details></div>
 <h2>まとめ：方法を目的に合わせて選ぼう</h2><ul><li>プロジェクト・ライフサイクル、製品ライフサイクル、開発アプローチは区別します。</li><li>予測型・適応型・ハイブリッドは状況と制約に合わせて選びます。</li><li>EEFとOPAを確認し、必須条件を守りながらテーラリングを継続します。</li></ul><p>まきは以前の計画書をコピーする代わりに、今回の仕事に合う進め方を考え始めました。次回は「私の上司は一体誰なんですか！？」。組織構造とPMOの役割を学びます。</p>
 <!-- 前後記事・目次へのリンクは公開URL確定後に追加 -->
 <aside><h3>参考情報</h3><ul><li><a href="https://www.pmi.org/standards/pmbok">PMI：PMBOK Guide（第8版の原則・公開概要）</a></li><li><a href="https://www.20thcenturystudios.com/movies/the-martian">映画『オデッセイ』公式紹介</a></li><li><a href="https://www.pmi.org/certifications/project-management-pmp/new-exam">PMI：PMP試験</a></li><li><a href="https://www.pmi.org/certifications/certified-associate-capm">PMI：CAPM試験</a></li></ul><p><small>非公式の学習記事です。映画の権利者・PMIの公認や監修は受けていません。公式公開概要を参照した独自解説であり、原典の詳細は公式資料で確認してください。</small></p></aside></article>

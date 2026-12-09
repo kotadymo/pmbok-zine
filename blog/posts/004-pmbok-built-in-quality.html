@@ -1,11 +1,13 @@
 <!--
 Blogger投稿管理メモ（公開時は削除）
 記事番号: 004
+ファイル名: 004-pmbok-built-in-quality.html
+パーマリンク: 004-pmbok-built-in-quality
 Bloggerタイトル: 【PMBOK】早く作るだけではダメ！｜品質を組み込む原則
 検索向け説明文: 映画『オデッセイ』に着想を得たケースで品質を組み込む原則を解説。馬木まきと支援AIとともに品質の作り込み、早期フィードバック、欠陥予防を学びます。
 ラベル: PMBOK, PMP, CAPM, 品質を組み込む原則
-slug: pmbok-built-in-quality
-ステータス: drafted（第3稿・校正校閲反映、公開前確認待ち）
+slug: 004-pmbok-built-in-quality
+ステータス: drafted（第4稿・公開前確認待ち）
 アイキャッチ案: 管制室で馬木まきと支援AIが品質方針案を確認する。16:9、公式画像なし。
 対応ECO: P-II-7, C2-2（編集上の対応、公式ECO照合）
 共通資料版: v1.1（憲章承認前）
@@ -20,6 +22,7 @@ CSSは blog/css/blogger-dialogue.css をBloggerのテーマ追加CSSに設定。
 <p>締切が迫ってくると、「確認は最後にまとめてやろう」と考えたくなることがあります。しかし、完成直前になって根本的な間違いが見つかれば、それまでに作ったものを大きく修正しなければなりません。今回は、早く作ることと品質を守ることをどう両立するかを考えます。</p>
 <p class="pmbok-note"><small>映画『オデッセイ』に着想を得た架空の地上準備の物語です。実際の映画や宇宙開発の品質管理手続を再現するものではありません。</small></p>
 <h2>物語：完成直前に見つかった表示の間違い</h2>
+<p class="pmbok-note"><strong>映画との接点：</strong>映画の補給計画では、地上での準備と実際に目的を達成できることが別の問題になります。教材ではこの違いを、完成後の検査だけに頼らない設計の例に置き換えます。以下は本連載の架空事例です。</p>
 <p>地球側で救出を支えるため、馬木まきのチームは状況確認用の画面を検討しています。画面には関係者が必要とする情報が表示される予定です。ある技術者は、まず画面を一通り作ってから、最後にまとめて検証担当へ渡す方法を提案しました。途中で何度も確認するより、集中して作ったほうが早いと考えたのです。</p>
 <p>まきは賛成しかけましたが、検証担当者が以前の模擬データを使って作った小さな画面を見せてくれました。そこには数字がきれいに並んでいます。しかし、数値の単位が利用者の想定と異なっていました。もし画面のほかの部分でも同じ解釈を使っていれば、修正箇所は一つでは済みません。設計書や操作説明も変更する必要が出てくるでしょう。</p>
 <div class="dialogue" role="group" aria-label="馬木まきと支援AIの会話"><div class="dialogue-line dialogue-line--maki"><img class="dialogue-avatar" src="https://raw.githubusercontent.com/kotadymo/pmbok-zine/main/blog/assets/characters/maki-icon.png" alt="馬木まきのアイコン" width="66" height="66" loading="lazy" decoding="async"><div class="dialogue-bubble"><p class="dialogue-message"><strong>馬木まき：</strong>見た目はちゃんと完成しているのに、数字の意味が違うなんて気づきませんでした。最後の試験で見つければいいんじゃないですか？</p></div></div>
@@ -55,6 +58,7 @@ CSSは blog/css/blogger-dialogue.css をBloggerのテーマ追加CSSに設定。
 <p>社内の勤怠システムで、残業時間の計算が想定と違うことに導入直前に気づいたらどうでしょう。計算処理だけでなく、集計画面、給与システムとの連携、説明資料も修正する必要が出てくるかもしれません。利用者と人事担当が計算ルールを先に確認し、代表的なケースを小さく試すことで、認識の違いを早く発見できます。</p>
 <p>もちろん、個別の計算が正しくても他のシステムとの連携が正しいとは限りません。最後には必要な統合検証を行い、正式に引き渡せる状態か確認します。PMPやCAPMでも、品質を確保する方法を単なる最終検査と考えず、要求、予防、確認、改善がつながっていることを理解しましょう。</p>
 <h2>理解度チェック</h2><div class="pmbok-quiz"><p><strong>問題1：</strong>要求の単位が利用者と技術者の間で異なることが設計前に分かりました。適切な対応は？</p><ol type="A"><li>最終試験で確認することにする</li><li>利用者と技術者で単位・意味を合意し設計へ反映する</li><li>画面の機能数を増やして補う</li><li>試験を減らして日程を確保する</li></ol><details><summary>正解と解説を見る</summary><p><strong>正解：</strong>B</p><p>Bは後工程への誤りの波及を防ぐ予防です。Aは認識の違いを残し、Cは要求の解決にならず、Dは品質条件を損なうおそれがあります。</p></details></div><div class="pmbok-quiz"><p><strong>問題2：</strong>途中のレビューで欠陥が見つからなかったとき、引渡し前に必要な統合試験はどうする？</p><ol type="A"><li>予定どおり実施し、組み合わせた状態と受入条件を確認する</li><li>個別レビューの記録だけで代替する</li><li>利用者の感想だけで判断する</li><li>費用が余っている場合のみ実施する</li></ol><details><summary>正解と解説を見る</summary><p><strong>正解：</strong>A</p><p>Aが適切です。BとCは異なる確認対象を混同し、Dは必要な検証を費用の余りに依存させています。</p></details></div>
+<div class="pmbok-quiz"><p><strong>問題3（状況判断）：</strong>表示の誤りが結合試験で繰り返し見つかった。再発を減らす施策は？</p><ol type="A"><li>要求・設計レビューと早期の自動検証を追加し効果を測る</li><li>最終検査の担当者だけを増やす</li><li>検出された不具合をすべて運用へ引き継ぐ</li><li>試験の合格条件を緩める</li></ol><details><summary>正解と解説を見る</summary><p><strong>正解：</strong>A</p><p>原因が上流工程にあれば、後工程で検出するだけでは手戻りが続きます。予防と検証を組み合わせます。</p></details></div>
 <h2>まとめ：品質は最後に付け足すものではない</h2><ul><li>品質は機能数や豪華さではなく、要求への適合を考えます。</li><li>予防と検査を組み合わせ、早い段階から確認します。</li><li>必要な最終検証や独立確認を省略しません。</li></ul><p>まきは、確認のための時間も計画に含めることを提案しました。次回は「誰かが決めてくれると思っていました」。責任あるリーダーシップについて考えます。</p>
 <!-- 前後記事・目次へのリンクは公開URL確定後に追加 -->
 <aside><h3>参考情報</h3><ul><li><a href="https://www.pmi.org/standards/pmbok">PMI：PMBOK Guide（第8版の原則・公開概要）</a></li><li><a href="https://www.20thcenturystudios.com/movies/the-martian">映画『オデッセイ』公式紹介</a></li><li><a href="https://www.pmi.org/certifications/project-management-pmp/new-exam">PMI：PMP試験</a></li><li><a href="https://www.pmi.org/certifications/certified-associate-capm">PMI：CAPM試験</a></li></ul><p><small>非公式の学習記事です。映画の権利者・PMIの公認や監修は受けていません。公式公開概要を参照した独自解説であり、原典の詳細は公式資料で確認してください。</small></p></aside></article>
