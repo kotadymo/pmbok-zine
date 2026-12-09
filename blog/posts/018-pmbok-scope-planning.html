@@ -12,7 +12,7 @@ slug: 018-pmbok-scope-planning
 対応ECO: P-II-2,P-III-3,C1-1,C2-1（編集上の対応、公式ECO照合）
 共通資料版: v1.1
 出典確認日: 2026-12-09（公式公開情報・ECO。原典本文の詳細照合は保留）
-公開前に原典・表示・画像・リンクを確認。
+有償原典との逐文照合は対象外。公開前に表示・画像・リンクを確認。
 CSSは blog/css/blogger-dialogue.css をBloggerのテーマ追加CSSに設定。
 吹き出しはITIL 5編のDOMを踏襲。画像URLは登録済みGitHub rawを試作用に採用、公開前にBlogger配信URLへ差替え可能。
 アイキャッチは完成後にfigureを挿入。未確定リンクや画像URLを公開しない。
@@ -51,8 +51,8 @@ CSSは blog/css/blogger-dialogue.css をBloggerのテーマ追加CSSに設定。
     <div class="dialogue-line dialogue-line--ai">
       <img class="dialogue-avatar" src="https://raw.githubusercontent.com/kotadymo/pmbok-zine/main/blog/assets/characters/ai-icon.png" alt="支援AIのアイコン" width="66" height="66" loading="lazy" decoding="async">
       <div class="dialogue-bubble"><p class="dialogue-message"><strong>支援AI：</strong>それなら期待のずれを防ぎやすくなります。</p></div></div>
-<div class="dialogue-line dialogue-line--maki"><img class="dialogue-avatar" src="https://raw.githubusercontent.com/kotadymo/pmbok-zine/main/blog/assets/characters/maki-icon.png" alt="馬木まきのアイコン" width="66" height="66" loading="lazy" decoding="async"><div class="dialogue-bubble"><p class="dialogue-message"><strong>馬木まき：</strong>対象外と書くと、協力したくないみたいに見えませんか？</p></div></div>
-<div class="dialogue-line dialogue-line--ai"><img class="dialogue-avatar" src="https://raw.githubusercontent.com/kotadymo/pmbok-zine/main/blog/assets/characters/ai-icon.png" alt="支援AIのアイコン" width="66" height="66" loading="lazy" decoding="async"><div class="dialogue-bubble"><p class="dialogue-message"><strong>支援AI：</strong>誰が担当するのかを確認するための境界です。別の案件との受渡しも整理しましょう。</p></div></div></div>
+<div class="dialogue-line dialogue-line--maki"><img class="dialogue-avatar" src="https://raw.githubusercontent.com/kotadymo/pmbok-zine/main/blog/assets/characters/maki-icon.png" alt="馬木まきのアイコン" width="66" height="66" loading="lazy" decoding="async"><div class="dialogue-bubble"><p class="dialogue-message"><strong>馬木まき：</strong>便利そうな機能を頼まれたら、すぐ引き受ける前に今回の範囲と優先順位を見直します。</p></div></div>
+<div class="dialogue-line dialogue-line--ai"><img class="dialogue-avatar" src="https://raw.githubusercontent.com/kotadymo/pmbok-zine/main/blog/assets/characters/ai-icon.png" alt="支援AIのアイコン" width="66" height="66" loading="lazy" decoding="async"><div class="dialogue-bubble"><p class="dialogue-message"><strong>支援AI：</strong>そのうえで価値と影響を整理し、必要なら変更を提案しましょう。範囲を守ることと新しい要望を無視することは違います。</p></div></div></div>
   <h2>スコープ計画とは？</h2>
   <p>スコープ（Scope）は対象範囲です。製品スコープ（Product Scope）は成果物の機能・特性、プロジェクトスコープ（Project Scope）はその成果物を提供するために行う作業を指します。スコープ記述書では成果物、受入条件、対象外、制約などを明確にします。予測型では承認されたスコープ記述書、WBS（Work Breakdown Structure：作業分解構成図）、WBS辞書がスコープ基準を構成する典型的な例です。</p>
   <h3>基本の考え方</h3>
@@ -60,7 +60,7 @@ CSSは blog/css/blogger-dialogue.css をBloggerのテーマ追加CSSに設定。
   <h2>製品スコープとプロジェクトスコープ</h2><p>製品スコープ（Product Scope）は製品やサービスが備える機能・特徴に関係します。例えば状況一覧、異常通知、外部データ連携です。プロジェクトスコープ（Project Scope）は成果物を提供するために必要な仕事です。要求の合意、設計、調達、試作、検証、引継ぎ準備も含みます。画面そのものに表示されない仕事でも、引渡しに必要なら範囲に含まれます。二つを混同すると、見積りの対象から検証や教育が抜けることがあります。</p>
 <h2>範囲の境界を言葉にする</h2><p>スコープ記述では主要な成果物、受入条件、対象外の事項、前提や制約を明確にします。地上支援の成果物を渡すことと実際の宇宙飛行や医療、宇宙船設計を担当することは別です。対象外と書くことは、その仕事が不要という意味ではありません。別の責任者や案件が担うことを明確にし、必要な連携を計画するためです。</p>
 <h2>スコープ管理計画と基準</h2><p>スコープ管理計画は範囲をどう定義し、確認し、変更を管理するかを定めます。予測型の管理では承認されたスコープ記述書、WBS、WBS辞書をスコープ基準として扱う考え方があります。今は要求と範囲を整理し、後続のWBSで仕事を具体化します。要求が変わる場合は価値、費用、日程、品質、リスクを評価し必要な承認を受けます。合意なしに作業を増やすスコープ・クリープを防ぐ一方、有益な変更を拒否することが目的ではありません。</p>
-<h2>火星救出プロジェクトに適用する</h2>
+<h2>合意した範囲を基準に変更を判断する</h2>
   <p>まきが作成した教材用の管理資料を、内容ごとに見てみましょう。</p>
   <div class="table-scroll" role="region" aria-label="SC-01" tabindex="0">
     <table><caption>SC-01（架空）</caption><thead><tr><th scope="col">項目</th><th scope="col">内容</th></tr></thead><tbody><tr><th scope="row">目的</th><td>検証済み地上支援成果物を引き渡す</td></tr><tr><th scope="row">製品範囲</th><td>REQ-01〜04の成果物</td></tr><tr><th scope="row">作業範囲</th><td>要求合意・設計・調達・構築・検証・引渡し準備</td></tr><tr><th scope="row">対象外</th><td>実際の飛行・医療・宇宙船設計・長期運用</td></tr><tr><th scope="row">制約</th><td>安全確認省略不可</td></tr></tbody></table>

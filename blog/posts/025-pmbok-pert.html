@@ -12,7 +12,7 @@ slug: 025-pmbok-pert
 対応ECO: P-II-8,P-III-5,C2-2（編集上の対応、公式ECO照合）
 共通資料版: v1.1
 出典確認日: 2026-12-09（公式公開情報・ECO。原典本文の詳細照合は保留）
-公開前に原典・表示・画像・リンクを確認。
+有償原典との逐文照合は対象外。公開前に表示・画像・リンクを確認。
 CSSは blog/css/blogger-dialogue.css をBloggerのテーマ追加CSSに設定。
 吹き出しはITIL 5編のDOMを踏襲。画像URLは登録済みGitHub rawを試作用に採用、公開前にBlogger配信URLへ差替え可能。
 アイキャッチは完成後にfigureを挿入。未確定リンクや画像URLを公開しない。
@@ -50,8 +50,8 @@ CSSは blog/css/blogger-dialogue.css をBloggerのテーマ追加CSSに設定。
     <div class="dialogue-line dialogue-line--ai">
       <img class="dialogue-avatar" src="https://raw.githubusercontent.com/kotadymo/pmbok-zine/main/blog/assets/characters/ai-icon.png" alt="支援AIのアイコン" width="66" height="66" loading="lazy" decoding="async">
       <div class="dialogue-bubble"><p class="dialogue-message"><strong>支援AI：</strong>その通りです。前提を記録し、不確実性を管理しましょう。</p></div></div>
-<div class="dialogue-line dialogue-line--maki"><img class="dialogue-avatar" src="https://raw.githubusercontent.com/kotadymo/pmbok-zine/main/blog/assets/characters/maki-icon.png" alt="馬木まきのアイコン" width="66" height="66" loading="lazy" decoding="async"><div class="dialogue-bubble"><p class="dialogue-message"><strong>馬木まき：</strong>三つの数字を平均すれば、それで必ず終わる日数になりますか？</p></div></div>
-<div class="dialogue-line dialogue-line--ai"><img class="dialogue-avatar" src="https://raw.githubusercontent.com/kotadymo/pmbok-zine/main/blog/assets/characters/ai-icon.png" alt="支援AIのアイコン" width="66" height="66" loading="lazy" decoding="async"><div class="dialogue-bubble"><p class="dialogue-message"><strong>支援AI：</strong>いいえ。期待値は不確実性を整理するための数字です。確約や最悪時の上限ではありません。</p></div></div></div>
+<div class="dialogue-line dialogue-line--maki"><img class="dialogue-avatar" src="https://raw.githubusercontent.com/kotadymo/pmbok-zine/main/blog/assets/characters/maki-icon.png" alt="馬木まきのアイコン" width="66" height="66" loading="lazy" decoding="async"><div class="dialogue-bubble"><p class="dialogue-message"><strong>馬木まき：</strong>悲観値が大きいのは、試験設備の順番待ちがあるからかもしれません。予約を確保できたら見積りも見直せますね。</p></div></div>
+<div class="dialogue-line dialogue-line--ai"><img class="dialogue-avatar" src="https://raw.githubusercontent.com/kotadymo/pmbok-zine/main/blog/assets/characters/ai-icon.png" alt="支援AIのアイコン" width="66" height="66" loading="lazy" decoding="async"><div class="dialogue-bubble"><p class="dialogue-message"><strong>支援AI：</strong>そのとおりです。平均を出すだけでなく、悲観的な条件を減らせないか考えましょう。</p></div></div></div>
   <h2>PERT・三点見積りとは？</h2>
   <p>三点見積り（Three-point Estimating）は楽観値O（Optimistic）、最可能値M（Most Likely）、悲観値P（Pessimistic）を使います。三角分布に基づく単純平均は(O＋M＋P)/3です。PERT（Program Evaluation and Review Technique）でよく用いられる加重平均は(O＋4M＋P)/6で、最可能値を重くします。どの式を使うかは前提と目的によります。</p>
   <h3>基本の考え方</h3>
@@ -61,7 +61,7 @@ CSSは blog/css/blogger-dialogue.css をBloggerのテーマ追加CSSに設定。
 <h2>標準偏差は何を意味する？</h2><p>古典的PERTの標準偏差の近似は（P−O）÷6です。本ケースでは（6−2）÷6＝0.667日程度です。標準偏差は不確実性の広がりを表す一つの目安で、期待値が同じでも悲観値と楽観値の差が大きければ値が大きくなります。これだけで必ず何日以内に完了するかは判断できません。活動間の相関や資源制約、経路の変化を考慮する必要があり、分布の仮定なしに確率を断定しないようにします。</p>
 <h2>見積りを計画にどう使う？</h2><p>まきはDの計画期間として4日を暫定採用し、三つの想定と計算の根拠を残します。悲観的な条件が現れた場合には、残作業の見積りを更新して関連作業への影響を確認します。余裕や予備を設定する場合は、不確実性の性質に応じて検討し、同じリスクを重複して計上しないようにします。</p>
 <div class="table-scroll" role="region" aria-label="悲観値による期待値の変化" tabindex="0"><table><caption>悲観値による期待値の変化</caption><thead><tr><th scope="col">O・M・P（日）</th><th scope="col">三角平均（日）</th><th scope="col">PERT（日）</th></tr></thead><tbody><tr><th scope="row">2・4・6</th><td>4.00</td><td>4.00</td></tr><tr><th scope="row">2・4・10</th><td>5.33</td><td>4.67</td></tr><tr><th scope="row">2・4・16</th><td>7.33</td><td>5.67</td></tr></tbody></table></div>
-<h2>火星救出プロジェクトに適用する</h2>
+<h2>見積りの前提を救出準備に使う</h2>
   <p>まきが作成した教材用の管理資料を、内容ごとに見てみましょう。</p>
   <div class="table-scroll" role="region" aria-label="EST-02（D=4日）" tabindex="0">
     <table><caption>EST-02（D=4日）（架空）</caption><thead><tr><th scope="col">項目</th><th scope="col">内容</th></tr></thead><tbody><tr><th scope="row">楽観値O</th><td>2日</td></tr><tr><th scope="row">最可能値M</th><td>4日</td></tr><tr><th scope="row">悲観値P</th><td>6日</td></tr><tr><th scope="row">三角平均</th><td>(2＋4＋6)/3＝4日</td></tr><tr><th scope="row">PERT期待値</th><td>(2＋4×4＋6)/6＝4日</td></tr><tr><th scope="row">標準偏差</th><td>(6−2)/6≒0.667日</td></tr></tbody></table>

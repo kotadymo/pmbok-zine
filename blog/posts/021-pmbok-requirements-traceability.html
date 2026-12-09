@@ -12,7 +12,7 @@ slug: 021-pmbok-requirements-traceability
 対応ECO: P-I-6,P-II-2,P-III-3,C4-3,C4-6（編集上の対応、公式ECO照合）
 共通資料版: v1.1
 出典確認日: 2026-12-09（公式公開情報・ECO。原典本文の詳細照合は保留）
-公開前に原典・表示・画像・リンクを確認。
+有償原典との逐文照合は対象外。公開前に表示・画像・リンクを確認。
 CSSは blog/css/blogger-dialogue.css をBloggerのテーマ追加CSSに設定。
 吹き出しはITIL 5編のDOMを踏襲。画像URLは登録済みGitHub rawを試作用に採用、公開前にBlogger配信URLへ差替え可能。
 アイキャッチは完成後にfigureを挿入。未確定リンクや画像URLを公開しない。
@@ -51,8 +51,8 @@ CSSは blog/css/blogger-dialogue.css をBloggerのテーマ追加CSSに設定。
     <div class="dialogue-line dialogue-line--ai">
       <img class="dialogue-avatar" src="https://raw.githubusercontent.com/kotadymo/pmbok-zine/main/blog/assets/characters/ai-icon.png" alt="支援AIのアイコン" width="66" height="66" loading="lazy" decoding="async">
       <div class="dialogue-bubble"><p class="dialogue-message"><strong>支援AI：</strong>変更の承認や証拠の状態も併せて管理します。</p></div></div>
-<div class="dialogue-line dialogue-line--maki"><img class="dialogue-avatar" src="https://raw.githubusercontent.com/kotadymo/pmbok-zine/main/blog/assets/characters/maki-icon.png" alt="馬木まきのアイコン" width="66" height="66" loading="lazy" decoding="async"><div class="dialogue-bubble"><p class="dialogue-message"><strong>馬木まき：</strong>表に試験番号が載ったら、要求が満たされたことになるんですか？</p></div></div>
-<div class="dialogue-line dialogue-line--ai"><img class="dialogue-avatar" src="https://raw.githubusercontent.com/kotadymo/pmbok-zine/main/blog/assets/characters/ai-icon.png" alt="支援AIのアイコン" width="66" height="66" loading="lazy" decoding="async"><div class="dialogue-bubble"><p class="dialogue-message"><strong>支援AI：</strong>番号はつながりを示すものです。試験の実施結果と証拠、正式な受入の状態を別々に確認します。</p></div></div></div>
+<div class="dialogue-line dialogue-line--maki"><img class="dialogue-avatar" src="https://raw.githubusercontent.com/kotadymo/pmbok-zine/main/blog/assets/characters/maki-icon.png" alt="馬木まきのアイコン" width="66" height="66" loading="lazy" decoding="async"><div class="dialogue-bubble"><p class="dialogue-message"><strong>馬木まき：</strong>試験が合格していても、要求が変わったらどの証拠を見直すか分かるようにしておきます。</p></div></div>
+<div class="dialogue-line dialogue-line--ai"><img class="dialogue-avatar" src="https://raw.githubusercontent.com/kotadymo/pmbok-zine/main/blog/assets/characters/ai-icon.png" alt="支援AIのアイコン" width="66" height="66" loading="lazy" decoding="async"><div class="dialogue-bubble"><p class="dialogue-message"><strong>支援AI：</strong>要求番号だけでは足りません。版と関連する設計・検証結果も追えるようにしましょう。</p></div></div></div>
   <h2>要求トレーサビリティとは？</h2>
   <p>要求トレーサビリティ（Requirements Traceability）は、要求の出典から実装・検証・受入までの関係を追えるようにすることです。要求トレーサビリティマトリクス（RTM）はその対応を表で管理する方法です。前向きの追跡は要求がどこで実現されるか、後向きの追跡は成果物や試験がどの要求に由来するかを確認します。</p>
   <h3>基本の考え方</h3>
@@ -60,7 +60,7 @@ CSSは blog/css/blogger-dialogue.css をBloggerのテーマ追加CSSに設定。
   <h2>トレーサビリティは双方向に考える</h2><p>要求トレーサビリティ（Requirements Traceability）は要求の出所から関連する設計・成果物・試験・受入などへの関係を追えるようにすることです。要求から試験へたどれば確認漏れを見つけやすくなります。反対に試験や機能から要求へ戻れば、なぜその仕事を行うか説明できます。目的と結びつかない機能が見つかったら、不要と即断せず記録漏れか余分な仕事かを関係者と確認します。</p>
 <h2>RTMの使い方</h2><p>要求トレーサビリティマトリクス（RTM）は要求ID、出所、関連する作業や成果物、確認方法、状態などを整理します。異常通知REQ-02は試作・構築Dと統合検証Eに関係し、証拠としてT-02を予定しています。変更提案が出れば関連作業と試験への影響を調べられます。複数の要求が同じ成果物に関係したり、一つの要求が複数の試験で確認されたりするため、一対一とは限りません。</p>
 <h2>記録の状態を管理する</h2><p>試験IDが表に載っていることは試験が合格したことを意味しません。計画、未実施、実施済み、確認済み、正式受入などを区別し、証拠と判断者を確認します。変更が承認されたときは最新版を更新し、以前の要求や証拠との関係も残します。第059話ではこの表を変更要求に合わせて更新する場面を扱います。表の作成だけで終わらず、要求合意、構築、検証、引渡しの各段階で使うことが重要です。</p>
-<h2>火星救出プロジェクトに適用する</h2>
+<h2>要求変更の影響を追えるようにする</h2>
   <p>まきが作成した教材用の管理資料を、内容ごとに見てみましょう。</p>
   <div class="table-scroll" role="region" aria-label="RTM-01（初版）" tabindex="0">
     <table><caption>RTM-01（初版・架空）</caption><thead><tr><th scope="col">項目</th><th scope="col">内容</th></tr></thead><tbody><tr><th scope="row">REQ-01</th><td> B・D・E／T-01</td></tr><tr><th scope="row">REQ-02</th><td>D・E／T-02</td></tr><tr><th scope="row">REQ-03</th><td>C・D・E／T-03</td></tr><tr><th scope="row">REQ-04</th><td>F／T-04</td></tr><tr><th scope="row">優先度</th><td>01→02→03→04、全て必須</td></tr></tbody></table>

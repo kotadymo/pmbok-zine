@@ -12,7 +12,7 @@ slug: 022-pmbok-activity-dependencies
 対応ECO: P-II-8,C1-2,C2-1,C2-2（編集上の対応、公式ECO照合）
 共通資料版: v1.1
 出典確認日: 2026-12-09（公式公開情報・ECO。原典本文の詳細照合は保留）
-公開前に原典・表示・画像・リンクを確認。
+有償原典との逐文照合は対象外。公開前に表示・画像・リンクを確認。
 CSSは blog/css/blogger-dialogue.css をBloggerのテーマ追加CSSに設定。
 吹き出しはITIL 5編のDOMを踏襲。画像URLは登録済みGitHub rawを試作用に採用、公開前にBlogger配信URLへ差替え可能。
 アイキャッチは完成後にfigureを挿入。未確定リンクや画像URLを公開しない。
@@ -50,8 +50,8 @@ CSSは blog/css/blogger-dialogue.css をBloggerのテーマ追加CSSに設定。
     <div class="dialogue-line dialogue-line--ai">
       <img class="dialogue-avatar" src="https://raw.githubusercontent.com/kotadymo/pmbok-zine/main/blog/assets/characters/ai-icon.png" alt="支援AIのアイコン" width="66" height="66" loading="lazy" decoding="async">
       <div class="dialogue-bubble"><p class="dialogue-message"><strong>支援AI：</strong>この関係を明示すると日程計算の基礎になります。</p></div></div>
-<div class="dialogue-line dialogue-line--maki"><img class="dialogue-avatar" src="https://raw.githubusercontent.com/kotadymo/pmbok-zine/main/blog/assets/characters/maki-icon.png" alt="馬木まきのアイコン" width="66" height="66" loading="lazy" decoding="async"><div class="dialogue-bubble"><p class="dialogue-message"><strong>馬木まき：</strong>作業を始める条件を一覧にすれば、待つべきところと並行できるところが分かりますね。</p></div></div>
-<div class="dialogue-line dialogue-line--ai"><img class="dialogue-avatar" src="https://raw.githubusercontent.com/kotadymo/pmbok-zine/main/blog/assets/characters/ai-icon.png" alt="支援AIのアイコン" width="66" height="66" loading="lazy" decoding="async"><div class="dialogue-bubble"><p class="dialogue-message"><strong>支援AI：</strong>はい。各活動の先行関係と理由を確認しましょう。担当が違うだけでは並行できるとは限りません。</p></div></div></div>
+<div class="dialogue-line dialogue-line--maki"><img class="dialogue-avatar" src="https://raw.githubusercontent.com/kotadymo/pmbok-zine/main/blog/assets/characters/maki-icon.png" alt="馬木まきのアイコン" width="66" height="66" loading="lazy" decoding="async"><div class="dialogue-bubble"><p class="dialogue-message"><strong>馬木まき：</strong>順番を決める前に、担当者に『何が揃えば始められるか』を聞けばよさそうです。</p></div></div>
+<div class="dialogue-line dialogue-line--ai"><img class="dialogue-avatar" src="https://raw.githubusercontent.com/kotadymo/pmbok-zine/main/blog/assets/characters/ai-icon.png" alt="支援AIのアイコン" width="66" height="66" loading="lazy" decoding="async"><div class="dialogue-bubble"><p class="dialogue-message"><strong>支援AI：</strong>はい。終了を待つ必要があるのか、開始だけでよいのかを確認すると、無駄な待ち時間も見つけられます。</p></div></div></div>
   <h2>活動定義と依存関係とは？</h2>
   <p>活動定義ではワークパッケージを実行する具体的な活動を識別し、活動リストや属性を整理します。依存関係には終了開始（Finish-to-Start：FS）、開始開始（SS）、終了終了（FF）、開始終了（SF）があり、先行活動と後続活動のどの時点を関連づけるかが異なります。FSでは先行活動の終了後に後続活動が開始できます。SFは比較的まれです。</p>
   <h3>基本の考え方</h3>
@@ -61,7 +61,7 @@ CSSは blog/css/blogger-dialogue.css をBloggerのテーマ追加CSSに設定。
 <h2>依存関係の理由とリード・ラグ</h2><p>技術的に避けられない依存関係、チームが選んだ手順、外部供給者の納入条件などを区別します。ラグ（Lag）は依存する時点に待ち時間を加えること、リード（Lead）は後続活動を早めに始められるようにする時間差です。例えば資料が完成する前に確定済み部分のレビューを始める案は、必要な情報が得られることが条件です。依存関係を変更するだけで現実に作業できるわけではないため、担当者と根拠を確認します。</p>
 <h2>地上準備の依存図を読む</h2><p>Aの要求合意が済めばBの支援設計とCの外部調達を並行して開始できます。DはBの成果を必要とし、EはCとDの両方を待ちます。Cが終わっていてもDが終わっていなければEは開始できません。FはEの成果を受け取ってから始めます。この構造を整理した後、次回は各経路の長さを計算します。</p>
 <div class="table-scroll" role="region" aria-label="依存関係の比較（ラグなし）" tabindex="0"><table><caption>依存関係の比較（ラグなし）</caption><thead><tr><th scope="col">種類</th><th scope="col">Aの条件 → Bの条件</th><th scope="col">例</th></tr></thead><tbody><tr><th scope="row">FS</th><td>終了 → 開始</td><td>設計完了後に実装開始</td></tr><tr><th scope="row">SS</th><td>開始 → 開始</td><td>監視開始後に記録開始</td></tr><tr><th scope="row">FF</th><td>終了 → 終了</td><td>試験完了まで記録を終えない</td></tr><tr><th scope="row">SF</th><td>開始 → 終了</td><td>新担当の勤務開始まで旧担当は終えない</td></tr></tbody></table></div>
-<h2>火星救出プロジェクトに適用する</h2>
+<h2>作業の接続条件を確認する</h2>
   <p>まきが作成した教材用の管理資料を、内容ごとに見てみましょう。</p>
   <div class="table-scroll" role="region" aria-label="SCH-01（依存図）" tabindex="0">
     <table><caption>SCH-01（依存図）（架空）</caption><thead><tr><th scope="col">項目</th><th scope="col">内容</th></tr></thead><tbody><tr><th scope="row">A 要求合意</th><td>先行なし・3日</td></tr><tr><th scope="row">B 支援設計</th><td>Aの後・5日</td></tr><tr><th scope="row">C 外部調達</th><td>Aの後・4日</td></tr><tr><th scope="row">D 試作・構築</th><td>Bの後・4日</td></tr><tr><th scope="row">E 統合検証</th><td>CとDの後・4日</td></tr><tr><th scope="row">F 引渡し準備</th><td>Eの後・2日</td></tr></tbody></table>

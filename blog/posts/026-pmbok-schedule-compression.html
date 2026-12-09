@@ -12,7 +12,7 @@ slug: 026-pmbok-schedule-compression
 対応ECO: P-II-8,P-II-4,P-III-5（編集上の対応、公式ECO照合）
 共通資料版: v1.1
 出典確認日: 2026-12-09（公式公開情報・ECO。原典本文の詳細照合は保留）
-公開前に原典・表示・画像・リンクを確認。
+有償原典との逐文照合は対象外。公開前に表示・画像・リンクを確認。
 CSSは blog/css/blogger-dialogue.css をBloggerのテーマ追加CSSに設定。
 吹き出しはITIL 5編のDOMを踏襲。画像URLは登録済みGitHub rawを試作用に採用、公開前にBlogger配信URLへ差替え可能。
 アイキャッチは完成後にfigureを挿入。未確定リンクや画像URLを公開しない。
@@ -50,8 +50,8 @@ CSSは blog/css/blogger-dialogue.css をBloggerのテーマ追加CSSに設定。
     <div class="dialogue-line dialogue-line--ai">
       <img class="dialogue-avatar" src="https://raw.githubusercontent.com/kotadymo/pmbok-zine/main/blog/assets/characters/ai-icon.png" alt="支援AIのアイコン" width="66" height="66" loading="lazy" decoding="async">
       <div class="dialogue-bubble"><p class="dialogue-message"><strong>支援AI：</strong>安全確認を省略せず、選択肢として比較しましょう。</p></div></div>
-<div class="dialogue-line dialogue-line--maki"><img class="dialogue-avatar" src="https://raw.githubusercontent.com/kotadymo/pmbok-zine/main/blog/assets/characters/maki-icon.png" alt="馬木まきのアイコン" width="66" height="66" loading="lazy" decoding="async"><div class="dialogue-bubble"><p class="dialogue-message"><strong>馬木まき：</strong>短くできる作業なら、どこでも短くすればいいわけではないんですね。</p></div></div>
-<div class="dialogue-line dialogue-line--ai"><img class="dialogue-avatar" src="https://raw.githubusercontent.com/kotadymo/pmbok-zine/main/blog/assets/characters/ai-icon.png" alt="支援AIのアイコン" width="66" height="66" loading="lazy" decoding="async"><div class="dialogue-bubble"><p class="dialogue-message"><strong>支援AI：</strong>クリティカルパスと実行条件を確認しましょう。費用やリスク、必須の品質条件も一緒に評価します。</p></div></div></div>
+<div class="dialogue-line dialogue-line--maki"><img class="dialogue-avatar" src="https://raw.githubusercontent.com/kotadymo/pmbok-zine/main/blog/assets/characters/maki-icon.png" alt="馬木まきのアイコン" width="66" height="66" loading="lazy" decoding="async"><div class="dialogue-bubble"><p class="dialogue-message"><strong>馬木まき：</strong>早める方法を提案するとき、短縮できる日数だけでなく、手戻りや費用も並べて報告します。</p></div></div>
+<div class="dialogue-line dialogue-line--ai"><img class="dialogue-avatar" src="https://raw.githubusercontent.com/kotadymo/pmbok-zine/main/blog/assets/characters/ai-icon.png" alt="支援AIのアイコン" width="66" height="66" loading="lazy" decoding="async"><div class="dialogue-bubble"><p class="dialogue-message"><strong>支援AI：</strong>全体の完了日への効果も確認しましょう。短縮する活動がクリティカルでなければ目的を達成できない場合があります。</p></div></div></div>
   <h2>スケジュール短縮とは？</h2>
   <p>スケジュール短縮（Schedule Compression）は範囲を減らさずに期間を短くするための技法です。クラッシング（Crashing）は追加資源などで期間を短縮する方法で、追加費用と短縮効果を比較します。ファストトラッキング（Fast Tracking）は通常は順番に行う活動を可能な範囲で並行させる方法で、再作業や調整のリスクが増えることがあります。</p>
   <h3>基本の考え方</h3>
@@ -60,7 +60,7 @@ CSSは blog/css/blogger-dialogue.css をBloggerのテーマ追加CSSに設定。
 <h2>ファストトラッキング：順番を一部重ねる</h2><p>ファストトラッキング（Fast Tracking）は、通常は順番に行う活動を一部並行させて短縮する方法です。設計のうち確定済み部分から構築を始める案が考えられます。しかし未確定部分の変更が既に構築した内容に影響すれば、手戻りが発生する可能性があります。どの依存関係なら変更可能か、必要な情報がそろっているかを確認します。技術的に必須の順序や安全条件は、急いでいるという理由で省略できません。</p>
 <h2>短縮する活動を選ぶ</h2><p>本ケースのA-B-D-E-Fは18日、A-C-E-Fは13日です。Dを1日短くできる場合、前者は17日、後者は13日なので全体は17日です。Cだけを1日短縮しても前者は18日、後者は12日になり、全体は18日のままです。Cの短縮は余裕を増やせる場合がありますが、今回の完了日短縮という目的には直接つながりません。複数の経路が同時にクリティカルになれば、一つの経路だけを短くしても全体は短縮しない場合があります。</p>
 <h2>比較して判断を求める</h2><p>まきは各案について短縮できる期間、追加費用、必要な人員、依存関係の変更、手戻りのリスクを整理します。追加費用が小さい案でも、必要な人が確保できなければ実行できません。短縮によって便益が得られるか、必須条件を満たせるかを確認し、PMを通じて所定の判断を求めます。本編ではこれらを比較演習とし、18日の基準案は維持します。</p>
-<h2>火星救出プロジェクトに適用する</h2>
+<h2>短縮案の効果と代償を比較する</h2>
   <p>まきが作成した教材用の管理資料を、内容ごとに見てみましょう。</p>
   <div class="table-scroll" role="region" aria-label="SCH-ALT（別案）" tabindex="0">
     <table><caption>SCH-ALT（別案）（架空）</caption><thead><tr><th scope="col">項目</th><th scope="col">内容</th></tr></thead><tbody><tr><th scope="row">基準案</th><td>18日、D＝4日</td></tr><tr><th scope="row">別案A</th><td>Dを3日に短縮、追加2 CUと仮定、全体17日</td></tr><tr><th scope="row">別案B</th><td>Cを3日に短縮、他条件同じなら全体18日</td></tr><tr><th scope="row">別案C</th><td>BとDを一部重ねる案、技術依存・再作業リスクを評価</td></tr><tr><th scope="row">判断</th><td>いずれも未承認、第029話で承認予定のB0の案を変更しない</td></tr></tbody></table>

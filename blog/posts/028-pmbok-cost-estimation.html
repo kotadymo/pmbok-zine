@@ -12,7 +12,7 @@ slug: 028-pmbok-cost-estimation
 対応ECO: P-II-6,C1-2（編集上の対応、公式ECO照合）
 共通資料版: v1.1
 出典確認日: 2026-12-09（公式公開情報・ECO。原典本文の詳細照合は保留）
-公開前に原典・表示・画像・リンクを確認。
+有償原典との逐文照合は対象外。公開前に表示・画像・リンクを確認。
 CSSは blog/css/blogger-dialogue.css をBloggerのテーマ追加CSSに設定。
 吹き出しはITIL 5編のDOMを踏襲。画像URLは登録済みGitHub rawを試作用に採用、公開前にBlogger配信URLへ差替え可能。
 アイキャッチは完成後にfigureを挿入。未確定リンクや画像URLを公開しない。
@@ -50,8 +50,8 @@ CSSは blog/css/blogger-dialogue.css をBloggerのテーマ追加CSSに設定。
     <div class="dialogue-line dialogue-line--ai">
       <img class="dialogue-avatar" src="https://raw.githubusercontent.com/kotadymo/pmbok-zine/main/blog/assets/characters/ai-icon.png" alt="支援AIのアイコン" width="66" height="66" loading="lazy" decoding="async">
       <div class="dialogue-bubble"><p class="dialogue-message"><strong>支援AI：</strong>はい。まず見積りを積み上げ、次回は資金需要と基準を整理します。</p></div></div>
-<div class="dialogue-line dialogue-line--maki"><img class="dialogue-avatar" src="https://raw.githubusercontent.com/kotadymo/pmbok-zine/main/blog/assets/characters/maki-icon.png" alt="馬木まきのアイコン" width="66" height="66" loading="lazy" decoding="async"><div class="dialogue-bubble"><p class="dialogue-message"><strong>馬木まき：</strong>安い見積りがいいと思っていましたが、含まれる範囲を比べないといけないですね。</p></div></div>
-<div class="dialogue-line dialogue-line--ai"><img class="dialogue-avatar" src="https://raw.githubusercontent.com/kotadymo/pmbok-zine/main/blog/assets/characters/ai-icon.png" alt="支援AIのアイコン" width="66" height="66" loading="lazy" decoding="async"><div class="dialogue-bubble"><p class="dialogue-message"><strong>支援AI：</strong>はい。見積りは対象の仕事、数量、単価、仮定と一緒に記録します。</p></div></div></div>
+<div class="dialogue-line dialogue-line--maki"><img class="dialogue-avatar" src="https://raw.githubusercontent.com/kotadymo/pmbok-zine/main/blog/assets/characters/maki-icon.png" alt="馬木まきのアイコン" width="66" height="66" loading="lazy" decoding="async"><div class="dialogue-bubble"><p class="dialogue-message"><strong>馬木まき：</strong>似た案件の金額があっても、今回だけ必要な検査や設備は別に調べます。</p></div></div>
+<div class="dialogue-line dialogue-line--ai"><img class="dialogue-avatar" src="https://raw.githubusercontent.com/kotadymo/pmbok-zine/main/blog/assets/characters/ai-icon.png" alt="支援AIのアイコン" width="66" height="66" loading="lazy" decoding="async"><div class="dialogue-bubble"><p class="dialogue-message"><strong>支援AI：</strong>よいですね。比較の前提と差分を説明できれば、後で見積りを更新する理由も明確になります。</p></div></div></div>
   <h2>コスト見積りと財務とは？</h2>
   <p>コスト見積り（Cost Estimating）は、必要な資源にかかる費用を予測する活動です。直接費は対象作業に直接帰属できる費用、間接費は共通管理費など複数の活動にまたがる費用です。固定費は一定の活動量の範囲で変わらない費用、変動費は活動量に応じて変わる費用です。直接費が必ず変動費になるわけではありません。例えば特定案件専用の定額ライセンスは直接費かつ固定費になり得ます。</p>
   <h3>基本の考え方</h3>
@@ -60,7 +60,7 @@ CSSは blog/css/blogger-dialogue.css をBloggerのテーマ追加CSSに設定。
 <h2>作業単位で見積もる</h2><p>例えば独立した練習で、資料作成3人日、単価2 CU/人日なら6 CUです。ライセンスが4 CUなら合わせて10 CUになります。ただし本編の活動費用の内訳は未設定です。数量に単価を掛けるパラメトリック見積りや、分解した作業を積み上げるボトムアップ見積りを使い、過去実績や専門家判断も参考にします。共通費を各班が重複して見積もらないよう、集計のルールを決めます。</p>
 <h2>投資の価値と費用は同じではない</h2><p>費用は使う資源の金額、投資評価は将来得られる価値との比較です。別演習として現在100 CUを使い、1年後110 CUを得られると仮定し、割引率5％ならNPVは−100＋110÷1.05＝約4.76 CUです。将来の金額を現在価値に換算する考え方で、仮定が変われば結果も変わります。安全や必須条件を金額だけで相殺して判断するための計算ではありません。</p>
 <h2>支払時期も計画する</h2><p>費用が100 CUと分かっても、そのすべてを日0に用意する必要があるとは限りません。契約の前払い、検収後の支払い、人員の費用が発生する時期などを確認します。費用の認識と現金支払時期は異なることがあります。作業費の内訳と、資金をいつ確保する必要があるかを別に整理しておくと、予算内でも資金不足になる事態を防ぎやすくなります。</p>
-<h2>火星救出プロジェクトに適用する</h2>
+<h2>見積りの根拠と不確実性を記録する</h2>
   <p>まきが作成した教材用の管理資料を、内容ごとに見てみましょう。</p>
   <div class="table-scroll" role="region" aria-label="COST-01（見積）" tabindex="0">
     <table><caption>COST-01（見積）（架空）</caption><thead><tr><th scope="col">項目</th><th scope="col">内容</th></tr></thead><tbody><tr><th scope="row">A 要求合意</th><td>10 CU</td></tr><tr><th scope="row">B 支援設計</th><td>20 CU</td></tr><tr><th scope="row">C 外部調達</th><td>15 CU</td></tr><tr><th scope="row">D 試作・構築</th><td>25 CU</td></tr><tr><th scope="row">E 統合検証</th><td>20 CU</td></tr><tr><th scope="row">F 引渡し準備</th><td>10 CU</td></tr><tr><th scope="row">作業費合計</th><td>100 CU</td></tr></tbody></table>

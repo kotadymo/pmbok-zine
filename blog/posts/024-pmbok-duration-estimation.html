@@ -12,7 +12,7 @@ slug: 024-pmbok-duration-estimation
 対応ECO: P-II-1,P-II-8,C1-2（編集上の対応、公式ECO照合）
 共通資料版: v1.1
 出典確認日: 2026-12-09（公式公開情報・ECO。原典本文の詳細照合は保留）
-公開前に原典・表示・画像・リンクを確認。
+有償原典との逐文照合は対象外。公開前に表示・画像・リンクを確認。
 CSSは blog/css/blogger-dialogue.css をBloggerのテーマ追加CSSに設定。
 吹き出しはITIL 5編のDOMを踏襲。画像URLは登録済みGitHub rawを試作用に採用、公開前にBlogger配信URLへ差替え可能。
 アイキャッチは完成後にfigureを挿入。未確定リンクや画像URLを公開しない。
@@ -50,8 +50,8 @@ CSSは blog/css/blogger-dialogue.css をBloggerのテーマ追加CSSに設定。
     <div class="dialogue-line dialogue-line--ai">
       <img class="dialogue-avatar" src="https://raw.githubusercontent.com/kotadymo/pmbok-zine/main/blog/assets/characters/ai-icon.png" alt="支援AIのアイコン" width="66" height="66" loading="lazy" decoding="async">
       <div class="dialogue-bubble"><p class="dialogue-message"><strong>支援AI：</strong>不確実性を含む見積りは次回の三点見積りで扱います。</p></div></div>
-<div class="dialogue-line dialogue-line--maki"><img class="dialogue-avatar" src="https://raw.githubusercontent.com/kotadymo/pmbok-zine/main/blog/assets/characters/maki-icon.png" alt="馬木まきのアイコン" width="66" height="66" loading="lazy" decoding="async"><div class="dialogue-bubble"><p class="dialogue-message"><strong>馬木まき：</strong>数字の根拠を知らないと、条件が変わったとき見直せませんね。</p></div></div>
-<div class="dialogue-line dialogue-line--ai"><img class="dialogue-avatar" src="https://raw.githubusercontent.com/kotadymo/pmbok-zine/main/blog/assets/characters/ai-icon.png" alt="支援AIのアイコン" width="66" height="66" loading="lazy" decoding="async"><div class="dialogue-bubble"><p class="dialogue-message"><strong>支援AI：</strong>はい。工数、期間、資源の稼働、見積りの対象と不確実性を分けて確認しましょう。</p></div></div></div>
+<div class="dialogue-line dialogue-line--maki"><img class="dialogue-avatar" src="https://raw.githubusercontent.com/kotadymo/pmbok-zine/main/blog/assets/characters/maki-icon.png" alt="馬木まきのアイコン" width="66" height="66" loading="lazy" decoding="async"><div class="dialogue-bubble"><p class="dialogue-message"><strong>馬木まき：</strong>専門家が二人いても、二人とも毎日8時間使えるとは限りませんね。稼働表を見てから期間を計算します。</p></div></div>
+<div class="dialogue-line dialogue-line--ai"><img class="dialogue-avatar" src="https://raw.githubusercontent.com/kotadymo/pmbok-zine/main/blog/assets/characters/ai-icon.png" alt="支援AIのアイコン" width="66" height="66" loading="lazy" decoding="async"><div class="dialogue-bubble"><p class="dialogue-message"><strong>支援AI：</strong>引継ぎや作業の分割可能性も確認してください。工数と期間は別の値です。</p></div></div></div>
   <h2>期間・工数見積りとは？</h2>
   <p>工数（Effort）は作業に必要な労働量で、人時・人日などで表します。期間（Duration）は開始から終了までの時間です。8人日の作業を二人が完全に並行し、各人が毎日1人日働けるなら4日ですが、依存関係や待機、習熟、調整負荷があれば一致しません。資源の稼働率やカレンダーも確認します。</p>
   <h3>基本の考え方</h3>
@@ -60,7 +60,7 @@ CSSは blog/css/blogger-dialogue.css をBloggerのテーマ追加CSSに設定。
 <h2>類推見積りとパラメトリック見積り</h2><p>類推見積り（Analogous Estimating）は、過去の似た案件の実績を参考にして今回の違いを調整する方法です。初期段階で細部が分からない場合に便利ですが、過去の条件と違う点を見落とすと誤差が生じます。パラメトリック見積り（Parametric Estimating）は数量と単位当たりの工数などの関係を使います。例えば模擬項目10件に1件当たり0.2人日の確認工数を掛けると2人日です。ただし難しい項目も簡単な項目も同じ工数という仮定が妥当か確認します。</p>
 <h2>ボトムアップ見積りと専門家判断</h2><p>ボトムアップ見積り（Bottom-up Estimating）は、分解した仕事ごとに見積り、それらを集計します。設計、実装、確認を分ければ、何を含むか確認しやすくなります。ただし同じ作業を重複して数えないようにします。専門家判断は、知識と経験を持つ人の判断を活用する方法です。専門家の意見も前提や根拠を確認し、異なる専門家の見積りに差があれば理由を調べます。これらの方法は組み合わせることもできます。</p>
 <h2>見積りの更新とローリングウェーブ</h2><p>まだ詳細が分からない遠い作業を粗く計画し、近い仕事を具体化するローリングウェーブ計画は、不確実性を扱う一つの方法です。新しい情報を得たら見積りを更新しますが、承認済み基準を無断で変えるわけではありません。まきは見積りの対象、使用した実績、仮定、単位、含まない作業、確認日を記録してPMに渡します。</p>
-<h2>火星救出プロジェクトに適用する</h2>
+<h2>工数と稼働条件から期間を見積もる</h2>
   <p>まきが作成した教材用の管理資料を、内容ごとに見てみましょう。</p>
   <div class="table-scroll" role="region" aria-label="EST-01" tabindex="0">
     <table><caption>EST-01（架空）</caption><thead><tr><th scope="col">項目</th><th scope="col">内容</th></tr></thead><tbody><tr><th scope="row">類推</th><td>類似した支援画面の実績を調整</td></tr><tr><th scope="row">パラメトリック</th><td>模擬項目10件×確認0.2人日＝2人日（別例）</td></tr><tr><th scope="row">ボトムアップ</th><td>設計・実装・確認の工数を積算</td></tr><tr><th scope="row">専門家判断</th><td>技術者が前提と不確実性を説明</td></tr><tr><th scope="row">教材計画</th><td>活動Dは4日を暫定採用</td></tr></tbody></table>

@@ -12,7 +12,7 @@ slug: 015-pmbok-business-analysis
 対応ECO: P-II-2,C4-1,C4-5（編集上の対応、公式ECO照合）
 共通資料版: v1.1
 出典確認日: 2026-12-09（公式公開情報・ECO。原典本文の詳細照合は保留）
-公開前に原典・表示・画像・リンクを確認。
+有償原典との逐文照合は対象外。公開前に表示・画像・リンクを確認。
 CSSは blog/css/blogger-dialogue.css をBloggerのテーマ追加CSSに設定。
 吹き出しはITIL 5編のDOMを踏襲。画像URLは登録済みGitHub rawを試作用に採用、公開前にBlogger配信URLへ差替え可能。
 アイキャッチは完成後にfigureを挿入。未確定リンクや画像URLを公開しない。
@@ -51,8 +51,8 @@ CSSは blog/css/blogger-dialogue.css をBloggerのテーマ追加CSSに設定。
     <div class="dialogue-line dialogue-line--ai">
       <img class="dialogue-avatar" src="https://raw.githubusercontent.com/kotadymo/pmbok-zine/main/blog/assets/characters/ai-icon.png" alt="支援AIのアイコン" width="66" height="66" loading="lazy" decoding="async">
       <div class="dialogue-bubble"><p class="dialogue-message"><strong>支援AI：</strong>はい。利用者と一緒に望ましい状態を明確にしましょう。</p></div></div>
-<div class="dialogue-line dialogue-line--maki"><img class="dialogue-avatar" src="https://raw.githubusercontent.com/kotadymo/pmbok-zine/main/blog/assets/characters/maki-icon.png" alt="馬木まきのアイコン" width="66" height="66" loading="lazy" decoding="async"><div class="dialogue-bubble"><p class="dialogue-message"><strong>馬木まき：</strong>要望を書き留めるだけではなく、何に困っているかを一緒に確認するんですね。</p></div></div>
-<div class="dialogue-line dialogue-line--ai"><img class="dialogue-avatar" src="https://raw.githubusercontent.com/kotadymo/pmbok-zine/main/blog/assets/characters/ai-icon.png" alt="支援AIのアイコン" width="66" height="66" loading="lazy" decoding="async"><div class="dialogue-bubble"><p class="dialogue-message"><strong>支援AI：</strong>はい。最初の提案は捨てずに候補として残しましょう。利用者の目的に照らして案を比較できます。</p></div></div></div>
+<div class="dialogue-line dialogue-line--maki"><img class="dialogue-avatar" src="https://raw.githubusercontent.com/kotadymo/pmbok-zine/main/blog/assets/characters/maki-icon.png" alt="馬木まきのアイコン" width="66" height="66" loading="lazy" decoding="async"><div class="dialogue-bubble"><p class="dialogue-message"><strong>馬木まき：</strong>じゃあ画面を買う前に、警報を探す時間を測ってみます。今の画面の並び方を変えるだけで解決するかもしれませんね。</p></div></div>
+<div class="dialogue-line dialogue-line--ai"><img class="dialogue-avatar" src="https://raw.githubusercontent.com/kotadymo/pmbok-zine/main/blog/assets/characters/ai-icon.png" alt="支援AIのアイコン" width="66" height="66" loading="lazy" decoding="async"><div class="dialogue-bubble"><p class="dialogue-message"><strong>支援AI：</strong>いいですね。先に利用者と目標を合意すれば、どの案が役立つかを比較できます。</p></div></div></div>
   <h2>BAとニーズ分析とは？</h2>
   <p>ビジネスアナリシス（Business Analysis：BA）は、組織や関係者のニーズを明らかにし、価値を生む解決策を見いだす活動です。ビジネスアナリスト（Business Analyst：BA）などの担当者は要求の引き出し、分析、合意、追跡、解決策の評価などを支援します。役職名がBAでなくてもこうした活動を担当することがあります。PMはプロジェクト全体の管理、ビジネスアナリストはニーズと解決策の適合性に重点を置きますが、両者の仕事は重なります。</p>
   <h3>基本の考え方</h3>
@@ -60,7 +60,7 @@ CSSは blog/css/blogger-dialogue.css をBloggerのテーマ追加CSSに設定。
   <h2>要望の裏側にある仕事を調べる</h2><p>利用者が専用画面を希望したら、最後に情報を探した状況を具体的に聞きます。どの資料を開き、どこで迷い、何を確認できなかったのでしょうか。実際の操作を観察すれば、検索の不便さ、情報の分散、更新の遅れ、閲覧権限など、異なる原因が見えてきます。原因によって適切な解決策は変わります。検索を改善しても、元の資料が古ければ正しい情報は見つかりません。現状分析は解決策を否定するためではなく、効果のある選択肢を探すために行います。</p>
 <h2>将来像を描く</h2><p>現状（As-Is）が資料を何度も開いて照合することなら、将来像（To-Be）は必要な状況を正確に確認できることです。この段階で画面の配置や製品を固定する必要はありません。既存資料の整理、既存画面の改良、新規画面の作成を比較します。既存画面の改良は学習負担が小さいかもしれませんが、必要なデータを扱えない可能性があります。新規作成案は柔軟でも保守や教育が増えるかもしれません。費用、価値、実現可能性、リスク、必須条件を比較します。</p>
 <h2>ニーズから要求へ</h2><p>ニーズは解決したい問題や達成したい状態、要求は解決策が満たすべき具体的な条件です。情報を確認したいというニーズから、必要項目を一覧表示するという要求が導かれます。要求が妥当かは元のニーズに照らして確認します。BAは利用者に質問し、PMは分析結果を範囲や日程の計画につなげます。役割が重なる場合でも、価値と実行可能性の両方を確認することが重要です。</p>
-<h2>火星救出プロジェクトに適用する</h2>
+<h2>管制員の困りごとから解決策を比較する</h2>
   <p>まきが作成した教材用の管理資料を、内容ごとに見てみましょう。</p>
   <div class="table-scroll" role="region" aria-label="NEED-01" tabindex="0">
     <table><caption>NEED-01（架空）</caption><thead><tr><th scope="col">項目</th><th scope="col">内容</th></tr></thead><tbody><tr><th scope="row">現状</th><td>情報が分散し検索に手間がかかる</td></tr><tr><th scope="row">ニーズ</th><td>必要な状況情報を確認できること</td></tr><tr><th scope="row">将来像</th><td>模擬必須項目を一覧で確認できる</td></tr><tr><th scope="row">解決策候補</th><td>既存画面改善または新規画面</td></tr><tr><th scope="row">確認</th><td>利用者と要求・受入条件を合意</td></tr></tbody></table>

@@ -12,7 +12,7 @@ slug: 016-pmbok-requirements-elicitation
 対応ECO: P-II-2,C1-5,C4-3（編集上の対応、公式ECO照合）
 共通資料版: v1.1
 出典確認日: 2026-12-09（公式公開情報・ECO。原典本文の詳細照合は保留）
-公開前に原典・表示・画像・リンクを確認。
+有償原典との逐文照合は対象外。公開前に表示・画像・リンクを確認。
 CSSは blog/css/blogger-dialogue.css をBloggerのテーマ追加CSSに設定。
 吹き出しはITIL 5編のDOMを踏襲。画像URLは登録済みGitHub rawを試作用に採用、公開前にBlogger配信URLへ差替え可能。
 アイキャッチは完成後にfigureを挿入。未確定リンクや画像URLを公開しない。
@@ -51,8 +51,8 @@ CSSは blog/css/blogger-dialogue.css をBloggerのテーマ追加CSSに設定。
     <div class="dialogue-line dialogue-line--ai">
       <img class="dialogue-avatar" src="https://raw.githubusercontent.com/kotadymo/pmbok-zine/main/blog/assets/characters/ai-icon.png" alt="支援AIのアイコン" width="66" height="66" loading="lazy" decoding="async">
       <div class="dialogue-bubble"><p class="dialogue-message"><strong>支援AI：</strong>はい。引き出した情報の確認と、要求の承認は区別しましょう。</p></div></div>
-<div class="dialogue-line dialogue-line--maki"><img class="dialogue-avatar" src="https://raw.githubusercontent.com/kotadymo/pmbok-zine/main/blog/assets/characters/maki-icon.png" alt="馬木まきのアイコン" width="66" height="66" loading="lazy" decoding="async"><div class="dialogue-bubble"><p class="dialogue-message"><strong>馬木まき：</strong>会議に参加できなかった人にも、実際に仕事をしているところを見せてもらいたいです。</p></div></div>
-<div class="dialogue-line dialogue-line--ai"><img class="dialogue-avatar" src="https://raw.githubusercontent.com/kotadymo/pmbok-zine/main/blog/assets/characters/ai-icon.png" alt="支援AIのアイコン" width="66" height="66" loading="lazy" decoding="async"><div class="dialogue-bubble"><p class="dialogue-message"><strong>支援AI：</strong>よいですね。観察の目的を伝え、本人の許可や情報管理に配慮しましょう。聞き取った結果を本人と確認すれば、まきさんの思い込みも減らせます。</p></div></div></div>
+<div class="dialogue-line dialogue-line--maki"><img class="dialogue-avatar" src="https://raw.githubusercontent.com/kotadymo/pmbok-zine/main/blog/assets/characters/maki-icon.png" alt="馬木まきのアイコン" width="66" height="66" loading="lazy" decoding="async"><div class="dialogue-bubble"><p class="dialogue-message"><strong>馬木まき：</strong>『見やすい』という言葉だけだと人によって違いますね。実際にどこで手が止まるか見てみたいです。</p></div></div>
+<div class="dialogue-line dialogue-line--ai"><img class="dialogue-avatar" src="https://raw.githubusercontent.com/kotadymo/pmbok-zine/main/blog/assets/characters/ai-icon.png" alt="支援AIのアイコン" width="66" height="66" loading="lazy" decoding="async"><div class="dialogue-bubble"><p class="dialogue-message"><strong>支援AI：</strong>その場で答えを誘導せず、操作の目的や例外も聞いてください。聞いた内容は利用者に確認しましょう。</p></div></div></div>
   <h2>要求の引き出しとは？</h2>
   <p>要求の引き出し（Elicitation）は、関係者や資料からニーズや要求に関する情報を得る活動です。インタビューは個別の背景を深掘りしやすく、ワークショップは複数の関係者の認識を合わせるのに役立ちます。観察は実際の作業と発言の違いを確認でき、質問票は多人数から比較可能な回答を集めやすい方法です。</p>
   <h3>基本の考え方</h3>
@@ -60,7 +60,7 @@ CSSは blog/css/blogger-dialogue.css をBloggerのテーマ追加CSSに設定。
   <h2>聞き取りを準備する</h2><p>まず調査の目的、対象業務、参加者、既に分かっていることを確認します。質問は「この画面にボタンが必要ですか」のように答えを誘導するより、「どんな情報をいつ確認しますか」「うまくいかなかったときはどうしますか」と尋ねると、利用場面や例外が見えてきます。回答だけでなく具体的な出来事を尋ねることも有効です。参加できない人の意見をどう得るかも考えます。</p>
 <h2>手法を組み合わせる理由</h2><p>インタビューは個別の事情を深く理解するのに向きます。観察では本人が当たり前だと思って言葉にしない作業を見つけられます。ワークショップは複数の立場の認識をすり合わせるのに役立ちます。アンケートは多数の意見を集めやすい反面、回答の背景が分からない場合があります。画面の配置については試作を見せながら話を聞き、実際の手順については観察し、部署間の役割についてはワークショップを行うといった組合せが考えられます。</p>
 <h2>聞いた内容を確認してから要求にする</h2><p>利用者が「すぐに分かるようにしてほしい」と話した場合、何を、誰が、どんな条件で確認するのかを追加で尋ねます。まきが理解した内容を自分の言葉で要約し、利用者に確認してもらいます。発言そのもの、BAの解釈、まだ確認していない事項を区別して記録します。意見が異なっていれば、一方を勝手に削るのではなく、利用場面や優先順位を確認します。</p>
-<h2>火星救出プロジェクトに適用する</h2>
+<h2>観察と聞き取りで要求を具体化する</h2>
   <p>まきが作成した教材用の管理資料を、内容ごとに見てみましょう。</p>
   <div class="table-scroll" role="region" aria-label="ELIC-01" tabindex="0">
     <table><caption>ELIC-01（架空）</caption><thead><tr><th scope="col">項目</th><th scope="col">内容</th></tr></thead><tbody><tr><th scope="row">インタビュー</th><td>利用者の困りごとを個別に確認</td></tr><tr><th scope="row">観察</th><td>模擬画面で情報探索の流れを確認</td></tr><tr><th scope="row">ワークショップ</th><td>表示内容と利用場面を調整</td></tr><tr><th scope="row">質問票</th><td>複数利用者の共通傾向を把握</td></tr><tr><th scope="row">確認</th><td>要約を参加者と確認し未解決点を記録</td></tr></tbody></table>

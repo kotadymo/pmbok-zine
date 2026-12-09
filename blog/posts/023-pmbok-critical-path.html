@@ -12,7 +12,7 @@ slug: 023-pmbok-critical-path
 対応ECO: P-II-8,C2-2（編集上の対応、公式ECO照合）
 共通資料版: v1.1
 出典確認日: 2026-12-09（公式公開情報・ECO。原典本文の詳細照合は保留）
-公開前に原典・表示・画像・リンクを確認。
+有償原典との逐文照合は対象外。公開前に表示・画像・リンクを確認。
 CSSは blog/css/blogger-dialogue.css をBloggerのテーマ追加CSSに設定。
 吹き出しはITIL 5編のDOMを踏襲。画像URLは登録済みGitHub rawを試作用に採用、公開前にBlogger配信URLへ差替え可能。
 アイキャッチは完成後にfigureを挿入。未確定リンクや画像URLを公開しない。
@@ -50,8 +50,8 @@ CSSは blog/css/blogger-dialogue.css をBloggerのテーマ追加CSSに設定。
     <div class="dialogue-line dialogue-line--ai">
       <img class="dialogue-avatar" src="https://raw.githubusercontent.com/kotadymo/pmbok-zine/main/blog/assets/characters/ai-icon.png" alt="支援AIのアイコン" width="66" height="66" loading="lazy" decoding="async">
       <div class="dialogue-bubble"><p class="dialogue-message"><strong>支援AI：</strong>この条件での総余裕です。資源や制約が変われば再計算します。</p></div></div>
-<div class="dialogue-line dialogue-line--maki"><img class="dialogue-avatar" src="https://raw.githubusercontent.com/kotadymo/pmbok-zine/main/blog/assets/characters/maki-icon.png" alt="馬木まきのアイコン" width="66" height="66" loading="lazy" decoding="async"><div class="dialogue-bubble"><p class="dialogue-message"><strong>馬木まき：</strong>Cの作業を早めても、EがDを待っている間は全体の予定は変わらないんですね。</p></div></div>
-<div class="dialogue-line dialogue-line--ai"><img class="dialogue-avatar" src="https://raw.githubusercontent.com/kotadymo/pmbok-zine/main/blog/assets/characters/ai-icon.png" alt="支援AIのアイコン" width="66" height="66" loading="lazy" decoding="async"><div class="dialogue-bubble"><p class="dialogue-message"><strong>支援AI：</strong>そのとおりです。どの経路が全体の完了を決めるかを計算し、余裕を確認しましょう。</p></div></div></div>
+<div class="dialogue-line dialogue-line--maki"><img class="dialogue-avatar" src="https://raw.githubusercontent.com/kotadymo/pmbok-zine/main/blog/assets/characters/maki-icon.png" alt="馬木まきのアイコン" width="66" height="66" loading="lazy" decoding="async"><div class="dialogue-bubble"><p class="dialogue-message"><strong>馬木まき：</strong>Cの担当者が4日遅れると言っても、すぐ全体が4日遅れるわけではないんですね。ただし残る余裕は1日です。</p></div></div>
+<div class="dialogue-line dialogue-line--ai"><img class="dialogue-avatar" src="https://raw.githubusercontent.com/kotadymo/pmbok-zine/main/blog/assets/characters/ai-icon.png" alt="支援AIのアイコン" width="66" height="66" loading="lazy" decoding="async"><div class="dialogue-bubble"><p class="dialogue-message"><strong>支援AI：</strong>その判断です。Dの予定も確認し、余裕を使った影響と今後のリスクを共有しましょう。</p></div></div></div>
   <h2>クリティカルパスとは？</h2>
   <p>クリティカルパス法（Critical Path Method：CPM）は、ネットワークの依存関係と期間から最早・最遅時点を求め、計画期間を決める経路を特定する方法です。順方向計算ではES（最早開始）を先行活動のEF（最早終了）の最大値とし、EF＝ES＋期間で計算します。逆方向計算ではLF（最遅終了）を後続活動のLS（最遅開始）の最小値とし、LS＝LF−期間とします。</p>
   <h3>基本の考え方</h3>
@@ -61,7 +61,7 @@ CSSは blog/css/blogger-dialogue.css をBloggerのテーマ追加CSSに設定。
 <h2>逆方向計算と余裕</h2><p>FのLF（最遅終了）を18とすると、LS（最遅開始）は18−2＝16です。EのLFは16、LS12。DのLFは12、LS8、BのLFは8、LS3です。CもEが始まる12までに終了すればよいのでLF12、LS8となります。Aの後続はBとCなので、遅くとも小さいほうのLS3までに終了する必要があります。総余裕はLS−ESまたはLF−EFで求め、Cは8−3＝5日です。この例では後続Eの最早開始を遅らせない自由余裕も5日です。</p>
 <h2>余裕は自由に使える予備期間ではない</h2><p>Cが5日遅れて日12に終わるなら、他条件が同じ場合Eの開始は変わりません。しかし6日遅れると日13終了になり、E以降も1日遅れます。余裕を使う判断は他の活動や資源の状態も確認して行います。複数の案件で同じ担当者を利用する場合、期間だけで計算したクリティカルパスと実際に実行できる日程が異なることがあります。計算は判断の入口です。</p>
 <figure><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 160" role="img" aria-label="A B D E Fの18日経路、A C E Fの13日経路" style="width:100%;max-width:640px;height:auto"><defs><marker id="cp4-arrow" markerWidth="7" markerHeight="7" refX="6" refY="3" orient="auto"><path d="M0 0 L6 3 L0 6Z" fill="currentColor"/></marker></defs><g fill="none" stroke="currentColor" stroke-width="2" marker-end="url(#cp4-arrow)"><path d="M50 78 L75 38"/><path d="M119 38 H142"/><path d="M186 38 L218 78"/><path d="M262 78 H284"/><path d="M50 82 L142 125" stroke-dasharray="4 3"/><path d="M186 125 L218 82" stroke-dasharray="4 3"/></g><g fill="none" stroke="currentColor"><rect x="6" y="60" width="44" height="36" rx="4"/><rect x="75" y="20" width="44" height="36" rx="4"/><rect x="142" y="20" width="44" height="36" rx="4"/><rect x="142" y="107" width="44" height="36" rx="4"/><rect x="218" y="60" width="44" height="36" rx="4"/><rect x="284" y="60" width="44" height="36" rx="4"/></g><g fill="currentColor" font-size="11" text-anchor="middle"><text x="28" y="74">A</text><text x="28" y="87">3日</text><text x="97" y="34">B</text><text x="97" y="47">5日</text><text x="164" y="34">D</text><text x="164" y="47">4日</text><text x="164" y="121">C</text><text x="164" y="134">4日</text><text x="240" y="74">E</text><text x="240" y="87">4日</text><text x="306" y="74">F</text><text x="306" y="87">2日</text></g></svg><figcaption>実線：18日。破線を含む経路：13日。EはCとDの両方の完了を待つ。</figcaption></figure>
-<h2>火星救出プロジェクトに適用する</h2>
+<h2>ネットワークから完了日を読む</h2>
   <p>まきが作成した教材用の管理資料を、内容ごとに見てみましょう。</p>
   <div class="table-scroll" role="region" aria-label="SCH-01（CPM）" tabindex="0">
     <table><caption>SCH-01（CPM）（架空）</caption><thead><tr><th scope="col">項目</th><th scope="col">内容</th></tr></thead><tbody><tr><th scope="row">A（3日）</th><td>ES0 EF3 LS0 LF3 余裕0</td></tr><tr><th scope="row">B（5日）</th><td>ES3 EF8 LS3 LF8 余裕0</td></tr><tr><th scope="row">C（4日）</th><td>ES3 EF7 LS8 LF12 余裕5</td></tr><tr><th scope="row">D（4日）</th><td>ES8 EF12 LS8 LF12 余裕0</td></tr><tr><th scope="row">E（4日）</th><td>ES12 EF16 LS12 LF16 余裕0</td></tr><tr><th scope="row">F（2日）</th><td>ES16 EF18 LS16 LF18 余裕0</td></tr></tbody></table>
