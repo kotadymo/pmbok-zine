@@ -1,0 +1,88 @@
+<!--
+Blogger投稿管理メモ（公開時は削除）
+記事番号: 042
+Bloggerタイトル: 【PMBOK】地球と火星で情報が伝わらない！｜コミュニケーション
+検索向け説明文: 馬木まきと支援AIがコミュニケーションを火星救出の仮想ケースで解説。
+ラベル: PMBOK, PMP, CAPM, コミュニケーション
+slug: pmbok-communication-management
+ステータス: drafted（レビュー待ち）
+アイキャッチ案: 管制室の馬木まきと支援AI、COM-01を題材にした横長16:9の独自イラスト。
+対応ECO: docs/coverage-matrix.md参照（詳細照合待ち）
+共通資料版: v1.1
+出典確認日: 原典詳細照合待ち
+公開前に原典・表示・画像・リンクを確認。
+CSSは blog/css/blogger-dialogue.css をBloggerのテーマ追加CSSに設定。
+吹き出しはITIL 5編のDOMを踏襲。画像URLは登録済みGitHub rawを試作用に採用、公開前にBlogger配信URLへ差替え可能。
+アイキャッチは完成後にfigureを挿入。未確定リンクや画像URLを公開しない。
+-->
+<article class="pmbok-series-article">
+  <!-- アイキャッチ挿入位置 -->
+  <p>今回はコミュニケーションを学びます。地上支援のチームが共通目的に向かうための方法を考えます。</p>
+  <p class="pmbok-note"><small>映画『オデッセイ』の内容に触れます。馬木まきと支援AIの会話および管理資料は教材用の架空設定です。</small></p>
+  <h2>今回の学習目標</h2>
+  <ul><li>コミュニケーションの基本を説明できる。</li><li>COM-01を用いて判断の根拠を説明できる。</li></ul>
+  <h2>地球と火星で情報が伝わらない！</h2>
+  <p>以下は映画に着想を得た架空の場面です。調達班が資料を更新したものの、技術班は古い版を使っていました。まきは送信済みのメールを見せますが、受信側の理解までは確認していませんでした。</p>
+  <div class="dialogue" role="group" aria-label="馬木まきと管制室の支援AIの会話">
+    <div class="dialogue-line dialogue-line--maki">
+      <img class="dialogue-avatar" src="https://raw.githubusercontent.com/kotadymo/pmbok-zine/main/blog/assets/characters/maki-icon.png" alt="馬木まきのアイコン" width="66" height="66" loading="lazy" decoding="async">
+      <div class="dialogue-bubble"><p class="dialogue-message"><strong>馬木まき：</strong>メールを送ったので伝達は完了ですよね？</p></div>
+    </div>
+    <div class="dialogue-line dialogue-line--ai">
+      <img class="dialogue-avatar" src="https://raw.githubusercontent.com/kotadymo/pmbok-zine/main/blog/assets/characters/ai-icon.png" alt="支援AIのアイコン" width="66" height="66" loading="lazy" decoding="async">
+      <div class="dialogue-bubble"><p class="dialogue-message"><strong>支援AI：</strong>送信と理解は別です。重要な情報は受領や認識の確認も必要です。</p></div>
+    </div>
+    <div class="dialogue-line dialogue-line--maki">
+      <img class="dialogue-avatar" src="https://raw.githubusercontent.com/kotadymo/pmbok-zine/main/blog/assets/characters/maki-icon.png" alt="馬木まきのアイコン" width="66" height="66" loading="lazy" decoding="async">
+      <div class="dialogue-bubble"><p class="dialogue-message"><strong>馬木まき：</strong>全員に毎回メールを送ると情報が埋もれそうです。</p></div>
+    </div>
+    <div class="dialogue-line dialogue-line--ai">
+      <img class="dialogue-avatar" src="https://raw.githubusercontent.com/kotadymo/pmbok-zine/main/blog/assets/characters/ai-icon.png" alt="支援AIのアイコン" width="66" height="66" loading="lazy" decoding="async">
+      <div class="dialogue-bubble"><p class="dialogue-message"><strong>支援AI：</strong>情報の種類ごとに相手、時期、方法を決めましょう。</p></div>
+    </div>
+    <div class="dialogue-line dialogue-line--maki">
+      <img class="dialogue-avatar" src="https://raw.githubusercontent.com/kotadymo/pmbok-zine/main/blog/assets/characters/maki-icon.png" alt="馬木まきのアイコン" width="66" height="66" loading="lazy" decoding="async">
+      <div class="dialogue-bubble"><p class="dialogue-message"><strong>馬木まき：</strong>緊急の懸念は双方向、最新版の資料は共有場所ですね。</p></div>
+    </div>
+    <div class="dialogue-line dialogue-line--ai">
+      <img class="dialogue-avatar" src="https://raw.githubusercontent.com/kotadymo/pmbok-zine/main/blog/assets/characters/ai-icon.png" alt="支援AIのアイコン" width="66" height="66" loading="lazy" decoding="async">
+      <div class="dialogue-bubble"><p class="dialogue-message"><strong>支援AI：</strong>はい。版管理と報告経路も決めておきます。</p></div>
+    </div>
+  </div>
+  <h2>コミュニケーションとは？</h2>
+  <p>コミュニケーションマネジメントは、関係者の情報ニーズを把握し、必要な情報を適切な時期と方法で届け、伝達の効果を確認する活動です。プッシュ型（Push）はメールや通知のように情報を送る方式、プル型（Pull）は共有サイトなどから受け手が取得する方式、双方向型（Interactive）は会話や会議で相互に理解を確認する方式です。機密性、緊急性、複雑さ、時差、アクセシビリティを考慮して選びます。</p>
+  <h3>判断と実践のポイント</h3>
+  <p>n人が互いに一対一で連絡できる場合、潜在的な経路数はn(n−1)/2です。5人なら10経路、6人なら15経路です。これは潜在的な組合せであり、実際のメッセージ数や必要な会議数ではありません。人数増加に伴う調整負荷を理解する目安です。情報の送信者、受信者、目的、頻度、版、保管場所、受領確認を計画に記載します。緊急報告は日次会議まで待たず、定められた経路を使用します。</p>
+  <h2>火星救出プロジェクトに適用する</h2>
+  <p>まきはCOM-01を整理します。以下は学習用の例です。</p>
+  <div class="table-scroll" role="region" aria-label="COM-01" tabindex="0">
+    <table><caption>COM-01（架空）</caption><thead><tr><th scope="col">項目</th><th scope="col">内容</th></tr></thead><tbody><tr><th scope="row">日次の進捗</th><td>PMOがPMへ、共有表と短い確認</td></tr><tr><th scope="row">基準文書</th><td>承認版を共有場所で管理、更新時に通知</td></tr><tr><th scope="row">要求の不一致</th><td>BAと利用者の双方向確認</td></tr><tr><th scope="row">安全上の懸念</th><td>指定の独立報告経路へ速やかに連絡</td></tr><tr><th scope="row">スポンサー報告</th><td>差異・選択肢・判断事項を明示</td></tr></tbody></table>
+  </div>
+  <p>COM-01では送信記録だけで完了とせず、重要な判断事項に受領・理解の確認を設けます。共有場所には版番号、更新日、承認状態を記載します。火星との実際の通信手順ではなく、地上組織内の教材用コミュニケーション計画です。</p>
+  <h2>実務ではどう使う？</h2>
+  <p>システム導入で変更承認の結果をメールで配布しても、試験担当が旧仕様を見ていれば変更は反映されません。正本の保管場所を統一し、影響を受ける担当者に変更点と必要な行動を伝えます。</p>
+  <h2>PMP・CAPM試験のポイント</h2>
+  <p><strong>PMP（2026年7月版ECO）：</strong>相手の情報ニーズと状況に合う伝達方法を選び、理解と行動を確認する。</p>
+  <p><strong>CAPM（2023年版ECO）：</strong>プッシュ・プル・双方向と経路数の計算を理解する。</p>
+  <h2>理解度チェック</h2>
+  <div class="pmbok-quiz">
+    <p><strong>問題1：</strong>6人が互いに一対一で連絡できる潜在経路数は？</p>
+    <ol type="A"><li>6</li><li>12</li><li>15</li><li>30</li></ol>
+    <details><summary>正解と解説を見る</summary><p><strong>正解：</strong>C</p><p>6×5÷2＝15です。Aは人数、Bは誤った積、Dは方向を二重に数えています。</p></details>
+  </div>
+  <div class="pmbok-quiz">
+    <p><strong>問題2：</strong>曖昧な要求を関係者とすり合わせる方法は？</p>
+    <ol type="A"><li>共有場所へ置くだけ</li><li>双方向で議論し認識を確認</li><li>送信記録だけ保存</li><li>情報を隠す</li></ol>
+    <details><summary>正解と解説を見る</summary><p><strong>正解：</strong>B</p><p>A・Cは理解確認が不足し、Dは透明性を損ないます。Bが適切です。</p></details>
+  </div>
+  <h2>今回のまとめ</h2>
+  <ul><li>コミュニケーションマネジメントは、関係者の情報ニーズを把握し、必要な情報を適切な時期と方法で届け、伝達の効果を確認する活動です。</li><li>COM-01では送信記録だけで完了とせず、重要な判断事項に受領・理解の確認を設けます。</li></ul>
+  <p>次回は「みんなが同じ方向を向くには？」。リーダーシップとチーム形成を学びます。</p>
+  <!-- 前後記事・目次へのリンクは公開URL確定後に追加 -->
+  <aside>
+    <h3>参考資料</h3>
+    <ul><li><a href="https://www.pmi.org/standards/pmbok" target="_blank" rel="noopener noreferrer">PMI：PMBOK Guide</a></li><li><a href="https://www.pmi.org/certifications/project-management-pmp/new-exam" target="_blank" rel="noopener noreferrer">PMI：PMP試験</a></li><li><a href="https://www.pmi.org/certifications/certified-associate-capm" target="_blank" rel="noopener noreferrer">PMI：CAPM試験</a></li></ul>
+    <p>参照先は上記PMI公式資料。具体的な用語・ECO詳細は公開前に原典と照合し確認日を記録する。</p>
+    <p><small>本記事は非公式の学習記事です。映画の権利者およびPMIによる公認・監修を受けたものではありません。</small></p>
+  </aside>
+</article>
