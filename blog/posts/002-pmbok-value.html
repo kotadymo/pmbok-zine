@@ -5,70 +5,63 @@ Bloggerタイトル: 【PMBOK】成功って、地球に帰ればいいんです
 検索向け説明文: 映画『オデッセイ』に着想を得たケースで価値重視の原則を解説。馬木まきと支援AIとともにアウトプット・アウトカム・便益、価値提供システム、成功基準を学びます。
 ラベル: PMBOK, PMP, CAPM, 価値重視の原則
 slug: pmbok-value
-ステータス: drafted（第2稿・レビュー待ち）
+ステータス: drafted（第3稿・全面改稿、レビュー待ち）
 アイキャッチ案: 管制室で馬木まきと支援AIが成功指標案を確認する。16:9、公式画像なし。
 対応ECO: P-I-1, P-II-3, C1-4（編集上の対応、公式ECO照合）
 共通資料版: v1.1（憲章承認前）
-出典確認日: 2026-12-09（公式公開情報・ECO。原典本文の詳細照合は保留）
+出典確認日: 2026-12-10（PMI・映画公式公開情報、原典詳細照合は保留）
 公開前に原典・表示・画像・リンクを確認。
 CSSは blog/css/blogger-dialogue.css をBloggerのテーマ追加CSSに設定。
 吹き出しはITIL 5編のDOMを踏襲。画像URLは登録済みGitHub rawを試作用に採用、公開前にBlogger配信URLへ差替え可能。
 アイキャッチは完成後にfigureを挿入。未確定リンクや画像URLを公開しない。
 -->
 <article class="pmbok-series-article">
-  <!-- アイキャッチ挿入位置 -->
-  <p>救出計画の成功は、設備を完成させることだけで測れるのでしょうか。今回は価値重視の原則を学び、成果物と成果、便益を区別します。</p>
-  <p class="pmbok-note"><small>映画『オデッセイ』の内容に触れます。馬木まきと支援AIの会話および管理資料は教材用の架空設定です。</small></p>
-  <p><strong>映画との接点：</strong>作品の救出という目的に照らすと、技術的に完成した設備も、それだけで目的の達成を意味しません。 以下の管理資料・会話は映画本編ではなく独自教材です。</p>
-  <h2>今回の学習目標</h2>
-  <ul><li>価値重視の原則の意味を説明できる。</li><li>成功指標案を用いて判断の根拠を説明できる。</li></ul>
-  <h2>成功って、地球に帰ればいいんですか？</h2>
-  <p>以下は映画に着想を得た独自の仮想ケースです。完成報告の資料に『設備完成＝成功』と書いたまきは、利用者がそれを使えるかという欄が空白であることに気づきます。</p>
-  <div class="dialogue" role="group" aria-label="馬木まきと管制室の支援AIの会話">
-    <div class="dialogue-line dialogue-line--maki">
-      <img class="dialogue-avatar" src="https://raw.githubusercontent.com/kotadymo/pmbok-zine/main/blog/assets/characters/maki-icon.png" alt="馬木まきのアイコン" width="66" height="66" loading="lazy" decoding="async">
-      <div class="dialogue-bubble"><p class="dialogue-message"><strong>馬木まき：</strong>設備を納期通りに完成させたら成功ですよね？</p></div>
-    </div>
-    <div class="dialogue-line dialogue-line--ai">
-      <img class="dialogue-avatar" src="https://raw.githubusercontent.com/kotadymo/pmbok-zine/main/blog/assets/characters/ai-icon.png" alt="支援AIのアイコン" width="66" height="66" loading="lazy" decoding="async">
-      <div class="dialogue-bubble"><p class="dialogue-message"><strong>支援AI：</strong>完成したものは成果物です。それが使われ、目的に近づいたかも確認しましょう。</p></div>
-    </div>
-    <div class="dialogue-line dialogue-line--maki">
-      <img class="dialogue-avatar" src="https://raw.githubusercontent.com/kotadymo/pmbok-zine/main/blog/assets/characters/maki-icon.png" alt="馬木まきのアイコン" width="66" height="66" loading="lazy" decoding="async">
-      <div class="dialogue-bubble"><p class="dialogue-message"><strong>馬木まき：</strong>では救出支援画面が完成しても、必要な情報を確認できなければ意味がないんですね。</p></div>
-    </div>
-    <div class="dialogue-line dialogue-line--ai">
-      <img class="dialogue-avatar" src="https://raw.githubusercontent.com/kotadymo/pmbok-zine/main/blog/assets/characters/ai-icon.png" alt="支援AIのアイコン" width="66" height="66" loading="lazy" decoding="async">
-      <div class="dialogue-bubble"><p class="dialogue-message"><strong>支援AI：</strong>そうです。成果物、成果、便益を分けると、何を測るべきかが見えてきます。</p></div>
-    </div>
-    <div class="dialogue-line dialogue-line--maki">
-      <img class="dialogue-avatar" src="https://raw.githubusercontent.com/kotadymo/pmbok-zine/main/blog/assets/characters/maki-icon.png" alt="馬木まきのアイコン" width="66" height="66" loading="lazy" decoding="async">
-      <div class="dialogue-bubble"><p class="dialogue-message"><strong>馬木まき：</strong>必須項目の受入や重大欠陥の有無も成功指標に入れます！</p></div>
-    </div>
-    <div class="dialogue-line dialogue-line--ai">
-      <img class="dialogue-avatar" src="https://raw.githubusercontent.com/kotadymo/pmbok-zine/main/blog/assets/characters/ai-icon.png" alt="支援AIのアイコン" width="66" height="66" loading="lazy" decoding="async">
-      <div class="dialogue-bubble"><p class="dialogue-message"><strong>支援AI：</strong>安全条件を守ったうえで価値を評価しましょう。費用や納期だけで安全を相殺してはいけません。</p></div>
-    </div>
-  </div>
-  <h2>価値重視の原則とは？</h2>
-  <p>価値（Value）は、関係者が得る有用性や重要性を含む概念です。アウトプット（Output）は作成したもの、アウトカム（Outcome）はそれによって生じる状態や変化、便益（Benefit）はその変化から得られる望ましい効果です。価値は単純に金額だけでは表せません。プロジェクトは組織の戦略や運用とつながり、成果物が使われることで価値の実現に寄与します。</p>
-  <h3>判断に活かす考え方</h3>
-  <p>価値提供システムでは、プロジェクトだけでなくプログラム、ポートフォリオ、定常業務などが相互に関係します。例えば画面を納品するだけでは、利用者への教育や情報の更新がなければ期待した成果を得られません。成功基準は開始時に関係者と合意し、状況の変化に応じて正式に見直す必要があります。</p>
-  <h2>火星救出プロジェクトに適用する</h2>
-  <p>馬木まきはPMOの支援資料として、成功指標案をまとめました。</p>
-  <div class="table-scroll" role="region" aria-label="成功指標案" tabindex="0">
-    <table><caption>成功指標案（教材用）</caption><thead><tr><th scope="col">観点</th><th scope="col">内容</th></tr></thead><tbody><tr><th scope="row">成果物</th><td>検証済み地上支援画面</td></tr><tr><th scope="row">成果</th><td>救出チームが必要な情報を確認できる</td></tr><tr><th scope="row">便益</th><td>判断に必要な情報を探す負担の低減</td></tr><tr><th scope="row">受入指標案</th><td>必須要求100％受入、未解決重大欠陥0、独立安全確認、スポンサー受入</td></tr></tbody></table>
-  </div>
-  <p>画面の機能数を増やすのではなく、利用者が必要な情報を取得できるかを確認します。上記は憲章承認前の提案であり、地上支援成果物の受入と宇宙飛行士の帰還そのものは区別します。</p>
-  <h3>もう一歩：判断の根拠をつくる</h3>
-  <p>価値の仮説を検証するには、成果物を使う人、利用前の状態、期待する変化、測定時期を先に整理します。例えば地上支援画面の導入前に模擬情報を探す時間を測り、同じ条件で試作後にも測ります。平均時間だけでは、一部の利用者が情報を見つけられない問題が隠れるため、必須項目の発見可否も確認します。共通ビジョンは関係者に一度説明して終わりではなく、判断が食い違った際に背景を聞き、目的が今も妥当かを再確認します。便益の数値は未測定なら仮説として記録します。</p>
-  <div class="table-scroll" role="region" aria-label="実践の整理" tabindex="0"><table><caption>まきの確認メモ（教材用）</caption><tbody><tr><th scope="row">成果物</th><td>画面</td></tr><tr><th scope="row">利用後の成果</th><td>情報を確認できる</td></tr><tr><th scope="row">便益</th><td>探索負担が減る</td></tr><tr><th scope="row">測定</th><td>同条件で比較</td></tr></tbody></table></div>
-  <h2>実務ではどう使う？</h2>
-  <p>社内ポータルの刷新なら、ページ公開数ではなく、社員が必要な手順を探せる割合や問い合わせの減少を測ります。導入前の値を取得し、誰が導入後に測定するか決めておけば、成果物の完成と便益の実現を別々に評価できます。</p>
-  <h2>PMP・CAPM試験のポイント</h2>
-  <p><strong>PMP（2026年7月版ECO）：</strong>価値を届けるため、関係者の期待と組織の目的を確認し、成果物の完成だけで成功と判断しない。</p>
-  <p><strong>CAPM（2023年版ECO）：</strong>成果物、成果、便益の違いと、ビジネスニーズを理解する。</p>
-  <h2>理解度チェック</h2>
+<!-- アイキャッチ挿入位置 -->
+<p>予定どおりにシステムが完成したら、そのプロジェクトは成功でしょうか。予算も守り、要求された機能も全部作ったのに、利用者がまったく使ってくれないとしたらどうでしょう。今回は映画『オデッセイ』の救出という目的を手がかりに、PMBOK第8版の価値重視の原則を考えます。</p>
+<p class="pmbok-note"><small>映画の内容に触れます。馬木まきと支援AIの会話、画面の試作、管理資料は独自の架空事例です。</small></p>
+<h2>映画『オデッセイ』：救出のために、何を実現するのか</h2>
+<p>火星に取り残されたマーク・ワトニーは、地球から離れた場所で生き延びなければなりません。地球側の人々にとっても、彼の生存を知ったことは問題解決の出発点にすぎません。必要な支援を考え、多くの人が協力し、帰還という目標へ向かう必要があります。</p>
+<p>ここで、地球の技術者がすばらしい設備を完成させたとしても、それがワトニーの生存や救出に役立たなければどうでしょう。設備の完成は重要な成果ですが、そもそも何のために作るのかという問いを忘れてはいけません。映画の救出という目的を念頭に、今回は地上管制室の架空の仕事を考えてみます。</p>
+<h2>物語：馬木まき、成功の条件を考える</h2>
+<p>地上準備の計画を検討する会議の前日、馬木まきは新しい支援画面の見本を見せてもらいました。複数の資料に分かれている状況情報を一つの画面で確認できるようにする構想です。きれいなグラフが並び、表示項目もたくさんあります。まきは期待に胸を膨らませ、成功の条件を書き込もうとしました。</p>
+<p>ところが、見本を試した管制担当者から「知りたい情報がどこにあるかわからない」という感想が出ました。情報そのものは表示されていても、必要な項目にたどり着くまでに何度も画面を切り替えなければならなかったのです。まきは自分の書きかけの資料を見つめます。そこには「画面が完成すること」としか書かれていませんでした。</p>
+<div class="dialogue" role="group" aria-label="馬木まきと支援AIの会話"><div class="dialogue-line dialogue-line--maki"><img class="dialogue-avatar" src="https://raw.githubusercontent.com/kotadymo/pmbok-zine/main/blog/assets/characters/maki-icon.png" alt="馬木まきのアイコン" width="66" height="66" loading="lazy" decoding="async"><div class="dialogue-bubble"><p class="dialogue-message"><strong>馬木まき：</strong>機能はちゃんとそろっているのに、使いにくいんですか？　画面を予定どおりに完成させれば、プロジェクトは成功だと思っていました。</p></div></div>
+<div class="dialogue-line dialogue-line--ai"><img class="dialogue-avatar" src="https://raw.githubusercontent.com/kotadymo/pmbok-zine/main/blog/assets/characters/ai-icon.png" alt="支援AIのアイコン" width="66" height="66" loading="lazy" decoding="async"><div class="dialogue-bubble"><p class="dialogue-message"><strong>支援AI：</strong>まきさんがその画面を使うとしたら、画面を眺めることが目的でしょうか。それとも、何かを知って仕事を進めることが目的でしょうか？</p></div></div>
+<div class="dialogue-line dialogue-line--maki"><img class="dialogue-avatar" src="https://raw.githubusercontent.com/kotadymo/pmbok-zine/main/blog/assets/characters/maki-icon.png" alt="馬木まきのアイコン" width="66" height="66" loading="lazy" decoding="async"><div class="dialogue-bubble"><p class="dialogue-message"><strong>馬木まき：</strong>必要な状況をすぐ確認して、次の判断をすることですね。画面の数が多いこと自体は重要じゃないのか……。</p></div></div>
+<div class="dialogue-line dialogue-line--ai"><img class="dialogue-avatar" src="https://raw.githubusercontent.com/kotadymo/pmbok-zine/main/blog/assets/characters/ai-icon.png" alt="支援AIのアイコン" width="66" height="66" loading="lazy" decoding="async"><div class="dialogue-bubble"><p class="dialogue-message"><strong>支援AI：</strong>そのとおりです。作ったものと、それを使って実現したいことを分けてみましょう。</p></div></div></div>
+<p>まきは今までの仕事を思い返しました。立派な資料があっても、必要な情報を探すのに時間がかかれば、結局は別の担当者に聞きに行かなければなりません。画面を作るという仕事の先には、それを使う人の仕事があるのです。</p>
+<div class="dialogue" role="group" aria-label="馬木まきと支援AIの会話"><div class="dialogue-line dialogue-line--maki"><img class="dialogue-avatar" src="https://raw.githubusercontent.com/kotadymo/pmbok-zine/main/blog/assets/characters/maki-icon.png" alt="馬木まきのアイコン" width="66" height="66" loading="lazy" decoding="async"><div class="dialogue-bubble"><p class="dialogue-message"><strong>馬木まき：</strong>それなら、必要な情報を見つけられるかどうかも調べればいいですね！　早く見つけられるようになれば、判断の準備も楽になりそうです。</p></div></div>
+<div class="dialogue-line dialogue-line--ai"><img class="dialogue-avatar" src="https://raw.githubusercontent.com/kotadymo/pmbok-zine/main/blog/assets/characters/ai-icon.png" alt="支援AIのアイコン" width="66" height="66" loading="lazy" decoding="async"><div class="dialogue-bubble"><p class="dialogue-message"><strong>支援AI：</strong>いい考えです。ただし、早く見つけられても情報が間違っていたら困ります。必要な確認を満たしていることと、利用者の負担が減ることの両方を考えましょう。</p></div></div>
+<div class="dialogue-line dialogue-line--maki"><img class="dialogue-avatar" src="https://raw.githubusercontent.com/kotadymo/pmbok-zine/main/blog/assets/characters/maki-icon.png" alt="馬木まきのアイコン" width="66" height="66" loading="lazy" decoding="async"><div class="dialogue-bubble"><p class="dialogue-message"><strong>馬木まき：</strong>時間を短縮したからって、必須の確認を省略するわけにはいきませんもんね。</p></div></div>
+<div class="dialogue-line dialogue-line--ai"><img class="dialogue-avatar" src="https://raw.githubusercontent.com/kotadymo/pmbok-zine/main/blog/assets/characters/ai-icon.png" alt="支援AIのアイコン" width="66" height="66" loading="lazy" decoding="async"><div class="dialogue-bubble"><p class="dialogue-message"><strong>支援AI：</strong>はい。価値を重視することは、費用や時間だけを優先することではありません。何を実現したいのかを基準に、必要な条件を守りながら選択することです。</p></div></div></div>
+<h2>PMBOKの価値重視の原則とは？</h2>
+<p>プロジェクトは、仕事を完了することだけを目的として始めるわけではありません。組織や利用者が抱える問題を解消したり、今までできなかったことを可能にしたりするために行います。PMBOK第8版の価値を重視する原則は、そうした目的を意思決定の中心に置く考え方です。</p>
+<p>価値（Value）とは、関係者にとっての有用性や重要性を含む概念です。売上や費用削減だけでなく、利用者の負担軽減、信頼、利便性、組織の目的への貢献なども考慮します。誰にとってどのような価値があるのかによって、評価は変わります。</p>
+<p>例えば、支援画面の開発担当者には新しい機能を実装できることが重要かもしれません。管制担当者には必要な情報を正しく確認できることが重要です。スポンサーには地上準備が全体の救出という目的に貢献していることが重要になります。関係者の期待を確認せず、機能の多さだけで価値を決めると、別の人が本当に必要としているものを見落としてしまいます。</p>
+<h2>アウトプット・アウトカム・便益の違い</h2>
+<p>価値を考えるとき、まず三つの言葉を区別しましょう。似ていますが、それぞれ見る対象が違います。</p>
+<h3>1. アウトプット：何を作ったのか</h3>
+<p>アウトプット（Output）は活動から生まれた製品や文書などの結果です。まきの事例なら、地上支援画面、操作マニュアル、検証記録が該当します。合意した内容を完成させたか、必要な確認を終えたかなどを調べられます。アウトプットは価値を届けるために必要ですが、完成しただけで期待する変化が起きるとは限りません。</p>
+<h3>2. アウトカム：何ができるようになったのか</h3>
+<p>アウトカム（Outcome）は成果物の利用などによって生じる状態や変化です。管制担当者が複数の資料を行き来せず、必要な状況情報を確認できるようになることが一例です。画面を利用しなければ、期待したアウトカムは生まれないかもしれません。そのため、利用者に合った設計や教育、運用の準備も大切です。</p>
+<h3>3. 便益：その変化によって何がよくなったのか</h3>
+<p>便益（Benefit）は、実現した成果から得られる望ましい効果です。情報を探す時間や負担が減れば、担当者は別の確認や判断の準備に時間を使える可能性があります。ただし、時間を減らせたという効果は実際に測定して確認する必要があります。新しい画面を作っただけで便益が実現したと報告することはできません。</p>
+<div class="table-scroll" role="region" aria-label="アウトプット・アウトカム・便益の比較" tabindex="0"><table><caption>価値につながる三つの段階</caption><thead><tr><th scope="col">概念</th><th scope="col">地上準備の例</th><th scope="col">確認する問い</th></tr></thead><tbody><tr><th scope="row">アウトプット</th><td>検証済みの支援画面</td><td>何を作ったか？</td></tr><tr><th scope="row">アウトカム</th><td>担当者が必要情報を確認できる</td><td>何ができるようになったか？</td></tr><tr><th scope="row">便益</th><td>情報探索の負担が軽くなる</td><td>その結果、何がよくなったか？</td></tr></tbody></table></div>
+<p>三つはつながっていますが、必ず順調に実現するとは限りません。画面の完成後に、情報更新の担当者が決まっていなければ、古い情報が表示されてしまうかもしれません。アウトカムと便益を実現するためには、成果物の利用方法や運用の体制も考える必要があります。</p>
+<h2>成功をどう測ればいいのか</h2>
+<p>ここで、画面の試作を使った別の簡単な例を考えてみます。従来の資料から情報を探すのに平均5分かかり、試作では平均3分だったと仮定しましょう。この場合、同じ条件で比較できるなら、探索時間は2分、割合では40％短縮されています。これは測定方法を説明するための仮定で、本連載の共通教材における実績や正式目標ではありません。</p>
+<p>しかし平均時間だけで成功と判断するのは危険です。例えば、試作では一部の担当者が必要な情報を見つけられず、成功した人だけの平均を計算したとしたら、実態を正しく表していません。情報を見つけられた割合、情報の正確性、操作に慣れているかなども考慮しましょう。</p>
+<p>測定前には、誰にどんな課題を実施してもらうのか、何を成功と数えるのか、どの時点で測るのかを決めます。導入前の状態を記録しておけば、導入後に何が変わったかを比較できます。便益を測る責任者も決めておくと、プロジェクトが終了した後に効果の確認が忘れられるのを防げます。</p>
+<h2>火星救出の事例に適用する：まきの成功指標案</h2>
+<p>まきは、成功の条件を画面の完成だけでなく、利用者の成果と必須の受入条件に分けて整理しました。今回の地上準備は、宇宙飛行士の帰還そのものをすべて担当する案件ではありません。救出チームが利用する成果物を提供する、より限定されたプロジェクトです。</p>
+<div class="table-scroll" role="region" aria-label="成功指標案" tabindex="0"><table><caption>憲章承認前の成功指標案（架空）</caption><tbody><tr><th scope="row">成果物</th><td>検証済み地上支援画面</td></tr><tr><th scope="row">成果</th><td>救出チームが必要情報を確認できる</td></tr><tr><th scope="row">便益の仮説</th><td>情報探索の負担が減る（測定値は未設定）</td></tr><tr><th scope="row">受入指標案</th><td>必須要求100％受入、未解決重大欠陥0、独立安全確認、スポンサー受入</td></tr></tbody></table></div>
+<p>必須の受入条件と、便益を測る指標は役割が異なります。例えば探索時間が半分になっても、必須要求の一つが未達なら、その効果で未達を相殺して引き渡すことはできません。一方、すべての受入条件を満たした成果物について、長期的な便益を引渡し後に測定することはあり得ます。受入と便益測定を分けて管理しましょう。</p>
+<p>価値提供システムという考え方では、個々のプロジェクト、関連するプログラムやポートフォリオ、定常業務などが組織の目的に向かって関わります。まきが作成した計画も、運用担当者が情報を維持し、利用者が業務で活用して初めて価値につながります。全体の目的を共有しておくと、機能の追加や費用の配分で意見が分かれたときにも判断のよりどころになります。</p>
+<h2>実際の仕事では？　社内ポータルの刷新</h2>
+<p>会社の社内ポータルを刷新する例で考えてみましょう。新しいページを100件公開することを成功指標にした場合、担当者はページ数を増やそうとします。しかし社員が必要な手順を見つけられず、問い合わせが増えているなら、本来の目的から遠ざかっています。</p>
+<p>そこで、利用者が何を探すときに困るのかを調べ、実際の検索課題を使って現状を測定します。試作のレビューで見つかった問題に応じて、検索方法、ページの構成、情報の更新責任を見直します。公開後は、必要な手順を発見できる割合や問い合わせの内容を確認し、改善を続けます。もし効果が期待どおりでなければ、原因を調べて次の対策を考えるのであって、成功の数字を都合よく書き換えるのではありません。</p>
+<p>PMPの状況判断問題でも、成果物が完成したという報告だけで判断せず、関係者の期待や価値の実現を確認する視点が大切です。CAPMを学ぶ人は、アウトプット、アウトカム、便益の違いを身近な例で説明できるようにしましょう。</p>
+<h2>理解度チェック</h2>
   <div class="pmbok-quiz">
     <p><strong>問題1：</strong>試作の機能は計画通りだが、利用者の探索時間は改善しなかった。PMOが最初に提案すべきことは？</p>
     <ol type="A"><li>正式受入後まで便益の問題を検討しない</li><li>予定通り完成した機能数で便益を評価する</li><li>操作研修を追加することを直ちに決める</li><li>利用者と期待する成果・測定条件を再確認し、原因を分析する</li></ol>
@@ -79,15 +72,10 @@ CSSは blog/css/blogger-dialogue.css をBloggerのテーマ追加CSSに設定。
     <ol type="A"><li>画面の設計書</li><li>完成した画面</li><li>情報探索に要する負担が減ること</li><li>会議の開催</li></ol>
     <details><summary>正解と解説を見る</summary><p><strong>正解：</strong>C</p><p>AとBは成果物、Dは活動です。Cは成果から得られる望ましい効果です。</p></details>
   </div>
-  <h2>今回のまとめ</h2>
-  <ul><li>価値（Value）は、関係者が得る有用性や重要性を含む概念です。</li><li>画面の機能数を増やすのではなく、利用者が必要な情報を取得できるかを確認します。</li></ul>
-  <p>次回は「火星と地球は一つのチーム？」。全体視点の原則を学びます。</p>
-  <!-- 前後記事・目次へのリンクは公開URL確定後に追加 -->
-  <aside>
-    <h3>参考資料</h3>
-    <p>第2稿の学習範囲確認：<a href="https://www.pmi.org/-/media/pmi/documents/public/pdf/certifications/new-pmp-examination-content-outline-2026.pdf">PMP ECO 2026</a>、<a href="https://www.pmi.org/-/media/pmi/documents/public/pdf/certifications/capm-exam-content-outline-english.pdf">CAPM ECO 2023</a>（P-I-1, P-II-3, C1-4、P=PMP、C=CAPM）。<a href="https://www.20thcenturystudios.com/movies/the-martian">映画公式紹介</a>。PMBOK第8版のプロセス詳細は原典を参照してください。</p>
-    <ul><li><a href="https://www.pmi.org/standards/pmbok" target="_blank" rel="noopener noreferrer">PMI：PMBOK Guide</a></li><li><a href="https://www.pmi.org/certifications/project-management-pmp/new-exam" target="_blank" rel="noopener noreferrer">PMI：PMP試験</a></li><li><a href="https://www.pmi.org/certifications/certified-associate-capm" target="_blank" rel="noopener noreferrer">PMI：CAPM試験</a></li></ul>
-    <p>参照先は上記PMI公式資料。第8版原典・ECO詳細との照合および確認日の記録は公開前レビューで実施する。</p>
-    <p><small>本記事は非公式の学習記事です。映画の権利者およびPMIによる公認・監修を受けたものではありません。</small></p>
-  </aside>
+  
+<h2>まとめ：作ったものではなく、実現したいことから考えよう</h2>
+<ul><li>価値重視とは、関係者や組織の目的への貢献を判断の中心に置くことです。</li><li>アウトプット、アウトカム、便益は区別して考えます。</li><li>便益は測定方法と責任者を決め、実績がなければ仮説として扱います。</li><li>価値や費用の改善は、必須の品質・安全条件を取り除く理由にはなりません。</li></ul>
+<p>まきは会議資料を書き直しました。もう、画面が完成することだけを成功とは呼びません。次回は「火星と地球は一つのチーム？」。個々の仕事がうまくいっても全体の成功につながらないことがある理由を、システム思考から学びます。</p>
+<!-- 前後記事・目次へのリンクは公開URL確定後に追加 -->
+<aside><h3>参考情報</h3><ul><li><a href="https://www.20thcenturystudios.com/movies/the-martian">映画公式紹介</a></li><li><a href="https://www.pmi.org/standards/pmbok">PMI：PMBOK Guide</a></li><li><a href="https://www.pmi.org/certifications/project-management-pmp/new-exam">PMI：PMP試験</a></li><li><a href="https://www.pmi.org/certifications/certified-associate-capm">PMI：CAPM試験</a></li></ul><p><small>映画に着想を得た非公式の学習記事です。映画の権利者・PMIによる公認・監修を受けていません。原典の詳細は公式資料を参照してください。</small></p></aside>
 </article>
