@@ -5,7 +5,7 @@ Bloggerタイトル: 【PMBOK】検査だけで品質は守れますか？｜品
 検索向け説明文: 馬木まきと支援AIが品質保証・品質管理を火星救出の仮想ケースで解説。
 ラベル: PMBOK, PMP, CAPM, 品質保証・品質管理
 slug: pmbok-quality-assurance-control
-ステータス: drafted（第2稿・レビュー待ち）
+ステータス: drafted（第3稿・構成改稿、レビュー待ち）
 アイキャッチ案: 管制室の馬木まきと支援AI、QA-03を題材にした横長16:9の独自イラスト。
 対応ECO: P-II-7,C2-2（編集上の対応、公式ECO照合）
 共通資料版: v1.1
@@ -19,11 +19,9 @@ CSSは blog/css/blogger-dialogue.css をBloggerのテーマ追加CSSに設定。
   <!-- アイキャッチ挿入位置 -->
   <p>今回は品質保証・品質管理を学びます。地上支援の計画を題材に、実務でも使える判断方法を考えます。</p>
   <p class="pmbok-note"><small>映画『オデッセイ』の内容に触れます。馬木まきと支援AIの会話および管理資料は教材用の架空設定です。</small></p>
-  <p><strong>映画との接点：</strong>救出に向けて地上側が信頼できる成果物を用意する必要があるという物語から、検査と仕組みの改善を考えます。 以下の管理資料・会話は映画本編ではなく独自教材です。</p>
-  <h2>今回の学習目標</h2>
-  <ul><li>品質保証・品質管理の基本を説明できる。</li><li>QA-03を用いて判断の根拠を説明できる。</li></ul>
-  <h2>検査だけで品質は守れますか？</h2>
-  <p>以下は映画に着想を得た架空の場面です。検証担当は最後に不具合を探すだけで手一杯です。まきは同じ種類の欠陥が繰り返される原因を調べようとします。</p>
+  <p><strong>物語の背景：</strong>救出に向けて地上側が信頼できる成果物を用意する必要があるという物語から、検査と仕組みの改善を考えます。</p>
+  
+  <h2>物語：同じ表示漏れが何度も起きている！</h2><p>まきは品質管理の勉強会で、別の模擬欠陥集計を見せてもらいました。表示漏れが6件、変換エラーが3件、文言誤りが1件です。すべて修正したという報告を聞いたまきは安心しましたが、担当者は以前にも同じ種類の表示漏れが起きていたと言います。一つひとつ直しても、原因が残っていればまた同じ問題が起きるかもしれません。まきは、結果の確認と仕事の進め方の改善を分けて考えることにしました。</p>
   <div class="dialogue" role="group" aria-label="馬木まきと管制室の支援AIの会話">
     <div class="dialogue-line dialogue-line--maki">
       <img class="dialogue-avatar" src="https://raw.githubusercontent.com/kotadymo/pmbok-zine/main/blog/assets/characters/maki-icon.png" alt="馬木まきのアイコン" width="66" height="66" loading="lazy" decoding="async">
@@ -47,26 +45,31 @@ CSSは blog/css/blogger-dialogue.css をBloggerのテーマ追加CSSに設定。
     </div>
     <div class="dialogue-line dialogue-line--ai">
       <img class="dialogue-avatar" src="https://raw.githubusercontent.com/kotadymo/pmbok-zine/main/blog/assets/characters/ai-icon.png" alt="支援AIのアイコン" width="66" height="66" loading="lazy" decoding="async">
-      <div class="dialogue-bubble"><p class="dialogue-message"><strong>支援AI：</strong>頻度だけでなく重大性も確認してください。</p></div>
-    </div>
-  </div>
+      <div class="dialogue-bubble"><p class="dialogue-message"><strong>支援AI：</strong>頻度だけでなく重大性も確認してください。</p></div></div>
+<div class="dialogue-line dialogue-line--maki"><img class="dialogue-avatar" src="https://raw.githubusercontent.com/kotadymo/pmbok-zine/main/blog/assets/characters/maki-icon.png" alt="馬木まきのアイコン" width="66" height="66" loading="lazy" decoding="async"><div class="dialogue-bubble"><p class="dialogue-message"><strong>馬木まき：</strong>欠陥を直すだけでなく、繰り返し発生する理由も調べるんですね。</p></div></div>
+<div class="dialogue-line dialogue-line--ai"><img class="dialogue-avatar" src="https://raw.githubusercontent.com/kotadymo/pmbok-zine/main/blog/assets/characters/ai-icon.png" alt="支援AIのアイコン" width="66" height="66" loading="lazy" decoding="async"><div class="dialogue-bubble"><p class="dialogue-message"><strong>支援AI：</strong>はい。品質管理と品質保証の活動は互いに補い合います。</p></div></div></div>
   <h2>品質保証・品質管理とは？</h2>
   <p>品質保証（Quality Assurance：QA）は品質要求を満たすという信頼を得られるようにする活動です。品質管理（Quality Control：QC）は品質要求を満たすための確認や管理に関わります。教材ではQAをプロセスの適切性や予防に重点を置く活動、QCを成果物や測定結果の適合確認に重点を置く活動として比較します。両者は補完関係にあり、組織や適用規格によって具体的な役割は異なります。</p>
-  <h3>判断と実践のポイント</h3>
+  <h3>考え方の基本</h3>
   <p>原因分析には特性要因図やなぜなぜ分析などを用い、仮説を事実で検証します。パレート図は原因別の件数などを大きい順に並べ、累積割合で重点を把握する方法です。管理図は時系列の測定値と統計的管理限界を使い、プロセスの変動を観察します。管理限界は仕様限界や受入基準と同じではなく、管理状態にあるだけで要求適合が保証されるわけではありません。重大な安全問題は件数が少なくても優先して報告します。</p>
-  <h2>火星救出プロジェクトに適用する</h2>
+  <h2>品質保証と品質管理の違い</h2><p>品質保証（Quality Assurance：QA）は、合意した品質要求を満たせるように、作業の仕組みやプロセスが適切かを確認・改善する活動に重点があります。品質管理（Quality Control：QC）は実際の成果物や測定結果を調べ、要求に適合しているかを評価します。例えば設計レビューが有効に働いているかを調べるのはQAの例、模擬データを入力して表示を確認するのはQCの例です。両者は役割が異なり、どちらかだけで十分とは限りません。</p>
+<h2>パレート分析で重点を見つける</h2><p>模擬集計では欠陥10件のうち表示漏れが6件なので60％、次の変換エラーを加えると9件で90％です。頻度順に並べて累積割合を示すパレート図（Pareto Chart）は、どの種類の問題が多いか理解する手助けになります。ただし多いから原因だと証明されたわけではありません。1件しかない欠陥でも重大な影響があるなら優先対応が必要です。頻度と重大性を区別します。</p>
+<h2>原因分析と管理図</h2><p>原因分析では、なぜ表示漏れが発生したか、要求の確認、設計、実装、レビューなどの観点から仮説を立て、記録や再現結果で検証します。特性要因図（Fishbone Diagram）やなぜを繰り返す方法も、原因候補を整理する手段です。管理図（Control Chart）は時系列の変動を観察し、統計的な管理限界や連続する傾向から異常の兆候を調べる手法です。管理限界と顧客の仕様限界は異なります。測定の条件やデータの性質を確認して適切な手法を選びます。</p>
+<h2>改善の効果を確認する</h2><p>例えば表示漏れの原因が要求と設計の対応を確認していなかったことだと証拠で確認できれば、設計レビューで要求ごとの対応を確認するよう改善できます。その後、同じような条件で欠陥の発生状況を測り、改善の効果を確認します。効果がなければ仮説や手順を見直します。ここでの欠陥数は別演習であり、本編の検証実績ではありません。</p>
+<h2>火星救出プロジェクトに適用する</h2>
   <p>まきはQA-03を整理します。以下は学習用の例です。</p>
   <div class="table-scroll" role="region" aria-label="QA-03" tabindex="0">
     <table><caption>QA-03（架空）</caption><thead><tr><th scope="col">項目</th><th scope="col">内容</th></tr></thead><tbody><tr><th scope="row">QAの例</th><td>要求レビュー手順の改善、作業手順の監査</td></tr><tr><th scope="row">QCの例</th><td>T-01〜03の模擬試験と結果記録</td></tr><tr><th scope="row">パレート図</th><td>欠陥件数の重点を把握</td></tr><tr><th scope="row">管理図</th><td>時系列変動の異常兆候を確認</td></tr><tr><th scope="row">原因分析</th><td>再発の仕組みを仮説と証拠で検討</td></tr></tbody></table>
   </div>
   <p>QA-03の練習として、別の模擬欠陥集計を表示漏れ6件、変換エラー3件、文言誤り1件とすると、上位2分類で9/10＝90％です。これは本編の試験実績ではありません。表示漏れの原因を調べると同時に、頻度が低くても重大な欠陥を見落とさないようにします。</p>
   <figure class="pmbok-visual"><figcaption>欠陥集計のパレート分析（別演習）</figcaption><div class="pmbok-visual-row"><span class="pmbok-visual-label">表示漏れ</span><div class="pmbok-track" aria-hidden="true"><span class="pmbok-meter " style="margin-left:0.000%;width:60.000%"></span></div><span class="pmbok-visual-value">6</span></div><div class="pmbok-visual-row"><span class="pmbok-visual-label">変換エラー</span><div class="pmbok-track" aria-hidden="true"><span class="pmbok-meter " style="margin-left:0.000%;width:30.000%"></span></div><span class="pmbok-visual-value">3</span></div><div class="pmbok-visual-row"><span class="pmbok-visual-label">文言誤り</span><div class="pmbok-track" aria-hidden="true"><span class="pmbok-meter " style="margin-left:0.000%;width:10.000%"></span></div><span class="pmbok-visual-value">1</span></div><p>累積割合：60％ → 90％ → 100％。件数が少なくても重大な欠陥は別に優先評価します。</p></figure>
-  <h3>もう一歩：判断の根拠をつくる</h3>
+  <h3>資料を使うときの注意点</h3>
   <p>品質保証の活動では、合意した手順が有効に機能しているかを確認し、監査やレビューで改善の機会を見つけます。品質管理では具体的な測定結果を評価します。別の模擬集計の表示漏れ6件、変換エラー3件、文言誤り1件は合計10件で、累積割合は60％、90％、100％です。パレート分析は重点を決める手がかりですが、原因を証明するものではありません。管理図も全点が限界内というだけで管理状態と断定せず、連続した傾向などを確認します。改善後は同条件で再測定し、効果がなければ仮説を見直します。</p>
   <div class="table-scroll" role="region" aria-label="実践の整理" tabindex="0"><table><caption>まきの確認メモ（教材用）</caption><tbody><tr><th scope="row">表示漏れ</th><td>6件・累積60％</td></tr><tr><th scope="row">変換エラー</th><td>3件・累積90％</td></tr><tr><th scope="row">文言誤り</th><td>1件・累積100％</td></tr><tr><th scope="row">確認</th><td>重大性と原因の証拠</td></tr></tbody></table></div>
-  <h2>実務ではどう使う？</h2>
+  <h2>実際の仕事では？</h2>
   <p>社内システムの問い合わせで同じ入力ミスが続くなら、個別修正だけでなく、画面設計、入力チェック、教育資料の改善を検討します。変更後に指標を測り、効果があったか確認します。</p>
-  <h2>PMP・CAPM試験のポイント</h2>
+  <p>実際の開発で不具合が減ったか調べるときは、試験件数や対象が変わっていないかも確認します。件数が少なくなった理由が試験の削減なら、品質改善とは言えません。</p>
+<h2>PMP・CAPM試験のポイント</h2>
   <p><strong>PMP（2026年7月版ECO）：</strong>問題の根本原因と再発防止を重視し、必要な確認を省かない。</p>
   <p><strong>CAPM（2023年版ECO）：</strong>QA・QC、原因分析、品質ツールの目的を区別する。</p>
   <h2>理解度チェック</h2>
@@ -82,7 +85,7 @@ CSSは blog/css/blogger-dialogue.css をBloggerのテーマ追加CSSに設定。
   <!-- 前後記事・目次へのリンクは公開URL確定後に追加 -->
   <aside>
     <h3>参考資料</h3>
-    <p>第2稿の学習範囲確認：<a href="https://www.pmi.org/-/media/pmi/documents/public/pdf/certifications/new-pmp-examination-content-outline-2026.pdf">PMP ECO 2026</a>、<a href="https://www.pmi.org/-/media/pmi/documents/public/pdf/certifications/capm-exam-content-outline-english.pdf">CAPM ECO 2023</a>（P-II-7,C2-2、P=PMP、C=CAPM）。<a href="https://www.20thcenturystudios.com/movies/the-martian">映画公式紹介</a>。PMBOK第8版のプロセス詳細は原典を参照してください。</p>
+    <p>学習範囲の参考資料：<a href="https://www.pmi.org/-/media/pmi/documents/public/pdf/certifications/new-pmp-examination-content-outline-2026.pdf">PMP ECO 2026</a>、<a href="https://www.pmi.org/-/media/pmi/documents/public/pdf/certifications/capm-exam-content-outline-english.pdf">CAPM ECO 2023</a>（P-II-7,C2-2、P=PMP、C=CAPM）。<a href="https://www.20thcenturystudios.com/movies/the-martian">映画公式紹介</a>。PMBOK第8版のプロセス詳細は原典を参照してください。</p>
     <ul><li><a href="https://www.pmi.org/standards/pmbok" target="_blank" rel="noopener noreferrer">PMI：PMBOK Guide</a></li><li><a href="https://www.pmi.org/certifications/project-management-pmp/new-exam" target="_blank" rel="noopener noreferrer">PMI：PMP試験</a></li><li><a href="https://www.pmi.org/certifications/certified-associate-capm" target="_blank" rel="noopener noreferrer">PMI：CAPM試験</a></li></ul>
     <p>参照先は上記PMI公式資料。具体的な用語・ECO詳細は公開前に原典と照合し確認日を記録する。</p>
     <p><small>本記事は非公式の学習記事です。映画の権利者およびPMIによる公認・監修を受けたものではありません。</small></p>

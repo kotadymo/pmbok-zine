@@ -5,7 +5,7 @@ Bloggerタイトル: 【PMBOK】リスクを金額で考えてみよう！｜定
 検索向け説明文: 馬木まきと支援AIが定量的リスク分析を火星救出の仮想ケースで解説。
 ラベル: PMBOK, PMP, CAPM, 定量的リスク分析
 slug: pmbok-quantitative-risk-analysis
-ステータス: drafted（第2稿・レビュー待ち）
+ステータス: drafted（第3稿・構成改稿、レビュー待ち）
 アイキャッチ案: 管制室の馬木まきと支援AI、RISK-QUANTを題材にした横長16:9の独自イラスト。
 対応ECO: P-II-6,P-III-5,C1-4（編集上の対応、公式ECO照合）
 共通資料版: v1.1
@@ -19,11 +19,9 @@ CSSは blog/css/blogger-dialogue.css をBloggerのテーマ追加CSSに設定。
   <!-- アイキャッチ挿入位置 -->
   <p>今回は定量的リスク分析を学びます。地上支援の計画を題材に、実務でも使える判断方法を考えます。</p>
   <p class="pmbok-note"><small>映画『オデッセイ』の内容に触れます。馬木まきと支援AIの会話および管理資料は教材用の架空設定です。</small></p>
-  <p><strong>映画との接点：</strong>映画の救出という不確実な課題から、複数の案を数値で比較する考え方を学びます。ただし人命を期待金額だけで評価するものではありません。 以下の管理資料・会話は映画本編ではなく独自教材です。</p>
-  <h2>今回の学習目標</h2>
-  <ul><li>定量的リスク分析の基本を説明できる。</li><li>RISK-QUANTを用いて判断の根拠を説明できる。</li></ul>
-  <h2>リスクを金額で考えてみよう！</h2>
-  <p>以下は映画に着想を得た架空の場面です。まきは予備費5 CUの根拠を考えるため、識別したリスクの費用影響を数字で比較する練習をします。</p>
+  <p><strong>物語の背景：</strong>映画の救出という不確実な課題から、複数の案を数値で比較する考え方を学びます。ただし人命を期待金額だけで評価するものではありません。</p>
+  
+  <h2>物語：リスクの費用を計算したら予備が決まる？</h2><p>まきは登録簿の確率と費用影響を見て、リスクが発生した場合の費用をすべて足そうとしました。技術担当者は、すべてが必ず発生するとは限らないと指摘します。一方で、確率を掛けて平均的な影響を求めても、実際に必要になる資金がその金額になるわけではありません。まきは、期待値と実際の負担の違いを理解するため、独立した計算演習を行います。</p>
   <div class="dialogue" role="group" aria-label="馬木まきと管制室の支援AIの会話">
     <div class="dialogue-line dialogue-line--maki">
       <img class="dialogue-avatar" src="https://raw.githubusercontent.com/kotadymo/pmbok-zine/main/blog/assets/characters/maki-icon.png" alt="馬木まきのアイコン" width="66" height="66" loading="lazy" decoding="async">
@@ -47,25 +45,30 @@ CSSは blog/css/blogger-dialogue.css をBloggerのテーマ追加CSSに設定。
     </div>
     <div class="dialogue-line dialogue-line--ai">
       <img class="dialogue-avatar" src="https://raw.githubusercontent.com/kotadymo/pmbok-zine/main/blog/assets/characters/ai-icon.png" alt="支援AIのアイコン" width="66" height="66" loading="lazy" decoding="async">
-      <div class="dialogue-bubble"><p class="dialogue-message"><strong>支援AI：</strong>期待値は実際の支出額でも必要予備費の確定額でもありません。</p></div>
-    </div>
-  </div>
+      <div class="dialogue-bubble"><p class="dialogue-message"><strong>支援AI：</strong>期待値は実際の支出額でも必要予備費の確定額でもありません。</p></div></div>
+<div class="dialogue-line dialogue-line--maki"><img class="dialogue-avatar" src="https://raw.githubusercontent.com/kotadymo/pmbok-zine/main/blog/assets/characters/maki-icon.png" alt="馬木まきのアイコン" width="66" height="66" loading="lazy" decoding="async"><div class="dialogue-bubble"><p class="dialogue-message"><strong>馬木まき：</strong>期待値が3 CUなら、予備は3 CUで十分なんでしょうか？</p></div></div>
+<div class="dialogue-line dialogue-line--ai"><img class="dialogue-avatar" src="https://raw.githubusercontent.com/kotadymo/pmbok-zine/main/blog/assets/characters/ai-icon.png" alt="支援AIのアイコン" width="66" height="66" loading="lazy" decoding="async"><div class="dialogue-bubble"><p class="dialogue-message"><strong>支援AI：</strong>いいえ。期待値は平均的な影響の目安です。発生時の負担や許容度も考えます。</p></div></div></div>
   <h2>定量的リスク分析とは？</h2>
   <p>定量的リスク分析（Quantitative Risk Analysis）は不確実性の影響を数値で評価する活動です。期待金額価値（Expected Monetary Value：EMV）は確率と金額影響の積で計算します。複数の事象について費用影響が加算できるモデルなら期待値を合計できますが、相関や相互排他、影響の重複は分布や意思決定に影響するため、モデルの前提を確認します。</p>
-  <h3>判断と実践のポイント</h3>
+  <h3>考え方の基本</h3>
   <p>決定木（Decision Tree）は選択肢とその後の不確実な結果を分岐で表し、期待値等を比較します。感度分析（Sensitivity Analysis）は入力条件の変化が結果に与える影響を調べます。モンテカルロ・シミュレーション（Monte Carlo Simulation）は仮定した確率分布から多数の試行を行い、結果の分布を推定します。いずれも入力の品質と仮定に依存し、安全上の必須条件を金銭的期待値で相殺するための手法ではありません。</p>
-  <h2>火星救出プロジェクトに適用する</h2>
+  <h2>期待金額価値（EMV）とは</h2><p>Expected Monetary Valueは、発生確率と金額への影響を掛けて期待される金額を求める手法です。本教材では費用増を正、節約を負とする符号規約を使います。R-01は0.25×8＝2 CU、R-02は0.20×10＝2 CU、R-03は0.50×（−2）＝−1 CUです。脅威の期待費用合計は4 CU、機会込みでは3 CUになります。影響を加算できるモデルでの平均的な値であり、1回の案件で必ず3 CU発生するわけではありません。</p>
+<h2>決定木で対策案を比較する</h2><p>別演習として対策なしの発生確率25％、費用影響8 CUなら期待費用2 CUです。対策に1 CU使って発生確率を10％に下げられると仮定すると、期待費用は1＋0.10×8＝1.8 CUです。平均的には0.2 CUの差がありますが、対策しても発生すれば1＋8＝9 CUが必要です。決定木（Decision Tree）は選択肢とその後の不確実な結果を整理して比較する方法です。対策効果の根拠や重大な条件も確認します。</p>
+<h2>感度分析とモンテカルロ・シミュレーション</h2><p>感度分析は入力値が変わったとき結果や判断がどの程度変わるかを調べる方法です。対策後の確率が想定より高ければ、上の費用比較が逆転することもあります。モンテカルロ・シミュレーションは確率分布を設定し、多数の試行で結果の分布を調べる方法です。期間や費用の不確実性を分析できますが、入力の根拠や活動間の相関が不適切なら結果も信頼できません。</p>
+<h2>予備の判断</h2><p>本編の承認済みコンティンジェンシーは5 CUです。純EMV3 CUと一致する必要はありません。発生時の資金需要、複数リスクの関係、対応策、組織の許容度を考えて予備を判断します。必須の品質・安全条件は費用の平均値だけで代替できません。ここでは5 CUを変更せず、分析方法を学びます。</p>
+<h2>火星救出プロジェクトに適用する</h2>
   <p>まきはRISK-QUANTを整理します。以下は学習用の例です。</p>
   <div class="table-scroll" role="region" aria-label="RISK-QUANT" tabindex="0">
     <table><caption>RISK-QUANT（架空）</caption><thead><tr><th scope="col">項目</th><th scope="col">内容</th></tr></thead><tbody><tr><th scope="row">R-01</th><td>0.25×8＝2 CU</td></tr><tr><th scope="row">R-02</th><td>0.20×10＝2 CU</td></tr><tr><th scope="row">R-03</th><td>0.50×(−2)＝−1 CU</td></tr><tr><th scope="row">脅威合計</th><td>4 CU</td></tr><tr><th scope="row">純EMV</th><td>3 CU</td></tr><tr><th scope="row">承認済み予備</th><td>5 CU（別途判断）</td></tr></tbody></table>
   </div>
   <p>RISK-QUANTでは費用増を正とする符号規約です。脅威と機会を合算する前に、別々の影響も示します。予備5 CUは承認済みの教材値であり純EMV3 CUと同義ではありません。なお、期待値の合計は各影響を加算できるモデルに基づく値であり、発生時の最大損失や必要資金の上限ではありません。別の決定木演習で、対策費1 CUを払い8 CUの追加費用の発生確率を25％から10％へ下げられると仮定すれば、対策なし2 CU、対策あり1＋0.10×8＝1.8 CUです。差は0.2 CUですが、対策効果の根拠や品質・安全も評価します。</p>
-  <h3>もう一歩：判断の根拠をつくる</h3>
+  <h3>資料を使うときの注意点</h3>
   <p>期待金額価値は多数回の試行を想定した平均的な影響で、一度の案件でその金額になるとは限りません。独立した費用演習で、対策なしは確率25％・影響8 CUで期待費用2 CU、対策ありは対策費1 CUと確率10％・影響8 CUで期待費用1.8 CUです。対策ありの発生時費用は9 CUになり得るため、平均値が小さいことと最大負担が小さいことは別です。感度分析では確率や影響が変わると判断が逆転する境界を調べます。入力値の根拠、影響の重複、相関、許容度を確認してから予備の判断に使います。</p>
   <div class="table-scroll" role="region" aria-label="実践の整理" tabindex="0"><table><caption>まきの確認メモ（教材用）</caption><tbody><tr><th scope="row">対策なし</th><td>期待費用2 CU</td></tr><tr><th scope="row">対策あり</th><td>期待費用1.8 CU</td></tr><tr><th scope="row">発生時</th><td>対策費込み9 CU</td></tr><tr><th scope="row">予備</th><td>期待値以外も考慮</td></tr></tbody></table></div>
-  <h2>実務ではどう使う？</h2>
+  <h2>実際の仕事では？</h2>
   <p>データ移行に再作業が発生する確率と費用を仮定し、対策を行う場合と行わない場合を比較できます。期待値だけでは大きな損失の可能性を表し切れないため、必要に応じて分布や最悪ケースも確認します。</p>
-  <h2>PMP・CAPM試験のポイント</h2>
+  <p>例えば移行作業の再実施の可能性と費用を評価するとき、平均的な負担と最悪に近い条件で必要な資金を分けて報告します。前提が不確かなら幅も示します。</p>
+<h2>PMP・CAPM試験のポイント</h2>
   <p><strong>PMP（2026年7月版ECO）：</strong>定量評価の仮定を明示し、リスク対応と予備の意思決定を支援する。</p>
   <p><strong>CAPM（2023年版ECO）：</strong>確率×影響のEMV計算と定性・定量分析の違いを理解する。</p>
   <h2>理解度チェック</h2>
@@ -85,7 +88,7 @@ CSSは blog/css/blogger-dialogue.css をBloggerのテーマ追加CSSに設定。
   <!-- 前後記事・目次へのリンクは公開URL確定後に追加 -->
   <aside>
     <h3>参考資料</h3>
-    <p>第2稿の学習範囲確認：<a href="https://www.pmi.org/-/media/pmi/documents/public/pdf/certifications/new-pmp-examination-content-outline-2026.pdf">PMP ECO 2026</a>、<a href="https://www.pmi.org/-/media/pmi/documents/public/pdf/certifications/capm-exam-content-outline-english.pdf">CAPM ECO 2023</a>（P-II-6,P-III-5,C1-4、P=PMP、C=CAPM）。<a href="https://www.20thcenturystudios.com/movies/the-martian">映画公式紹介</a>。PMBOK第8版のプロセス詳細は原典を参照してください。</p>
+    <p>学習範囲の参考資料：<a href="https://www.pmi.org/-/media/pmi/documents/public/pdf/certifications/new-pmp-examination-content-outline-2026.pdf">PMP ECO 2026</a>、<a href="https://www.pmi.org/-/media/pmi/documents/public/pdf/certifications/capm-exam-content-outline-english.pdf">CAPM ECO 2023</a>（P-II-6,P-III-5,C1-4、P=PMP、C=CAPM）。<a href="https://www.20thcenturystudios.com/movies/the-martian">映画公式紹介</a>。PMBOK第8版のプロセス詳細は原典を参照してください。</p>
     <ul><li><a href="https://www.pmi.org/standards/pmbok" target="_blank" rel="noopener noreferrer">PMI：PMBOK Guide</a></li><li><a href="https://www.pmi.org/certifications/project-management-pmp/new-exam" target="_blank" rel="noopener noreferrer">PMI：PMP試験</a></li><li><a href="https://www.pmi.org/certifications/certified-associate-capm" target="_blank" rel="noopener noreferrer">PMI：CAPM試験</a></li></ul>
     <p>参照先は上記PMI公式資料。具体的な用語・ECO詳細は公開前に原典と照合し確認日を記録する。</p>
     <p><small>本記事は非公式の学習記事です。映画の権利者およびPMIによる公認・監修を受けたものではありません。</small></p>
