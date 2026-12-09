@@ -5,11 +5,11 @@ Bloggerタイトル: 【PMBOK】本当に必要なのは何ですか？｜BAと�
 検索向け説明文: 馬木まきと支援AIがBAとニーズ分析を火星救出の仮想ケースで解説。
 ラベル: PMBOK, PMP, CAPM, BAとニーズ分析
 slug: pmbok-business-analysis
-ステータス: drafted（レビュー待ち）
+ステータス: drafted（第2稿・レビュー待ち）
 アイキャッチ案: 管制室の馬木まきと支援AI、NEED-01を題材にした横長16:9の独自イラスト。
-対応ECO: docs/coverage-matrix.md参照（詳細照合待ち）
+対応ECO: P-II-2,C4-1,C4-5（編集上の対応、公式ECO照合）
 共通資料版: v1.1
-出典確認日: 原典詳細照合待ち
+出典確認日: 2026-12-09（公式公開情報・ECO。原典本文の詳細照合は保留）
 公開前に原典・表示・画像・リンクを確認。
 CSSは blog/css/blogger-dialogue.css をBloggerのテーマ追加CSSに設定。
 吹き出しはITIL 5編のDOMを踏襲。画像URLは登録済みGitHub rawを試作用に採用、公開前にBlogger配信URLへ差替え可能。
@@ -19,6 +19,7 @@ CSSは blog/css/blogger-dialogue.css をBloggerのテーマ追加CSSに設定。
   <!-- アイキャッチ挿入位置 -->
   <p>今回はBAとニーズ分析を学びます。利用者が管制画面をもう一枚追加してほしいと言いました。まきはすぐに開発依頼を書き始めます。</p>
   <p class="pmbok-note"><small>映画『オデッセイ』の内容に触れます。馬木まきと支援AIの会話および管理資料は教材用の架空設定です。</small></p>
+  <p><strong>映画との接点：</strong>火星の孤立という問題に対し、地上側には解決策を考える必要があります。手段の前にニーズを確認するのがBAの視点です。 以下の管理資料・会話は映画本編ではなく独自教材です。</p>
   <h2>今回の学習目標</h2>
   <ul><li>BAとニーズ分析の基本を説明できる。</li><li>NEED-01を用いて判断の根拠を説明できる。</li></ul>
   <h2>本当に必要なのは何ですか？</h2>
@@ -59,17 +60,16 @@ CSSは blog/css/blogger-dialogue.css をBloggerのテーマ追加CSSに設定。
     <table><caption>NEED-01（架空）</caption><thead><tr><th scope="col">項目</th><th scope="col">内容</th></tr></thead><tbody><tr><th scope="row">現状</th><td>情報が分散し検索に手間がかかる</td></tr><tr><th scope="row">ニーズ</th><td>必要な状況情報を確認できること</td></tr><tr><th scope="row">将来像</th><td>模擬必須項目を一覧で確認できる</td></tr><tr><th scope="row">解決策候補</th><td>既存画面改善または新規画面</td></tr><tr><th scope="row">確認</th><td>利用者と要求・受入条件を合意</td></tr></tbody></table>
   </div>
   <p>NEED-01は要求確定前の分析メモです。具体的な表示項目は次の聞き取りを経てREQ-01として定義します。まきはBAと協力し、機能の選定より先に問題を明確にします。</p>
+  <h3>もう一歩：判断の根拠をつくる</h3>
+  <p>業務プロセスオーナー（Process Owner）は業務全体の成果と改善に責任を持つ役割、プロセスマネジャー（Process Manager）は日常の業務プロセスの管理を担う役割として区別できます。プロダクトマネジャーは製品の方向性や市場・利用者の価値、プロダクトオーナー（PO）はスクラムで製品価値とバックログに責任を持ちます。実際の分担は組織によって異なります。BAは各役割の期待を結び付けます。まきは画面追加の要望に対して、まず業務上の情報探索の問題を聞き、既存資料の改善と新規画面という選択肢を比較します。</p>
+  <div class="table-scroll" role="region" aria-label="実践の整理" tabindex="0"><table><caption>まきの確認メモ（教材用）</caption><tbody><tr><th scope="row">業務責任</th><td>プロセスオーナー</td></tr><tr><th scope="row">日常管理</th><td>プロセスマネジャー</td></tr><tr><th scope="row">製品戦略</th><td>プロダクトマネジャー</td></tr><tr><th scope="row">バックログ</th><td>PO</td></tr><tr><th scope="row">ニーズ分析</th><td>BA</td></tr></tbody></table></div>
   <h2>実務ではどう使う？</h2>
   <p>社内ポータルの検索が使いにくいという相談で、すぐに検索AIを導入するのではなく、古い手順書、分類の不統一、権限の問題など原因を調べます。検索機能改善以外にも文書整理という選択肢があります。</p>
   <h2>PMP・CAPM試験のポイント</h2>
   <p><strong>PMP（2026年7月版ECO）：</strong>利用者が提案した解決策を直ちに採用せず、価値とニーズを確認する。</p>
   <p><strong>CAPM（2023年版ECO）：</strong>BAの役割、ニーズと要求、解決策の区別は重要な基礎です。</p>
   <h2>理解度チェック</h2>
-  <div class="pmbok-quiz">
-    <p><strong>問題1：</strong>利用者から画面追加の要望があった。最初に行うことは？</p>
-    <ol type="A"><li>開発を開始</li><li>画面を二枚追加</li><li>要求を拒否</li><li>要望の背景と達成したいことを確認</li></ol>
-    <details><summary>正解と解説を見る</summary><p><strong>正解：</strong>D</p><p>AとBは解決策を先に決め、Cはニーズを確認していません。Dが適切です。</p></details>
-  </div>
+  <div class="pmbok-quiz"><p><strong>問題1：</strong>利用者から新しい画面が欲しいと言われた。既存画面の検索機能も改善可能である。BAの最初の行動は？</p><ol type="A"><li>技術担当に実現可能性だけを調査させる</li><li>新画面を優先度の高い要求として登録する</li><li>既存画面の改善に限定する</li><li>利用場面と困りごとを確認し、複数の解決策を比較する</li></ol><details><summary>正解と解説を見る</summary><p><strong>正解：</strong>D</p><p>Dはニーズと解決策を区別する。BとCは手段を先に固定する。Aは利用価値の確認が不足する。</p></details></div>
   <div class="pmbok-quiz">
     <p><strong>問題2：</strong>As-IsとTo-Beの比較の目的は？</p>
     <ol type="A"><li>予算承認の代替</li><li>現状と望ましい状態の差を把握</li><li>全要求を削除</li><li>BAに決裁権を与える</li></ol>
@@ -81,6 +81,7 @@ CSSは blog/css/blogger-dialogue.css をBloggerのテーマ追加CSSに設定。
   <!-- 前後記事・目次へのリンクは公開URL確定後に追加 -->
   <aside>
     <h3>参考資料</h3>
+    <p>第2稿の学習範囲確認：<a href="https://www.pmi.org/-/media/pmi/documents/public/pdf/certifications/new-pmp-examination-content-outline-2026.pdf">PMP ECO 2026</a>、<a href="https://www.pmi.org/-/media/pmi/documents/public/pdf/certifications/capm-exam-content-outline-english.pdf">CAPM ECO 2023</a>（P-II-2,C4-1,C4-5、P=PMP、C=CAPM）。<a href="https://www.20thcenturystudios.com/movies/the-martian">映画公式紹介</a>。PMBOK第8版のプロセス詳細は原典を参照してください。</p>
     <ul><li><a href="https://www.pmi.org/standards/pmbok" target="_blank" rel="noopener noreferrer">PMI：PMBOK Guide</a></li><li><a href="https://www.pmi.org/certifications/project-management-pmp/new-exam" target="_blank" rel="noopener noreferrer">PMI：PMP試験</a></li><li><a href="https://www.pmi.org/certifications/certified-associate-capm" target="_blank" rel="noopener noreferrer">PMI：CAPM試験</a></li></ul>
     <p>参照先は上記PMI公式資料。具体的な用語・ECO詳細は公開前に原典と照合し確認日を記録する。</p>
     <p><small>本記事は非公式の学習記事です。映画の権利者およびPMIによる公認・監修を受けたものではありません。</small></p>
