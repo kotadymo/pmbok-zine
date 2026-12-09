@@ -1,0 +1,88 @@
+<!--
+Blogger投稿管理メモ（公開時は削除）
+記事番号: 064
+Bloggerタイトル: 【PMBOK】最後の判断をどう下す？｜統合的意思決定
+検索向け説明文: 馬木まきと支援AIが統合的意思決定を火星救出の仮想ケースで解説。
+ラベル: PMBOK, PMP, CAPM, 統合的意思決定
+slug: pmbok-integrated-decision-making
+ステータス: drafted（レビュー待ち）
+アイキャッチ案: 馬木まきと支援AI、GATE-01を題材にした横長16:9の独自イラスト。
+対応ECO: docs/coverage-matrix.md参照（詳細照合待ち）
+共通資料版: v1.2（終結実績を追加）
+出典確認日: 原典詳細照合待ち
+公開前に原典・表示・画像・リンクを確認。
+CSSは blog/css/blogger-dialogue.css をBloggerのテーマ追加CSSに設定。
+吹き出しはITIL 5編のDOMを踏襲。画像URLは登録済みGitHub rawを試作用に採用、公開前にBlogger配信URLへ差替え可能。
+アイキャッチは完成後にfigureを挿入。未確定リンクや画像URLを公開しない。
+-->
+<article class="pmbok-series-article">
+  <!-- アイキャッチ挿入位置 -->
+  <p>今回は統合的意思決定を学びます。救出プロジェクトを通して得た知識を結び付けて考えます。</p>
+  <p class="pmbok-note"><small>映画『オデッセイ』の内容に触れます。馬木まきと支援AIの会話および管理資料は教材用の架空設定です。</small></p>
+  <h2>今回の学習目標</h2>
+  <ul><li>統合的意思決定の基本を説明できる。</li><li>GATE-01を用いて判断の根拠を説明できる。</li></ul>
+  <h2>最後の判断をどう下す？</h2>
+  <p>以下は映画に着想を得た架空の場面です。日20、追加の統合検証が終了し、まきは判断会議の資料を準備します。しかし引継ぎ文書の利用者レビューがまだ完了していません。救出チームへの引渡しを急ぎたい気持ちを抑え、条件を確認します。</p>
+  <div class="dialogue" role="group" aria-label="馬木まきと管制室の支援AIの会話">
+    <div class="dialogue-line dialogue-line--maki">
+      <img class="dialogue-avatar" src="https://raw.githubusercontent.com/kotadymo/pmbok-zine/main/blog/assets/characters/maki-icon.png" alt="馬木まきのアイコン" width="66" height="66" loading="lazy" decoding="async">
+      <div class="dialogue-bubble"><p class="dialogue-message"><strong>馬木まき：</strong>再検証T-02Rの結果が揃いました。でもT-04はまだ未完了です。</p></div>
+    </div>
+    <div class="dialogue-line dialogue-line--ai">
+      <img class="dialogue-avatar" src="https://raw.githubusercontent.com/kotadymo/pmbok-zine/main/blog/assets/characters/ai-icon.png" alt="支援AIのアイコン" width="66" height="66" loading="lazy" decoding="async">
+      <div class="dialogue-bubble"><p class="dialogue-message"><strong>支援AI：</strong>全体の必須条件が満たされるまで、正式な引渡し判断は保留します。</p></div>
+    </div>
+    <div class="dialogue-line dialogue-line--maki">
+      <img class="dialogue-avatar" src="https://raw.githubusercontent.com/kotadymo/pmbok-zine/main/blog/assets/characters/maki-icon.png" alt="馬木まきのアイコン" width="66" height="66" loading="lazy" decoding="async">
+      <div class="dialogue-bubble"><p class="dialogue-message"><strong>馬木まき：</strong>Dの遅延も含めると、完了見込みは日22、費用見込みは114 CUです。</p></div>
+    </div>
+    <div class="dialogue-line dialogue-line--ai">
+      <img class="dialogue-avatar" src="https://raw.githubusercontent.com/kotadymo/pmbok-zine/main/blog/assets/characters/ai-icon.png" alt="支援AIのアイコン" width="66" height="66" loading="lazy" decoding="async">
+      <div class="dialogue-bubble"><p class="dialogue-message"><strong>支援AI：</strong>B1との差異と、資金上限内かどうかを区別して報告しましょう。</p></div>
+    </div>
+    <div class="dialogue-line dialogue-line--maki">
+      <img class="dialogue-avatar" src="https://raw.githubusercontent.com/kotadymo/pmbok-zine/main/blog/assets/characters/maki-icon.png" alt="馬木まきのアイコン" width="66" height="66" loading="lazy" decoding="async">
+      <div class="dialogue-bubble"><p class="dialogue-message"><strong>馬木まき：</strong>日程と費用の見込みをスポンサーに再承認してもらい、安全担当の独立確認も記録します。</p></div>
+    </div>
+    <div class="dialogue-line dialogue-line--ai">
+      <img class="dialogue-avatar" src="https://raw.githubusercontent.com/kotadymo/pmbok-zine/main/blog/assets/characters/ai-icon.png" alt="支援AIのアイコン" width="66" height="66" loading="lazy" decoding="async">
+      <div class="dialogue-bubble"><p class="dialogue-message"><strong>支援AI：</strong>はい。承認済みの見込みと基準の差は残します。必須条件が揃った時点で改めて判断します。</p></div>
+    </div>
+  </div>
+  <h2>統合的意思決定とは？</h2>
+  <p>統合的意思決定では、価値、範囲、日程、財務、品質、資源、リスク、関係者の情報をまとめて評価します。Go/No-Goは、定められた条件を満たして次の段階へ進むか、保留・停止するかを権限者が判断する方法です。すべての観点を点数化して平均するだけでは、重大な欠陥や必須条件の未達を見逃す可能性があります。必須条件と比較可能な選択基準を区別することが重要です。</p>
+  <h3>判断と実践のポイント</h3>
+  <p>判断資料には、判断対象、適用する基準、確認済みの証拠、未解決事項、選択肢、リスク、責任者、判断理由を記載します。情報が不足している場合は不足事項を明示し、必要な確認を行います。日程や費用の悪化は、それだけで安全確認を省略する理由にはなりません。承認された変更基準と最新見込みも区別し、意思決定の履歴を残します。判断を保留することも、根拠がある限り価値を守るための選択です。</p>
+  <h2>火星救出プロジェクトに適用する</h2>
+  <p>まきはGATE-01を整理します。以下は学習用の例です。</p>
+  <div class="table-scroll" role="region" aria-label="GATE-01" tabindex="0">
+    <table><caption>GATE-01（架空）</caption><thead><tr><th scope="col">項目</th><th scope="col">内容</th></tr></thead><tbody><tr><th scope="row">T-01・T-02・T-02R・T-03</th><td>模擬試験の合格証拠を確認</td></tr><tr><th scope="row">T-04</th><td>日20時点では利用者レビュー待ち</td></tr><tr><th scope="row">重大欠陥</th><td>未解決0件を技術担当が確認</td></tr><tr><th scope="row">独立安全確認</th><td>安全責任者による確認を記録</td></tr><tr><th scope="row">日程見込み</th><td>日22（B1の日20より2日遅い）</td></tr><tr><th scope="row">費用見込み</th><td>114 CU（B1の108 CUより6 CU超過、上限115 CU以内）</td></tr><tr><th scope="row">判断</th><td>日20はNo-Go、必要条件を満たすまで正式引渡しを保留</td></tr></tbody></table>
+  </div>
+  <p>GATE-01の数値は本教材の地上準備に限ります。日12にDが遅れていたため、Dは日14に完了し、Eは日14〜20、Fは日20〜22となる見込みです。スポンサーは日22・114 CUの最新見込みと上限内の支出を承認しますが、B1の基準自体は変更しません。日22にT-04の承認と全必須要求の受入、未解決重大欠陥0、独立安全確認、スポンサーの正式受入が揃った時点で地上支援成果物の引渡しをGoと判断します。これは実際の宇宙飛行の安全判断を示すものではありません。</p>
+  <h2>実務ではどう使う？</h2>
+  <p>システムの本番移行判定では、必要な試験結果、データ移行の確認、運用準備、責任者の承認を確認します。予定日が迫っていても必須の確認が未達なら、影響を報告して延期や代替案を検討します。</p>
+  <h2>PMP・CAPM試験のポイント</h2>
+  <p><strong>PMP（2026年7月版ECO）：</strong>複数領域の情報を統合し、権限と必須条件を守って価値を重視した判断を行う。</p>
+  <p><strong>CAPM（2023年版ECO）：</strong>受入基準、リスク、役割、日程と費用の差異を組み合わせて理解する。</p>
+  <h2>理解度チェック</h2>
+  <div class="pmbok-quiz">
+    <p><strong>問題1：</strong>必須の利用者レビューが未完了だが他の指標は良好。正式引渡しの判断は？</p>
+    <ol type="A"><li>平均点で合格</li><li>必須条件を満たすまで保留</li><li>AIに承認させる</li><li>レビューを記録から削除</li></ol>
+    <details><summary>正解と解説を見る</summary><p><strong>正解：</strong>B</p><p>Aは必須条件の未達を相殺し、C・Dは権限と証拠を損ないます。Bが適切です。</p></details>
+  </div>
+  <div class="pmbok-quiz">
+    <p><strong>問題2：</strong>B1の日20に対し見込み日22が承認された。基準変更は別途行っていない。適切な記録は？</p>
+    <ol type="A"><li>基準を日22に書換え</li><li>遅延なしと記録</li><li>基準日20と見込み日22を区別</li><li>費用差異も削除</li></ol>
+    <details><summary>正解と解説を見る</summary><p><strong>正解：</strong>C</p><p>A・B・Dは基準や実績を不正確に扱っています。Cが正解です。</p></details>
+  </div>
+  <h2>今回のまとめ</h2>
+  <ul><li>統合的意思決定では、価値、範囲、日程、財務、品質、資源、リスク、関係者の情報をまとめて評価します。</li><li>GATE-01の数値は本教材の地上準備に限ります。</li></ul>
+  <p>次回は「帰還成功！ 本当に完成ですか？」。成果物受入と移行を学びます。</p>
+  <!-- 前後記事・目次へのリンクは公開URL確定後に追加 -->
+  <aside>
+    <h3>参考資料</h3>
+    <ul><li><a href="https://www.pmi.org/standards/pmbok" target="_blank" rel="noopener noreferrer">PMI：PMBOK Guide</a></li><li><a href="https://www.pmi.org/certifications/project-management-pmp/new-exam" target="_blank" rel="noopener noreferrer">PMI：PMP試験</a></li><li><a href="https://www.pmi.org/certifications/certified-associate-capm" target="_blank" rel="noopener noreferrer">PMI：CAPM試験</a></li></ul>
+    <p>参照先は上記PMI公式資料。具体的な用語・ECO詳細は公開前に原典と照合し確認日を記録する。</p>
+    <p><small>本記事は非公式の学習記事です。映画の権利者およびPMIによる公認・監修を受けたものではありません。</small></p>
+  </aside>
+</article>
