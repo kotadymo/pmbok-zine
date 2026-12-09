@@ -5,7 +5,7 @@ Bloggerタイトル: 【PMBOK】次のチームに何を残しますか？｜終
 検索向け説明文: 馬木まきと支援AIが終結と教訓を火星救出の仮想ケースで解説。
 ラベル: PMBOK, PMP, CAPM, 終結と教訓
 slug: pmbok-project-closure-lessons-learned
-ステータス: drafted（第2稿・レビュー待ち）
+ステータス: drafted（第3稿・構成改稿、レビュー待ち）
 アイキャッチ案: 馬木まきと支援AI、CLOSE-01を題材にした横長16:9の独自イラスト。
 対応ECO: P-I-7,P-II-10,P-III-6,C1-2（編集上の対応、公式ECO照合）
 共通資料版: v1.2（終結実績を追加）
@@ -19,11 +19,9 @@ CSSは blog/css/blogger-dialogue.css をBloggerのテーマ追加CSSに設定。
   <!-- アイキャッチ挿入位置 -->
   <p>今回は終結と教訓を学びます。救出プロジェクトを通して得た知識を結び付けて考えます。</p>
   <p class="pmbok-note"><small>映画『オデッセイ』の内容に触れます。馬木まきと支援AIの会話および管理資料は教材用の架空設定です。</small></p>
-  <p><strong>映画との接点：</strong>映画の終盤ではワトニーが次世代の宇宙飛行士の教育に携わります。経験を個人の中だけに残さず、次の担当者に伝えるという知識移転の観点から、この場面を振り返ります。（<a href="https://michaeltapper.se/recensioner/2015-2/the-martian/">映画評のあらすじ</a>参照）。以下の会話・管理資料は独自教材です。</p>
-  <h2>今回の学習目標</h2>
-  <ul><li>終結と教訓の基本を説明できる。</li><li>CLOSE-01を用いて判断の根拠を説明できる。</li></ul>
-  <h2>次のチームに何を残しますか？</h2>
-  <p>以下は映画に着想を得た架空の場面です。管制室の壁から救出計画の進捗表が外される日が来ました。まきは、成功したことだけでなく、当初計画から何が変わったのかを記録することにします。</p>
+  <p><strong>物語の背景：</strong>映画の終盤ではワトニーが次世代の宇宙飛行士の教育に携わります。経験を個人の中だけに残さず、次の担当者に伝えるという知識移転の観点から、この場面を振り返ります。（<a href="https://michaeltapper.se/recensioner/2015-2/the-martian/">映画評のあらすじ</a>参照）。以下の会話・管理資料は独自教材です。</p>
+  
+  <h2>物語：仕事が終わったら、資料は捨てていい？</h2><p>正式受入が済んだ管制室。まきは机に残った資料を片付けようとしました。PMから、予定と実績の違い、途中の判断、次のチームに伝える教訓をまとめるよう依頼されます。最終費用114 CUは資金上限内ですが、B1の作業予算は108 CUでした。成功と計画との差の評価は別です。</p>
   <div class="dialogue" role="group" aria-label="馬木まきと管制室の支援AIの会話">
     <div class="dialogue-line dialogue-line--maki">
       <img class="dialogue-avatar" src="https://raw.githubusercontent.com/kotadymo/pmbok-zine/main/blog/assets/characters/maki-icon.png" alt="馬木まきのアイコン" width="66" height="66" loading="lazy" decoding="async">
@@ -47,25 +45,30 @@ CSSは blog/css/blogger-dialogue.css をBloggerのテーマ追加CSSに設定。
     </div>
     <div class="dialogue-line dialogue-line--ai">
       <img class="dialogue-avatar" src="https://raw.githubusercontent.com/kotadymo/pmbok-zine/main/blog/assets/characters/ai-icon.png" alt="支援AIのアイコン" width="66" height="66" loading="lazy" decoding="async">
-      <div class="dialogue-bubble"><p class="dialogue-message"><strong>支援AI：</strong>教訓は問題だけでなく、有効だった行動と改善策も残しましょう。</p></div>
-    </div>
-  </div>
+      <div class="dialogue-bubble"><p class="dialogue-message"><strong>支援AI：</strong>教訓は問題だけでなく、有効だった行動と改善策も残しましょう。</p></div></div>
+<div class="dialogue-line dialogue-line--maki"><img class="dialogue-avatar" src="https://raw.githubusercontent.com/kotadymo/pmbok-zine/main/blog/assets/characters/maki-icon.png" alt="馬木まきのアイコン" width="66" height="66" loading="lazy" decoding="async"><div class="dialogue-bubble"><p class="dialogue-message"><strong>馬木まき：</strong>成功した仕事でも、遅れや費用超過の理由を残すのですね。</p></div></div>
+<div class="dialogue-line dialogue-line--ai"><img class="dialogue-avatar" src="https://raw.githubusercontent.com/kotadymo/pmbok-zine/main/blog/assets/characters/ai-icon.png" alt="支援AIのアイコン" width="66" height="66" loading="lazy" decoding="async"><div class="dialogue-bubble"><p class="dialogue-message"><strong>支援AI：</strong>はい。経験を次の仕事に活用できるようにしましょう。</p></div></div></div>
   <h2>終結と教訓とは？</h2>
   <p>プロジェクトの終結（Closure）は、成果物の受入、残作業や義務の整理、財務・契約上の終了、記録の保管、資源の解放、知識の引継ぎなどを通じて活動を正式に終えることです。終結報告には目的、成果、承認された基準と最終実績、差異の理由、変更履歴、未解決事項、便益の測定責任などを記録します。すべての便益が実現するまでプロジェクトを継続する必要があるとは限りません。</p>
-  <h3>判断と実践のポイント</h3>
+  <h3>考え方の基本</h3>
   <p>教訓（Lessons Learned）は、成功や問題から得た知識を今後の活動に活用するための情報です。状況、判断、結果、改善案を関連付け、個人への非難ではなく仕組みの改善につなげます。教訓は終結時だけでなく活動中にも蓄積します。組織のプロセス資産（OPA）には過去の教訓やテンプレート、手順などが含まれます。再利用時には現在の条件に合うか確認し、機密情報の取扱いを守ります。</p>
-  <h2>火星救出プロジェクトに適用する</h2>
+  <h2>終結の目的</h2><p>プロジェクトやフェーズを正式に終了する活動が終結です。成果物の受入、移行、財務と契約の確認、資源の解放、資料の保管、教訓の整理を行います。成果物が完成しただけで全てが終了したとは限りません。終了条件は案件ごとに確認します。</p>
+<h2>最終実績を計算する</h2><p>実コストはA11＋B22＋C15＋D32＋E26＋F8＝114 CUです。日12のAC65 CUからDの残り15、E26、F8の49 CUが増えました。B1のBAC108 CUとの差はCV＝108−114＝−6 CU、CPI＝108÷114≒0.95です。資金上限115 CUとの差は1 CUですが、基準予算に対しては6 CU超過です。日程は基準日20に対して実績日22で2日遅れました。</p>
+<h2>完了時のSPIの落とし穴</h2><p>全作業完了時にPVとEVがともに108 CUならSPIは1です。しかし実際の終了日は日22です。完了時のSPIだけで納期を守ったとは言えません。B0、B1、最新見込み、最終実績を保存して、基準との差と承認の経緯を説明します。</p>
+<h2>教訓を使える形にする</h2><p>教訓には出来事、原因、対策、効果、次への提案を記録します。文書化しやすい形式知と、経験や判断の背景などの暗黙知では共有方法が異なります。記録だけでなく引継ぎ会や経験者との対話を活用します。例えば再検証の経験は、次の案件で試験条件を早期に確認する際の参考になります。成功した対策も記録し、個人を責めるための振り返りにしないようにします。</p>
+<h2>火星救出プロジェクトに適用する</h2>
   <p>まきはCLOSE-01を整理します。以下は学習用の例です。</p>
   <div class="table-scroll" role="region" aria-label="CLOSE-01" tabindex="0">
     <table><caption>CLOSE-01（架空）</caption><thead><tr><th scope="col">項目</th><th scope="col">内容</th></tr></thead><tbody><tr><th scope="row">A／B／C実績費用</th><td>11／22／15 CU</td></tr><tr><th scope="row">D／E／F実績費用</th><td>32／26／8 CU</td></tr><tr><th scope="row">実績費用合計</th><td>114 CU</td></tr><tr><th scope="row">B1比較</th><td>日20→実績日22、作業BAC108→AC114 CU</td></tr><tr><th scope="row">費用差異</th><td>完成時EV108−AC114＝−6 CU</td></tr><tr><th scope="row">資金上限との差</th><td>115−114＝1 CU</td></tr><tr><th scope="row">成果</th><td>必須要求全件受入、重大欠陥0、独立安全確認・スポンサー受入</td></tr></tbody></table>
   </div>
   <p>CLOSE-01ではDが日14に終了、Eが日14〜20、Fが日20〜22という実績を教材の確定値とします。日12のAC65 CUに残り49 CU（D15、E26、F8）を加えると114 CUです。最終CPIは108/114≒0.95です。全作業が完了し、計画価値と出来高がともに108 CUになればSPIは1です。しかし、日22の完了はB1の基準日20より2日遅れています。終結時にはSPIだけでなく実績完了日と基準日との差も評価します。B0の日18・作業BAC100とB1の日20・108も履歴に残します。日22・114 CUの見込みは第064話で承認されましたが、基準はB1のままです。契約や支払いの確認後、未使用資金1 CUを組織の規程に従って処理します。便益の未測定項目は運用側へ引き継ぎます。</p>
-  <h3>もう一歩：判断の根拠をつくる</h3>
+  <h3>資料を使うときの注意点</h3>
   <p>知識管理では、どの知識が次の仕事に重要かを早い段階で特定します。手順や試験記録のように文書化できる形式知と、担当者の経験や判断の背景など暗黙知では共有方法が異なります。教訓登録簿、引継ぎ会、ペア作業、レビューを使い分け、終結前に受け手が活用できるか確かめます。費用の最終実績114 CUはB1の108 CUに対して6 CUの超過であり、上限115 CUより1 CU少ないことと区別します。日22の実績も基準20日との差を残します。契約、資源の解放、文書保管、未測定の便益の引継ぎを確認して正式に終結します。</p>
   <div class="table-scroll" role="region" aria-label="実践の整理" tabindex="0"><table><caption>まきの確認メモ（教材用）</caption><tbody><tr><th scope="row">知識</th><td>重要な記録と経験</td></tr><tr><th scope="row">実績</th><td>日22・114 CU</td></tr><tr><th scope="row">基準との差</th><td>2日・6 CU</td></tr><tr><th scope="row">引継ぎ</th><td>便益・記録・責任</td></tr><tr><th scope="row">終結</th><td>承認と資源解放</td></tr></tbody></table></div>
-  <h2>実務ではどう使う？</h2>
+  <h2>実際の仕事では？</h2>
   <p>社内システムの終結時に、要求の見落としを防いだ方法、レビュー待ちの原因、見積りの誤差、変更管理の効果を記録します。次の案件では教訓を参考にし、同じ条件とは限らないことも確認します。</p>
-  <h2>PMP・CAPM試験のポイント</h2>
+  <p>職場でも、終了報告には成果物だけでなく基準との差、学んだこと、未測定の便益を誰に引き継いだかを記載します。</p>
+<h2>PMP・CAPM試験のポイント</h2>
   <p><strong>PMP（2026年7月版ECO）：</strong>正式終結、知識移転、便益の引継ぎと継続改善を重視する。</p>
   <p><strong>CAPM（2023年版ECO）：</strong>終結時の成果物、基準と実績、OPAの役割を理解する。</p>
   <h2>理解度チェック</h2>
@@ -85,7 +88,7 @@ CSSは blog/css/blogger-dialogue.css をBloggerのテーマ追加CSSに設定。
   <!-- 前後記事・目次へのリンクは公開URL確定後に追加 -->
   <aside>
     <h3>参考資料</h3>
-    <p>第2稿の学習範囲確認：<a href="https://www.pmi.org/-/media/pmi/documents/public/pdf/certifications/new-pmp-examination-content-outline-2026.pdf">PMP ECO 2026</a>、<a href="https://www.pmi.org/-/media/pmi/documents/public/pdf/certifications/capm-exam-content-outline-english.pdf">CAPM ECO 2023</a>（P-I-7,P-II-10,P-III-6,C1-2、P=PMP、C=CAPM）。<a href="https://www.20thcenturystudios.com/movies/the-martian">映画公式紹介</a>。PMBOK第8版のプロセス詳細は原典を参照してください。</p>
+    <p>学習範囲の参考資料：<a href="https://www.pmi.org/-/media/pmi/documents/public/pdf/certifications/new-pmp-examination-content-outline-2026.pdf">PMP ECO 2026</a>、<a href="https://www.pmi.org/-/media/pmi/documents/public/pdf/certifications/capm-exam-content-outline-english.pdf">CAPM ECO 2023</a>（P-I-7,P-II-10,P-III-6,C1-2、P=PMP、C=CAPM）。<a href="https://www.20thcenturystudios.com/movies/the-martian">映画公式紹介</a>。PMBOK第8版のプロセス詳細は原典を参照してください。</p>
     <ul><li><a href="https://www.pmi.org/standards/pmbok" target="_blank" rel="noopener noreferrer">PMI：PMBOK Guide</a></li><li><a href="https://www.pmi.org/certifications/project-management-pmp/new-exam" target="_blank" rel="noopener noreferrer">PMI：PMP試験</a></li><li><a href="https://www.pmi.org/certifications/certified-associate-capm" target="_blank" rel="noopener noreferrer">PMI：CAPM試験</a></li></ul>
     <p>参照先は上記PMI公式資料。具体的な用語・ECO詳細は公開前に原典と照合し確認日を記録する。</p>
     <p><small>本記事は非公式の学習記事です。映画の権利者およびPMIによる公認・監修を受けたものではありません。</small></p>
