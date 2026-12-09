@@ -5,75 +5,69 @@ Bloggerタイトル: 【PMBOK】馬木まき、火星救出プロジェクトに
 検索向け説明文: 映画『オデッセイ』を題材にPMBOK第8版の基本を解説。馬木まきと支援AIの会話で、プロジェクトと定常業務の違い、PMP・CAPMの位置づけを学びます。
 ラベル: PMBOK, PMP, CAPM, プロジェクトマネジメント入門
 slug: pmbok-introduction
-ステータス: drafted（第2稿・レビュー待ち）
+ステータス: drafted（第3稿・全面改稿、レビュー待ち）
 アイキャッチ案: 火星を映す地上管制室で宇宙服風の馬木まきと小型浮遊型支援AIが救出計画の資料を見つめる。横長16:9、橙・白・紺。公式ロゴ・映画画像なし。
 対応ECO: C1-1, P-II-1（編集上の対応、公式ECO照合）
 共通資料版: v1.0（憲章承認前）
-出典確認日: 2026-12-09（公式公開情報・ECO。原典本文の詳細照合は保留）
+出典確認日: 2026-12-10（PMI・映画公式公開情報、原典詳細照合は保留）
 公開前にアイキャッチ・目次リンク・配信画像URLを確認する。
 CSSは blog/css/blogger-dialogue.css をBloggerのテーマ追加CSSに設定。
 吹き出しはITIL 5編のDOMを踏襲。画像URLは登録済みGitHub rawを試作用に採用、公開前にBlogger配信URLへ差替え可能。
 アイキャッチは完成後にfigureを挿入。未確定リンクや画像URLを公開しない。
 -->
 <article class="pmbok-series-article">
-  <!-- アイキャッチ挿入位置 -->
-  <p>火星に一人取り残された宇宙飛行士を、どうやって地球へ連れ戻すのでしょうか。優秀な技術者や最新の設備があっても、全員が別々の方向に動いていたら救出は難しくなります。今回から、映画『オデッセイ』に着想を得た物語を通して、プロジェクトマネジメントを学んでいきます。専門知識がなくても大丈夫。地上管制室に配属された馬木まきと一緒に、PMBOKの世界へ踏み出しましょう。</p>
-  <p class="pmbok-note"><small>映画『オデッセイ』の内容に触れます。馬木まきと支援AIの会話および管理資料は教材用の架空設定です。</small></p>
-  <p><strong>映画との接点：</strong>火星で孤立した宇宙飛行士を地球側が救おうとする作品の設定から、期限と目的のある取り組みを見つけてみましょう。 以下の管理資料・会話は映画本編ではなく独自教材です。</p>
-  <h2>今回の学習目標</h2>
-  <ul><li>PMBOK GuideとPMP・CAPMの違いを説明できる。</li><li>プロジェクトと定常業務を区別し、プログラム・ポートフォリオとの関係を理解できる。</li></ul>
-  <h2>馬木まき、地上管制室に配属される！</h2>
-  <p>映画『オデッセイ』（2015年）では、火星探査中に取り残された宇宙飛行士マーク・ワトニーの生存が判明し、地球側でも救出に向けた検討が始まります。ここからは学習用の架空の物語です。地上管制室に配属された馬木まきの肩書は、プロジェクトマネジメントオフィス（Project Management Office：PMO）の担当者。机には救出に関する資料と、毎日の管制業務の一覧が積まれています。小さな浮遊ロボットの支援AIが起動しました。</p>
-  <div class="dialogue" role="group" aria-label="馬木まきと管制室の支援AIの会話">
-    <div class="dialogue-line dialogue-line--maki">
-      <img class="dialogue-avatar" src="https://raw.githubusercontent.com/kotadymo/pmbok-zine/main/blog/assets/characters/maki-icon.png" alt="馬木まきのアイコン" width="66" height="66" loading="lazy" decoding="async">
-      <div class="dialogue-bubble"><p class="dialogue-message"><strong>馬木まき：</strong>今日から火星救出のお手伝いですね！ まずは資料を整理して、毎日の監視業務と同じように進めればよいでしょうか？</p></div>
-    </div>
-    <div class="dialogue-line dialogue-line--ai">
-      <img class="dialogue-avatar" src="https://raw.githubusercontent.com/kotadymo/pmbok-zine/main/blog/assets/characters/ai-icon.png" alt="支援AIのアイコン" width="66" height="66" loading="lazy" decoding="async">
-      <div class="dialogue-bubble"><p class="dialogue-message"><strong>支援AI：</strong>どちらも大切な仕事ですが、救出と日常の監視には違いがあります。救出には達成すべき目標と終わりがあるのです。</p></div>
-    </div>
-    <div class="dialogue-line dialogue-line--maki">
-      <img class="dialogue-avatar" src="https://raw.githubusercontent.com/kotadymo/pmbok-zine/main/blog/assets/characters/maki-icon.png" alt="馬木まきのアイコン" width="66" height="66" loading="lazy" decoding="async">
-      <div class="dialogue-bubble"><p class="dialogue-message"><strong>馬木まき：</strong>終わりがある……。宇宙飛行士が帰還したら、この救出計画は役目を終えるということですか？</p></div>
-    </div>
-    <div class="dialogue-line dialogue-line--ai">
-      <img class="dialogue-avatar" src="https://raw.githubusercontent.com/kotadymo/pmbok-zine/main/blog/assets/characters/ai-icon.png" alt="支援AIのアイコン" width="66" height="66" loading="lazy" decoding="async">
-      <div class="dialogue-bubble"><p class="dialogue-message"><strong>支援AI：</strong>はい。受入や引継ぎなども済ませて終結します。一方、管制室の定常業務は別の任務でも続きます。</p></div>
-    </div>
-    <div class="dialogue-line dialogue-line--maki">
-      <img class="dialogue-avatar" src="https://raw.githubusercontent.com/kotadymo/pmbok-zine/main/blog/assets/characters/maki-icon.png" alt="馬木まきのアイコン" width="66" height="66" loading="lazy" decoding="async">
-      <div class="dialogue-bubble"><p class="dialogue-message"><strong>馬木まき：</strong>同じ管制室でも仕事の性質が違うんですね！ でも、救出計画の進め方は何を参考にすればいいんでしょう？</p></div>
-    </div>
-    <div class="dialogue-line dialogue-line--ai">
-      <img class="dialogue-avatar" src="https://raw.githubusercontent.com/kotadymo/pmbok-zine/main/blog/assets/characters/ai-icon.png" alt="支援AIのアイコン" width="66" height="66" loading="lazy" decoding="async">
-      <div class="dialogue-bubble"><p class="dialogue-message"><strong>支援AI：</strong>そこで役立つのがPMBOK Guideです。すべてを決めてくれる手順書ではなく、状況に応じた判断を支える知識を学びましょう。</p></div>
-    </div>
-  </div>
-  <h2>PMBOKとは？ プロジェクトマネジメントの基本を学ぼう</h2>
-  <p><strong>PMBOK（Project Management Body of Knowledge）</strong>は、プロジェクトマネジメントに関する知識体系を意味します。米国の非営利団体PMI（Project Management Institute）が発行するPMBOK Guideは、その知識を学び、実践するための代表的なガイドです。プロジェクトマネジメントとは、目標を達成するために知識や技能、手法などを活用し、仕事を計画・調整・実行していく活動です。単に予定表を作ることではありません。何を達成するのか、誰と協力するのか、不確実な状況でどう判断するのかも含まれます。</p>
-  <h3>PMBOK第8版で学ぶこと</h3>
-  <p>本シリーズではPMBOK Guide第8版を基準にします。第8版は6つの原則と7つのパフォーマンス領域を基盤とし、実践に役立つ指針を示しています。原則は判断や行動の方向性、パフォーマンス領域は管理すべき活動のまとまりと考えると理解しやすくなります。7領域はガバナンス、スコープ、スケジュール、財務、ステークホルダー、資源、リスクです。品質やコミュニケーションも重要ですが、ここでは独立した領域として数えません。プロジェクトの特性に応じて進め方を調整することも大切です。</p>
-  <h2>火星救出プロジェクトに適用する</h2>
-  <p>プロジェクト（Project）は、固有の状況の中で価値を生み出すための一時的な取り組みです（第8版の考え方を要約）。一時的とは短期間という意味ではなく、開始と終了があることを意味します。定常業務（Operations）は、組織の活動を継続的に支える仕事です。さらに、関連する複数のプロジェクトなどを協調して管理するプログラム（Program）や、戦略目標に沿って投資対象を管理するポートフォリオ（Portfolio）という考え方もあります。次の表は映画の公式組織図ではなく、学習用の分類例です。</p>
-  <div class="table-scroll" role="region" aria-label="プロジェクトと定常業務などの比較" tabindex="0">
-    <table><caption>宇宙開発を例にした仕事の分類</caption><thead><tr><th scope="col">分類</th><th scope="col">架空の具体例</th></tr></thead><tbody><tr><th scope="row">プロジェクト</th><td>特定の宇宙飛行士を救出する計画</td></tr><tr><th scope="row">定常業務</th><td>継続的な管制設備の監視・点検</td></tr><tr><th scope="row">プログラム</th><td>関連する探査機開発・通信整備などを連携させ、共通の便益を得る取り組み</td></tr><tr><th scope="row">ポートフォリオ</th><td>宇宙開発の戦略に沿って複数の探査・研究案件への投資を選択し管理する取り組み</td></tr></tbody></table>
-  </div>
-  <p>救出計画の中にも毎日の状況確認のように繰り返す活動がありますが、繰り返す作業があるからといってプロジェクト全体が定常業務になるわけではありません。馬木まきが担当するのは、地上支援の計画や情報整理、関係者の調整です。PMOはプロジェクトの進行や意思決定を支援する役割を持ちますが、具体的な権限は組織ごとに異なります。この物語では、まきは提案を行い、重要な承認は権限を持つPMやスポンサーが担当します。</p>
-  <div class="dialogue" role="group" aria-label="馬木まきと管制室の支援AIの会話">
-    <div class="dialogue-line dialogue-line--maki"><img class="dialogue-avatar" src="https://raw.githubusercontent.com/kotadymo/pmbok-zine/main/blog/assets/characters/maki-icon.png" alt="馬木まきのアイコン" width="66" height="66" loading="lazy" decoding="async"><div class="dialogue-bubble"><p class="dialogue-message"><strong>馬木まき：</strong>まずは救出と日常業務の資料を分けて、救出計画の目的を確認してきます！</p></div></div>
-    <div class="dialogue-line dialogue-line--ai"><img class="dialogue-avatar" src="https://raw.githubusercontent.com/kotadymo/pmbok-zine/main/blog/assets/characters/ai-icon.png" alt="支援AIのアイコン" width="66" height="66" loading="lazy" decoding="async"><div class="dialogue-bubble"><p class="dialogue-message"><strong>支援AI：</strong>いいですね。計画表を埋める前に、何を実現する仕事なのかを明確にしましょう。</p></div></div>
-  </div>
-  <h3>もう一歩：判断の根拠をつくる</h3>
-  <p>第8版では、原則は行動の指針、パフォーマンス領域は管理上注目する対象、フォーカスエリアは活動の目的に応じた分類、プロセスは実践を整理する手段です。これらを同じ分類だと考えると、例えば「リスク」は領域なのか作業段階なのか分からなくなります。開始・計画・実行・監視とコントロール・終結は順番に一度だけ通る工程ではなく、反復して必要になる活動でもあります。40プロセスを全案件に一律適用するのではなく、価値に向けて選択します。</p>
-  <div class="table-scroll" role="region" aria-label="実践の整理" tabindex="0"><table><caption>まきの確認メモ（教材用）</caption><tbody><tr><th scope="row">原則</th><td>判断の姿勢</td></tr><tr><th scope="row">領域</th><td>管理対象</td></tr><tr><th scope="row">フォーカスエリア</th><td>活動の目的</td></tr><tr><th scope="row">プロセス</th><td>具体的な管理活動</td></tr></tbody></table></div>
-  <p>第8版では成果物の固有性だけでなく、取り組みの状況と生み出す価値を重視します。第6版の49プロセスと第8版の40プロセスは版の違いを意識して理解しましょう。本連載は受験資格の教育時間を自動的に満たす講座ではありません。</p>
-  <h2>実務ではどう使う？</h2>
-  <p>会社で新しい勤怠システムを導入する仕事を考えてみましょう。要件の整理、製品選定、移行、利用者への引継ぎは期限と固有の成果を持つプロジェクトです。一方、導入後の毎月の勤怠集計や問い合わせ対応は定常業務です。導入プロジェクトが終わってもサービスは続きます。ITILが扱うサービスの継続的な提供・改善と、PMBOKが扱うプロジェクトの管理は、互いに補完し合う関係です。</p>
-  <h2>PMP・CAPM試験のポイント</h2>
-  <p><strong>PMP（2026年7月版ECO）：</strong>PMP（Project Management Professional）は、プロジェクトを導く実務経験などを前提とするPMIの資格です。2026年7月に改訂された試験では、人、プロセス、ビジネス環境の3領域を扱います。知識の暗記だけでなく、状況に応じた判断を意識して学びましょう。</p>
-  <p><strong>CAPM（2023年版ECO）：</strong>CAPM（Certified Associate in Project Management）は、プロジェクトマネジメントの基礎知識を示すPMIの資格です。基礎、予測型、アジャイル、ビジネスアナリシスを学びます。PMBOK Guideそのものは資格ではありません。両試験とも公式の試験範囲（Exam Content Outline：ECO）を確認することが大切です。</p>
-  <h2>理解度チェック</h2>
+<!-- アイキャッチ挿入位置 -->
+<p>一人の宇宙飛行士を火星から救い出す。そんな途方もない仕事を任されたら、あなたは何から始めますか？　技術者を集める、予定表を作る、必要な機材を手配する。どれも大切ですが、それだけでは救出計画はうまく進みません。</p>
+<p>この連載では映画『オデッセイ』に着想を得た物語を通じて、PMBOK（プロジェクトマネジメントの知識体系）を学びます。地上管制室に配属された馬木まきと支援AIが、少しずつ仕事の進め方を身につけていきます。専門知識は必要ありません。まずは、プロジェクトとはどんな仕事なのかを考えてみましょう。</p>
+<p class="pmbok-note"><small>映画の内容に触れます。映画のあらすじと、馬木まきが登場する独自の架空事例は区別して記載しています。</small></p>
+<h2>映画『オデッセイ』：火星に一人残された宇宙飛行士</h2>
+<p>映画『オデッセイ』（2015年）の主人公は、宇宙飛行士マーク・ワトニーです。火星探査の途中、激しい嵐に見舞われた探査隊は撤退を余儀なくされます。仲間たちはワトニーが死亡したと考えて火星を離れますが、実は彼は生きていました。</p>
+<p>火星には食料も水も豊富にあるわけではありません。すぐに迎えが来ることも期待できません。ワトニーは限られた設備と知識を使って生き延びようとします。一方、地球側でも彼の生存が判明し、科学者や技術者たちが救出に向けて知恵を絞ります。</p>
+<p>この映画が面白いのは、火星にいる一人の工夫だけでなく、地球側の多くの人が力を合わせるところです。どんなに優れた技術があっても、必要なものが間に合わなかったり、関係者の認識が食い違ったりすれば、目的を達成できません。技術的な問題を解くことと、複数の仕事を組み合わせて目的へ向かうこと。その両方が必要なのです。</p>
+<h2>物語：馬木まき、地上管制室に配属される！</h2>
+<p>ここからは本連載の架空の物語です。管制室の大きな画面には赤い火星が映し出されています。今日から働く馬木まきの机には、技術班の作業予定、設備の点検記録、救出計画の検討資料が積まれていました。まきは資料を見比べ、さっそく全員の作業を一枚の予定表にまとめようとします。</p>
+<div class="dialogue" role="group" aria-label="馬木まきと支援AIの会話">
+<div class="dialogue-line dialogue-line--maki"><img class="dialogue-avatar" src="https://raw.githubusercontent.com/kotadymo/pmbok-zine/main/blog/assets/characters/maki-icon.png" alt="馬木まきのアイコン" width="66" height="66" loading="lazy" decoding="async"><div class="dialogue-bubble"><p class="dialogue-message"><strong>馬木まき：</strong>わあ、仕事が山積みです！　設備の点検に、通信の確認、救出用の画面作り……。まず全部を予定表に書いて、毎日チェックすればいいですよね？</p></div></div>
+<div class="dialogue-line dialogue-line--ai"><img class="dialogue-avatar" src="https://raw.githubusercontent.com/kotadymo/pmbok-zine/main/blog/assets/characters/ai-icon.png" alt="支援AIのアイコン" width="66" height="66" loading="lazy" decoding="async"><div class="dialogue-bubble"><p class="dialogue-message"><strong>支援AI：</strong>その前に、それぞれ何のための仕事なのかを考えましょう。救出用の画面を作る仕事と、毎日設備を点検する仕事は、同じ種類でしょうか？</p></div></div>
+<div class="dialogue-line dialogue-line--maki"><img class="dialogue-avatar" src="https://raw.githubusercontent.com/kotadymo/pmbok-zine/main/blog/assets/characters/maki-icon.png" alt="馬木まきのアイコン" width="66" height="66" loading="lazy" decoding="async"><div class="dialogue-bubble"><p class="dialogue-message"><strong>馬木まき：</strong>どちらもワトニーさんを助けるために必要ですし、同じ仕事じゃないんですか？</p></div></div>
+<div class="dialogue-line dialogue-line--ai"><img class="dialogue-avatar" src="https://raw.githubusercontent.com/kotadymo/pmbok-zine/main/blog/assets/characters/ai-icon.png" alt="支援AIのアイコン" width="66" height="66" loading="lazy" decoding="async"><div class="dialogue-bubble"><p class="dialogue-message"><strong>支援AI：</strong>画面を作る仕事は、必要な機能が完成し、利用者に引き渡せば一区切りになります。設備の点検は、今回の救出が終わった後も続きますね。</p></div></div>
+</div>
+<p>まきは点検記録をめくりました。確かに、先月も先週も同じような記録が残っています。それに対して、救出用の画面には今回だけの目的があり、いつまでに誰が使えるようにするのかも考えなければなりません。</p>
+<div class="dialogue" role="group" aria-label="馬木まきと支援AIの会話">
+<div class="dialogue-line dialogue-line--maki"><img class="dialogue-avatar" src="https://raw.githubusercontent.com/kotadymo/pmbok-zine/main/blog/assets/characters/maki-icon.png" alt="馬木まきのアイコン" width="66" height="66" loading="lazy" decoding="async"><div class="dialogue-bubble"><p class="dialogue-message"><strong>馬木まき：</strong>なるほど！　新しいものを作って引き渡す仕事と、今あるものを使い続ける仕事は、管理の仕方も違うんですね。</p></div></div>
+<div class="dialogue-line dialogue-line--ai"><img class="dialogue-avatar" src="https://raw.githubusercontent.com/kotadymo/pmbok-zine/main/blog/assets/characters/ai-icon.png" alt="支援AIのアイコン" width="66" height="66" loading="lazy" decoding="async"><div class="dialogue-bubble"><p class="dialogue-message"><strong>支援AI：</strong>そうです。今回のまきさんの担当は、救出を支える地上準備のプロジェクトです。技術者が何を作るかだけでなく、目的、担当者、期限、費用、確認方法をつなぐ必要があります。</p></div></div>
+<div class="dialogue-line dialogue-line--maki"><img class="dialogue-avatar" src="https://raw.githubusercontent.com/kotadymo/pmbok-zine/main/blog/assets/characters/maki-icon.png" alt="馬木まきのアイコン" width="66" height="66" loading="lazy" decoding="async"><div class="dialogue-bubble"><p class="dialogue-message"><strong>馬木まき：</strong>でも私は宇宙船を設計できません。そんな私でも、救出プロジェクトの役に立てるんでしょうか？</p></div></div>
+<div class="dialogue-line dialogue-line--ai"><img class="dialogue-avatar" src="https://raw.githubusercontent.com/kotadymo/pmbok-zine/main/blog/assets/characters/ai-icon.png" alt="支援AIのアイコン" width="66" height="66" loading="lazy" decoding="async"><div class="dialogue-bubble"><p class="dialogue-message"><strong>支援AI：</strong>もちろんです。例えば、技術班が完成したと思っている画面を、管制担当がまだ使えないと感じていたら、その違いを見つけることも重要な仕事です。</p></div></div>
+<div class="dialogue-line dialogue-line--maki"><img class="dialogue-avatar" src="https://raw.githubusercontent.com/kotadymo/pmbok-zine/main/blog/assets/characters/maki-icon.png" alt="馬木まきのアイコン" width="66" height="66" loading="lazy" decoding="async"><div class="dialogue-bubble"><p class="dialogue-message"><strong>馬木まき：</strong>ただ予定表に丸を付けるだけじゃないんですね。みんなが同じ目的に向かっているかも確かめないと！</p></div></div>
+<div class="dialogue-line dialogue-line--ai"><img class="dialogue-avatar" src="https://raw.githubusercontent.com/kotadymo/pmbok-zine/main/blog/assets/characters/ai-icon.png" alt="支援AIのアイコン" width="66" height="66" loading="lazy" decoding="async"><div class="dialogue-bubble"><p class="dialogue-message"><strong>支援AI：</strong>その考え方を体系的に学ぶ手がかりがPMBOK Guideです。</p></div></div>
+</div>
+<h2>PMBOKとは？　なぜプロジェクトに管理が必要なのか</h2>
+<p><strong>PMBOK（Project Management Body of Knowledge）</strong>とは、プロジェクトマネジメントに関する知識体系のことです。PMI（Project Management Institute）が発行するPMBOK Guideは、その知識を学び、実践に活用するための代表的なガイドです。</p>
+<p>そもそもプロジェクトマネジメントは、予定表を作って遅れている人を探す仕事ではありません。目的を達成できるように、必要な知識や技能、手法を用いて、関係者の仕事と意思決定を調整する活動です。計画を立てることも、計画が妥当かを確認することも、新しい情報に合わせて進め方を変えることも含まれます。</p>
+<p>例えば地上支援システムを作る技術班が、非常に高機能な画面を提案したとします。しかし完成までに長い時間がかかり、利用者が本当に必要とする情報が見つけにくいとしたらどうでしょうか。技術的には優れた製品でも、今回の目的に適した成果物とは限りません。逆に短期間で完成させても、必要な検証が済んでいなければ安心して使えません。</p>
+<p>PMBOKを学ぶと、このような問題を「誰かの努力が足りない」と片付けず、目的、範囲、時間、費用、品質、協力関係、不確実性などの観点から考えられるようになります。状況に合わせて使う知識であり、どんな案件でも同じ手順を強制するマニュアルではありません。</p>
+<h2>プロジェクトと定常業務の違い</h2>
+<p>第8版では、プロジェクト（Project）を、固有の状況の中で価値を生み出すための一時的な取り組みとして捉えます。「一時的」とは、短い期間という意味ではありません。何年かかる仕事でも、開始と終了がある取り組みならプロジェクトになり得ます。</p>
+<p>それに対して定常業務（Operations）は、組織が活動を継続するために行う仕事です。毎日の監視、問い合わせ対応、設備の点検などが典型例です。どちらが重要かを比べるのではなく、仕事の性質に応じて管理方法を選ぶことが大切です。</p>
+<div class="table-scroll" role="region" aria-label="プロジェクトと定常業務の比較" tabindex="0"><table><caption>地上管制室の仕事を分類してみよう</caption><thead><tr><th scope="col">比較する点</th><th scope="col">プロジェクト</th><th scope="col">定常業務</th></tr></thead><tbody><tr><th scope="row">例</th><td>救出用の支援画面を構築する</td><td>管制設備を日々点検する</td></tr><tr><th scope="row">目的</th><td>今回必要な新しい成果を提供する</td><td>必要なサービスを継続する</td></tr><tr><th scope="row">終了</th><td>合意した終結条件に従い終了する</td><td>業務が必要な間は続く</td></tr><tr><th scope="row">確認の例</th><td>受入条件を満たして引き渡せたか</td><td>設備を安定して利用できているか</td></tr></tbody></table></div>
+<p>ここで間違えやすいのは、繰り返す作業があるとプロジェクトではなくなる、と思うことです。救出準備の期間中、まきが毎朝進捗を確認するのは繰り返しの活動ですが、期限と目的のあるプロジェクトを支える仕事です。分類するときは一つの作業の見た目ではなく、取り組み全体の目的と終了条件に注目しましょう。</p>
+<p>また、プロジェクトの終了後には成果物を運用する人がいます。画面が完成しても、使い方を誰も知らなければ困ります。運用担当への引継ぎまで考えることで、プロジェクトの成果が継続的な価値につながります。</p>
+<h2>プロジェクト、プログラム、ポートフォリオ</h2>
+<p>宇宙開発には、一つのプロジェクトだけでは整理できない大きな取り組みもあります。例えば探査機の開発と通信設備の整備を別々のプロジェクトとして進めても、それらが連携しなければ十分な便益を得られないかもしれません。関連するプロジェクトなどを協調して管理し、個別には得にくい便益を実現する取り組みを<strong>プログラム（Program）</strong>と呼びます。</p>
+<p>さらに組織は、すべての研究や探査に無制限にお金を使えるわけではありません。限られた資源をどの活動へ配分するか、組織の戦略に照らして選択する必要があります。プロジェクトやプログラムなどをまとめ、戦略目標の達成に向けて管理する考え方が<strong>ポートフォリオ（Portfolio）</strong>です。ポートフォリオ内の案件は、必ずしも互いに直接依存している必要はありません。</p>
+<p>この区別は会社の仕事でも同じです。一つの勤怠システム導入はプロジェクト、関連する複数の人事システム刷新を連携して進める取り組みはプログラムの例、全社のIT投資の優先順位を決める取り組みはポートフォリオ管理の例です。規模の大小だけでなく、何を管理するのかが違います。</p>
+<h2>PMBOK第8版では何を学ぶの？</h2>
+<p>本連載の基準はPMBOK Guide第8版です。大きく分けると、判断の姿勢を示す6原則と、管理上注目する7つのパフォーマンス領域があります。さらに活動を始動、計画、実行、監視とコントロール、終結という5つのフォーカスエリアで整理し、40のプロセスを実践の手がかりとします。ここではすべてを覚える必要はありません。</p>
+<div class="table-scroll" role="region" aria-label="第8版のパフォーマンス領域" tabindex="0"><table><caption>7領域をまきの仕事で考える（独自の要約）</caption><thead><tr><th scope="col">領域</th><th scope="col">管制室で考える問い</th></tr></thead><tbody><tr><th scope="row">ガバナンス</th><td>重要な変更は誰が決めるのか？</td></tr><tr><th scope="row">スコープ</th><td>今回どこまで作るのか？</td></tr><tr><th scope="row">スケジュール</th><td>どの順番で進めれば間に合うのか？</td></tr><tr><th scope="row">財務</th><td>いくら必要で、資金は足りるのか？</td></tr><tr><th scope="row">ステークホルダー</th><td>誰と協力し、どんな期待を確認するのか？</td></tr><tr><th scope="row">資源</th><td>必要な人や設備を確保できるのか？</td></tr><tr><th scope="row">リスク</th><td>予想外のことにどう備えるのか？</td></tr></tbody></table></div>
+<p>これらは互いに関係しています。例えば試験担当者が不足すれば、資源だけでなくスケジュールや品質にも影響します。費用を減らす案を選べば、別の作業やリスクに影響することもあります。品質やコミュニケーションは7領域とは別に数えるのではなく、関連する活動の中で考える重要なテーマです。</p>
+<p>また、5つのフォーカスエリアは必ず一度ずつ通る固定的な工程ではありません。仕事を始めた後に新しい情報が分かれば、計画を見直すこともあります。状況に応じて管理方法を調整することをテーラリング（Tailoring）と呼びます。第6版の49プロセスと第8版の40プロセスも、版の違いに注意しましょう。</p>
+<h2>実際の仕事では？　社内システムの導入を考える</h2>
+<p>例えば、古くなった社内ポータルを更新する仕事を任されたとします。最初から画面の色やメニューの数を決めるのではなく、社員が何に困っているか、どの部署が利用するか、いつまでにどこまで改善するかを確認します。担当者と費用を確保し、試作を利用者に見てもらい、移行後に問い合わせを受ける部署にも引き継ぎます。</p>
+<p>更新というプロジェクトが終わっても、ポータルの運用は続きます。ITILはそのような製品・サービスの継続的な提供と改善を考えるための知識です。PMBOKとは対立するものではありません。新しい仕組みを作る仕事と、その仕組みから継続的に価値を届ける仕事をつなげて考えることができます。</p>
+<h2>PMBOKとPMP・CAPMは何が違うの？</h2>
+<p>PMP（Project Management Professional）とCAPM（Certified Associate in Project Management）はPMIが提供する資格です。PMBOK Guideは知識を学ぶためのガイドであり、資格そのものではありません。</p>
+<p>CAPMは基礎知識、予測型の管理、アジャイル、ビジネスアナリシスを学ぶ入口になります。PMPは実務経験などを前提とし、2026年7月改訂の試験では人、プロセス、ビジネス環境の3領域から、状況に応じた判断を問います。受験を考える場合は、それぞれの公式試験範囲（Exam Content Outline：ECO）と最新の受験条件を確認しましょう。このブログは公式認定講座ではありません。</p>
+<h2>理解度チェック</h2>
   <div class="pmbok-quiz">
     <p><strong>問題1：</strong>次のうち、プロジェクトに最も当てはまるものはどれでしょうか。</p>
     <ol type="A"><li>管制設備を毎日点検する。</li><li>特定の宇宙飛行士の救出に向けて地上支援システムを構築し、引き渡す。</li><li>毎月の勤務実績を集計する。</li><li>管制室の問い合わせ窓口を継続的に運営する。</li></ol>
@@ -89,16 +83,10 @@ CSSは blog/css/blogger-dialogue.css をBloggerのテーマ追加CSSに設定。
     <ol type="A"><li>定常業務</li><li>単独の作業パッケージ</li><li>プログラム</li><li>日次の進捗報告</li></ol>
     <details><summary>正解と解説を見る</summary><p><strong>正解：</strong>C</p><p>Aは継続的業務、Bは作業分解の単位、Dは情報共有の活動です。Cのプログラムは関連する取り組みを協調して管理し、便益の実現を目指します。</p></details>
   </div>
-  <h2>今回のまとめ</h2>
-  <ul><li>PMBOK Guideはプロジェクトマネジメントを学び実践するためのガイドであり、PMP・CAPMは資格である。</li><li>プロジェクトには固有の成果と終了があり、定常業務とは性質が異なる。目的に合わせて管理の方法を選ぶ。</li></ul>
-  <p>次回は「成功って、地球に帰ればいいんですか？」。救出のための設備を完成させることと、本当に望ましい成果を得ることの違いを考えます。</p>
-  <!-- 前後記事・目次へのリンクは公開URL確定後に追加 -->
-  <aside>
-    <h3>参考資料</h3>
-    <p><a href="https://www.nttdata.com/global/en/-/media/nttdataglobal/1_files/insights/focus/021/the-evolution-of-the-pmbok-guide-introducing-the-8th-edition-by-kelly-heuer.pdf#page=22">PMI担当者の第8版解説（スライド22ほか）</a>（確認日：2026年12月9日）</p>
-    <p>第2稿の学習範囲確認：<a href="https://www.pmi.org/-/media/pmi/documents/public/pdf/certifications/new-pmp-examination-content-outline-2026.pdf">PMP ECO 2026</a>、<a href="https://www.pmi.org/-/media/pmi/documents/public/pdf/certifications/capm-exam-content-outline-english.pdf">CAPM ECO 2023</a>（C1-1, P-II-1、P=PMP、C=CAPM）。<a href="https://www.20thcenturystudios.com/movies/the-martian">映画公式紹介</a>。PMBOK第8版のプロセス詳細は原典を参照してください。</p>
-    <ul><li><a href="https://www.pmi.org/standards/pmbok" target="_blank" rel="noopener noreferrer">PMI：PMBOK Guide</a></li><li><a href="https://www.pmi.org/certifications/project-management-pmp/new-exam" target="_blank" rel="noopener noreferrer">PMI：PMP試験</a></li><li><a href="https://www.pmi.org/certifications/certified-associate-capm" target="_blank" rel="noopener noreferrer">PMI：CAPM試験</a></li></ul>
-    <p>公式公開情報確認日：2026年12月9日。第8版の公式紹介、PMPの2026年7月改訂案内、<a href="https://www.pmi.org/certifications/certified-associate-capm/exam-prep" target="_blank" rel="noopener noreferrer">CAPM公式試験準備情報</a>を参照。映画参考：『オデッセイ』（The Martian、2015年、監督リドリー・スコット）。</p>
-    <p><small>本記事は非公式の学習記事です。映画の権利者およびPMIによる公認・監修を受けたものではありません。</small></p>
-  </aside>
+  
+<h2>まとめ：予定表を作る前に、目的を考えよう</h2>
+<ul><li>プロジェクトは価値を生み出すための一時的な取り組み。定常業務は継続的な仕事です。</li><li>PMBOK Guideはプロジェクトの判断や実践を支えるガイドです。</li><li>個別のプロジェクト、関連する取り組みの協調、戦略的な投資の管理は区別します。</li><li>第8版では原則とパフォーマンス領域などを状況に合わせて活用します。</li></ul>
+<p>まきは予定表を作り始める前に、救出準備で実現すべきことを確認しに行きました。次回は「成功って、地球に帰ればいいんですか？」。成果物を完成させることと、本当に価値を届けることの違いを考えます。</p>
+<!-- 前後記事・目次へのリンクは公開URL確定後に追加 -->
+<aside><h3>参考情報</h3><ul><li><a href="https://www.20thcenturystudios.com/movies/the-martian">映画『オデッセイ』公式紹介</a></li><li><a href="https://www.pmi.org/standards/pmbok">PMI：PMBOK Guide</a></li><li><a href="https://www.nttdata.com/global/en/-/media/nttdataglobal/1_files/insights/focus/021/the-evolution-of-the-pmbok-guide-introducing-the-8th-edition-by-kelly-heuer.pdf#page=22">PMI担当者による第8版公開講演資料</a></li><li><a href="https://www.pmi.org/certifications/project-management-pmp/new-exam">PMI：PMP 2026年改訂試験</a></li><li><a href="https://www.pmi.org/certifications/certified-associate-capm">PMI：CAPM</a></li></ul><p><small>本記事は非公式の学習記事です。映画の権利者およびPMIの公認・監修を受けていません。公開情報を参照した独自の説明であり、原典の詳細や受験要件は公式資料を確認してください。</small></p></aside>
 </article>
