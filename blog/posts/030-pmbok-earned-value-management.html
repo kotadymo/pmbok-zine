@@ -58,7 +58,7 @@ CSSは blog/css/blogger-dialogue.css をBloggerのテーマ追加CSSに設定。
   <div class="table-scroll" role="region" aria-label="STAT-TRAIN（B0演習）" tabindex="0">
     <table><caption>STAT-TRAIN（B0演習）（架空）</caption><thead><tr><th scope="col">項目</th><th scope="col">内容</th></tr></thead><tbody><tr><th scope="row">PV</th><td>10＋20＋15＋25＝70 CU</td></tr><tr><th scope="row">EV</th><td>10＋20＋15＋25×0.4＝55 CU</td></tr><tr><th scope="row">AC</th><td>11＋22＋15＋17＝65 CU</td></tr><tr><th scope="row">SV</th><td>55−70＝−15 CU</td></tr><tr><th scope="row">CV</th><td>55−65＝−10 CU</td></tr><tr><th scope="row">SPI</th><td>55/70≒0.79</td></tr><tr><th scope="row">CPI</th><td>55/65≒0.85</td></tr></tbody></table>
   </div>
-  <p>STAT-TRAINは日12を想定した勉強会の架空データです。A・B・C完了、Dは事前定義した加重マイルストーンで40％、E・F未着手とします。支出がPVより少なくても、EVがさらに小さいため順調とは言えません。実際の物語上の日12実績は第056話で扱い、ここではB0を変更しません。</p>
+  <p>STAT-TRAINは日12を想定した勉強会の架空データです。A・B・C完了、Dは事前定義した加重マイルストーンで40％、E・F未着手とします。支出がPVより少なくても、EVがさらに小さいため順調とは言えません。SVとCVの単位はCU、SPIとCPIは無次元の比率です。SVを遅延日数と解釈してはいけません。実際の物語上の日12実績は第056話で扱い、ここではB0を変更しません。</p>
   <h2>実務ではどう使う？</h2>
   <p>システム開発で予算消化率60％だけを報告しても完成度は分かりません。完了条件を満たした作業の予算価値を集計し、支出と進捗を比較すれば、遅れや超過の兆候を見つけられます。</p>
   <h2>PMP・CAPM試験のポイント</h2>
@@ -72,8 +72,8 @@ CSSは blog/css/blogger-dialogue.css をBloggerのテーマ追加CSSに設定。
   </div>
   <div class="pmbok-quiz">
     <p><strong>問題2：</strong>SPIが約0.79の場合、適切な解釈は？</p>
-    <ol type="A"><li>必ず21日遅延</li><li>費用効率が0.79</li><li>計画価値に対する出来高が不足</li><li>予算を21％追加承認済み</li></ol>
-    <details><summary>正解と解説を見る</summary><p><strong>正解：</strong>C</p><p>Aは日数への誤変換、BはCPIと混同、Dは承認と指標を混同しています。Cが正解です。</p></details>
+    <ol type="A"><li>計画価値に対する出来高が不足</li><li>費用効率が0.79</li><li>必ず21日遅延</li><li>予算を21％追加承認済み</li></ol>
+    <details><summary>正解と解説を見る</summary><p><strong>正解：</strong>A</p><p>Cは日数への誤変換、BはCPIと混同、Dは承認と指標を混同しています。Aが正解です。</p></details>
   </div>
   <h2>今回のまとめ</h2>
   <ul><li>アーンド・バリュー・マネジメント（Earned Value Management：EVM）は、スコープ、日程、費用の情報を統合して進捗を評価する手法です。</li><li>STAT-TRAINは日12を想定した勉強会の架空データです。</li></ul>
