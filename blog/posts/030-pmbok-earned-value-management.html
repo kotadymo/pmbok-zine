@@ -1,11 +1,13 @@
 <!--
 Blogger投稿管理メモ（公開時は削除）
 記事番号: 030
+ファイル名: 030-pmbok-earned-value-management.html
+パーマリンク: 030-pmbok-earned-value-management
 Bloggerタイトル: 【PMBOK】数字で進捗を見てみよう！｜EVM基礎
 検索向け説明文: 馬木まきと支援AIがEVM基礎を火星救出の仮想ケースで解説。
 ラベル: PMBOK, PMP, CAPM, EVM基礎
-slug: pmbok-earned-value-management
-ステータス: drafted（第3稿・校正校閲反映、公開前確認待ち）
+slug: 030-pmbok-earned-value-management
+ステータス: drafted（第4稿・公開前確認待ち）
 アイキャッチ案: 管制室の馬木まきと支援AI、STAT-TRAIN（B0演習）を題材にした横長16:9の独自イラスト。
 対応ECO: P-I-8,P-II-6,P-II-8,P-II-9,C2-2,C2-3（編集上の対応、公式ECO照合）
 共通資料版: v1.1
@@ -21,7 +23,8 @@ CSSは blog/css/blogger-dialogue.css をBloggerのテーマ追加CSSに設定。
   <p class="pmbok-note"><small>映画『オデッセイ』の内容に触れます。馬木まきと支援AIの会話および管理資料は教材用の架空設定です。</small></p>
   <p><strong>映画との接点：</strong>救出を急ぐときほど、どれだけ働いたかと実際に何が終わったかを分けて考える必要があります。</p>
   
-  <h2>物語：費用が予定より少ないから順調？</h2><p>まきは勉強会で日12の架空データを受け取りました。予定では70 CU分の作業が終わるはずですが、実コストは65 CUです。「5 CUも節約できました！」と書きかけたまきに、技術者がDはまだ40％しか完成していないと伝えます。費用が少なく見えるのは、予定していた作業が終わっていないためかもしれません。何を比較すれば、仕事の状態が分かるのでしょうか。</p>
+  <h2>物語：費用が予定より少ないから順調？</h2>
+<p class="pmbok-note"><strong>映画との接点：</strong>映画の救出準備でも、時間や費用を使ったことと成果が得られたことは同じではありません。以下は本連載の架空事例です。</p><p>まきは勉強会で日12の架空データを受け取りました。予定では70 CU分の作業が終わるはずですが、実コストは65 CUです。「5 CUも節約できました！」と書きかけたまきに、技術者がDはまだ40％しか完成していないと伝えます。費用が少なく見えるのは、予定していた作業が終わっていないためかもしれません。何を比較すれば、仕事の状態が分かるのでしょうか。</p>
 <p>まきは費用の一覧で65 CUという数字を見て、予定していた70 CUより少ないと喜びました。ところが、担当者からは構築がまだ途中だと報告されています。費用だけ少なく見えるのは、予定していた仕事が終わっていないためかもしれません。</p>
   <div class="dialogue" role="group" aria-label="馬木まきと管制室の支援AIの会話">
     <div class="dialogue-line dialogue-line--maki">
@@ -57,6 +60,7 @@ CSSは blog/css/blogger-dialogue.css をBloggerのテーマ追加CSSに設定。
 <h2>計算を順番に行う</h2><p>A、B、Cは完了しているので予算価値は10＋20＋15＝45 CUです。Dの出来高10 CUを加えるとEV55 CU。予定ではDまで完了しているためPV70 CU。実コストは11＋22＋15＋17＝65 CUです。スケジュール差異SV＝EV−PV＝−15 CU、コスト差異CV＝EV−AC＝−10 CU。いずれも負の値なので、予定した仕事の価値に届かず、完成した仕事の予算価値より多くの費用が発生しています。</p>
 <h2>比率を使うと何が分かる？</h2><p>SPI（Schedule Performance Index）はEV÷PV＝55÷70≒0.79。CPI（Cost Performance Index）はEV÷AC＝55÷65≒0.85です。1より小さい値は、それぞれ計画価値に対する出来高不足、実コストに対する出来高不足を示します。ただしSPIが0.79だから21％の日数遅延と断定できません。実際の日程は残作業と依存関係を用いて再計算します。</p>
 <h2>数字から判断へ</h2><p>悪化した指標は原因を調べるきっかけです。Dの未完了の理由が一時的な障害なのか、見積りの不足なのか、必要な担当者が確保できなかったのかを確認します。原因によって対応案が違います。ここは練習の場面で、日12の本編実績は第056話で扱います。</p>
+<div class="table-scroll" role="region" aria-label="別演習：時点別のPV・EV・AC（CU）" tabindex="0"><table><caption>別演習：時点別のPV・EV・AC（CU）</caption><thead><tr><th scope="col">時点</th><th scope="col">PV</th><th scope="col">EV</th><th scope="col">AC</th><th scope="col">判断</th></tr></thead><tbody><tr><th scope="row">日5</th><td>20</td><td>20</td><td>22</td><td>費用効率低下</td></tr><tr><th scope="row">日10</th><td>50</td><td>40</td><td>45</td><td>日程・費用効率低下</td></tr><tr><th scope="row">日15</th><td>80</td><td>75</td><td>82</td><td>日程差は縮小、費用超過</td></tr></tbody></table></div><p>上表は本編の基準や日12のデータを変更しない独立例です。累積値を同じ時点で比較します。</p>
 <h2>火星救出プロジェクトに適用する</h2>
   <p>まきが作成した教材用の管理資料を、内容ごとに見てみましょう。</p>
   <div class="table-scroll" role="region" aria-label="STAT-TRAIN（B0演習）" tabindex="0">
@@ -88,7 +92,8 @@ CSSは blog/css/blogger-dialogue.css をBloggerのテーマ追加CSSに設定。
     <ol type="A"><li>計画価値に対する出来高が不足</li><li>費用効率が0.79</li><li>必ず21日遅延</li><li>予算を21％追加承認済み</li></ol>
     <details><summary>正解と解説を見る</summary><p><strong>正解：</strong>A</p><p>Cは日数への誤変換、BはCPIと混同、Dは承認と指標を混同しています。Aが正解です。</p></details>
   </div>
-  <h2>今回のまとめ</h2>
+  <div class="pmbok-quiz"><p><strong>問題3（応用）：</strong>PV50、EV40、AC45 CUのとき、最も適切な説明は？</p><ol type="A"><li>費用効率も日程効率も良好</li><li>日程効率は悪いが費用効率は良い</li><li>日程効率も費用効率も計画を下回る</li><li>5日遅れている</li></ol><details><summary>正解と解説を見る</summary><p><strong>正解：</strong>C</p><p>SPI＝0.8、CPI＝40÷45≒0.89。SVは−10 CUで、遅延日数ではありません。</p></details></div>
+<h2>今回のまとめ</h2>
 <ul><li>PVは計画価値、EVは実施済み作業の予算価値、ACは実コスト。</li><li>本演習のCVは−10 CU、SVは−15 CU、CPIは約0.85、SPIは約0.79。</li><li>SVやSPIを直接日数へ変換せず、残作業と依存関係から完了見込みを計算する。</li></ul>
   <p>次回は「このままだと予算はいくら必要？」。EVM予測を学びます。</p>
   <!-- 前後記事・目次へのリンクは公開URL確定後に追加 -->

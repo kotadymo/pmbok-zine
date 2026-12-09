@@ -1,11 +1,13 @@
 <!--
 Blogger投稿管理メモ（公開時は削除）
 記事番号: 032
+ファイル名: 032-pmbok-resource-planning-raci.html
+パーマリンク: 032-pmbok-resource-planning-raci
 Bloggerタイトル: 【PMBOK】食料も人員も足りません！｜資源計画とRACI
 検索向け説明文: 馬木まきと支援AIが資源計画とRACIを火星救出の仮想ケースで解説。
 ラベル: PMBOK, PMP, CAPM, 資源計画とRACI
-slug: pmbok-resource-planning-raci
-ステータス: drafted（第3稿・校正校閲反映、公開前確認待ち）
+slug: 032-pmbok-resource-planning-raci
+ステータス: drafted（第4稿・公開前確認待ち）
 アイキャッチ案: 管制室の馬木まきと支援AI、RES-01を題材にした横長16:9の独自イラスト。
 対応ECO: P-I-3,P-II-4,C1-2（編集上の対応、公式ECO照合）
 共通資料版: v1.1
@@ -21,7 +23,8 @@ CSSは blog/css/blogger-dialogue.css をBloggerのテーマ追加CSSに設定。
   <p class="pmbok-note"><small>映画『オデッセイ』の内容に触れます。馬木まきと支援AIの会話および管理資料は教材用の架空設定です。</small></p>
   <p><strong>映画との接点：</strong>火星での生存と地上支援という二つの場面は、必要な資源が人だけではないことを考えるきっかけになります。</p>
   
-  <h2>物語：名前があるのに誰も担当していない！</h2><p>地上準備の計画を読み合わせたまきは、統合検証に二人の担当者が必要だと聞きました。しかし二人は同じ試験環境を使う予定で、その利用枠はまだ確保されていません。さらに検証記録を作る人は決まっているのに、結果を最終的に確認する人が明記されていません。作業をする人と判断する人、必要な設備を別々に整理する必要があります。</p>
+  <h2>物語：名前があるのに誰も担当していない！</h2>
+<p class="pmbok-note"><strong>映画との接点：</strong>救出に参加する専門家が増えるほど、実行する人と判断に責任を持つ人を明確にする必要があります。以下は本連載の架空事例です。</p><p>地上準備の計画を読み合わせたまきは、統合検証に二人の担当者が必要だと聞きました。しかし二人は同じ試験環境を使う予定で、その利用枠はまだ確保されていません。さらに検証記録を作る人は決まっているのに、結果を最終的に確認する人が明記されていません。作業をする人と判断する人、必要な設備を別々に整理する必要があります。</p>
 <p>会議では全員が検証の重要性に賛成しました。ところが実際に検証記録を作る人と、最終的な確認に責任を持つ人を尋ねると、答えが揃いません。まきは人員表の名前を確認するだけでは、仕事の分担を理解できないことに気づきました。</p>
   <div class="dialogue" role="group" aria-label="馬木まきと管制室の支援AIの会話">
     <div class="dialogue-line dialogue-line--maki">
@@ -57,6 +60,7 @@ CSSは blog/css/blogger-dialogue.css をBloggerのテーマ追加CSSに設定。
 <h2>RBS、WBS、RACIの違い</h2><p>WBSは成果物のための仕事を分解します。RBS（Resource Breakdown Structure）は必要な資源を種類別に整理するものです。RACIは誰が何を担当するかを表す責任分担の方法です。例えば検証というWBS要素に対して、RBSでは検証担当者と試験環境を整理し、RACIでは実行する技術班と最終責任を持つ安全責任者を区別します。三つの資料は異なる問いに答えるため、相互に関連付けて使います。</p>
 <h2>RACIの四つの文字</h2><p>R（Responsible）は実行する人、A（Accountable）は結果に最終的な責任を持つ人、C（Consulted）は相談して意見を得る人、I（Informed）は報告を受ける人です。例えば統合計画ではまきが資料をまとめるR、PMがA、技術やBA、財務がC、スポンサーがIという分担です。Aが曖昧だと誰も判断しない場合があり、CとIを混同すると相談すべき人に事後報告するだけになってしまいます。通常、一つの項目のAを明確にしておくと責任が分かりやすくなります。</p>
 <h2>資源の確保と解放</h2><p>計画に載せるだけでは確保したことにはなりません。まきは所属長や調達担当と利用可能な時期を確認し、兼務があれば日程への影響を検討します。仕事が完了したら資源を返却・解放し、必要に応じ次の案件に引き継ぎます。人員の増減は費用や品質にも影響するため、統合計画と整合させます。</p>
+<div class="table-scroll" role="region" aria-label="RACIの小さな独立例" tabindex="0"><table><caption>RACIの小さな独立例</caption><thead><tr><th scope="col">活動</th><th scope="col">PM</th><th scope="col">技術担当</th><th scope="col">利用担当</th><th scope="col">安全担当</th></tr></thead><tbody><tr><th scope="row">画面設計</th><td>A</td><td>R</td><td>C</td><td>C</td></tr><tr><th scope="row">利用手順確認</th><td>A</td><td>C</td><td>R</td><td>I</td></tr><tr><th scope="row">安全審査</th><td>I</td><td>C</td><td>C</td><td>A/R</td></tr></tbody></table></div><p>Aは説明責任・最終責任、Rは実行責任。A/Rは同一の役割が両方を担う例です。実際の権限は組織の規程に従います。</p>
 <h2>火星救出プロジェクトに適用する</h2>
   <p>まきが作成した教材用の管理資料を、内容ごとに見てみましょう。</p>
   <div class="table-scroll" role="region" aria-label="RES-01" tabindex="0">
@@ -87,7 +91,8 @@ CSSは blog/css/blogger-dialogue.css をBloggerのテーマ追加CSSに設定。
     <ol type="A"><li>両方に100％割当</li><li>担当者の努力だけに任せる</li><li>必須検証を削除</li><li>利用可能時間と優先順位を調整</li></ol>
     <details><summary>正解と解説を見る</summary><p><strong>正解：</strong>D</p><p>Aは二重計上、Bは負荷を無視し、Cは品質を損ないます。Dが適切です。</p></details>
   </div>
-  <h2>今回のまとめ</h2>
+  <div class="pmbok-quiz"><p><strong>問題3（応用）：</strong>一つの作業のRACIにAが二人いる。判断が食い違い承認が止まる場合、どうする？</p><ol type="A"><li>Rを消す</li><li>C全員に承認させる</li><li>Aを増やす</li><li>権限を確認し最終責任を一人に明確化する</li></ol><details><summary>正解と解説を見る</summary><p><strong>正解：</strong>D</p><p>RACIの典型的な設計では活動ごとにAを一人にします。組織上の決裁手順とは整合させます。</p></details></div>
+<h2>今回のまとめ</h2>
 <ul><li>資源計画では必要な技能、人数、設備、利用可能時間を確認する。</li><li>RACIで実行、最終責任、相談、情報共有の役割を区別する。</li><li>担当者の記載だけで資源確保や正式な承認が済んだとは判断しない。</li></ul>
   <p>次回は「担当者の予定が重なっています！」。資源最適化を学びます。</p>
   <!-- 前後記事・目次へのリンクは公開URL確定後に追加 -->

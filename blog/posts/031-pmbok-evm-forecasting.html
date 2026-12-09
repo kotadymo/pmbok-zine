@@ -1,11 +1,13 @@
 <!--
 Blogger投稿管理メモ（公開時は削除）
 記事番号: 031
+ファイル名: 031-pmbok-evm-forecasting.html
+パーマリンク: 031-pmbok-evm-forecasting
 Bloggerタイトル: 【PMBOK】このままだと予算はいくら必要？｜EVM予測
 検索向け説明文: 馬木まきと支援AIがEVM予測を火星救出の仮想ケースで解説。
 ラベル: PMBOK, PMP, CAPM, EVM予測
-slug: pmbok-evm-forecasting
-ステータス: drafted（第3稿・校正校閲反映、公開前確認待ち）
+slug: 031-pmbok-evm-forecasting
+ステータス: drafted（第4稿・公開前確認待ち）
 アイキャッチ案: 管制室の馬木まきと支援AI、FORECAST-TRAINを題材にした横長16:9の独自イラスト。
 対応ECO: P-II-6,P-II-9,C2-3（編集上の対応、公式ECO照合）
 共通資料版: v1.1
@@ -21,7 +23,8 @@ CSSは blog/css/blogger-dialogue.css をBloggerのテーマ追加CSSに設定。
   <p class="pmbok-note"><small>映画『オデッセイ』の内容に触れます。馬木まきと支援AIの会話および管理資料は教材用の架空設定です。</small></p>
   <p><strong>映画との接点：</strong>地球側が救出の見通しを考えるという映画の設定を手がかりに、予測には仮定が伴うことを学びます。</p>
   
-  <h2>物語：残りの仕事にいくら必要？</h2><p>前回の勉強会の数字を見たまきは、既に65 CUかかっているので、100 CUの作業予算から引けば残り35 CUだと考えました。ところが出来高は55 CUです。まだ45 CU分の予定作業が残っています。この先の効率が今までと同じか、問題を解消して改善するかによって必要な費用は変わります。まきは、同じ状況でも予測が一つとは限らないと知りました。</p>
+  <h2>物語：残りの仕事にいくら必要？</h2>
+<p class="pmbok-note"><strong>映画との接点：</strong>救出計画では、現状がこの先も続くか、対策で変わるかによって予測が異なります。以下は本連載の架空事例です。</p><p>前回の勉強会の数字を見たまきは、既に65 CUかかっているので、100 CUの作業予算から引けば残り35 CUだと考えました。ところが出来高は55 CUです。まだ45 CU分の予定作業が残っています。この先の効率が今までと同じか、問題を解消して改善するかによって必要な費用は変わります。まきは、同じ状況でも予測が一つとは限らないと知りました。</p>
 <p>まきは電卓に現在の超過額を入力し、残りの費用も同じように超過すると予想しました。財務担当者からは、原因が一時的か継続的かによって見込みは変わると指摘されます。一つの予測式で将来を断定するわけにはいきません。</p>
   <div class="dialogue" role="group" aria-label="馬木まきと管制室の支援AIの会話">
     <div class="dialogue-line dialogue-line--maki">
@@ -57,6 +60,7 @@ CSSは blog/css/blogger-dialogue.css をBloggerのテーマ追加CSSに設定。
 <h2>予測式を前提に合わせて選ぶ</h2><p>残作業が当初の予算どおりに実施できると仮定すればEAC＝65＋45＝110 CUです。現在のCPI55÷65が続くと考えるならEAC＝100÷（55÷65）≒118.18 CU、ETC＝53.18 CU、VAC＝−18.18 CUです。さらに日程効率も今後の費用に影響すると仮定するならEAC＝65＋45÷（CPI×SPI）≒132.69 CUとなります。丸める前のCPI・SPIを用いることで計算誤差を減らせます。どの式が妥当かは原因と残作業の特性に依存します。</p>
 <h2>TCPIをどう読むか</h2><p>TCPI（To-Complete Performance Index）は、ある費用目標を達成するために残作業で必要となるコスト効率を示します。BAC100 CUを目標にするなら（100−55）÷（100−65）＝45÷35≒1.29です。残りの予算35 CUで45 CU分の仕事を行う必要があります。これまでのCPIが約0.85だったことを考えると、効率の大きな改善が必要です。数値が計算できても実現できると保証されません。</p>
 <h2>予測の結果を報告する</h2><p>現時点の作業費予測118.18 CUは資金上限115 CUを作業費だけで超えます。まきは懸念を隠さず、実績の原因、今後のリスク、残作業の再見積り、選択肢をPMへ伝えます。予備を二重計上しないよう、計測範囲と資金需要を財務担当と確認します。EACは承認済み基準の書き換えではありません。</p>
+<figure style="padding:1em;border:1px solid currentColor;border-radius:8px"><figcaption>日12の3つのEAC（CU、同一データ・異なる仮定）</figcaption><div style="margin:.5em 0">残作業は予算どおり：110<div style="width:78.57142857142857%;height:1em;background:#64748b;border-radius:3px"></div></div><div style="margin:.5em 0">CPI継続：118.18<div style="width:84.41428571428573%;height:1em;background:#64748b;border-radius:3px"></div></div><div style="margin:.5em 0">CPIとSPIの影響継続：132.69<div style="width:94.77857142857142%;height:1em;background:#64748b;border-radius:3px"></div></div><p>比較対象の資金上限は115 CU。短い棒を選ぶのではなく、残作業の条件に合う仮定を選びます。</p></figure>
 <h2>火星救出プロジェクトに適用する</h2>
   <p>まきが作成した教材用の管理資料を、内容ごとに見てみましょう。</p>
   <div class="table-scroll" role="region" aria-label="FORECAST-TRAIN" tabindex="0">
@@ -64,7 +68,7 @@ CSSは blog/css/blogger-dialogue.css をBloggerのテーマ追加CSSに設定。
   </div>
   <p>FORECAST-TRAINは前回と同じ架空演習です。EACの対象は作業BAC100 CUの範囲です。CPI継続時の予測118.18 CUは作業費だけでも資金上限115 CUを約3.18 CU上回るため、資金不足の懸念を報告します。追加の資金需要を評価するときは、未配賦予備と残作業の見積りでリスク対応費を重複計上しないようにします。1.29の効率が達成可能かは原因分析と残作業の見積りで検討します。</p>
   <h3>予測式の選択と再見積り</h3>
-  <p>EACを報告する際は、数値だけでなく、過去の非効率が続くのか、一時的な原因なのか、日程遅延が費用にも影響するのかを説明します。日12の独立演習で残作業が予算どおりなら110 CU、現在のCPIが継続するなら約118.18 CUです。さらに日程効率も費用に影響し続けるという仮定なら65＋45÷((55/65)×(55/70))≒132.69 CUとなります。式は現実の原因に合うものを選び、積上げによる残作業の再見積りも比較します。TCPI約1.29の達成可能性は過去実績や改善策に照らして検討します。</p>
+  <p>例えばDの非効率が故障した試験環境によるもので、交換後のE・Fには影響しないと証拠で示せるなら、一時的な差異とみなす根拠になります。一方、全工程で必要な技術者が不足しているなら費用効率の悪化が続く可能性があります。まきは原因が残作業にも当てはまるかを担当者に聞き、予測式の選択理由と見直し日を記録します。</p>
   <div class="table-scroll" role="region" aria-label="実践の整理" tabindex="0"><table><caption>まきの確認メモ（教材用）</caption><tbody><tr><th scope="row">一時的な差異</th><td>EAC 110</td></tr><tr><th scope="row">CPI継続</th><td>約118.18</td></tr><tr><th scope="row">CPI・SPIが影響</th><td>約132.69</td></tr><tr><th scope="row">判断</th><td>前提と実現可能性を確認</td></tr></tbody></table></div>
   <h2>同じ実績から異なる予測が出る理由</h2>
 <p>三つの予測式は、どの差異が残作業に引き継がれるかで使い分けます。例えば、過去に一度だけ発生した環境調整の問題が完全に解消され、残作業を当初の効率で行えるなら110 CUという予測に根拠があります。一方、見積り不足や同じ種類の再作業が続くなら、CPIの継続を考える必要があります。日程の遅れが追加費用にも影響する根拠があればCPIとSPIの双方を使う式も候補になります。</p>
@@ -83,7 +87,8 @@ CSSは blog/css/blogger-dialogue.css をBloggerのテーマ追加CSSに設定。
     <ol type="A"><li>約0.79</li><li>約0.85</li><li>約1.29</li><li>約1.82</li></ol>
     <details><summary>正解と解説を見る</summary><p><strong>正解：</strong>C</p><p>45/35≒1.29です。AはSPI、BはCPI、Dはこの式の結果ではありません。</p></details>
   </div>
-  <h2>今回のまとめ</h2>
+  <div class="pmbok-quiz"><p><strong>問題3（応用）：</strong>BAC120、EV60、AC75 CU。残りの作業を改めて55 CUと見積もった。積上げEACは？</p><ol type="A"><li>130 CU</li><li>150 CU</li><li>120 CU</li><li>55 CU</li></ol><details><summary>正解と解説を見る</summary><p><strong>正解：</strong>A</p><p>既発費用75＋残作業見積り55＝130 CU。CPIの単純外挿ではなく、残作業を評価した予測です。</p></details></div>
+<h2>今回のまとめ</h2>
 <ul><li>EACは総費用予測、ETCは残作業費用、VACはBACとの差。</li><li>残作業が予算どおりなら110 CU、現在のCPIが続くなら約118.18 CUとなる。</li><li>TCPIや残作業の見積りを確認し、資金不足の懸念を根拠とともに報告する。</li></ul>
   <p>次回は「食料も人員も足りません！」。資源計画とRACIを学びます。</p>
   <!-- 前後記事・目次へのリンクは公開URL確定後に追加 -->
