@@ -1,0 +1,105 @@
+/* PMBOK編：ITIL 5編の共通吹き出し・表CSSを継承。Bloggerテーマの追加CSSに登録する。 */
+.pmbok-series-article .dialogue {
+  margin: 1.5em 0;
+}
+.pmbok-series-article .dialogue-line {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  margin: 0 0 14px;
+}
+.pmbok-series-article .dialogue-line--ai {
+  flex-direction: row-reverse;
+}
+.pmbok-series-article .dialogue-avatar {
+  display: block;
+  width: 66px;
+  height: 66px;
+  flex: 0 0 66px;
+  border-radius: 50%;
+  object-fit: contain;
+  background: transparent;
+}
+.pmbok-series-article .dialogue-bubble {
+  position: relative;
+  min-width: 0;
+  flex: 1 1 auto;
+  padding: 12px 16px;
+  border: 1px solid #bc8583;
+  border-radius: 12px;
+  background: #fff7f1;
+  box-sizing: border-box;
+}
+.pmbok-series-article .dialogue-line--ai .dialogue-bubble {
+  background: #edf8ff;
+  border-color: #69a6cc;
+}
+.pmbok-series-article .dialogue-bubble::before {
+  content: "";
+  position: absolute;
+  top: 18px;
+  width: 0;
+  height: 0;
+  border: 8px solid transparent;
+}
+.pmbok-series-article .dialogue-line--maki .dialogue-bubble::before {
+  left: -16px;
+  border-right-color: #bc8583;
+}
+.pmbok-series-article .dialogue-line--ai .dialogue-bubble::before {
+  right: -16px;
+  border-left-color: #69a6cc;
+}
+.pmbok-series-article .dialogue-bubble .dialogue-message {
+  margin: 0;
+  line-height: 1.75;
+  font-size: 0.97em;
+  overflow-wrap: anywhere;
+}
+@media (max-width: 600px) {
+  .pmbok-series-article .dialogue-line { gap: 8px; margin-bottom: 12px; }
+  .pmbok-series-article .dialogue-avatar {
+    width: 48px; height: 48px; flex-basis: 48px;
+  }
+  .pmbok-series-article .dialogue-bubble {
+    padding: 10px 12px; border-radius: 10px;
+  }
+  .pmbok-series-article .dialogue-bubble::before {
+    top: 13px; border-width: 6px;
+  }
+  .pmbok-series-article .dialogue-line--maki .dialogue-bubble::before { left: -12px; }
+  .pmbok-series-article .dialogue-line--ai .dialogue-bubble::before { right: -12px; }
+}
+
+/* 記事内の比較表をスマートフォンで横スクロールできるようにする */
+.pmbok-series-article .table-scroll {
+  max-width: 100%;
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+  margin: 1.25em 0;
+}
+.pmbok-series-article .table-scroll table {
+  border-collapse: collapse;
+  width: 100%;
+  min-width: 430px;
+  font-size: 0.95em;
+}
+.pmbok-series-article .table-scroll th,
+.pmbok-series-article .table-scroll td {
+  border: 1px solid #d7dee8;
+  padding: 0.65em 0.8em;
+  vertical-align: top;
+  text-align: left;
+}
+.pmbok-series-article .table-scroll th {
+  background: #f3f5f7;
+  font-weight: 700;
+}
+
+.pmbok-series-article .dialogue-bubble { color: #29232b; }
+.pmbok-series-article .pmbok-note { border-left: 4px solid #b45b1d; padding: .75em 1em; margin: 1em 0; }
+.pmbok-series-article .pmbok-quiz { border: 1px solid #a3a3a3; border-radius: 8px; padding: 1em; margin: 1em 0; }
+.pmbok-series-article .pmbok-quiz summary { cursor: pointer; font-weight: bold; }
+.pmbok-series-article .table-scroll th { color: #262c35; }
+.pmbok-series-article figure { margin: 1em 0; }
+.pmbok-series-article figure img { max-width: 100%; height: auto; }
