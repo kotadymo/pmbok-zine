@@ -5,7 +5,7 @@ Bloggerタイトル: 【PMBOK】馬木まき、救出計画を再設計する！
 検索向け説明文: 馬木まきと支援AIが総合ケース演習を火星救出の仮想ケースで解説。
 ラベル: PMBOK, PMP, CAPM, 総合ケース演習
 slug: pmbok-integrated-case-exercise
-ステータス: drafted（第3稿・構成改稿、レビュー待ち）
+ステータス: drafted（第3稿・内容強化、レビュー待ち）
 アイキャッチ案: 馬木まきと支援AI、CASE-02（別シナリオ）を題材にした横長16:9の独自イラスト。
 対応ECO: P-II-1,P-II-2,P-II-6,P-II-8,P-III-5,C2-2,C2-3（編集上の対応、公式ECO照合）
 共通資料版: v1.2（終結実績を追加）
@@ -22,6 +22,7 @@ CSSは blog/css/blogger-dialogue.css をBloggerのテーマ追加CSSに設定。
   <p><strong>物語の背景：</strong>映画から得た発想を別の架空案件に移し、学んだ管理方法を自分で組み立てる練習です。</p>
   
   <h2>物語：新しい案件を任されたまき</h2><p>地上準備が終了した後、支援AIは別の架空案件CASE-02を提示しました。まきは今度こそ一人で計画を読み解こうとします。Aが終了したらBとCを並行して実施し、両方の完了後にDを開始する計画です。日7の実績を見ると費用と日程の両方に懸念があります。資金上限に収まりそうだから大丈夫、と結論を出しかけたまきは、残作業の不確実性に気づきます。</p>
+<p>まきは次の地上支援案件の相談を受け、以前の表をそのままコピーしようとしました。しかし今回は活動の期間も費用も違います。前の答えを覚えるだけでなく、同じ考え方を新しい条件に適用できるかが重要です。</p>
   <div class="dialogue" role="group" aria-label="馬木まきと管制室の支援AIの会話">
     <div class="dialogue-line dialogue-line--maki">
       <img class="dialogue-avatar" src="https://raw.githubusercontent.com/kotadymo/pmbok-zine/main/blog/assets/characters/maki-icon.png" alt="馬木まきのアイコン" width="66" height="66" loading="lazy" decoding="async">
@@ -66,9 +67,13 @@ CSSは blog/css/blogger-dialogue.css をBloggerのテーマ追加CSSに設定。
   <h3>資料を使うときの注意点</h3>
   <p>別シナリオCASE-02では活動Aの終了後にBとCを並行し、両方が終わってからDを開始します。A-B-Dは2＋5＋2＝9日、A-C-Dは2＋3＋2＝7日なのでCの総余裕は2日です。日7時点ではPV45、EV35、AC38 CUで、CPIは約0.92、SPIは約0.78です。同じCPIが続く仮定のEACは約59.71 CUで、資金上限60 CUに近づきます。リスクの期待費用1 CUを単純に加える前に、予測に含まれていない影響か確認します。日程差異の−10 CUは日数ではないため、残作業と依存関係を再計算して判断します。</p>
   <div class="table-scroll" role="region" aria-label="実践の整理" tabindex="0"><table><caption>まきの確認メモ（教材用）</caption><tbody><tr><th scope="row">CP</th><td>A-B-D、9日</td></tr><tr><th scope="row">Cの総余裕</th><td>2日</td></tr><tr><th scope="row">CV・SV</th><td>−3・−10 CU</td></tr><tr><th scope="row">EAC</th><td>約59.71 CU</td></tr><tr><th scope="row">判断</th><td>再見積りとリスク確認</td></tr></tbody></table></div>
-  <h2>実際の仕事では？</h2>
+  <h2>CASE-02の数値から判断を組み立てる</h2>
+<p>独立ケースではAの終了後にBとCを並行し、両方が終わってからDを始めます。A-B-Dは2+5+2=9日、A-C-Dは2+3+2=7日で、Cの総余裕は2日です。日7のPV45、EV35、AC38 CUからSV=−10 CU、CV=−3 CU、SPI=35÷45≒0.78、CPI=35÷38≒0.92と求めます。</p>
+<p>BAC55 CUで現在のCPIが続く仮定ならEAC=55÷(35/38)≒59.71 CUです。資金上限60 CUに近いため、残作業の再見積りとリスクの確認が必要です。期待追加費用1 CUが既に予測に含まれていないかを確かめず単純に足してはいけません。SVは日数ではないため、残作業の期間と依存関係から完了日を再計算します。元のB0/B1とは別のケースとして扱います。</p>
+<h2>実際の仕事では？</h2>
   <p>職場の小さな改善案件でも、目的と成功条件を先に合意し、作業を分解し、日程・費用・リスクを確認します。全部の手法を無条件に適用するのではなく、案件の規模や不確実性に合わせて選びます。</p>
   <p>職場でも、計算結果を報告した後に誰が何を確認するか、いつ再評価するかを示しましょう。</p>
+<p>演習では計算の答えだけでなく、数字からどのような懸念が生じ、誰にどの判断を依頼するかまで書いてみましょう。</p>
 <h2>PMP・CAPM試験のポイント</h2>
   <p><strong>PMP（2026年7月版ECO）：</strong>複数領域の知識を統合し、指標から適切な行動を判断する。</p>
   <p><strong>CAPM（2023年版ECO）：</strong>クリティカルパス、EVM、EMV、要求と受入の基本を横断的に復習する。</p>
