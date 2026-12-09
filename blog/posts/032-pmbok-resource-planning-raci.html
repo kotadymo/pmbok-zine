@@ -5,11 +5,11 @@ Bloggerタイトル: 【PMBOK】食料も人員も足りません！｜資源計
 検索向け説明文: 馬木まきと支援AIが資源計画とRACIを火星救出の仮想ケースで解説。
 ラベル: PMBOK, PMP, CAPM, 資源計画とRACI
 slug: pmbok-resource-planning-raci
-ステータス: drafted（レビュー待ち）
+ステータス: drafted（第2稿・レビュー待ち）
 アイキャッチ案: 管制室の馬木まきと支援AI、RES-01を題材にした横長16:9の独自イラスト。
-対応ECO: docs/coverage-matrix.md参照（詳細照合待ち）
+対応ECO: P-I-3,P-II-4,C1-2（編集上の対応、公式ECO照合）
 共通資料版: v1.1
-出典確認日: 原典詳細照合待ち
+出典確認日: 2026-12-09（公式公開情報・ECO。原典本文の詳細照合は保留）
 公開前に原典・表示・画像・リンクを確認。
 CSSは blog/css/blogger-dialogue.css をBloggerのテーマ追加CSSに設定。
 吹き出しはITIL 5編のDOMを踏襲。画像URLは登録済みGitHub rawを試作用に採用、公開前にBlogger配信URLへ差替え可能。
@@ -19,6 +19,7 @@ CSSは blog/css/blogger-dialogue.css をBloggerのテーマ追加CSSに設定。
   <!-- アイキャッチ挿入位置 -->
   <p>今回は資源計画とRACIを学びます。計画と実績を区別しながら、地上支援の仕事に応用しましょう。</p>
   <p class="pmbok-note"><small>映画『オデッセイ』の内容に触れます。馬木まきと支援AIの会話および管理資料は教材用の架空設定です。</small></p>
+  <p><strong>映画との接点：</strong>火星での生存と地上支援という二つの場面は、必要な資源が人だけではないことを考えるきっかけになります。 以下の管理資料・会話は映画本編ではなく独自教材です。</p>
   <h2>今回の学習目標</h2>
   <ul><li>資源計画とRACIの基本を説明できる。</li><li>RES-01を用いて判断の根拠を説明できる。</li></ul>
   <h2>食料も人員も足りません！</h2>
@@ -59,6 +60,9 @@ CSSは blog/css/blogger-dialogue.css をBloggerのテーマ追加CSSに設定。
     <table><caption>RES-01（架空）</caption><thead><tr><th scope="col">項目</th><th scope="col">内容</th></tr></thead><tbody><tr><th scope="row">CH-01</th><td>R:PM、A:スポンサー、C:PMO・安全、I:全班</td></tr><tr><th scope="row">統合計画</th><td>R:PMO、A:PM、C:技術・BA・財務、I:スポンサー</td></tr><tr><th scope="row">検証記録</th><td>R:技術班、A:安全責任者、C:PM・BA、I:PMO</td></tr><tr><th scope="row">CR-01</th><td>R:PMO、A:スポンサー、C:PM・安全・財務、I:全班</td></tr><tr><th scope="row">引渡し</th><td>R:PM、A:スポンサー、C:安全・利用者、I:全班</td></tr></tbody></table>
   </div>
   <p>RES-01では活動AにBA1名、B・Dに開発2名、Cに調達1名、Eに検証2名、FにPMO1名を想定しています。同じ人物が兼務するなら日程への影響を評価します。まきはPMOとして計画統合を支援しますが、スポンサーの承認や独立安全確認を代行しません。</p>
+  <h3>もう一歩：判断の根拠をつくる</h3>
+  <p>資源管理計画では人員のほか、機器、試験環境、ソフトウェアの利用枠、ライセンスなどを扱います。資源要求を見積もったら、必要な技能・数量・期間、入手方法、使用後の返却や解放を明確にします。資源内訳構成（RBS）は資源を種類や分類で整理する方法であり、成果物のWBSや責任分担のRACIとは異なります。例えば活動Eには検証担当2名を想定していますが、同時に試験環境が必要なら利用枠も確保します。資源獲得は部門や供給者と合意し、稼働状況を監視して調整します。</p>
+  <div class="table-scroll" role="region" aria-label="実践の整理" tabindex="0"><table><caption>まきの確認メモ（教材用）</caption><tbody><tr><th scope="row">RBS</th><td>資源の種類</td></tr><tr><th scope="row">WBS</th><td>成果物</td></tr><tr><th scope="row">RACI</th><td>責任分担</td></tr><tr><th scope="row">資源カレンダー</th><td>利用可能時期</td></tr></tbody></table></div>
   <h2>実務ではどう使う？</h2>
   <p>社内システム導入で、人事が要求確認、開発者が実装、利用部門の責任者が受入というように役割を整理します。担当者が複数いる場合も最終責任と相談先を明確にすると認識のずれを減らせます。</p>
   <h2>PMP・CAPM試験のポイント</h2>
@@ -81,6 +85,7 @@ CSSは blog/css/blogger-dialogue.css をBloggerのテーマ追加CSSに設定。
   <!-- 前後記事・目次へのリンクは公開URL確定後に追加 -->
   <aside>
     <h3>参考資料</h3>
+    <p>第2稿の学習範囲確認：<a href="https://www.pmi.org/-/media/pmi/documents/public/pdf/certifications/new-pmp-examination-content-outline-2026.pdf">PMP ECO 2026</a>、<a href="https://www.pmi.org/-/media/pmi/documents/public/pdf/certifications/capm-exam-content-outline-english.pdf">CAPM ECO 2023</a>（P-I-3,P-II-4,C1-2、P=PMP、C=CAPM）。<a href="https://www.20thcenturystudios.com/movies/the-martian">映画公式紹介</a>。PMBOK第8版のプロセス詳細は原典を参照してください。</p>
     <ul><li><a href="https://www.pmi.org/standards/pmbok" target="_blank" rel="noopener noreferrer">PMI：PMBOK Guide</a></li><li><a href="https://www.pmi.org/certifications/project-management-pmp/new-exam" target="_blank" rel="noopener noreferrer">PMI：PMP試験</a></li><li><a href="https://www.pmi.org/certifications/certified-associate-capm" target="_blank" rel="noopener noreferrer">PMI：CAPM試験</a></li></ul>
     <p>参照先は上記PMI公式資料。具体的な用語・ECO詳細は公開前に原典と照合し確認日を記録する。</p>
     <p><small>本記事は非公式の学習記事です。映画の権利者およびPMIによる公認・監修を受けたものではありません。</small></p>
