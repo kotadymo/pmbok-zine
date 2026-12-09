@@ -2,7 +2,7 @@
 
 > ～馬木まき、火星救出プロジェクトを任されました！～
 
-策定日：2026-12-09 / v0.2 / 執筆方針確定（公開前レビュー対象）
+策定日：2026-12-09 / v0.3 / 詳細設計作成済み（公開前レビュー対象）
 
 ## 1. 目的と成果物
 
@@ -102,13 +102,23 @@ README.md
 docs/
   style-guide.md
   coverage-matrix.md
+  story-design.md
+  article-outline.md
+  project-baseline.md
   glossary.md
   sources.md
 blog/
+  templates/
+    article.html
+  css/
+    blogger-dialogue.css
   posts/
     001-pmbok-introduction.html
     ...
   assets/
+    characters/
+      maki-icon.png
+      ai-icon.png
     001-pmbok-introduction.webp
     ...
   pages/
@@ -155,6 +165,6 @@ Blogger用HTMLを唯一の本文原稿とし、blog/posts/に直接執筆する�
 ## 10. 未決事項と次のアクション
 
 - タイトル、全35話、文字数、投稿開始日は企画案。ユーザー承認で確定する。
-- 第8版の全原則・フォーカスエリア・プロセスとECOの全タスクへの詳細マッピングは未実施。原典を確認して別ファイルに作る。
+- 第8版6原則・7領域、PMP 26タスク、CAPM 19タスクの記事割当は docs/coverage-matrix.md に作成済み。第8版40プロセスの原典照合、各ECO enabler と実際の原稿の検証は未実施。
 - 映画の個別場面の事実確認、権利判断、アイキャッチ制作、Blogger連携は未実施。
-- 次は既存ITIL 5の吹き出し実装確認・対応表の作成と、001「馬木まき、火星救出プロジェクトに参加する！」の試作。
+- ITIL 5編の既存吹き出しHTML/CSSを確認し、PMBOK用テンプレートとCSSに反映済み。次は原典の残項目確認、Blogger表示テスト、001「馬木まき、火星救出プロジェクトに参加する！」の試作。
