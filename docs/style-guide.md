@@ -49,6 +49,6 @@
 - 吹き出し用アイコン maki-icon.png と ai-icon.png は blog/assets/characters/ に登録済み。試作用テンプレートはGitHub raw URLを使用。公開前に軽量化・Blogger配信URLへの切替を検討する。
 
 ## 7. 公開管理
-- 全35話を基本に1日1記事の予約投稿。開始日は未定。
+- 全70話を基本に1日1記事の予約投稿。開始日は未定。
 - planned → drafted → reviewed → ready → scheduled → published で管理する。公開URLは確定後に目次へ反映する。
-- 正式なECO対応表と既存HTMLの互換性確認を執筆前に行い、001〜003で試作レビューする。
+- 正式なECO対応表と既存HTMLの互換性確認を執筆前に行い、001は試作レビュー済み。002〜003でも継続確認する。
