@@ -5,11 +5,11 @@ Bloggerタイトル: 【PMBOK】みんなの期待が違います！｜ステー
 検索向け説明文: 馬木まきと支援AIがステークホルダー関与を火星救出の仮想ケースで学ぶPMBOK入門。
 ラベル: PMBOK, PMP, CAPM, ステークホルダー関与
 slug: pmbok-stakeholder-engagement
-ステータス: drafted（レビュー待ち）
+ステータス: drafted（第2稿・レビュー待ち）
 アイキャッチ案: 管制室の馬木まきと支援AI、SH-02を題材にした横長16:9の独自イラスト。
-対応ECO: docs/coverage-matrix.md参照（詳細照合待ち）
+対応ECO: P-I-4,P-I-5,P-I-6,C4-2（編集上の対応、公式ECO照合）
 共通資料版: v1.1
-出典確認日: 公式概要2026-12-09確認、原典詳細照合待ち
+出典確認日: 2026-12-09（公式公開情報・ECO。原典本文の詳細照合は保留）
 公開前に原典・表示・画像・リンクを確認。
 CSSは blog/css/blogger-dialogue.css をBloggerのテーマ追加CSSに設定。
 吹き出しはITIL 5編のDOMを踏襲。画像URLは登録済みGitHub rawを試作用に採用、公開前にBlogger配信URLへ差替え可能。
@@ -19,6 +19,7 @@ CSSは blog/css/blogger-dialogue.css をBloggerのテーマ追加CSSに設定。
   <!-- アイキャッチ挿入位置 -->
   <p>火星救出を支える地上チームの仕事から、今回はステークホルダー関与を学びます。安全担当は検証を重視し、スポンサーは期限を心配しています。まきは双方の要望を一覧にしましたが、合意はまだ得られていません。</p>
   <p class="pmbok-note"><small>映画『オデッセイ』の内容に触れます。馬木まきと支援AIの会話および管理資料は教材用の架空設定です。</small></p>
+  <p><strong>映画との接点：</strong>映画の救出では地球と宇宙の関係者が共通目標に向かいますが、置かれた状況が違うため期待のすり合わせが必要だと考えられます。 以下の管理資料・会話は映画本編ではなく独自教材です。</p>
   <h2>今回の学習目標</h2>
   <ul><li>ステークホルダー関与の基本を説明できる。</li><li>SH-02を使って適切な判断を考えられる。</li></ul>
   <h2>みんなの期待が違います！</h2>
@@ -59,6 +60,9 @@ CSSは blog/css/blogger-dialogue.css をBloggerのテーマ追加CSSに設定。
     <table><caption>SH-02（架空）</caption><thead><tr><th scope="col">項目</th><th scope="col">内容</th></tr></thead><tbody><tr><th scope="row">スポンサー</th><td>重要な日程・費用判断を定期報告</td></tr><tr><th scope="row">安全担当</th><td>検証条件の合意と独立確認</td></tr><tr><th scope="row">利用者</th><td>試作レビューと要求確認</td></tr><tr><th scope="row">技術班</th><td>依存関係・課題の共有</td></tr><tr><th scope="row">外部供給者</th><td>契約上の変更と連絡</td></tr></tbody></table>
   </div>
   <p>SH-02は暫定の関与計画です。安全担当の確認はスポンサーの賛成で代替しません。会議の回数よりも、必要な人が必要な判断に参加できたかを評価します。</p>
+  <h3>もう一歩：判断の根拠をつくる</h3>
+  <p>関与計画は作って終わりではありません。利用者が試作レビューに参加したか、期待が変わっていないか、説明が理解されたかを確認します。関与評価マトリクスでは現状と望ましい状態の差を整理し、反対や無関心を単純に悪い状態と決めつけず背景を聞きます。内部顧客と外部顧客の満足度も、同じ尺度を強制せず対象ごとに測定条件を設定します。例えば試作レビューで「必要な情報が見つからない」という回答があれば、BAと具体例を確認し、POやPMと改善を検討します。関与の実績・反応・次の行動をSH-02に記録します。</p>
+  <div class="table-scroll" role="region" aria-label="実践の整理" tabindex="0"><table><caption>まきの確認メモ（教材用）</caption><tbody><tr><th scope="row">期待</th><td>要求の背景</td></tr><tr><th scope="row">関与</th><td>レビュー参加</td></tr><tr><th scope="row">測定</th><td>理解と満足の確認</td></tr><tr><th scope="row">対応</th><td>改善と再評価</td></tr></tbody></table></div>
   <h2>実務ではどう使う？</h2>
   <p>システム導入では経営層に価値と費用を、現場には操作デモと意見交換の機会を、運用担当には引継ぎ条件を提供します。同じ報告を全員に送るだけでは期待を管理できません。</p>
   <h2>PMP・CAPM試験のポイント</h2>
@@ -66,9 +70,9 @@ CSSは blog/css/blogger-dialogue.css をBloggerのテーマ追加CSSに設定。
   <p><strong>CAPM（2023年版ECO）：</strong>関係者の関心と関与、コミュニケーション方法の違いを理解する。</p>
   <h2>理解度チェック</h2>
   <div class="pmbok-quiz">
-    <p><strong>問題1：</strong>納期と安全確認の期待が衝突した。最初に何をする？</p>
-    <ol type="A"><li>安全を省く</li><li>全員に同じ報告を送るだけ</li><li>一方の意見を削除</li><li>双方の背景と必須条件を確認する</li></ol>
-    <details><summary>正解と解説を見る</summary><p><strong>正解：</strong>D</p><p>Aは安全条件を損ない、C・Bは合意形成を妨げます。Dが適切です。</p></details>
+    <p><strong>問題1：</strong>利用者のレビュー参加率は高いが、同じ不満が複数回報告された。次の行動は？</p>
+    <ol type="A"><li>満足度の目標を現状に合わせて下げる</li><li>参加率が高いので関与計画を成功とする</li><li>全員に同じ操作研修を追加する</li><li>不満の具体的原因を確認し、期待と成果の差を関係者と調整する</li></ol>
+    <details><summary>正解と解説を見る</summary><p><strong>正解：</strong>D</p><p>Dは関与の効果と期待の差を評価する。Bは参加を満足と混同。Cは原因未確認。Aは測定目的を失う。</p></details>
   </div>
   <div class="pmbok-quiz">
     <p><strong>問題2：</strong>関与計画はいつ更新する？</p>
@@ -81,6 +85,7 @@ CSSは blog/css/blogger-dialogue.css をBloggerのテーマ追加CSSに設定。
   <!-- 前後記事・目次へのリンクは公開URL確定後に追加 -->
   <aside>
     <h3>参考資料</h3>
+    <p>第2稿の学習範囲確認：<a href="https://www.pmi.org/-/media/pmi/documents/public/pdf/certifications/new-pmp-examination-content-outline-2026.pdf">PMP ECO 2026</a>、<a href="https://www.pmi.org/-/media/pmi/documents/public/pdf/certifications/capm-exam-content-outline-english.pdf">CAPM ECO 2023</a>（P-I-4,P-I-5,P-I-6,C4-2、P=PMP、C=CAPM）。<a href="https://www.20thcenturystudios.com/movies/the-martian">映画公式紹介</a>。PMBOK第8版のプロセス詳細は原典を参照してください。</p>
     <ul><li><a href="https://www.pmi.org/standards/pmbok" target="_blank" rel="noopener noreferrer">PMI：PMBOK Guide</a></li><li><a href="https://www.pmi.org/certifications/project-management-pmp/new-exam" target="_blank" rel="noopener noreferrer">PMI：PMP試験</a></li><li><a href="https://www.pmi.org/certifications/certified-associate-capm" target="_blank" rel="noopener noreferrer">PMI：CAPM試験</a></li></ul>
     <p>PMI公式公開ページ（概要確認：2026年12月9日）。本記事の具体的な用語・ECO詳細は公開前に原典と照合する。</p>
     <p><small>本記事は非公式の学習記事です。映画の権利者およびPMIによる公認・監修を受けたものではありません。</small></p>

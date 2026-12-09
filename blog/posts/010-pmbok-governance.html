@@ -5,11 +5,11 @@ Bloggerタイトル: 【PMBOK】誰が救出を決めるんですか？｜ガバ
 検索向け説明文: 馬木まきと支援AIがガバナンスを火星救出の仮想ケースで学ぶPMBOK入門。
 ラベル: PMBOK, PMP, CAPM, ガバナンス
 slug: pmbok-governance
-ステータス: drafted（レビュー待ち）
+ステータス: drafted（第2稿・レビュー待ち）
 アイキャッチ案: 管制室の馬木まきと支援AI、権限表を題材にした横長16:9の独自イラスト。
-対応ECO: docs/coverage-matrix.md参照（詳細照合待ち）
+対応ECO: P-III-1,P-II-1,C1-3（編集上の対応、公式ECO照合）
 共通資料版: v1.1
-出典確認日: 公式概要2026-12-09確認、原典詳細照合待ち
+出典確認日: 2026-12-09（公式公開情報・ECO。原典本文の詳細照合は保留）
 公開前に原典・表示・画像・リンクを確認。
 CSSは blog/css/blogger-dialogue.css をBloggerのテーマ追加CSSに設定。
 吹き出しはITIL 5編のDOMを踏襲。画像URLは登録済みGitHub rawを試作用に採用、公開前にBlogger配信URLへ差替え可能。
@@ -19,6 +19,7 @@ CSSは blog/css/blogger-dialogue.css をBloggerのテーマ追加CSSに設定。
   <!-- アイキャッチ挿入位置 -->
   <p>火星救出を支える地上チームの仕事から、今回はガバナンスを学びます。設計資料に複数の承認欄があり、誰の署名で実行に移ってよいのかまきには分かりません。</p>
   <p class="pmbok-note"><small>映画『オデッセイ』の内容に触れます。馬木まきと支援AIの会話および管理資料は教材用の架空設定です。</small></p>
+  <p><strong>映画との接点：</strong>救出を目指す人々が同じ目的を持っていても、全員がすべての判断を承認できるわけではありません。 以下の管理資料・会話は映画本編ではなく独自教材です。</p>
   <h2>今回の学習目標</h2>
   <ul><li>ガバナンスの基本を説明できる。</li><li>権限表を使って適切な判断を考えられる。</li></ul>
   <h2>誰が救出を決めるんですか？</h2>
@@ -59,6 +60,9 @@ CSSは blog/css/blogger-dialogue.css をBloggerのテーマ追加CSSに設定。
     <table><caption>権限表（架空）</caption><thead><tr><th scope="col">項目</th><th scope="col">内容</th></tr></thead><tbody><tr><th scope="row">スポンサー</th><td>憲章・重要な予算や基準変更</td></tr><tr><th scope="row">PM</th><td>委任範囲の調整・統合計画</td></tr><tr><th scope="row">PMO</th><td>判断材料と記録、提案</td></tr><tr><th scope="row">BA</th><td>ニーズと要求分析</td></tr><tr><th scope="row">安全責任者</th><td>独立した検証確認</td></tr></tbody></table>
   </div>
   <p>まきは承認者と相談先を分けた権限表を作成し、未承認の案は未承認と表示します。重要な安全上の懸念は定められた経路に報告し、権限者の判断を待ちます。第011話で憲章を承認にかけます。</p>
+  <h3>もう一歩：判断の根拠をつくる</h3>
+  <p>ガバナンスの実践では、誰が、何を、どの条件で判断するかを明文化します。判断閾値は費用・期限の変動、リスクの重大性、契約変更などで設定できますが、具体値は組織が定めます。まきの例では日程基準への変更をスポンサーに上げる一方、承認範囲内の作業順の調整はPMと担当者が扱います。独立安全確認は別の責任であり、スポンサーの資金承認とは代替できません。会議記録には判断事項、比較案、決裁者、日付、条件、担当者を残し、保留も明示します。</p>
+  <div class="table-scroll" role="region" aria-label="実践の整理" tabindex="0"><table><caption>まきの確認メモ（教材用）</caption><tbody><tr><th scope="row">日常調整</th><td>PM・担当者</td></tr><tr><th scope="row">基準変更</th><td>所定の承認者</td></tr><tr><th scope="row">安全条件</th><td>独立確認</td></tr><tr><th scope="row">記録</th><td>判断根拠と条件</td></tr></tbody></table></div>
   <h2>実務ではどう使う？</h2>
   <p>社内システムの変更で、担当者が画面の文言を直すことと、予算や契約を変更することは同じ権限ではありません。承認基準と例外時の相談先を事前に合意します。</p>
   <h2>PMP・CAPM試験のポイント</h2>
@@ -81,6 +85,7 @@ CSSは blog/css/blogger-dialogue.css をBloggerのテーマ追加CSSに設定。
   <!-- 前後記事・目次へのリンクは公開URL確定後に追加 -->
   <aside>
     <h3>参考資料</h3>
+    <p>第2稿の学習範囲確認：<a href="https://www.pmi.org/-/media/pmi/documents/public/pdf/certifications/new-pmp-examination-content-outline-2026.pdf">PMP ECO 2026</a>、<a href="https://www.pmi.org/-/media/pmi/documents/public/pdf/certifications/capm-exam-content-outline-english.pdf">CAPM ECO 2023</a>（P-III-1,P-II-1,C1-3、P=PMP、C=CAPM）。<a href="https://www.20thcenturystudios.com/movies/the-martian">映画公式紹介</a>。PMBOK第8版のプロセス詳細は原典を参照してください。</p>
     <ul><li><a href="https://www.pmi.org/standards/pmbok" target="_blank" rel="noopener noreferrer">PMI：PMBOK Guide</a></li><li><a href="https://www.pmi.org/certifications/project-management-pmp/new-exam" target="_blank" rel="noopener noreferrer">PMI：PMP試験</a></li><li><a href="https://www.pmi.org/certifications/certified-associate-capm" target="_blank" rel="noopener noreferrer">PMI：CAPM試験</a></li></ul>
     <p>PMI公式公開ページ（概要確認：2026年12月9日）。本記事の具体的な用語・ECO詳細は公開前に原典と照合する。</p>
     <p><small>本記事は非公式の学習記事です。映画の権利者およびPMIによる公認・監修を受けたものではありません。</small></p>
