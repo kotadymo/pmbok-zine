@@ -5,11 +5,11 @@ Bloggerタイトル: 【PMBOK】危険を全部なくせますか？｜リスク
 検索向け説明文: 馬木まきと支援AIがリスク対応と監視を火星救出の仮想ケースで解説。
 ラベル: PMBOK, PMP, CAPM, リスク対応と監視
 slug: pmbok-risk-response
-ステータス: drafted（レビュー待ち）
+ステータス: drafted（第2稿・レビュー待ち）
 アイキャッチ案: 管制室の馬木まきと支援AI、RISK-RESPを題材にした横長16:9の独自イラスト。
-対応ECO: docs/coverage-matrix.md参照（詳細照合待ち）
+対応ECO: P-III-5,P-III-4,C1-4（編集上の対応、公式ECO照合）
 共通資料版: v1.1
-出典確認日: 原典詳細照合待ち
+出典確認日: 2026-12-09（公式公開情報・ECO。原典本文の詳細照合は保留）
 公開前に原典・表示・画像・リンクを確認。
 CSSは blog/css/blogger-dialogue.css をBloggerのテーマ追加CSSに設定。
 吹き出しはITIL 5編のDOMを踏襲。画像URLは登録済みGitHub rawを試作用に採用、公開前にBlogger配信URLへ差替え可能。
@@ -19,6 +19,7 @@ CSSは blog/css/blogger-dialogue.css をBloggerのテーマ追加CSSに設定。
   <!-- アイキャッチ挿入位置 -->
   <p>今回はリスク対応と監視を学びます。地上支援の計画を題材に、実務でも使える判断方法を考えます。</p>
   <p class="pmbok-note"><small>映画『オデッセイ』の内容に触れます。馬木まきと支援AIの会話および管理資料は教材用の架空設定です。</small></p>
+  <p><strong>映画との接点：</strong>不確実な環境で目的を守るという作品の設定を、対応を決めて実行し続ける管理に結び付けます。 以下の管理資料・会話は映画本編ではなく独自教材です。</p>
   <h2>今回の学習目標</h2>
   <ul><li>リスク対応と監視の基本を説明できる。</li><li>RISK-RESPを用いて判断の根拠を説明できる。</li></ul>
   <h2>危険を全部なくせますか？</h2>
@@ -59,17 +60,16 @@ CSSは blog/css/blogger-dialogue.css をBloggerのテーマ追加CSSに設定。
     <table><caption>RISK-RESP（架空）</caption><thead><tr><th scope="col">項目</th><th scope="col">内容</th></tr></thead><tbody><tr><th scope="row">R-01</th><td>軽減。技術責任者が模擬試験の条件と証拠を早期確認</td></tr><tr><th scope="row">R-02</th><td>軽減。調達担当が供給者の進捗と遅延兆候を確認</td></tr><tr><th scope="row">R-03</th><td>活用。PMOが再利用可能な資料を確認し適切な承認を得る</td></tr><tr><th scope="row">監視</th><td>状態・確率・影響・対応効果を更新</td></tr><tr><th scope="row">予備</th><td>5 CU、使用は所定の権限に従う</td></tr></tbody></table>
   </div>
   <p>RISK-RESPは教材用の対応計画です。R-01が実際に発生するのは第057話であり、そのときはI-01へリンクして重複計上を避けます。対策後の確率などは本編で未設定なので、勝手にゼロにしません。安全確認や法令上の必須条件は単なる受容の判断で免除されません。</p>
+  <h3>もう一歩：判断の根拠をつくる</h3>
+  <p>対応計画は登録簿へ戦略を書くだけではなく、所有者と実行時期を決め、実施状況を追跡します。R-01なら技術責任者が合意した模擬試験条件の確認を実施し、その結果を記録します。トリガーを観測した場合は所定の報告を行い、未発生の事象と既発の課題を区別します。対応後も残る不確実性や新たに生じる二次リスクを評価し、リスクが消滅したか、対応が機能したかを確認します。識別した機会を実現するための行動も同様に追跡します。費用や日程への影響を関係者に報告し、予備使用や基準変更は承認手続に従います。</p>
+  <div class="table-scroll" role="region" aria-label="実践の整理" tabindex="0"><table><caption>まきの確認メモ（教材用）</caption><tbody><tr><th scope="row">計画</th><td>戦略・所有者・期限</td></tr><tr><th scope="row">実行</th><td>対応の証拠</td></tr><tr><th scope="row">監視</th><td>残留・二次リスク</td></tr><tr><th scope="row">顕在化</th><td>課題ログと連携</td></tr></tbody></table></div>
   <h2>実務ではどう使う？</h2>
   <p>社内システムの供給遅延には早期の進捗確認や代替案の検討が有効です。契約による負担分担を行っても、利用部門への影響は残る可能性があります。対応の実施状況を定期的に見直します。</p>
   <h2>PMP・CAPM試験のポイント</h2>
   <p><strong>PMP（2026年7月版ECO）：</strong>リスク対応を実施・監視し、権限外の判断や顕在化した問題を適切に扱う。</p>
   <p><strong>CAPM（2023年版ECO）：</strong>脅威・機会の対応戦略と残留・二次リスクを区別する。</p>
   <h2>理解度チェック</h2>
-  <div class="pmbok-quiz">
-    <p><strong>問題1：</strong>発生確率や影響を低減する脅威への戦略は？</p>
-    <ol type="A"><li>軽減</li><li>活用</li><li>共有</li><li>受入検査</li></ol>
-    <details><summary>正解と解説を見る</summary><p><strong>正解：</strong>A</p><p>Aが正解です。B・Cは主に機会への戦略、Dは成果物の確認です。</p></details>
-  </div>
+  <div class="pmbok-quiz"><p><strong>問題1：</strong>R-01の軽減策を実施したが、同じ試験条件で不確実性が残る。次に行うことは？</p><ol type="A"><li>対応効果と残留リスクを再評価し、必要な追加対応を検討する</li><li>軽減策が完了したためR-01を閉じる</li><li>発生確率を直ちにゼロに変更する</li><li>予備費の全額を追加試験へ配賦する</li></ol><details><summary>正解と解説を見る</summary><p><strong>正解：</strong>A</p><p>Aは対応の実施と効果を区別する。Bは残留リスクを無視。Cは根拠のない更新。Dは金額の根拠と承認が不足する。</p></details></div>
   <div class="pmbok-quiz">
     <p><strong>問題2：</strong>リスク対応によって新たに生じたリスクは？</p>
     <ol type="A"><li>残留リスクのみ</li><li>二次リスク</li><li>完成時差異</li><li>承認済み要求</li></ol>
@@ -81,6 +81,7 @@ CSSは blog/css/blogger-dialogue.css をBloggerのテーマ追加CSSに設定。
   <!-- 前後記事・目次へのリンクは公開URL確定後に追加 -->
   <aside>
     <h3>参考資料</h3>
+    <p>第2稿の学習範囲確認：<a href="https://www.pmi.org/-/media/pmi/documents/public/pdf/certifications/new-pmp-examination-content-outline-2026.pdf">PMP ECO 2026</a>、<a href="https://www.pmi.org/-/media/pmi/documents/public/pdf/certifications/capm-exam-content-outline-english.pdf">CAPM ECO 2023</a>（P-III-5,P-III-4,C1-4、P=PMP、C=CAPM）。<a href="https://www.20thcenturystudios.com/movies/the-martian">映画公式紹介</a>。PMBOK第8版のプロセス詳細は原典を参照してください。</p>
     <ul><li><a href="https://www.pmi.org/standards/pmbok" target="_blank" rel="noopener noreferrer">PMI：PMBOK Guide</a></li><li><a href="https://www.pmi.org/certifications/project-management-pmp/new-exam" target="_blank" rel="noopener noreferrer">PMI：PMP試験</a></li><li><a href="https://www.pmi.org/certifications/certified-associate-capm" target="_blank" rel="noopener noreferrer">PMI：CAPM試験</a></li></ul>
     <p>参照先は上記PMI公式資料。具体的な用語・ECO詳細は公開前に原典と照合し確認日を記録する。</p>
     <p><small>本記事は非公式の学習記事です。映画の権利者およびPMIによる公認・監修を受けたものではありません。</small></p>

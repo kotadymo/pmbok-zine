@@ -5,11 +5,11 @@ Bloggerタイトル: 【PMBOK】地球と火星で情報が伝わらない！｜
 検索向け説明文: 馬木まきと支援AIがコミュニケーションを火星救出の仮想ケースで解説。
 ラベル: PMBOK, PMP, CAPM, コミュニケーション
 slug: pmbok-communication-management
-ステータス: drafted（レビュー待ち）
+ステータス: drafted（第2稿・レビュー待ち）
 アイキャッチ案: 管制室の馬木まきと支援AI、COM-01を題材にした横長16:9の独自イラスト。
-対応ECO: docs/coverage-matrix.md参照（詳細照合待ち）
+対応ECO: P-I-8,P-I-4,P-I-6,C4-2,C1-4（編集上の対応、公式ECO照合）
 共通資料版: v1.1
-出典確認日: 原典詳細照合待ち
+出典確認日: 2026-12-09（公式公開情報・ECO。原典本文の詳細照合は保留）
 公開前に原典・表示・画像・リンクを確認。
 CSSは blog/css/blogger-dialogue.css をBloggerのテーマ追加CSSに設定。
 吹き出しはITIL 5編のDOMを踏襲。画像URLは登録済みGitHub rawを試作用に採用、公開前にBlogger配信URLへ差替え可能。
@@ -19,6 +19,7 @@ CSSは blog/css/blogger-dialogue.css をBloggerのテーマ追加CSSに設定。
   <!-- アイキャッチ挿入位置 -->
   <p>今回はコミュニケーションを学びます。地上支援のチームが共通目的に向かうための方法を考えます。</p>
   <p class="pmbok-note"><small>映画『オデッセイ』の内容に触れます。馬木まきと支援AIの会話および管理資料は教材用の架空設定です。</small></p>
+  <p><strong>映画との接点：</strong>地球との連絡を確保しようとすることは映画の重要な課題です。情報が届いたことと、正しく理解され行動につながったことを区別します。 以下の管理資料・会話は映画本編ではなく独自教材です。</p>
   <h2>今回の学習目標</h2>
   <ul><li>コミュニケーションの基本を説明できる。</li><li>COM-01を用いて判断の根拠を説明できる。</li></ul>
   <h2>地球と火星で情報が伝わらない！</h2>
@@ -59,6 +60,9 @@ CSSは blog/css/blogger-dialogue.css をBloggerのテーマ追加CSSに設定。
     <table><caption>COM-01（架空）</caption><thead><tr><th scope="col">項目</th><th scope="col">内容</th></tr></thead><tbody><tr><th scope="row">日次の進捗</th><td>PMOがPMへ、共有表と短い確認</td></tr><tr><th scope="row">基準文書</th><td>承認版を共有場所で管理、更新時に通知</td></tr><tr><th scope="row">要求の不一致</th><td>BAと利用者の双方向確認</td></tr><tr><th scope="row">安全上の懸念</th><td>指定の独立報告経路へ速やかに連絡</td></tr><tr><th scope="row">スポンサー報告</th><td>差異・選択肢・判断事項を明示</td></tr></tbody></table>
   </div>
   <p>COM-01では送信記録だけで完了とせず、重要な判断事項に受領・理解の確認を設けます。共有場所には版番号、更新日、承認状態を記載します。火星との実際の通信手順ではなく、地上組織内の教材用コミュニケーション計画です。</p>
+  <h3>もう一歩：判断の根拠をつくる</h3>
+  <p>コミュニケーション計画では目的、受け手、必要な情報、頻度、媒体、機密性、確認方法を決めます。例えば資料の更新通知だけならプッシュ型が使えますが、要求の解釈に食い違いがあれば双方向の確認が適しています。情報を送信して終わらず、受領確認、質問への回答、訂正の反映を追跡してフィードバックループをつくります。監視では報告の遅れ、同じ質問の繰返し、旧版の利用などを調べます。スポンサー向けには判断事項と選択肢、技術担当向けには必要な証拠というように報告を調整し、正本の保管先を統一します。</p>
+  <div class="table-scroll" role="region" aria-label="実践の整理" tabindex="0"><table><caption>まきの確認メモ（教材用）</caption><tbody><tr><th scope="row">計画</th><td>情報ニーズと方法</td></tr><tr><th scope="row">実行</th><td>配信と対話</td></tr><tr><th scope="row">監視</th><td>理解・滞留・満足</td></tr><tr><th scope="row">改善</th><td>媒体や頻度を調整</td></tr></tbody></table></div>
   <h2>実務ではどう使う？</h2>
   <p>システム導入で変更承認の結果をメールで配布しても、試験担当が旧仕様を見ていれば変更は反映されません。正本の保管場所を統一し、影響を受ける担当者に変更点と必要な行動を伝えます。</p>
   <h2>PMP・CAPM試験のポイント</h2>
@@ -81,6 +85,7 @@ CSSは blog/css/blogger-dialogue.css をBloggerのテーマ追加CSSに設定。
   <!-- 前後記事・目次へのリンクは公開URL確定後に追加 -->
   <aside>
     <h3>参考資料</h3>
+    <p>第2稿の学習範囲確認：<a href="https://www.pmi.org/-/media/pmi/documents/public/pdf/certifications/new-pmp-examination-content-outline-2026.pdf">PMP ECO 2026</a>、<a href="https://www.pmi.org/-/media/pmi/documents/public/pdf/certifications/capm-exam-content-outline-english.pdf">CAPM ECO 2023</a>（P-I-8,P-I-4,P-I-6,C4-2,C1-4、P=PMP、C=CAPM）。<a href="https://www.20thcenturystudios.com/movies/the-martian">映画公式紹介</a>。PMBOK第8版のプロセス詳細は原典を参照してください。</p>
     <ul><li><a href="https://www.pmi.org/standards/pmbok" target="_blank" rel="noopener noreferrer">PMI：PMBOK Guide</a></li><li><a href="https://www.pmi.org/certifications/project-management-pmp/new-exam" target="_blank" rel="noopener noreferrer">PMI：PMP試験</a></li><li><a href="https://www.pmi.org/certifications/certified-associate-capm" target="_blank" rel="noopener noreferrer">PMI：CAPM試験</a></li></ul>
     <p>参照先は上記PMI公式資料。具体的な用語・ECO詳細は公開前に原典と照合し確認日を記録する。</p>
     <p><small>本記事は非公式の学習記事です。映画の権利者およびPMIによる公認・監修を受けたものではありません。</small></p>
