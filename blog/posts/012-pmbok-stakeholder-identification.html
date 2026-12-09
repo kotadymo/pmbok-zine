@@ -5,70 +5,57 @@ Bloggerタイトル: 【PMBOK】NASAだけでは救えない？｜ステーク�
 検索向け説明文: 馬木まきと支援AIがステークホルダー特定を火星救出の仮想ケースで学ぶPMBOK入門。
 ラベル: PMBOK, PMP, CAPM, ステークホルダー特定
 slug: pmbok-stakeholder-identification
-ステータス: drafted（第2稿・レビュー待ち）
+ステータス: drafted（第3稿・全面改稿、レビュー待ち）
 アイキャッチ案: 管制室の馬木まきと支援AI、SH-01を題材にした横長16:9の独自イラスト。
 対応ECO: P-I-4,P-I-5,C1-2,C4-1（編集上の対応、公式ECO照合）
 共通資料版: v1.1
-出典確認日: 2026-12-09（公式公開情報・ECO。原典本文の詳細照合は保留）
+出典確認日: 2026-12-10（PMI公開概要・倫理情報を確認、原典詳細照合は保留。映画の接点は既存出典を維持）
 公開前に原典・表示・画像・リンクを確認。
 CSSは blog/css/blogger-dialogue.css をBloggerのテーマ追加CSSに設定。
 吹き出しはITIL 5編のDOMを踏襲。画像URLは登録済みGitHub rawを試作用に採用、公開前にBlogger配信URLへ差替え可能。
 アイキャッチは完成後にfigureを挿入。未確定リンクや画像URLを公開しない。
 -->
 <article class="pmbok-series-article">
-  <!-- アイキャッチ挿入位置 -->
-  <p>火星救出を支える地上チームの仕事から、今回はステークホルダー特定を学びます。憲章が承認され、まきは関係者一覧を作ります。技術班だけを載せたところ、利用者と外部供給者が抜けていました。</p>
-  <p class="pmbok-note"><small>映画『オデッセイ』の内容に触れます。馬木まきと支援AIの会話および管理資料は教材用の架空設定です。</small></p>
-  <p><strong>映画との接点：</strong>作品ではNASAの地上組織だけでなく、宇宙飛行士や国際的な科学者も救出に関係します。まきの架空の地上準備では、こうした関係者を出発点として、利用者・技術担当・供給者の役割を特定します。（<a href="https://watch.afi.com/movie/the-martian">AFIの作品紹介</a>参照）。以下の会話・管理資料は独自教材です。</p>
-  <h2>今回の学習目標</h2>
-  <ul><li>ステークホルダー特定の基本を説明できる。</li><li>SH-01を使って適切な判断を考えられる。</li></ul>
-  <h2>NASAだけでは救えない？</h2>
-  <p>以下は映画に着想を得た架空の場面です。憲章が承認され、まきは関係者一覧を作ります。技術班だけを載せたところ、利用者と外部供給者が抜けていました。</p>
-  <div class="dialogue" role="group" aria-label="馬木まきと管制室の支援AIの会話">
-    <div class="dialogue-line dialogue-line--maki">
-      <img class="dialogue-avatar" src="https://raw.githubusercontent.com/kotadymo/pmbok-zine/main/blog/assets/characters/maki-icon.png" alt="馬木まきのアイコン" width="66" height="66" loading="lazy" decoding="async">
-      <div class="dialogue-bubble"><p class="dialogue-message"><strong>馬木まき：</strong>救出に直接作業する人だけ登録すればいいですか？</p></div>
-    </div>
-    <div class="dialogue-line dialogue-line--ai">
-      <img class="dialogue-avatar" src="https://raw.githubusercontent.com/kotadymo/pmbok-zine/main/blog/assets/characters/ai-icon.png" alt="支援AIのアイコン" width="66" height="66" loading="lazy" decoding="async">
-      <div class="dialogue-bubble"><p class="dialogue-message"><strong>支援AI：</strong>影響を受ける人や、判断に影響を与える人も対象です。</p></div>
-    </div>
-    <div class="dialogue-line dialogue-line--maki">
-      <img class="dialogue-avatar" src="https://raw.githubusercontent.com/kotadymo/pmbok-zine/main/blog/assets/characters/maki-icon.png" alt="馬木まきのアイコン" width="66" height="66" loading="lazy" decoding="async">
-      <div class="dialogue-bubble"><p class="dialogue-message"><strong>馬木まき：</strong>スポンサーや安全担当、実際に画面を使う人もですね。</p></div>
-    </div>
-    <div class="dialogue-line dialogue-line--ai">
-      <img class="dialogue-avatar" src="https://raw.githubusercontent.com/kotadymo/pmbok-zine/main/blog/assets/characters/ai-icon.png" alt="支援AIのアイコン" width="66" height="66" loading="lazy" decoding="async">
-      <div class="dialogue-bubble"><p class="dialogue-message"><strong>支援AI：</strong>はい。関心、影響力、期待、関与の必要性を整理しましょう。</p></div>
-    </div>
-    <div class="dialogue-line dialogue-line--maki">
-      <img class="dialogue-avatar" src="https://raw.githubusercontent.com/kotadymo/pmbok-zine/main/blog/assets/characters/maki-icon.png" alt="馬木まきのアイコン" width="66" height="66" loading="lazy" decoding="async">
-      <div class="dialogue-bubble"><p class="dialogue-message"><strong>馬木まき：</strong>外部供給者も契約に応じて関わりますね。</p></div>
-    </div>
-    <div class="dialogue-line dialogue-line--ai">
-      <img class="dialogue-avatar" src="https://raw.githubusercontent.com/kotadymo/pmbok-zine/main/blog/assets/characters/ai-icon.png" alt="支援AIのアイコン" width="66" height="66" loading="lazy" decoding="async">
-      <div class="dialogue-bubble"><p class="dialogue-message"><strong>支援AI：</strong>一覧は一度作って終わりではなく、状況に応じて更新します。</p></div>
-    </div>
-  </div>
-  <h2>ステークホルダー特定とは？</h2>
-  <p>ステークホルダー（Stakeholder）は、プロジェクトに影響を与える、影響を受ける、またはそう認識する個人・集団・組織です。内部のチームやスポンサーだけでなく、利用者、供給者、規制関係者なども候補です。特定は開始時に限らず、状況の変化に応じて継続します。</p>
-  <h3>判断と実践のポイント</h3>
-  <p>ステークホルダー登録簿（Stakeholder Register）には、識別情報、役割、期待、影響などを必要に応じて記載します。権力・関心度マトリクスは関与方法を考える補助であり、低権力の人を無視してよいという意味ではありません。個人に関する評価は機密性に配慮し、共有範囲を定めます。</p>
-  <h2>火星救出プロジェクトに適用する</h2>
-  <p>まきはSH-01を整理します。以下は学習用の例です。</p>
-  <div class="table-scroll" role="region" aria-label="SH-01" tabindex="0">
-    <table><caption>SH-01（架空）</caption><thead><tr><th scope="col">項目</th><th scope="col">内容</th></tr></thead><tbody><tr><th scope="row">スポンサー</th><td>高い承認権限と関心</td></tr><tr><th scope="row">PM</th><td>高い調整権限と関心</td></tr><tr><th scope="row">安全担当</th><td>独立確認の権限と高い関心</td></tr><tr><th scope="row">利用者</th><td>高い関心、定義された範囲の受入</td></tr><tr><th scope="row">供給者</th><td>契約上の役割と情報連携</td></tr></tbody></table>
-  </div>
-  <p>SH-01の初版を作ります。権限は本ケース固有であり、個人の影響力は仮説として確認します。特定しただけでは期待は理解できないため、次回は関与方法を検討します。</p>
-  <h3>もう一歩：判断の根拠をつくる</h3>
-  <p>登録簿は名前の一覧ではなく、関係者の役割、影響力、期待、関与の方法を考える出発点です。例えば利用者は正式な予算決裁権がなくても、必要な情報を見つけられない問題を最もよく知っているかもしれません。権力・関心度の分類で重要な情報源を排除せず、個別の事情を確認します。外部供給者、利用後の運用担当、情報管理担当など、計画の進行に伴い新たな関係者も現れます。登録簿には確認日と情報の出所を残し、個人情報や機密性の高い評価は必要な範囲だけで共有します。</p>
-  <div class="table-scroll" role="region" aria-label="実践の整理" tabindex="0"><table><caption>まきの確認メモ（教材用）</caption><tbody><tr><th scope="row">特定</th><td>内外の関係者</td></tr><tr><th scope="row">分析</th><td>影響・関心・期待</td></tr><tr><th scope="row">計画</th><td>参加と連絡方法</td></tr><tr><th scope="row">更新</th><td>役割や状況の変化</td></tr></tbody></table></div>
-  <h2>実務ではどう使う？</h2>
-  <p>勤怠システムでは人事、経理、従業員、IT運用、監査、外部ベンダーなどが関係者です。利用者を計画から外すと、導入後に現場に合わない機能が見つかるかもしれません。</p>
-  <h2>PMP・CAPM試験のポイント</h2>
-  <p><strong>PMP（2026年7月版ECO）：</strong>関係者を継続的に特定し、影響・期待・関与方法を評価する。</p>
-  <p><strong>CAPM（2023年版ECO）：</strong>登録簿の目的、内部・外部関係者、BAとの協働を理解する。</p>
-  <h2>理解度チェック</h2>
+<!-- アイキャッチ挿入位置 -->
+<p>システムを作るとき、開発者と依頼した上司だけで話を進めていませんか。実際に利用する人や、完成後に運用する人が計画から抜けていると、導入してから困ることがあります。今回は、プロジェクトに関係する人を見つけ、その人たちの役割や関心を理解するステークホルダー特定を学びます。</p>
+<p class="pmbok-note"><small>映画『オデッセイ』の内容に触れます。馬木まきと支援AIの会話、管理資料、数値は独自の架空教材です。</small></p>
+<h2>映画『オデッセイ』：一人を救うために、多くの人が関わる</h2>
+<p>火星に取り残されたマーク・ワトニーが生き延びようとする一方、地球では彼の救出に向けてさまざまな専門家が協力します。映画の中ではNASAの地上組織だけでなく、宇宙飛行士や国際的な協力者も重要な役割を果たします。一人の宇宙飛行士の帰還という目的には、異なる立場にいる多くの人が関係しているのです。</p>
+<h2>物語：まきの関係者一覧に、利用者がいない！</h2>
+<p>前回、架空の地上準備サブプロジェクトの憲章が承認されました。馬木まきは、これから一緒に仕事をする人の一覧を作ります。開発担当、調達担当、検証担当、PMなどを表に並べ、できあがった資料をPMへ持っていこうとしました。</p>
+<p>そのとき、管制担当者が一覧をのぞき込んで言いました。「私たちは、いつ画面の使い方について相談すればいいのでしょうか？」。まきは驚きました。画面を作る人は全員載せたつもりでしたが、画面を使う人が一人も載っていなかったのです。</p>
+<p>さらに、外部データの提供者や、資料の引継ぎを受ける担当者も抜けていました。直接画面を作らない人でも、その人が必要とする条件や協力を知らなければ、仕事が進められないことがあります。</p>
+<div class="dialogue" role="group" aria-label="馬木まきと支援AIの会話"><div class="dialogue-line dialogue-line--maki"><img class="dialogue-avatar" src="https://raw.githubusercontent.com/kotadymo/pmbok-zine/main/blog/assets/characters/maki-icon.png" alt="馬木まきのアイコン" width="66" height="66" loading="lazy" decoding="async"><div class="dialogue-bubble"><p class="dialogue-message"><strong>馬木まき：</strong>画面を作る担当者だけを一覧にしたら、利用者が抜けていました。直接作業をしない人も登録するんですか？</p></div></div>
+<div class="dialogue-line dialogue-line--ai"><img class="dialogue-avatar" src="https://raw.githubusercontent.com/kotadymo/pmbok-zine/main/blog/assets/characters/ai-icon.png" alt="支援AIのアイコン" width="66" height="66" loading="lazy" decoding="async"><div class="dialogue-bubble"><p class="dialogue-message"><strong>支援AI：</strong>はい。プロジェクトに影響を与える人や、プロジェクトから影響を受ける人も関係者です。</p></div></div>
+<div class="dialogue-line dialogue-line--maki"><img class="dialogue-avatar" src="https://raw.githubusercontent.com/kotadymo/pmbok-zine/main/blog/assets/characters/maki-icon.png" alt="馬木まきのアイコン" width="66" height="66" loading="lazy" decoding="async"><div class="dialogue-bubble"><p class="dialogue-message"><strong>馬木まき：</strong>それなら、予算を承認するスポンサーや、外部データの供給者も必要ですね。</p></div></div>
+<div class="dialogue-line dialogue-line--ai"><img class="dialogue-avatar" src="https://raw.githubusercontent.com/kotadymo/pmbok-zine/main/blog/assets/characters/ai-icon.png" alt="支援AIのアイコン" width="66" height="66" loading="lazy" decoding="async"><div class="dialogue-bubble"><p class="dialogue-message"><strong>支援AI：</strong>そうです。ただし、全員が同じ役割や権限を持っているわけではありません。何に関係し、何を期待しているかも整理しましょう。</p></div></div></div>
+<p>まきは、決裁権の大きい人から順に一覧を作り直そうとしました。しかし、支援AIは別の問いを投げかけます。</p>
+<div class="dialogue" role="group" aria-label="馬木まきと支援AIの会話"><div class="dialogue-line dialogue-line--maki"><img class="dialogue-avatar" src="https://raw.githubusercontent.com/kotadymo/pmbok-zine/main/blog/assets/characters/maki-icon.png" alt="馬木まきのアイコン" width="66" height="66" loading="lazy" decoding="async"><div class="dialogue-bubble"><p class="dialogue-message"><strong>馬木まき：</strong>予算を決められる人を最優先にすれば、利用者には後で聞けばよいでしょうか？</p></div></div>
+<div class="dialogue-line dialogue-line--ai"><img class="dialogue-avatar" src="https://raw.githubusercontent.com/kotadymo/pmbok-zine/main/blog/assets/characters/ai-icon.png" alt="支援AIのアイコン" width="66" height="66" loading="lazy" decoding="async"><div class="dialogue-bubble"><p class="dialogue-message"><strong>支援AI：</strong>利用者は正式な予算決裁権がなくても、必要な情報や使い方を知っています。早めに話を聞かなければ、役に立たない画面を作ってしまうかもしれません。</p></div></div>
+<div class="dialogue-line dialogue-line--maki"><img class="dialogue-avatar" src="https://raw.githubusercontent.com/kotadymo/pmbok-zine/main/blog/assets/characters/maki-icon.png" alt="馬木まきのアイコン" width="66" height="66" loading="lazy" decoding="async"><div class="dialogue-bubble"><p class="dialogue-message"><strong>馬木まき：</strong>権限が大きいかどうかだけで、重要な人を決めるのは危ないんですね。</p></div></div>
+<div class="dialogue-line dialogue-line--ai"><img class="dialogue-avatar" src="https://raw.githubusercontent.com/kotadymo/pmbok-zine/main/blog/assets/characters/ai-icon.png" alt="支援AIのアイコン" width="66" height="66" loading="lazy" decoding="async"><div class="dialogue-bubble"><p class="dialogue-message"><strong>支援AI：</strong>そのとおりです。関係者を見つけて、その人の影響力、関心、期待、必要な関与を理解することが大切です。</p></div></div></div>
+<h2>ステークホルダーとは？</h2>
+<p>ステークホルダー（Stakeholder）とは、プロジェクトに影響を与える、プロジェクトから影響を受ける、または自分がそうした影響を受けると認識する個人・集団・組織です。日本語では利害関係者と呼ばれます。お金を出す人や契約を結ぶ人だけに限られるわけではありません。</p>
+<p>例えば会社で新しい勤怠システムを導入する場合、開発者だけでなく、毎日打刻する従業員、勤務時間を確認する管理職、給与計算を担当する人事部門、運用を担当する情報システム部門などが関係します。新しいシステムに反対している人も、影響を受けるなら関係者です。</p>
+<p>ステークホルダーの特定（Identify Stakeholders）は、そうした人々を見つけ、どのような関係があるのかを把握する活動です。名前を列挙するだけでなく、どのような情報を持っているか、どの判断に関与する必要があるか、どのような影響を受けるかも考えます。</p>
+<h2>内部と外部、直接と間接の関係者</h2>
+<p>内部ステークホルダーは、例えばスポンサーやPM、技術担当、社内の利用者など、組織の内部にいる関係者です。外部ステークホルダーには供給者、顧客、契約先、規制関係者などが含まれる場合があります。組織の境界をどこに置くかによって区分が異なることもあります。</p>
+<p>また、直接作業する人だけでなく、成果物によって仕事の手順が変わる人、結果を監督する人、必要な情報や専門知識を提供する人も探します。運用担当者を早くから参加させれば、保守できない構成を採用してしまう問題を防げる場合があります。</p>
+<p>関係者を探すには、憲章や契約、既存の組織図、過去の案件の教訓を確認するほか、すでに把握している関係者へ「この仕事でほかに相談すべき人はいませんか」と尋ねることも有効です。対象範囲が変わったときや新しい供給者が参加したときには、一覧を見直します。</p>
+<h2>権力・関心度マトリクスで整理しよう</h2>
+<p>ステークホルダー分析では、どの程度意思決定に影響できるかという権力（Power）と、プロジェクトの結果にどの程度関心があるかという関心度（Interest）を使って分類する方法があります。これを権力・関心度マトリクス（Power/Interest Grid）と呼びます。</p>
+<div class="table-scroll" role="region" aria-label="権力・関心度による関与方法の一般的な例" tabindex="0"><table><caption>権力・関心度による関与方法の一般的な例</caption><thead><tr><th scope="col">権力と関心</th><th scope="col">対応の考え方</th></tr></thead><tbody><tr><th scope="row">高い権力・高い関心</th><td>密接に協働し、必要な判断に参加してもらう</td></tr><tr><th scope="row">高い権力・低い関心</th><td>必要な情報を提供し、重大な関心事を確認する</td></tr><tr><th scope="row">低い権力・高い関心</th><td>適切に情報を提供し、意見や必要な参加を確保する</td></tr><tr><th scope="row">低い権力・低い関心</th><td>状況や関係の変化を適切な頻度で確認する</td></tr></tbody></table></div>
+<p>例えばスポンサーは高い承認権限を持ち、結果にも強い関心を持つと考えられます。しかし利用者が予算決裁を行わないからといって、その意見を聞く必要がないということにはなりません。要求の分析や受入に必要な知識を持っているためです。法令や安全に関係する確認が必要なら、その条件もこの分類より優先して考慮します。</p>
+<p>このマトリクスは人を評価したり、価値の高い人と低い人に分けたりするためのものではありません。関与の方法を考えるための補助です。権力や関心は変化するため、初期の分類は仮説として確認しましょう。</p>
+<h2>火星救出への適用：ステークホルダー登録簿SH-01</h2>
+<p>まきは関係者の名前、役割、連絡先、期待、影響、情報の出所などを整理するステークホルダー登録簿（Stakeholder Register）を作成します。ここでは本連載で共通して用いるSH-01の初版を、役割単位で示します。</p>
+<div class="table-scroll" role="region" aria-label="SH-01 関係者一覧の要約（架空）" tabindex="0"><table><caption>SH-01 関係者一覧の要約（架空）</caption><thead><tr><th scope="col">関係者</th><th scope="col">権限・関心の特徴</th><th scope="col">確認したいこと</th></tr></thead><tbody><tr><th scope="row">スポンサー</th><td>高い承認権限と関心</td><td>目的・資金・正式受入</td></tr><tr><th scope="row">PM</th><td>高い調整権限と関心</td><td>統合計画と活動の整合</td></tr><tr><th scope="row">安全責任者</th><td>独立確認の権限と高い関心</td><td>必要な検証条件</td></tr><tr><th scope="row">利用者</th><td>高い関心、定められた範囲での受入</td><td>必要情報と利用場面</td></tr><tr><th scope="row">外部供給者</th><td>契約上の役割</td><td>データの仕様・納品条件</td></tr></tbody></table></div>
+<p>これは初版であり、技術担当、情報管理担当、引継ぎ先などの関係者も、必要に応じて追加・具体化します。個人の関心や影響力について推測だけで確定せず、本人や適切な関係者に確認します。個人評価や機密性の高い情報は、必要な範囲で共有するようにします。</p>
+<p>登録簿ができたことは、期待が理解できたことと同じではありません。例えば利用者が「見やすい画面を希望する」と話しても、何を見つけたいのか、何に困っているのかを聞かなければ具体的な要求は分かりません。次の段階では関係者の期待を確認し、どのように参加してもらうかを考えます。</p>
+<h2>実際の仕事では？ 勤怠システムの導入</h2>
+<p>新しい勤怠システムを導入するなら、利用者が実際に行う打刻、休暇申請、承認、給与計算の流れをたどって関係者を見つけます。夜勤のある部署や外出の多い社員など、異なる勤務形態を持つ人の意見も必要かもしれません。契約先や運用担当、監査に関わる人も確認します。</p>
+<p>PMPの状況判断では、新たな関係者を発見したら、影響や期待を調べて登録簿や関与方法を更新するという考え方が役立ちます。CAPMでは、ステークホルダーの定義、登録簿の目的、権力と関心の違いを理解しましょう。</p>
+<h2>理解度チェック</h2>
   <div class="pmbok-quiz">
     <p><strong>問題1：</strong>利用者が一覧に含まれていないと気づいた。どうする？</p>
     <ol type="A"><li>影響力が低ければ無視</li><li>関係と期待を確認し登録簿を更新</li><li>すべての承認権を渡す</li><li>スポンサーだけに報告して終了</li></ol>
@@ -79,15 +66,4 @@ CSSは blog/css/blogger-dialogue.css をBloggerのテーマ追加CSSに設定。
     <ol type="A"><li>初回以降固定</li><li>個人評価を無制限に公開</li><li>状況に応じて更新し共有範囲に配慮</li><li>関係者を全員同じと扱う</li></ol>
     <details><summary>正解と解説を見る</summary><p><strong>正解：</strong>C</p><p>Aは変化を無視し、Bは機密面、Dは個別の期待を見落とします。Cが正解です。</p></details>
   </div>
-  <h2>今回のまとめ</h2>
-  <ul><li>ステークホルダー（Stakeholder）は、プロジェクトに影響を与える、影響を受ける、またはそう認識する個人・集団・組織です。</li><li>SH-01の初版を作ります。</li></ul>
-  <p>次回は「みんなの期待が違います！」。ステークホルダー関与を学びます。</p>
-  <!-- 前後記事・目次へのリンクは公開URL確定後に追加 -->
-  <aside>
-    <h3>参考資料</h3>
-    <p>第2稿の学習範囲確認：<a href="https://www.pmi.org/-/media/pmi/documents/public/pdf/certifications/new-pmp-examination-content-outline-2026.pdf">PMP ECO 2026</a>、<a href="https://www.pmi.org/-/media/pmi/documents/public/pdf/certifications/capm-exam-content-outline-english.pdf">CAPM ECO 2023</a>（P-I-4,P-I-5,C1-2,C4-1、P=PMP、C=CAPM）。<a href="https://www.20thcenturystudios.com/movies/the-martian">映画公式紹介</a>。PMBOK第8版のプロセス詳細は原典を参照してください。</p>
-    <ul><li><a href="https://www.pmi.org/standards/pmbok" target="_blank" rel="noopener noreferrer">PMI：PMBOK Guide</a></li><li><a href="https://www.pmi.org/certifications/project-management-pmp/new-exam" target="_blank" rel="noopener noreferrer">PMI：PMP試験</a></li><li><a href="https://www.pmi.org/certifications/certified-associate-capm" target="_blank" rel="noopener noreferrer">PMI：CAPM試験</a></li></ul>
-    <p>PMI公式公開ページ（概要確認：2026年12月9日）。本記事の具体的な用語・ECO詳細は公開前に原典と照合する。</p>
-    <p><small>本記事は非公式の学習記事です。映画の権利者およびPMIによる公認・監修を受けたものではありません。</small></p>
-  </aside>
-</article>
+  <h2>まとめ：作る人だけでなく、影響を受ける人も見つけよう</h2><ul><li>ステークホルダーは影響を与える人・受ける人などを含みます。</li><li>登録簿は関係者の役割、期待、影響を理解するための出発点です。</li><li>権力・関心度は関与方法の補助であり、低権力の人を無視する理由ではありません。</li></ul><p>まきは利用者と外部供給者を一覧に加え、関係者の期待を調べる準備をしました。次回は「みんなの期待が違います！」。ステークホルダー関与を学びます。</p><aside><h3>参考情報</h3><ul><li><a href="https://www.pmi.org/standards/pmbok">PMI：PMBOK Guide（第8版公開概要）</a></li><li><a href="https://www.20thcenturystudios.com/movies/the-martian">映画公式紹介</a></li><li><a href="https://watch.afi.com/movie/the-martian">AFI：映画の作品紹介</a></li><li><a href="https://www.pmi.org/certifications/project-management-pmp/new-exam">PMP試験</a></li><li><a href="https://www.pmi.org/certifications/certified-associate-capm">CAPM試験</a></li></ul><p><small>非公式の独自学習記事です。映画の権利者・PMIの公認や監修を受けていません。原典の詳細は公式資料で確認してください。</small></p></aside></article>

@@ -5,70 +5,61 @@ Bloggerタイトル: 【PMBOK】緊急ならルールを破ってもいい？｜
 検索向け説明文: 馬木まきと支援AIが倫理とガバナンスを火星救出の仮想ケースで学ぶPMBOK入門。
 ラベル: PMBOK, PMP, CAPM, 倫理とガバナンス
 slug: pmbok-ethics
-ステータス: drafted（第2稿・レビュー待ち）
+ステータス: drafted（第3稿・全面改稿、レビュー待ち）
 アイキャッチ案: 管制室の馬木まきと支援AI、ETH-01を題材にした横長16:9の独自イラスト。
 対応ECO: P-III-1,P-III-2,C1-1（編集上の対応、公式ECO照合）
 共通資料版: v1.1
-出典確認日: 2026-12-09（公式公開情報・ECO。原典本文の詳細照合は保留）
+出典確認日: 2026-12-10（PMI公開概要・倫理情報を確認、原典詳細照合は保留。映画の接点は既存出典を維持）
 公開前に原典・表示・画像・リンクを確認。
 CSSは blog/css/blogger-dialogue.css をBloggerのテーマ追加CSSに設定。
 吹き出しはITIL 5編のDOMを踏襲。画像URLは登録済みGitHub rawを試作用に採用、公開前にBlogger配信URLへ差替え可能。
 アイキャッチは完成後にfigureを挿入。未確定リンクや画像URLを公開しない。
 -->
 <article class="pmbok-series-article">
-  <!-- アイキャッチ挿入位置 -->
-  <p>火星救出を支える地上チームの仕事から、今回は倫理とガバナンスを学びます。報告書に未確認の情報が含まれていると判明しました。期限が迫り、ある担当者から『問題なしと書いておこう』と提案されます。</p>
-  <p class="pmbok-note"><small>映画『オデッセイ』の内容に触れます。馬木まきと支援AIの会話および管理資料は教材用の架空設定です。</small></p>
-  <p><strong>映画との接点：</strong>人命を扱う救出という題材では、都合のよい報告をすることと、信頼できる情報を届けることの違いが鮮明になります。 以下の管理資料・会話は映画本編ではなく独自教材です。</p>
-  <h2>今回の学習目標</h2>
-  <ul><li>倫理とガバナンスの基本を説明できる。</li><li>ETH-01を使って適切な判断を考えられる。</li></ul>
-  <h2>緊急ならルールを破ってもいい？</h2>
-  <p>以下は映画に着想を得た架空の場面です。報告書に未確認の情報が含まれていると判明しました。期限が迫り、ある担当者から『問題なしと書いておこう』と提案されます。</p>
-  <div class="dialogue" role="group" aria-label="馬木まきと管制室の支援AIの会話">
-    <div class="dialogue-line dialogue-line--maki">
-      <img class="dialogue-avatar" src="https://raw.githubusercontent.com/kotadymo/pmbok-zine/main/blog/assets/characters/maki-icon.png" alt="馬木まきのアイコン" width="66" height="66" loading="lazy" decoding="async">
-      <div class="dialogue-bubble"><p class="dialogue-message"><strong>馬木まき：</strong>正直に書くと計画が遅れてしまいます。どうしましょう？</p></div>
-    </div>
-    <div class="dialogue-line dialogue-line--ai">
-      <img class="dialogue-avatar" src="https://raw.githubusercontent.com/kotadymo/pmbok-zine/main/blog/assets/characters/ai-icon.png" alt="支援AIのアイコン" width="66" height="66" loading="lazy" decoding="async">
-      <div class="dialogue-bubble"><p class="dialogue-message"><strong>支援AI：</strong>未確認の情報を確認済みと書くことはできません。</p></div>
-    </div>
-    <div class="dialogue-line dialogue-line--maki">
-      <img class="dialogue-avatar" src="https://raw.githubusercontent.com/kotadymo/pmbok-zine/main/blog/assets/characters/maki-icon.png" alt="馬木まきのアイコン" width="66" height="66" loading="lazy" decoding="async">
-      <div class="dialogue-bubble"><p class="dialogue-message"><strong>馬木まき：</strong>では、未確認の範囲と対応予定を書いて相談します。</p></div>
-    </div>
-    <div class="dialogue-line dialogue-line--ai">
-      <img class="dialogue-avatar" src="https://raw.githubusercontent.com/kotadymo/pmbok-zine/main/blog/assets/characters/ai-icon.png" alt="支援AIのアイコン" width="66" height="66" loading="lazy" decoding="async">
-      <div class="dialogue-bubble"><p class="dialogue-message"><strong>支援AI：</strong>事実、推測、判断を区別すれば、関係者は適切に判断できます。</p></div>
-    </div>
-    <div class="dialogue-line dialogue-line--maki">
-      <img class="dialogue-avatar" src="https://raw.githubusercontent.com/kotadymo/pmbok-zine/main/blog/assets/characters/maki-icon.png" alt="馬木まきのアイコン" width="66" height="66" loading="lazy" decoding="async">
-      <div class="dialogue-bubble"><p class="dialogue-message"><strong>馬木まき：</strong>不都合な情報でも記録することが必要なんですね。</p></div>
-    </div>
-    <div class="dialogue-line dialogue-line--ai">
-      <img class="dialogue-avatar" src="https://raw.githubusercontent.com/kotadymo/pmbok-zine/main/blog/assets/characters/ai-icon.png" alt="支援AIのアイコン" width="66" height="66" loading="lazy" decoding="async">
-      <div class="dialogue-bubble"><p class="dialogue-message"><strong>支援AI：</strong>はい。相手への尊重を保ち、定められた経路で伝えましょう。</p></div>
-    </div>
-  </div>
-  <h2>倫理とガバナンスとは？</h2>
-  <p>PMIの倫理の考え方では、責任（Responsibility）、尊重（Respect）、公正（Fairness）、誠実（Honesty）が重要な価値です。責任は行動や判断の影響を引き受けること、尊重は人と資源を大切にすること、公正は偏りや利益相反に配慮すること、誠実は事実を正しく伝えることに関係します。</p>
-  <h3>判断と実践のポイント</h3>
-  <p>利益相反とは、個人的な利害が職務上の判断に影響するおそれがある状態です。実際の不正がなくても、該当する規程に沿って開示や判断からの除外を検討します。倫理的な問題を発見したときは、確かな事実を確認し、機密を守りながら所定の報告経路を用います。緊急性は記録や必須の安全確認を省略する根拠にはなりません。</p>
-  <h2>火星救出プロジェクトに適用する</h2>
-  <p>まきはETH-01を整理します。以下は学習用の例です。</p>
-  <div class="table-scroll" role="region" aria-label="ETH-01" tabindex="0">
-    <table><caption>ETH-01（架空）</caption><thead><tr><th scope="col">項目</th><th scope="col">内容</th></tr></thead><tbody><tr><th scope="row">事実</th><td>一部の情報は未確認</td></tr><tr><th scope="row">リスク</th><td>判断材料を誤認させる</td></tr><tr><th scope="row">対応</th><td>未確認表示、担当者と確認期限を設定</td></tr><tr><th scope="row">報告</th><td>PM・必要に応じ独立確認経路</td></tr><tr><th scope="row">記録</th><td>修正前後と判断理由</td></tr></tbody></table>
-  </div>
-  <p>ETH-01として、まきは不都合な事実を消さず、確認の状況と次の行動を示します。個人を非難するのではなく、判断に必要な情報が正しく届くことを重視します。</p>
-  <h3>もう一歩：判断の根拠をつくる</h3>
-  <p>倫理的な判断が難しいのは、異なる正当な目的が衝突することがあるためです。例えば納期を守りたいという期待と、不確実な試験結果を正確に伝える責任は両立させる必要があります。報告に未確認・確認済み・判断待ちの区分を設け、事実と推測を混ぜません。利益相反が疑われる場合は、事実関係を整理して組織の規程に従い開示し、必要な場合は評価から離れます。機密情報を誰にでも開示することは誠実さではありません。所定の経路で必要な相手に伝え、記録と情報保護を両立します。</p>
-  <div class="table-scroll" role="region" aria-label="実践の整理" tabindex="0"><table><caption>まきの確認メモ（教材用）</caption><tbody><tr><th scope="row">責任</th><td>判断の影響</td></tr><tr><th scope="row">尊重</th><td>人と資源</td></tr><tr><th scope="row">公正</th><td>利益相反の管理</td></tr><tr><th scope="row">誠実</th><td>根拠と事実の区別</td></tr></tbody></table></div>
-  <h2>実務ではどう使う？</h2>
-  <p>ベンダー評価で親しい知人の会社が候補になった場合、組織の規程に従い関係を開示し、公平な評価を確保します。未達のテストを合格と報告しないことも同じ原則です。</p>
-  <h2>PMP・CAPM試験のポイント</h2>
-  <p><strong>PMP（2026年7月版ECO）：</strong>倫理的な問題に対して事実と方針を確認し、公正な判断・報告を行う。</p>
-  <p><strong>CAPM（2023年版ECO）：</strong>役割、倫理、プロジェクト計画に定めた方針の遵守を理解する。</p>
-  <h2>理解度チェック</h2>
+<!-- アイキャッチ挿入位置 -->
+<p>急いでいるとき、まだ確認していない項目を「問題なし」と報告したくなることがあるかもしれません。しかし、その報告を信じた人が次の判断を行えば、後から重大な問題が生じる可能性があります。今回は、プロジェクトに必要な倫理とガバナンスを考えます。</p>
+<p class="pmbok-note"><small>映画『オデッセイ』の内容に触れます。馬木まきと支援AIの会話、管理資料、数値は独自の架空教材です。</small></p>
+<h2>物語：未確認なのに「問題なし」と書く？</h2>
+<p>地上準備チームでは、これから行う作業の条件を確認するための報告書が作られていました。スポンサーへの説明を控えた馬木まきは、各担当者から届いた情報をまとめています。ところが、外部データについての確認欄が空欄になっていました。担当者に聞いてみると、資料がまだそろっておらず、判断できないということでした。</p>
+<p>会議が近づく中、別の担当者が「おそらく問題ないので、今回は確認済みと書いておけばいいのでは」と提案しました。悪意からではなく、説明会を遅らせたくないという考えです。まきも、この欄だけのために仕事が止まるのは困ると感じました。</p>
+<p>しかし、もし未確認の情報をもとに設計を進めれば、後から仕様が違うと分かって作り直すことになるかもしれません。さらに、スポンサーはすべての前提が確認済みだと思って重要な判断をしてしまう可能性があります。</p>
+<div class="dialogue" role="group" aria-label="馬木まきと支援AIの会話"><div class="dialogue-line dialogue-line--maki"><img class="dialogue-avatar" src="https://raw.githubusercontent.com/kotadymo/pmbok-zine/main/blog/assets/characters/maki-icon.png" alt="馬木まきのアイコン" width="66" height="66" loading="lazy" decoding="async"><div class="dialogue-bubble"><p class="dialogue-message"><strong>馬木まき：</strong>正直に未確認と書いたら、スポンサーに心配をかけますよね。確認が終わるまで待つと報告にも間に合いません。</p></div></div>
+<div class="dialogue-line dialogue-line--ai"><img class="dialogue-avatar" src="https://raw.githubusercontent.com/kotadymo/pmbok-zine/main/blog/assets/characters/ai-icon.png" alt="支援AIのアイコン" width="66" height="66" loading="lazy" decoding="async"><div class="dialogue-bubble"><p class="dialogue-message"><strong>支援AI：</strong>確認していない事項を確認済みと報告する必要はありません。今分かっている事実と、まだ分からないことを区別して報告しましょう。</p></div></div>
+<div class="dialogue-line dialogue-line--maki"><img class="dialogue-avatar" src="https://raw.githubusercontent.com/kotadymo/pmbok-zine/main/blog/assets/characters/maki-icon.png" alt="馬木まきのアイコン" width="66" height="66" loading="lazy" decoding="async"><div class="dialogue-bubble"><p class="dialogue-message"><strong>馬木まき：</strong>でも、未確認とだけ書いたら、計画が進められないと思われませんか？</p></div></div>
+<div class="dialogue-line dialogue-line--ai"><img class="dialogue-avatar" src="https://raw.githubusercontent.com/kotadymo/pmbok-zine/main/blog/assets/characters/ai-icon.png" alt="支援AIのアイコン" width="66" height="66" loading="lazy" decoding="async"><div class="dialogue-bubble"><p class="dialogue-message"><strong>支援AI：</strong>未確認の範囲、影響、確認する担当者と期限、必要な判断を一緒に示せば、関係者はどの対応が可能か考えられます。</p></div></div></div>
+<p>まきは報告書の空欄に「確認中」と書き、確認が必要な資料と担当者を記載しました。</p>
+<div class="dialogue" role="group" aria-label="馬木まきと支援AIの会話"><div class="dialogue-line dialogue-line--maki"><img class="dialogue-avatar" src="https://raw.githubusercontent.com/kotadymo/pmbok-zine/main/blog/assets/characters/maki-icon.png" alt="馬木まきのアイコン" width="66" height="66" loading="lazy" decoding="async"><div class="dialogue-bubble"><p class="dialogue-message"><strong>馬木まき：</strong>不都合な情報も伝えることが、結果的に救出の役に立つんですね。</p></div></div>
+<div class="dialogue-line dialogue-line--ai"><img class="dialogue-avatar" src="https://raw.githubusercontent.com/kotadymo/pmbok-zine/main/blog/assets/characters/ai-icon.png" alt="支援AIのアイコン" width="66" height="66" loading="lazy" decoding="async"><div class="dialogue-bubble"><p class="dialogue-message"><strong>支援AI：</strong>はい。ただし、情報は必要な相手へ、定められた経路で伝えます。個人を非難したり、機密情報を誰にでも公開したりすることとは違います。</p></div></div>
+<div class="dialogue-line dialogue-line--maki"><img class="dialogue-avatar" src="https://raw.githubusercontent.com/kotadymo/pmbok-zine/main/blog/assets/characters/maki-icon.png" alt="馬木まきのアイコン" width="66" height="66" loading="lazy" decoding="async"><div class="dialogue-bubble"><p class="dialogue-message"><strong>馬木まき：</strong>期限を守ることも、正しい報告をすることも、両方大切にしたいです。</p></div></div>
+<div class="dialogue-line dialogue-line--ai"><img class="dialogue-avatar" src="https://raw.githubusercontent.com/kotadymo/pmbok-zine/main/blog/assets/characters/ai-icon.png" alt="支援AIのアイコン" width="66" height="66" loading="lazy" decoding="async"><div class="dialogue-bubble"><p class="dialogue-message"><strong>支援AI：</strong>そのために、何を守るべきか、どの選択肢があるか、誰が判断するかを考えるのが倫理とガバナンスです。</p></div></div></div>
+<h2>プロジェクトマネジメントにおける倫理とは？</h2>
+<p>倫理（Ethics）は、人が判断し行動するときに、何を適切と考えるかに関わる考え方です。プロジェクトでは費用、日程、関係者の期待、組織の方針など、複数の条件の中で判断する必要があります。そのとき、結果を早く得ることだけでなく、判断の過程が信頼できることも重要になります。</p>
+<p>PMIはプロジェクトマネジメントの専門職としての倫理規範（Code of Ethics and Professional Conduct）を定めています。その中心となる四つの価値は、責任、尊重、公正、誠実です。これらはPMBOK第8版の六原則とは別の体系ですが、責任あるリーダーシップやガバナンスを実践するときにも関係します。</p>
+<h2>PMIの倫理規範における四つの価値</h2>
+<h3>1. 責任（Responsibility）</h3>
+<p>自分の行動や判断がもたらす結果を考え、役割に応じて責任を果たすことです。例えばまきが間違った資料を送ってしまったなら、誤りを知った時点で訂正し、影響する相手に知らせます。自分の権限を超える判断は適切な責任者へつなぎます。</p>
+<h3>2. 尊重（Respect）</h3>
+<p>他者や、仕事で預かっている資源を大切にする姿勢です。意見の違う人がいても、相手の経験や立場を理解するよう努めます。問題を報告した人を責めるのではなく、具体的な事実と影響を確認します。人の時間、情報、設備などの扱いにも配慮します。</p>
+<h3>3. 公正（Fairness）</h3>
+<p>偏った判断や不当な扱いを避け、客観的で公平な判断を心がけることです。例えば供給者を選ぶ場合には、評価基準を事前に明確にし、個人的な関係ではなく、要求や契約条件への適合を確認します。</p>
+<h3>4. 誠実（Honesty）</h3>
+<p>事実を正しく伝え、他者を誤解させないようにする姿勢です。例えば確認中の資料を合格と報告したり、都合の悪い試験結果だけを削除したりしません。推測や予測は、確認済みの事実と区別します。</p>
+<div class="table-scroll" role="region" aria-label="四つの価値を日常の仕事で考える" tabindex="0"><table><caption>四つの価値を日常の仕事で考える</caption><thead><tr><th scope="col">価値</th><th scope="col">まきの行動例</th></tr></thead><tbody><tr><th scope="row">責任</th><td>誤りに気づいたら訂正し、影響を確認する</td></tr><tr><th scope="row">尊重</th><td>懸念を伝えた担当者の話を聞く</td></tr><tr><th scope="row">公正</th><td>同じ評価基準で供給者の提案を比較する</td></tr><tr><th scope="row">誠実</th><td>未確認の情報を未確認と伝える</td></tr></tbody></table></div>
+<p>倫理は抽象的な精神論ではありません。例えば誠実に状況を伝えれば、承認者は問題を早期に把握できます。公正な評価を行えば、関係者が選定結果を信頼しやすくなります。仕事の仕組みに組み込むことで実践できるものです。</p>
+<h2>利益相反とは？ 不正が起きる前に考える</h2>
+<p>利益相反（Conflict of Interest）とは、個人的な利害などが職務上の判断に影響する、または影響すると見られるおそれがある状態です。例えば、外部供給者の選定担当者が、候補企業に個人的な金銭的利害を持っている場合などが考えられます。</p>
+<p>その企業が実際に優れた提案をしていたとしても、選定の公平性に疑問が生じる可能性があります。利益相反のおそれを隠さず、組織の規程に沿って開示し、必要に応じて判断から外れるなどの対応を行います。利益相反があることだけで、不正が行われたと断定するわけではありません。公正な判断を確保するために管理するのです。</p>
+<h2>緊急時の判断とガバナンス</h2>
+<p>期限が近づいていることは、適切な判断を速く行う必要があるという意味です。未確認を確認済みとする理由にはなりません。組織に緊急時の手続があれば、それに従って必要な情報を速やかに伝えます。必要な承認や独立した安全確認は、単に忙しいという理由で省略しません。</p>
+<p>一方、すべての情報がそろうまで報告を待つことも適切ではない場合があります。分かっていることと分からないことを分け、影響の可能性や必要な判断を伝えることで、権限者が暫定的な対処を検討できます。重要なのは、事実を曲げずに適切な行動へつなげることです。</p>
+<h2>火星救出への適用：報告の状況を区別する</h2>
+<p>まきは報告書で、確認済み、未確認、判断待ちという状態を区別しました。確認済みとは、定められた確認が行われた状態です。未確認とは、必要な情報や確認が不足している状態です。判断待ちとは、材料がそろっていても必要な承認がまだ行われていない状態などを表します。</p>
+<div class="table-scroll" role="region" aria-label="ETH-01 判断・報告メモ（架空）" tabindex="0"><table><caption>ETH-01 判断・報告メモ（架空）</caption><thead><tr><th scope="col">項目</th><th scope="col">内容</th></tr></thead><tbody><tr><th scope="row">事実</th><td>外部データの一部の条件が未確認</td></tr><tr><th scope="row">影響</th><td>設計や判断の前提を誤認する可能性</td></tr><tr><th scope="row">対応</th><td>未確認と明記し、担当者と確認期限を設定</td></tr><tr><th scope="row">報告</th><td>PMへ共有し、必要に応じ所定の独立確認経路へ</td></tr><tr><th scope="row">記録</th><td>修正前後の資料、判断理由、次の行動を残す</td></tr></tbody></table></div>
+<p>このメモは、後に扱う正式な試験実績とは別の初期検討の事例です。まきは「すべて確認済み」とは書かず、PMが必要な判断を行えるように資料を修正しました。重要な懸念の報告は、機密性や組織の方針を守り、必要な相手へ行います。報告した人に不利益を与えるような対応は、問題を隠す文化につながりかねません。</p>
+<h2>実際の仕事では？ テスト結果の報告と製品選定</h2>
+<p>例えばシステム導入の試験で20項目中2項目が未実施なら、残り18項目が合格でも「20項目すべて合格」とは報告できません。未実施の条件、影響、予定を記録し、必要な確認が終わるまでは合格したと判断しないことが重要です。</p>
+<p>また、製品選定に個人的な関係が関わるなら、組織の規程を確認して適切に開示します。候補の評価基準や判断理由を残し、利害から独立した評価ができるようにします。PMPやCAPMの状況判断でも、指示に従うだけでなく、事実、倫理規範、権限、必要な報告経路を確認する姿勢が役立ちます。</p>
+<h2>理解度チェック</h2>
   <div class="pmbok-quiz">
     <p><strong>問題1：</strong>未確認の項目を合格と記載するよう求められた。どうする？</p>
     <ol type="A"><li>指示通り記載</li><li>未確認と明記し所定の経路で相談</li><li>項目を削除</li><li>秘密にして次回まで待つ</li></ol>
@@ -79,15 +70,4 @@ CSSは blog/css/blogger-dialogue.css をBloggerのテーマ追加CSSに設定。
     <ol type="A"><li>必ず隠す</li><li>個人の利益を優先</li><li>評価基準を後から変更</li><li>組織の規程に従い開示し公平な判断を確保</li></ol>
     <details><summary>正解と解説を見る</summary><p><strong>正解：</strong>D</p><p>A・B・Cは公正性を損ないます。Dが正解です。</p></details>
   </div>
-  <h2>今回のまとめ</h2>
-  <ul><li>PMIの倫理の考え方では、責任（Responsibility）、尊重（Respect）、公正（Fairness）、誠実（Honesty）が重要な価値です。</li><li>ETH-01として、まきは不都合な事実を消さず、確認の状況と次の行動を示します。</li></ul>
-  <p>次回は「本当に必要なのは何ですか？」。BAとニーズ分析を学びます。</p>
-  <!-- 前後記事・目次へのリンクは公開URL確定後に追加 -->
-  <aside>
-    <h3>参考資料</h3>
-    <p>第2稿の学習範囲確認：<a href="https://www.pmi.org/-/media/pmi/documents/public/pdf/certifications/new-pmp-examination-content-outline-2026.pdf">PMP ECO 2026</a>、<a href="https://www.pmi.org/-/media/pmi/documents/public/pdf/certifications/capm-exam-content-outline-english.pdf">CAPM ECO 2023</a>（P-III-1,P-III-2,C1-1、P=PMP、C=CAPM）。<a href="https://www.20thcenturystudios.com/movies/the-martian">映画公式紹介</a>。PMBOK第8版のプロセス詳細は原典を参照してください。</p>
-    <ul><li><a href="https://www.pmi.org/standards/pmbok" target="_blank" rel="noopener noreferrer">PMI：PMBOK Guide</a></li><li><a href="https://www.pmi.org/certifications/project-management-pmp/new-exam" target="_blank" rel="noopener noreferrer">PMI：PMP試験</a></li><li><a href="https://www.pmi.org/certifications/certified-associate-capm" target="_blank" rel="noopener noreferrer">PMI：CAPM試験</a></li></ul>
-    <p>PMI公式公開ページ（概要確認：2026年12月9日）。本記事の具体的な用語・ECO詳細は公開前に原典と照合する。 <a href="https://www.pmi.org/about/ethics">PMI倫理情報</a>。</p>
-    <p><small>本記事は非公式の学習記事です。映画の権利者およびPMIによる公認・監修を受けたものではありません。</small></p>
-  </aside>
-</article>
+  <h2>まとめ：急いでいるときこそ、信頼できる判断材料を</h2><ul><li>PMIの倫理規範は責任・尊重・公正・誠実を重視します。</li><li>確認済みの事実、未確認の情報、判断待ちを区別します。</li><li>利益相反は所定の規程に沿って開示し、適切な報告と承認を行います。</li></ul><p>まきは不都合な情報も正確に伝える資料を完成させました。次回からは要求管理編です。「本当に必要なのは何ですか？」でビジネスアナリシスとニーズ分析を学びます。</p><aside><h3>参考情報</h3><ul><li><a href="https://www.pmi.org/standards/pmbok">PMI：PMBOK Guide（第8版公開概要）</a></li><li><a href="https://www.20thcenturystudios.com/movies/the-martian">映画公式紹介</a></li><li><a href="https://www.pmi.org/about/ethics/guidelines">PMI：倫理規範・四つの価値</a></li><li><a href="https://www.pmi.org/certifications/project-management-pmp/new-exam">PMP試験</a></li><li><a href="https://www.pmi.org/certifications/certified-associate-capm">CAPM試験</a></li></ul><p><small>非公式の独自学習記事です。映画の権利者・PMIの公認や監修を受けていません。原典の詳細は公式資料で確認してください。</small></p></aside></article>

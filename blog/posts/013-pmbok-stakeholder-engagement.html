@@ -5,70 +5,57 @@ Bloggerタイトル: 【PMBOK】みんなの期待が違います！｜ステー
 検索向け説明文: 馬木まきと支援AIがステークホルダー関与を火星救出の仮想ケースで学ぶPMBOK入門。
 ラベル: PMBOK, PMP, CAPM, ステークホルダー関与
 slug: pmbok-stakeholder-engagement
-ステータス: drafted（第2稿・レビュー待ち）
+ステータス: drafted（第3稿・全面改稿、レビュー待ち）
 アイキャッチ案: 管制室の馬木まきと支援AI、SH-02を題材にした横長16:9の独自イラスト。
 対応ECO: P-I-4,P-I-5,P-I-6,C4-2（編集上の対応、公式ECO照合）
 共通資料版: v1.1
-出典確認日: 2026-12-09（公式公開情報・ECO。原典本文の詳細照合は保留）
+出典確認日: 2026-12-10（PMI公開概要・倫理情報を確認、原典詳細照合は保留。映画の接点は既存出典を維持）
 公開前に原典・表示・画像・リンクを確認。
 CSSは blog/css/blogger-dialogue.css をBloggerのテーマ追加CSSに設定。
 吹き出しはITIL 5編のDOMを踏襲。画像URLは登録済みGitHub rawを試作用に採用、公開前にBlogger配信URLへ差替え可能。
 アイキャッチは完成後にfigureを挿入。未確定リンクや画像URLを公開しない。
 -->
 <article class="pmbok-series-article">
-  <!-- アイキャッチ挿入位置 -->
-  <p>火星救出を支える地上チームの仕事から、今回はステークホルダー関与を学びます。安全担当は検証を重視し、スポンサーは期限を心配しています。まきは双方の要望を一覧にしましたが、合意はまだ得られていません。</p>
-  <p class="pmbok-note"><small>映画『オデッセイ』の内容に触れます。馬木まきと支援AIの会話および管理資料は教材用の架空設定です。</small></p>
-  <p><strong>映画との接点：</strong>映画の救出では地球と宇宙の関係者が共通目標に向かいますが、置かれた状況が違うため期待のすり合わせが必要だと考えられます。 以下の管理資料・会話は映画本編ではなく独自教材です。</p>
-  <h2>今回の学習目標</h2>
-  <ul><li>ステークホルダー関与の基本を説明できる。</li><li>SH-02を使って適切な判断を考えられる。</li></ul>
-  <h2>みんなの期待が違います！</h2>
-  <p>以下は映画に着想を得た架空の場面です。安全担当は検証を重視し、スポンサーは期限を心配しています。まきは双方の要望を一覧にしましたが、合意はまだ得られていません。</p>
-  <div class="dialogue" role="group" aria-label="馬木まきと管制室の支援AIの会話">
-    <div class="dialogue-line dialogue-line--maki">
-      <img class="dialogue-avatar" src="https://raw.githubusercontent.com/kotadymo/pmbok-zine/main/blog/assets/characters/maki-icon.png" alt="馬木まきのアイコン" width="66" height="66" loading="lazy" decoding="async">
-      <div class="dialogue-bubble"><p class="dialogue-message"><strong>馬木まき：</strong>全員の希望を足し合わせれば計画になりますか？</p></div>
-    </div>
-    <div class="dialogue-line dialogue-line--ai">
-      <img class="dialogue-avatar" src="https://raw.githubusercontent.com/kotadymo/pmbok-zine/main/blog/assets/characters/ai-icon.png" alt="支援AIのアイコン" width="66" height="66" loading="lazy" decoding="async">
-      <div class="dialogue-bubble"><p class="dialogue-message"><strong>支援AI：</strong>期待には衝突があります。背景と譲れない条件を確認します。</p></div>
-    </div>
-    <div class="dialogue-line dialogue-line--maki">
-      <img class="dialogue-avatar" src="https://raw.githubusercontent.com/kotadymo/pmbok-zine/main/blog/assets/characters/maki-icon.png" alt="馬木まきのアイコン" width="66" height="66" loading="lazy" decoding="async">
-      <div class="dialogue-bubble"><p class="dialogue-message"><strong>馬木まき：</strong>安全条件は納期と引き換えにできませんね。</p></div>
-    </div>
-    <div class="dialogue-line dialogue-line--ai">
-      <img class="dialogue-avatar" src="https://raw.githubusercontent.com/kotadymo/pmbok-zine/main/blog/assets/characters/ai-icon.png" alt="支援AIのアイコン" width="66" height="66" loading="lazy" decoding="async">
-      <div class="dialogue-bubble"><p class="dialogue-message"><strong>支援AI：</strong>そうです。関係者に違いと選択肢を説明し、合意形成を支えます。</p></div>
-    </div>
-    <div class="dialogue-line dialogue-line--maki">
-      <img class="dialogue-avatar" src="https://raw.githubusercontent.com/kotadymo/pmbok-zine/main/blog/assets/characters/maki-icon.png" alt="馬木まきのアイコン" width="66" height="66" loading="lazy" decoding="async">
-      <div class="dialogue-bubble"><p class="dialogue-message"><strong>馬木まき：</strong>利用者には試作を見てもらい、スポンサーには判断材料を報告します。</p></div>
-    </div>
-    <div class="dialogue-line dialogue-line--ai">
-      <img class="dialogue-avatar" src="https://raw.githubusercontent.com/kotadymo/pmbok-zine/main/blog/assets/characters/ai-icon.png" alt="支援AIのアイコン" width="66" height="66" loading="lazy" decoding="async">
-      <div class="dialogue-bubble"><p class="dialogue-message"><strong>支援AI：</strong>関与の状態が変われば、方法も見直しましょう。</p></div>
-    </div>
-  </div>
-  <h2>ステークホルダー関与とは？</h2>
-  <p>ステークホルダー関与（Stakeholder Engagement）は、関係者と協働し、ニーズや期待を理解し、必要な参加を促す継続的な活動です。単なる一方向の報告ではありません。関与評価マトリクスでは、現状と望ましい関与の差を把握し、情報共有や対話の方法を考えます。</p>
-  <h3>判断と実践のポイント</h3>
-  <p>関心の高い利用者には試作やレビューを通じてフィードバックを得る、承認者には意思決定に必要な情報を簡潔に伝える、といった方法を選びます。期待の衝突では双方の目的を聞き、必須条件と選択可能な条件を分けます。合意できない重要事項は権限者にエスカレーションし、判断理由を記録します。</p>
-  <h2>火星救出プロジェクトに適用する</h2>
-  <p>まきはSH-02を整理します。以下は学習用の例です。</p>
-  <div class="table-scroll" role="region" aria-label="SH-02" tabindex="0">
-    <table><caption>SH-02（架空）</caption><thead><tr><th scope="col">項目</th><th scope="col">内容</th></tr></thead><tbody><tr><th scope="row">スポンサー</th><td>重要な日程・費用判断を定期報告</td></tr><tr><th scope="row">安全担当</th><td>検証条件の合意と独立確認</td></tr><tr><th scope="row">利用者</th><td>試作レビューと要求確認</td></tr><tr><th scope="row">技術班</th><td>依存関係・課題の共有</td></tr><tr><th scope="row">外部供給者</th><td>契約上の変更と連絡</td></tr></tbody></table>
-  </div>
-  <p>SH-02は暫定の関与計画です。安全担当の確認はスポンサーの賛成で代替しません。会議の回数よりも、必要な人が必要な判断に参加できたかを評価します。</p>
-  <h3>もう一歩：判断の根拠をつくる</h3>
-  <p>関与計画は作って終わりではありません。利用者が試作レビューに参加したか、期待が変わっていないか、説明が理解されたかを確認します。関与評価マトリクスでは現状と望ましい状態の差を整理し、反対や無関心を単純に悪い状態と決めつけず背景を聞きます。内部顧客と外部顧客の満足度も、同じ尺度を強制せず対象ごとに測定条件を設定します。例えば試作レビューで「必要な情報が見つからない」という回答があれば、BAと具体例を確認し、POやPMと改善を検討します。関与の実績・反応・次の行動をSH-02に記録します。</p>
-  <div class="table-scroll" role="region" aria-label="実践の整理" tabindex="0"><table><caption>まきの確認メモ（教材用）</caption><tbody><tr><th scope="row">期待</th><td>要求の背景</td></tr><tr><th scope="row">関与</th><td>レビュー参加</td></tr><tr><th scope="row">測定</th><td>理解と満足の確認</td></tr><tr><th scope="row">対応</th><td>改善と再評価</td></tr></tbody></table></div>
-  <h2>実務ではどう使う？</h2>
-  <p>システム導入では経営層に価値と費用を、現場には操作デモと意見交換の機会を、運用担当には引継ぎ条件を提供します。同じ報告を全員に送るだけでは期待を管理できません。</p>
-  <h2>PMP・CAPM試験のポイント</h2>
-  <p><strong>PMP（2026年7月版ECO）：</strong>相手の期待を理解し、協働、フィードバック、適切なエスカレーションで関係を維持する。</p>
-  <p><strong>CAPM（2023年版ECO）：</strong>関係者の関心と関与、コミュニケーション方法の違いを理解する。</p>
-  <h2>理解度チェック</h2>
+<!-- アイキャッチ挿入位置 -->
+<p>プロジェクトに関係する人が分かっても、全員が同じことを望んでいるとは限りません。経営層は納期や費用を気にし、利用者は使いやすさを求め、技術担当者は品質を重視することがあります。今回は、そうした期待を理解して協力を得るステークホルダー関与を学びます。</p>
+<p class="pmbok-note"><small>映画『オデッセイ』の内容に触れます。馬木まきと支援AIの会話、管理資料、数値は独自の架空教材です。</small></p>
+<h2>物語：同じ救出を目指しているはずなのに</h2>
+<p>架空の地上準備チームでは、前回作成した関係者一覧をもとに会議が開かれました。スポンサーは地上準備が予定に間に合うかを気にしています。安全責任者は必要な検証を省かないよう求めています。利用者は状況情報を分かりやすく表示してほしいと話し、技術担当者は仕様が曖昧なままでは見積りができないと訴えました。</p>
+<p>馬木まきは、全員の要望を一つの表にまとめました。しかし、要望をすべて同じ優先度で並べると、何を先に確認したらよいか分かりません。安全責任者とスポンサーの意見も、まきには互いに対立しているように見えました。</p>
+<div class="dialogue" role="group" aria-label="馬木まきと支援AIの会話"><div class="dialogue-line dialogue-line--maki"><img class="dialogue-avatar" src="https://raw.githubusercontent.com/kotadymo/pmbok-zine/main/blog/assets/characters/maki-icon.png" alt="馬木まきのアイコン" width="66" height="66" loading="lazy" decoding="async"><div class="dialogue-bubble"><p class="dialogue-message"><strong>馬木まき：</strong>みんな救出を成功させたいはずなのに、希望がばらばらです。全部をそのまま計画に入れればいいんでしょうか？</p></div></div>
+<div class="dialogue-line dialogue-line--ai"><img class="dialogue-avatar" src="https://raw.githubusercontent.com/kotadymo/pmbok-zine/main/blog/assets/characters/ai-icon.png" alt="支援AIのアイコン" width="66" height="66" loading="lazy" decoding="async"><div class="dialogue-bubble"><p class="dialogue-message"><strong>支援AI：</strong>まず、それぞれがなぜその希望を持っているのかを確認しましょう。表面的な要望が違っていても、共通の目的を持っている場合があります。</p></div></div>
+<div class="dialogue-line dialogue-line--maki"><img class="dialogue-avatar" src="https://raw.githubusercontent.com/kotadymo/pmbok-zine/main/blog/assets/characters/maki-icon.png" alt="馬木まきのアイコン" width="66" height="66" loading="lazy" decoding="async"><div class="dialogue-bubble"><p class="dialogue-message"><strong>馬木まき：</strong>スポンサーは遅れが心配で、安全担当は確認不足が心配なんですね。でも、両方を満たすのが難しかったらどうしましょう？</p></div></div>
+<div class="dialogue-line dialogue-line--ai"><img class="dialogue-avatar" src="https://raw.githubusercontent.com/kotadymo/pmbok-zine/main/blog/assets/characters/ai-icon.png" alt="支援AIのアイコン" width="66" height="66" loading="lazy" decoding="async"><div class="dialogue-bubble"><p class="dialogue-message"><strong>支援AI：</strong>必須の安全条件を納期と引き換えにすることはできません。条件を守りながら、作業順や資源、不要な重複の改善といった選択肢を考えましょう。</p></div></div></div>
+<p>まきは利用者にも詳しく話を聞くことにしました。「画面を見やすくしてほしい」という言葉の裏には、必要な情報がいくつもの資料に分かれていて、探すのに時間がかかるという事情があると分かります。</p>
+<div class="dialogue" role="group" aria-label="馬木まきと支援AIの会話"><div class="dialogue-line dialogue-line--maki"><img class="dialogue-avatar" src="https://raw.githubusercontent.com/kotadymo/pmbok-zine/main/blog/assets/characters/maki-icon.png" alt="馬木まきのアイコン" width="66" height="66" loading="lazy" decoding="async"><div class="dialogue-bubble"><p class="dialogue-message"><strong>馬木まき：</strong>同じ報告書を全員に送って、確認してもらえば十分だと思っていました。</p></div></div>
+<div class="dialogue-line dialogue-line--ai"><img class="dialogue-avatar" src="https://raw.githubusercontent.com/kotadymo/pmbok-zine/main/blog/assets/characters/ai-icon.png" alt="支援AIのアイコン" width="66" height="66" loading="lazy" decoding="async"><div class="dialogue-bubble"><p class="dialogue-message"><strong>支援AI：</strong>スポンサーが必要とする判断材料と、利用者が確認したい操作画面は違います。それぞれに合う情報や参加の機会を用意しましょう。</p></div></div>
+<div class="dialogue-line dialogue-line--maki"><img class="dialogue-avatar" src="https://raw.githubusercontent.com/kotadymo/pmbok-zine/main/blog/assets/characters/maki-icon.png" alt="馬木まきのアイコン" width="66" height="66" loading="lazy" decoding="async"><div class="dialogue-bubble"><p class="dialogue-message"><strong>馬木まき：</strong>利用者には試作を見てもらい、スポンサーには期限や費用の見通しと判断が必要な点を伝えるんですね。</p></div></div>
+<div class="dialogue-line dialogue-line--ai"><img class="dialogue-avatar" src="https://raw.githubusercontent.com/kotadymo/pmbok-zine/main/blog/assets/characters/ai-icon.png" alt="支援AIのアイコン" width="66" height="66" loading="lazy" decoding="async"><div class="dialogue-bubble"><p class="dialogue-message"><strong>支援AI：</strong>はい。参加してもらった後に、期待が理解できたか、問題が解消されたかを確かめるところまでが大切です。</p></div></div></div>
+<h2>ステークホルダー関与とは？</h2>
+<p>ステークホルダー関与（Stakeholder Engagement）は、関係者のニーズや期待を理解し、必要な協力や参加を得ながら、継続的に関係を築く活動です。前回の特定は誰が関わるかを明らかにする活動でした。今回は、その人たちとどう協働するかを考えます。</p>
+<p>例えば報告書を送信しても、受け取った人が内容を理解しているとは限りません。利用者に完成した画面を見せるだけでは、必要な情報が見つからない理由を十分に聞けないことがあります。関与には、説明すること、相手の話を聞くこと、意思決定やレビューに参加してもらうこと、結果を共有することなどが含まれます。</p>
+<p>関与の目的は、全員を無条件に賛成させることではありません。反対意見には、見落としていた要求やリスクが含まれている場合があります。相手が何を心配しているのかを調べ、根拠に基づいて対処することが重要です。</p>
+<h2>期待が違う場合はどうする？</h2>
+<p>例えばスポンサーが「予定までに引き渡してほしい」と話し、安全責任者が「必要な試験を完了してほしい」と話したとします。この二つは必ずしも対立しているわけではありません。スポンサーも信頼できる成果物を必要としているかもしれません。安全責任者も、無用な作業を増やしたいわけではないでしょう。</p>
+<p>まずそれぞれの要望の背景を聞き、共通の目的と譲れない条件を確認します。次に、必要な検証を維持したまま、作業の重複を減らしたり、利用可能な資源を調整したりできないか検討します。影響を評価した結果、どうしても当初の目標が難しい場合は、PMが所定の承認者へ判断を求めます。</p>
+<p>全員の要望の平均を取れば公平になる、という考え方も適切とは限りません。必須の安全条件や契約上の義務は、多数決や別の指標の好成績で取り除けるものではありません。変えられる選択肢と守るべき条件を分けて考えます。</p>
+<h2>関与評価マトリクス：現在と望ましい状態を比較する</h2>
+<p>関係者の関与を考える手法の一つに、ステークホルダー関与評価マトリクス（Stakeholder Engagement Assessment Matrix）があります。典型的には、認識していない（Unaware）、抵抗している（Resistant）、中立（Neutral）、支持している（Supportive）、主導している（Leading）という状態を用い、現在の状態と望ましい状態の差を確認します。</p>
+<p>例えば利用者がまだ新しい画面の検討を知らなければ、まず目的と概要を伝える必要があります。利用者が支持しているもののレビューに参加できないなら、参加の時間を確保するなど、別の対策が必要です。反対している場合には、単に説得するのではなく、反対する理由を聞きます。</p>
+<div class="table-scroll" role="region" aria-label="関与評価マトリクスの独立した練習例" tabindex="0"><table><caption>関与評価マトリクスの独立した練習例</caption><thead><tr><th scope="col">関係者</th><th scope="col">現状（仮定）</th><th scope="col">望ましい状態</th><th scope="col">対応案</th></tr></thead><tbody><tr><th scope="row">利用者</th><td>中立</td><td>支持</td><td>試作を見て意見を伝える機会を作る</td></tr><tr><th scope="row">技術担当</th><td>支持</td><td>主導</td><td>技術上の課題を自主的に共有できるようにする</td></tr><tr><th scope="row">運用担当</th><td>認識していない</td><td>支持</td><td>引継ぎの目的と検討状況を説明する</td></tr></tbody></table></div>
+<p>これは実際の人物の評価ではなく、手法の説明用の仮定です。また、すべての関係者を主導の状態にする必要はありません。その人の役割や必要な参加の程度に応じて望ましい状態を考えます。評価内容は必要な関係者だけで扱い、事実や本人の状況を確認して更新します。</p>
+<h2>火星救出への適用：関与計画SH-02</h2>
+<p>まきは、前回のSH-01をもとに、関係者にどんな情報を伝え、どの場面で意見を得るかを考えました。スポンサーに画面の細部をすべて説明するより、重要な選択肢と判断事項を整理するほうが役立つことがあります。一方、利用者には画面の使い方を具体的に確認してもらう必要があります。</p>
+<div class="table-scroll" role="region" aria-label="SH-02 関与計画案（架空）" tabindex="0"><table><caption>SH-02 関与計画案（架空）</caption><thead><tr><th scope="col">関係者</th><th scope="col">関与の方法</th><th scope="col">確認すること</th></tr></thead><tbody><tr><th scope="row">スポンサー</th><td>定期的な状況報告と重要な判断依頼</td><td>日程・費用・価値・判断事項</td></tr><tr><th scope="row">安全担当</th><td>検証条件の相談と独立確認</td><td>必要な条件と証拠</td></tr><tr><th scope="row">利用者</th><td>要求確認と試作レビュー</td><td>情報を見つけられるか</td></tr><tr><th scope="row">技術班</th><td>依存関係・課題の共有</td><td>影響と解消方法</td></tr><tr><th scope="row">外部供給者</th><td>契約に沿った連絡・変更確認</td><td>納品条件と変更の影響</td></tr></tbody></table></div>
+<p>会議の頻度や担当者、連絡方法は今後の計画で具体化します。安全責任者の必要な独立確認はスポンサーの支持で代替しません。関係者を参加させることと、正式な判断権限を付与することも区別します。</p>
+<h2>関与の効果をどう確かめる？</h2>
+<p>会議を予定どおり開催したことや、レビューに多くの人が参加したことは、関与の活動を行った証拠になります。しかし、参加率が高くても利用者が同じ不満を繰り返しているなら、期待への対応が不十分かもしれません。</p>
+<p>例えば別の練習として、10人全員がレビューに参加したにもかかわらず、そのうち4人が必要な情報を探せなかったとします。参加率は100％ですが、全員が問題なく使えたわけではありません。まきは、どの操作で困ったのか、必要な情報が不足していたのか、それとも表示の仕方に問題があるのかをBAや技術担当と調べます。この数値は本連載の実績ではありません。</p>
+<p>内部顧客と外部顧客では、満足の基準や必要な連絡方法も異なることがあります。回答数、質問の内容、未解決の要望などを確認し、関与の効果を継続して評価します。改善案を考えたら、次のレビューで問題が解消したか確認しましょう。</p>
+<h2>実際の仕事では？ 新しい業務システムの説明会</h2>
+<p>経営層には投資効果と費用、現場の社員には実際の操作や業務の変更、運用担当には保守手順や問い合わせ対応の条件を説明するなど、相手が必要とする情報を考えます。説明会で質問が出なかったからといって、全員が理解したと判断せず、操作体験や個別の確認を用意することもできます。</p>
+<p>PMPの状況判断では、反対や不満を無視せず、背景を理解して協働することが大切です。CAPMでは関係者の特定、分析、関与、情報共有の目的を区別して考えましょう。</p>
+<h2>理解度チェック</h2>
   <div class="pmbok-quiz">
     <p><strong>問題1：</strong>利用者のレビュー参加率は高いが、同じ不満が複数回報告された。次の行動は？</p>
     <ol type="A"><li>満足度の目標を現状に合わせて下げる</li><li>参加率が高いので関与計画を成功とする</li><li>全員に同じ操作研修を追加する</li><li>不満の具体的原因を確認し、期待と成果の差を関係者と調整する</li></ol>
@@ -79,15 +66,4 @@ CSSは blog/css/blogger-dialogue.css をBloggerのテーマ追加CSSに設定。
     <ol type="A"><li>一度決めたら固定</li><li>終了後だけ</li><li>関係者や期待・状況が変わったとき</li><li>報告が不要になったときだけ</li></ol>
     <details><summary>正解と解説を見る</summary><p><strong>正解：</strong>C</p><p>A・B・Dは継続的な関与の必要性を見落としています。Cが正解です。</p></details>
   </div>
-  <h2>今回のまとめ</h2>
-  <ul><li>ステークホルダー関与（Stakeholder Engagement）は、関係者と協働し、ニーズや期待を理解し、必要な参加を促す継続的な活動です。</li><li>SH-02は暫定の関与計画です。</li></ul>
-  <p>次回は「緊急ならルールを破ってもいい？」。倫理とガバナンスを学びます。</p>
-  <!-- 前後記事・目次へのリンクは公開URL確定後に追加 -->
-  <aside>
-    <h3>参考資料</h3>
-    <p>第2稿の学習範囲確認：<a href="https://www.pmi.org/-/media/pmi/documents/public/pdf/certifications/new-pmp-examination-content-outline-2026.pdf">PMP ECO 2026</a>、<a href="https://www.pmi.org/-/media/pmi/documents/public/pdf/certifications/capm-exam-content-outline-english.pdf">CAPM ECO 2023</a>（P-I-4,P-I-5,P-I-6,C4-2、P=PMP、C=CAPM）。<a href="https://www.20thcenturystudios.com/movies/the-martian">映画公式紹介</a>。PMBOK第8版のプロセス詳細は原典を参照してください。</p>
-    <ul><li><a href="https://www.pmi.org/standards/pmbok" target="_blank" rel="noopener noreferrer">PMI：PMBOK Guide</a></li><li><a href="https://www.pmi.org/certifications/project-management-pmp/new-exam" target="_blank" rel="noopener noreferrer">PMI：PMP試験</a></li><li><a href="https://www.pmi.org/certifications/certified-associate-capm" target="_blank" rel="noopener noreferrer">PMI：CAPM試験</a></li></ul>
-    <p>PMI公式公開ページ（概要確認：2026年12月9日）。本記事の具体的な用語・ECO詳細は公開前に原典と照合する。</p>
-    <p><small>本記事は非公式の学習記事です。映画の権利者およびPMIによる公認・監修を受けたものではありません。</small></p>
-  </aside>
-</article>
+  <h2>まとめ：関係者の期待は、聞いて、理解して、確かめる</h2><ul><li>関与は一方向の報告だけではなく、協働する活動です。</li><li>要望の背景を確認し、必須条件と調整できる条件を分けます。</li><li>関与の状態や満足度を継続して確認し、方法を見直します。</li></ul><p>まきは同じ資料を全員へ送るだけでなく、それぞれに必要な参加の機会を用意することにしました。次回は「緊急ならルールを破ってもいい？」。倫理とガバナンスを学びます。</p><aside><h3>参考情報</h3><ul><li><a href="https://www.pmi.org/standards/pmbok">PMI：PMBOK Guide（第8版公開概要）</a></li><li><a href="https://www.20thcenturystudios.com/movies/the-martian">映画公式紹介</a></li><li><a href="https://www.pmi.org/certifications/project-management-pmp/new-exam">PMP試験</a></li><li><a href="https://www.pmi.org/certifications/certified-associate-capm">CAPM試験</a></li></ul><p><small>非公式の独自学習記事です。映画の権利者・PMIの公認や監修を受けていません。原典の詳細は公式資料で確認してください。</small></p></aside></article>
