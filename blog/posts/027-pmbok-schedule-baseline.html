@@ -5,7 +5,7 @@ Bloggerタイトル: 【PMBOK】予定表を正式に決めます！｜スケジ
 検索向け説明文: 馬木まきと支援AIがスケジュール基準と監視を火星救出の仮想ケースで解説。
 ラベル: PMBOK, PMP, CAPM, スケジュール基準と監視
 slug: pmbok-schedule-baseline
-ステータス: drafted（第3稿・内容強化、レビュー待ち）
+ステータス: drafted（第3稿・校正校閲反映、公開前確認待ち）
 アイキャッチ案: 管制室の馬木まきと支援AI、SCH-01（基準案）を題材にした横長16:9の独自イラスト。
 対応ECO: P-II-8,P-II-9,C2-2,C2-3（編集上の対応、公式ECO照合）
 共通資料版: v1.1
@@ -17,9 +17,9 @@ CSSは blog/css/blogger-dialogue.css をBloggerのテーマ追加CSSに設定。
 -->
 <article class="pmbok-series-article">
   <!-- アイキャッチ挿入位置 -->
-  <p>今回はスケジュール基準と監視を学びます。まきは日程案と進捗予測を同じ表に書き込み、どれが当初計画なのか分からなくなりました。</p>
+  <p>予定表を最新の終了見込みで上書きすると、遅れが見えなくなってしまいます。最初に合意した計画と今後の見込みを分けて管理しましょう。</p>
   <p class="pmbok-note"><small>映画『オデッセイ』の内容に触れます。馬木まきと支援AIの会話および管理資料は教材用の架空設定です。</small></p>
-  <p><strong>物語の背景：</strong>地球側の救出準備という目的に向け、関係者が同じ日程を参照できる仕組みを考えます。</p>
+  <p><strong>映画との接点：</strong>地球側の救出準備という目的に向け、関係者が同じ日程を参照できる仕組みを考えます。</p>
   
   <h2>物語：予定表を更新したら遅れが消えてしまった？</h2><p>まきは各活動の期間と依存関係をもとに、日0から日18までの予定表を作りました。技術者から作業に時間がかかる可能性を聞き、最新の終了見込みを記入する場所を用意します。しかし一つの予定日欄しかなければ、予定を更新するたびに最初の計画が消えてしまいます。後でスポンサーから、どの活動が当初より遅れたのかを尋ねられたら説明できません。まきは予定表の使い方そのものを考えることにしました。</p>
 <p>まきの画面には先週の予定表と今日の予定表が並んでいました。最新の終了見込みを当初計画の欄に書き込むと、遅れがなくなったように見えます。しかし仕事そのものが早くなったわけではありません。何と比べて進捗を判断するのかが分からなくなります。</p>
@@ -51,24 +51,24 @@ CSSは blog/css/blogger-dialogue.css をBloggerのテーマ追加CSSに設定。
 <div class="dialogue-line dialogue-line--ai"><img class="dialogue-avatar" src="https://raw.githubusercontent.com/kotadymo/pmbok-zine/main/blog/assets/characters/ai-icon.png" alt="支援AIのアイコン" width="66" height="66" loading="lazy" decoding="async"><div class="dialogue-bubble"><p class="dialogue-message"><strong>支援AI：</strong>そうです。承認済みの基準、実績、最新の予測を区別すれば、差異の原因や変更の履歴を確認できます。</p></div></div></div>
   <h2>スケジュール基準と監視とは？</h2>
   <p>スケジュール基準（Schedule Baseline）は承認されたスケジュールで、実績と比較するための基準です。ガントチャートは活動を時間軸に沿って可視化し、ネットワーク図は依存関係を示すのに適しています。マイルストーンは承認や引渡しなどの重要な時点を示します。どの図も目的に合わせて用い、基準の版と状態を管理します。</p>
-  <h3>考え方の基本</h3>
+  <h3>基本の考え方</h3>
   <p>監視では進捗日（Status Date）を明示し、実績開始・終了、残期間、依存関係の変化を確認します。予測を更新することと、承認済み基準を変更することは別です。差異の原因と影響を報告し、必要な変更を所定の手続で承認します。承認後も旧基準と変更理由を残し、遅延を隠すための上書きを避けます。</p>
   <h2>スケジュール基準とは？</h2><p>スケジュール基準（Schedule Baseline）は、正式に承認された日程計画で、実績との比較に用います。まだ担当者が検討している案は基準ではありません。例えば地上準備の日18という憲章の目標に合わせて、各活動の予定を作ります。後の第029話で費用計画と合わせてB0として承認します。承認前の案と承認済みの基準を区別することで、変更手続が必要な場面を判断しやすくなります。</p>
 <h2>ガントチャートを読み取る</h2><p>ガントチャート（Gantt Chart）は活動を時間軸上に棒で表す図です。活動Aは日0から3、Bは日3から8、Cは日3から7というように、並行する活動と予定期間が見えるようになります。Dは日8から12、Eは日12から16、Fは日16から18です。ただし棒だけでは依存関係の理由や資源の競合が分かりにくい場合があります。依存図や資源カレンダー、重要なマイルストーンと組み合わせて利用します。</p>
 <h2>基準・実績・予測を区別する</h2><p>例えば独立した練習例として、Dの予定終了が日12、現在の日11、最新の終了見込みが日13とします。この時点では実績終了日はまだありません。予定より1日遅れる見込みと報告できますが、実際に1日遅れて終わったとは言えません。日13に完了すれば実績終了日を記録します。基準の日12を勝手に13に変えると、差異を追えなくなります。正式な基準変更は所定の承認を得た後、以前の基準と変更理由を残します。</p>
 <h2>監視の方法を先に決める</h2><p>予定表は作って終わりではありません。担当者がいつ進捗を更新するか、残作業期間をどのように見積もるか、どの程度の差異を報告するかを合意します。日程の遅れが見込まれたら、その原因と後続活動への影響、資源の調整案を確認します。予定を守るために必須の検証を省くのではなく、実行可能な選択肢を権限者へ示します。</p>
 <h2>火星救出プロジェクトに適用する</h2>
-  <p>まきはSCH-01（基準案）を整理します。以下は学習用の例です。</p>
+  <p>まきが作成した教材用の管理資料を、内容ごとに見てみましょう。</p>
   <div class="table-scroll" role="region" aria-label="SCH-01（基準案）" tabindex="0">
     <table><caption>SCH-01（基準案）（架空）</caption><thead><tr><th scope="col">項目</th><th scope="col">内容</th></tr></thead><tbody><tr><th scope="row">A</th><td>日0〜3</td></tr><tr><th scope="row">B</th><td>日3〜8</td></tr><tr><th scope="row">C</th><td>日3〜7</td></tr><tr><th scope="row">D</th><td>日8〜12</td></tr><tr><th scope="row">E</th><td>日12〜16</td></tr><tr><th scope="row">F</th><td>日16〜18</td></tr></tbody></table>
   </div>
   <p>SCH-01は日0から日18までの基準案です。第029話で費用計画と合わせてB0として基準化します。第026話の短縮案は未採用です。日付は連続した教材日で、実際の宇宙開発日程ではありません。後続の第056話で日12の実績を比較します。</p>
   <figure class="pmbok-visual"><figcaption>SCH-01 ガントチャート：日0〜18の基準案</figcaption><div class="pmbok-axis"><span>日0</span><span>日18</span></div><div class="pmbok-visual-row"><span class="pmbok-visual-label">A</span><div class="pmbok-track" aria-hidden="true"><span class="pmbok-meter " style="margin-left:0.000%;width:16.667%"></span></div><span class="pmbok-visual-value">日0〜3</span></div><div class="pmbok-visual-row"><span class="pmbok-visual-label">B</span><div class="pmbok-track" aria-hidden="true"><span class="pmbok-meter " style="margin-left:16.667%;width:27.778%"></span></div><span class="pmbok-visual-value">日3〜8</span></div><div class="pmbok-visual-row"><span class="pmbok-visual-label">C</span><div class="pmbok-track" aria-hidden="true"><span class="pmbok-meter pmbok-meter--alt" style="margin-left:16.667%;width:22.222%"></span></div><span class="pmbok-visual-value">日3〜7</span></div><div class="pmbok-visual-row"><span class="pmbok-visual-label">D</span><div class="pmbok-track" aria-hidden="true"><span class="pmbok-meter " style="margin-left:44.444%;width:22.222%"></span></div><span class="pmbok-visual-value">日8〜12</span></div><div class="pmbok-visual-row"><span class="pmbok-visual-label">E</span><div class="pmbok-track" aria-hidden="true"><span class="pmbok-meter " style="margin-left:66.667%;width:22.222%"></span></div><span class="pmbok-visual-value">日12〜16</span></div><div class="pmbok-visual-row"><span class="pmbok-visual-label">F</span><div class="pmbok-track" aria-hidden="true"><span class="pmbok-meter " style="margin-left:88.889%;width:11.111%"></span></div><span class="pmbok-visual-value">日16〜18</span></div><p>Cは並行する非クリティカル活動です。日18は地上準備の教材日です。</p></figure>
-  <h3>資料を使うときの注意点</h3>
+  <h3>日程の変更履歴を管理する</h3>
   <p>日程の承認後は、基準、実績、最新予測を別に保持します。ガントチャートは活動を時間軸上の棒で示し、マイルストーンや担当を確認するのに役立ちます。遅延を発見したら、残作業の期間、依存関係、資源カレンダーを更新し、関連する他の案件や定常業務の予定も確認します。差異の報告基準や更新頻度は日程管理計画で合意します。例えば日12までにDが完了していない場合でも、当初の基準日を消すのではなく最新の終了見込みと理由を示します。正式な基準変更の判断は別途行います。</p>
   <div class="table-scroll" role="region" aria-label="実践の整理" tabindex="0"><table><caption>まきの確認メモ（教材用）</caption><tbody><tr><th scope="row">基準案</th><td>AからFまで18日</td></tr><tr><th scope="row">基準</th><td>第029話の承認後</td></tr><tr><th scope="row">実績</th><td>完了日と残作業</td></tr><tr><th scope="row">予測</th><td>最新条件で更新</td></tr></tbody></table></div>
   <p>承認前の案には版番号や作成日を付け、どの案を検討しているかを共有します。承認後も元の資料を残し、最新版の予測と混同しないようにします。</p><p>同じ予定表でも、承認者が確認した版と担当者が更新した予測版を区別します。</p><h2>同じ図で三つの時間を見分ける</h2>
-<p>基準は承認した計画、実績は実際の開始・終了と進捗、予測は残作業と現在の条件から計算した今後の見込みです。例えば基準の日12にDが終わる予定だったのに、実際には日14に終わる見込みだとします。基準日12を残して予測日14を示せば、差異の理由を検討できます。日14に書き換えてしまうと、当初との差が見えなくなります。</p>
+<p>基準は承認した計画、実績は実際の開始・終了と進捗、予測は残作業と現在の条件から計算した今後の見込みです。例えば説明用の仮定として、基準の日12にDが終わる予定だったのに、日14に終わる見込みになったとします。基準日12を残して予測日14を示せば、差異の理由を検討できます。日14に書き換えてしまうと、当初との差が見えなくなります。</p>
 <p>第027話のSCH-01はまだ基準案で、第029話に日程と費用の基準を正式に扱います。承認後も予測は更新できますが、基準の変更は所定の承認を経ます。変更理由と承認日、以前の版を残すことで、変更による影響と実行上の差異を区別できるようにします。</p>
 <h2>実際の仕事では？</h2>
   <p>社内システム導入で予定日と最新見込み日を別列に保存すると、遅延や変更の原因を追跡できます。予定が変わった理由、承認日、承認者も記録して関係者と共有します。</p>
@@ -89,7 +89,7 @@ CSSは blog/css/blogger-dialogue.css をBloggerのテーマ追加CSSに設定。
     <details><summary>正解と解説を見る</summary><p><strong>正解：</strong>A</p><p>Bは未承認の別案、Cは対象外、Dは基準と予測を混同しています。Aが正解です。</p></details>
   </div>
   <h2>今回のまとめ</h2>
-  <ul><li>スケジュール基準（Schedule Baseline）は承認されたスケジュールで、実績と比較するための基準です。</li><li>SCH-01は日0から日18までの基準案です。</li></ul>
+<ul><li>スケジュール基準は承認済みの計画で、実績との比較に使う。</li><li>基準・実績・最新予測を区別する。</li><li>本編の18日案は第029話で費用計画と合わせてB0として基準化する。</li></ul>
   <p>次回は「救出にはいくら必要？」。コスト見積りと財務を学びます。</p>
   <!-- 前後記事・目次へのリンクは公開URL確定後に追加 -->
   <aside>
