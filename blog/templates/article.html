@@ -1,0 +1,88 @@
+<!--
+Blogger投稿管理メモ（公開時は削除）
+記事番号: {{NNN}}
+Bloggerタイトル: 【PMBOK】{{STORY_TITLE}}｜{{KEYWORD}}
+検索向け説明文: {{DESCRIPTION}}
+ラベル: PMBOK, PMP, CAPM, {{TOPIC}}
+slug: {{SLUG}}
+ステータス: planned
+アイキャッチ案: {{IMAGE_BRIEF}}
+対応ECO: {{ECO_IDS}}
+共通資料版: {{BASELINE_VERSION}}
+出典確認日: {{CHECKED_DATE}}
+使い方：blog/posts/へコピーし全プレースホルダーを置換。任意の3問目は問題ブロックを複製。
+CSSは blog/css/blogger-dialogue.css をBloggerのテーマ追加CSSに設定。
+吹き出しはITIL 5編のDOMを踏襲。画像URLは登録済みGitHub rawを試作用に採用、公開前にBlogger配信URLへ差替え可能。
+アイキャッチは完成後にfigureを挿入。未確定リンクや画像URLを公開しない。
+-->
+<article class="pmbok-series-article">
+  <!-- アイキャッチ挿入位置 -->
+  <p>{{LEAD}}</p>
+  <p class="pmbok-note"><small>映画『オデッセイ』の内容に触れます。馬木まきと支援AIの会話および管理資料は教材用の架空設定です。</small></p>
+  <h2>今回の学習目標</h2>
+  <ul><li>{{OBJECTIVE_1}}</li><li>{{OBJECTIVE_2}}</li></ul>
+  <h2>{{STORY_HEADING}}</h2>
+  <p>{{FILM_CONTEXT_AND_FICTION_BOUNDARY}}</p>
+  <div class="dialogue" role="group" aria-label="馬木まきと管制室の支援AIの会話">
+    <div class="dialogue-line dialogue-line--maki">
+      <img class="dialogue-avatar" src="https://raw.githubusercontent.com/kotadymo/pmbok-zine/main/blog/assets/characters/maki-icon.png" alt="馬木まきのアイコン" width="66" height="66" loading="lazy" decoding="async">
+      <div class="dialogue-bubble"><p class="dialogue-message"><strong>馬木まき：</strong>{{MAKI_1}}</p></div>
+    </div>
+    <div class="dialogue-line dialogue-line--ai">
+      <img class="dialogue-avatar" src="https://raw.githubusercontent.com/kotadymo/pmbok-zine/main/blog/assets/characters/ai-icon.png" alt="支援AIのアイコン" width="66" height="66" loading="lazy" decoding="async">
+      <div class="dialogue-bubble"><p class="dialogue-message"><strong>支援AI：</strong>{{AI_1}}</p></div>
+    </div>
+    <div class="dialogue-line dialogue-line--maki">
+      <img class="dialogue-avatar" src="https://raw.githubusercontent.com/kotadymo/pmbok-zine/main/blog/assets/characters/maki-icon.png" alt="馬木まきのアイコン" width="66" height="66" loading="lazy" decoding="async">
+      <div class="dialogue-bubble"><p class="dialogue-message"><strong>馬木まき：</strong>{{MAKI_2}}</p></div>
+    </div>
+    <div class="dialogue-line dialogue-line--ai">
+      <img class="dialogue-avatar" src="https://raw.githubusercontent.com/kotadymo/pmbok-zine/main/blog/assets/characters/ai-icon.png" alt="支援AIのアイコン" width="66" height="66" loading="lazy" decoding="async">
+      <div class="dialogue-bubble"><p class="dialogue-message"><strong>支援AI：</strong>{{AI_2}}</p></div>
+    </div>
+    <div class="dialogue-line dialogue-line--maki">
+      <img class="dialogue-avatar" src="https://raw.githubusercontent.com/kotadymo/pmbok-zine/main/blog/assets/characters/maki-icon.png" alt="馬木まきのアイコン" width="66" height="66" loading="lazy" decoding="async">
+      <div class="dialogue-bubble"><p class="dialogue-message"><strong>馬木まき：</strong>{{MAKI_3}}</p></div>
+    </div>
+    <div class="dialogue-line dialogue-line--ai">
+      <img class="dialogue-avatar" src="https://raw.githubusercontent.com/kotadymo/pmbok-zine/main/blog/assets/characters/ai-icon.png" alt="支援AIのアイコン" width="66" height="66" loading="lazy" decoding="async">
+      <div class="dialogue-bubble"><p class="dialogue-message"><strong>支援AI：</strong>{{AI_3}}</p></div>
+    </div>
+  </div>
+  <h2>{{CONCEPT_HEADING}}</h2>
+  <p>{{EXPLANATION}}</p>
+  <h3>{{DETAIL_HEADING}}</h3>
+  <p>{{DETAIL}}</p>
+  <h2>火星救出プロジェクトに適用する</h2>
+  <p>{{CASE_INTRO}}</p>
+  <div class="table-scroll" role="region" aria-label="{{TABLE_LABEL}}" tabindex="0">
+    <table><caption>{{TABLE_CAPTION}}</caption><thead><tr><th scope="col">{{COL_1}}</th><th scope="col">{{COL_2}}</th></tr></thead><tbody><tr><th scope="row">{{ROW_1}}</th><td>{{VALUE_1}}</td></tr><tr><th scope="row">{{ROW_2}}</th><td>{{VALUE_2}}</td></tr></tbody></table>
+  </div>
+  <p>{{CASE_INTERPRETATION}}</p>
+  <h2>実務ではどう使う？</h2>
+  <p>{{WORK_EXAMPLE}}</p>
+  <h2>PMP・CAPM試験のポイント</h2>
+  <p><strong>PMP（2026年7月版ECO）：</strong>{{PMP_POINT}}</p>
+  <p><strong>CAPM（2023年版ECO）：</strong>{{CAPM_POINT}}</p>
+  <h2>理解度チェック</h2>
+  <div class="pmbok-quiz">
+    <p><strong>問題1：</strong>{{QUESTION_1}}</p>
+    <ol type="A"><li>{{OPTION_1_A}}</li><li>{{OPTION_1_B}}</li><li>{{OPTION_1_C}}</li><li>{{OPTION_1_D}}</li></ol>
+    <details><summary>正解と解説を見る</summary><p><strong>正解：</strong>{{ANSWER_1}}</p><p>{{RATIONALE_1_A_TO_D}}</p></details>
+  </div>
+  <div class="pmbok-quiz">
+    <p><strong>問題2：</strong>{{QUESTION_2}}</p>
+    <ol type="A"><li>{{OPTION_2_A}}</li><li>{{OPTION_2_B}}</li><li>{{OPTION_2_C}}</li><li>{{OPTION_2_D}}</li></ol>
+    <details><summary>正解と解説を見る</summary><p><strong>正解：</strong>{{ANSWER_2}}</p><p>{{RATIONALE_2_A_TO_D}}</p></details>
+  </div>
+  <h2>今回のまとめ</h2>
+  <ul><li>{{TAKEAWAY_1}}</li><li>{{TAKEAWAY_2}}</li></ul>
+  <p>{{NEXT_EPISODE}}</p>
+  <!-- 前後記事・目次へのリンクは公開URL確定後に追加 -->
+  <aside>
+    <h3>参考資料</h3>
+    <ul><li><a href="https://www.pmi.org/standards/pmbok" target="_blank" rel="noopener noreferrer">PMI：PMBOK Guide</a></li><li><a href="https://www.pmi.org/certifications/project-management-pmp/new-exam" target="_blank" rel="noopener noreferrer">PMI：PMP試験</a></li><li><a href="https://www.pmi.org/certifications/certified-associate-capm" target="_blank" rel="noopener noreferrer">PMI：CAPM試験</a></li></ul>
+    <p>{{SPECIFIC_SOURCES_AND_DATE}}</p>
+    <p><small>本記事は非公式の学習記事です。映画の権利者およびPMIによる公認・監修を受けたものではありません。</small></p>
+  </aside>
+</article>
