@@ -7,7 +7,7 @@ Bloggerタイトル: 【PMBOK】予備のお金は自由に使えますか？｜
 検索向け説明文: 馬木まきと支援AIが予算とコスト・ベースラインを火星救出の仮想ケースで解説。
 ラベル: PMBOK, PMP, CAPM, 予算とコスト・ベースライン
 slug: 029-pmbok-cost-baseline
-ステータス: drafted（第4稿・公開前確認待ち）
+ステータス: drafted（第5稿・公開前確認待ち）
 アイキャッチ案: 管制室の馬木まきと支援AI、B0：100/105/115 CUを題材にした横長16:9の独自イラスト。
 対応ECO: P-II-6,C1-2,C2-3（編集上の対応、公式ECO照合）
 共通資料版: v1.1
@@ -72,7 +72,7 @@ CSSは blog/css/blogger-dialogue.css をBloggerのテーマ追加CSSに設定。
   <p>時系列予算は、作業をいつ行うかと費用の発生を対応させます。支出実績は支払った金額だけでなく、会計上認識した費用と計測対象の整合を確認します。例えば作業予算100 CUと未配賦コンティンジェンシー予備5 CUでコスト・ベースライン105 CUを構成しますが、マネジメント予備10 CUは基準外です。マネジメント予備を使用する際は権限者の判断と基準の変更が必要な場合があります。資金上限115 CUは支出の無条件な許可ではありません。財務担当と支出時期、将来の支払義務、見込みとの差異を定期的に確認します。</p>
   <div class="table-scroll" role="region" aria-label="実践の整理" tabindex="0"><table><caption>まきの確認メモ（教材用）</caption><tbody><tr><th scope="row">作業予算</th><td>100 CU</td></tr><tr><th scope="row">コンティンジェンシー予備</th><td>5 CU</td></tr><tr><th scope="row">コスト・ベースライン</th><td>105 CU</td></tr><tr><th scope="row">マネジメント予備</th><td>10 CU</td></tr><tr><th scope="row">資金上限</th><td>115 CU</td></tr></tbody></table></div>
   <h2>予備を使うことと予算を増やすことの違い</h2>
-<p>本編のB0では作業予算100 CUにコンティンジェンシー予備5 CUを加え、コスト・ベースラインは105 CUです。さらにマネジメント予備10 CUを合わせた資金上限は115 CUです。コンティンジェンシー予備の5 CUをある作業へ配賦しても、それだけならコスト・ベースライン全体は105 CUのままです。内訳を変えただけだからです。</p>
+<p>予備の使用を管理するときは、対象となるリスクと既に配賦した金額を対応付けます。例えば同じ再試験リスクについて複数の班が予備を申請した場合、別々の費用か同じ費用かを確認してから配賦します。使用済みと未配賦の残高を区別すると、将来の対応余力も把握できます。</p>
 <p>反対に、マネジメント予備から資金をコスト・ベースラインへ移す場合は、所定の承認と基準の変更が必要になります。仮にマネジメント予備から3 CUを移せば、基準は108 CU、マネジメント予備は7 CUとなり、資金上限115 CUは変わりません。後の第058話でこの関係を扱います。作業予算100 CUをEVMの計測対象とする本教材の簡略化にも注意し、予備を含む全体基準と混同しないようにします。</p>
 <h2>実際の仕事では？</h2>
   <p>システム導入でデータ移行の不確実性に備える費用と、管理者が承認する追加資金を分けておくと、見積りの変動と範囲変更を区別しやすくなります。毎月の資金需要も確認します。</p>
@@ -82,17 +82,9 @@ CSSは blog/css/blogger-dialogue.css をBloggerのテーマ追加CSSに設定。
   <p><strong>PMP（2026年7月版ECO）：</strong>予算とコスト・ベースライン、資金上限を区別し、予備の使用を統制する。</p>
   <p><strong>CAPM（2023年版ECO）：</strong>コンティンジェンシー予備、マネジメント予備、コスト・ベースラインの関係を理解する。</p>
   <h2>理解度チェック</h2>
-  <div class="pmbok-quiz">
-    <p><strong>問題1：</strong>本ケースの全体コスト・ベースラインは？</p>
-    <ol type="A"><li>105 CU</li><li>100 CU</li><li>110 CU</li><li>115 CU</li></ol>
-    <details><summary>正解と解説を見る</summary><p><strong>正解：</strong>A</p><p>Bは作業予算、Cは誤った合計、Dはマネジメント予備を含む資金上限です。Aが正解です。</p></details>
-  </div>
-  <div class="pmbok-quiz">
-    <p><strong>問題2：</strong>マネジメント予備10 CUを無断で新機能へ使ってよいか？</p>
-    <ol type="A"><li>常によい</li><li>作業費が余ればよい</li><li>所定の承認と影響評価が必要</li><li>AIが同意すればよい</li></ol>
-    <details><summary>正解と解説を見る</summary><p><strong>正解：</strong>C</p><p>A・B・Dはいずれも正式な権限を無視します。Cが適切です。</p></details>
-  </div>
-  <div class="pmbok-quiz"><p><strong>問題3（応用）：</strong>コスト・ベースライン105 CUのうち5 CUを既知のリスク対応に配賦する。マネジメント予備10 CUは使わない。新しい全体基準額は？</p><ol type="A"><li>110 CU</li><li>105 CU</li><li>115 CU</li><li>100 CU</li></ol><details><summary>正解と解説を見る</summary><p><strong>正解：</strong>B</p><p>5 CUは既に基準に含まれています。配賦先が変わっても全体の基準額は増えません。</p></details></div>
+  <div class="pmbok-quiz"><p><strong>問題1（基礎の適用）：</strong>B0の作業予算100、コンティンジェンシー5、マネジメント予備10 CU。基準と資金上限は？</p><ol type="A"><li>100、115 CU</li><li>105、115 CU</li><li>115、115 CU</li><li>105、105 CU</li></ol><details><summary>正解と解説を見る</summary><p><strong>正解：</strong>B</p><p>コンティンジェンシーは基準内、マネジメント予備は基準外です。</p></details></div>
+  <div class="pmbok-quiz"><p><strong>問題2（分析・比較）：</strong>基準内の予備5 CUを作業へ配賦した。他の条件は不変。全体基準は？</p><ol type="A"><li>105 CU</li><li>110 CU</li><li>100 CU</li><li>115 CU</li></ol><details><summary>正解と解説を見る</summary><p><strong>正解：</strong>A</p><p>既に基準内の額を移すので全体額は不変です。</p></details></div>
+  <div class="pmbok-quiz"><p><strong>問題3（状況判断）：</strong>基準外の管理予備3 CUを正式移管した。新基準と残予備は？</p><ol type="A"><li>108、10 CU</li><li>105、7 CU</li><li>112、3 CU</li><li>108、7 CU</li></ol><details><summary>正解と解説を見る</summary><p><strong>正解：</strong>D</p><p>基準は3増え、管理予備は3減り、資金上限115は維持されます。</p></details></div>
 <h2>今回のまとめ</h2>
 <ul><li>作業予算100 CU、コスト・ベースライン105 CU、資金上限115 CUを区別する。</li><li>コンティンジェンシー予備は基準内、マネジメント予備は基準外の資金として扱う。</li><li>予備の配賦や基準変更には組織が定める手続を用いる。</li></ul>
   <p>次回は「数字で進捗を見てみよう！」。EVM基礎を学びます。</p>

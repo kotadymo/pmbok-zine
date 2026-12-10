@@ -7,7 +7,7 @@ Bloggerタイトル: 【PMBOK】数字で進捗を見てみよう！｜EVM基礎
 検索向け説明文: 馬木まきと支援AIがEVM基礎を火星救出の仮想ケースで解説。
 ラベル: PMBOK, PMP, CAPM, EVM基礎
 slug: 030-pmbok-earned-value-management
-ステータス: drafted（第4稿・公開前確認待ち）
+ステータス: drafted（第5稿・公開前確認待ち）
 アイキャッチ案: 管制室の馬木まきと支援AI、STAT-TRAIN（B0演習）を題材にした横長16:9の独自イラスト。
 対応ECO: P-I-8,P-II-6,P-II-8,P-II-9,C2-2,C2-3（編集上の対応、公式ECO照合）
 共通資料版: v1.1
@@ -72,7 +72,7 @@ CSSは blog/css/blogger-dialogue.css をBloggerのテーマ追加CSSに設定。
   <p>例えば日12の演習で活動Dの実コストが17 CUでも、完成条件を満たした作業の予算価値は25×0.4＝10 CUです。実コストをそのままEVに置き換えると、実際の完成量が見えなくなります。EVは事前合意したマイルストーンなどの測定規則に従い、同じ時点と範囲でPV・ACを比較します。SPIが1未満なら計画価値に対する出来高が不足していますが、クリティカルパスが何日遅れたかは日程を再計算して判断します。ACは評価時点までに実施した作業に対する実コストで、現金の支払額と一致するとは限りません。未請求費用の扱いも財務担当と確認します。</p>
   <div class="table-scroll" role="region" aria-label="実践の整理" tabindex="0"><table><caption>まきの確認メモ（教材用）</caption><tbody><tr><th scope="row">予定した仕事</th><td>PV 70 CU</td></tr><tr><th scope="row">実施済みの仕事</th><td>EV 55 CU</td></tr><tr><th scope="row">実際の費用</th><td>AC 65 CU</td></tr><tr><th scope="row">差異</th><td>SV −15、CV −10 CU</td></tr></tbody></table></div>
   <h2>三つの金額を一つの作業で考える</h2>
-<p>Dの作業予算は25 CUで、日12までに完成予定でした。演習では事前に合意した測定方法による完了割合が40％なので、DのEVは25×0.4＝10 CUです。実コストは17 CUですから、この活動だけのCVは10−17＝−7 CUとなります。17 CUを使ったから17 CU分の仕事ができた、という計算ではありません。</p>
+<p>出来高を測る時点と会計の締め日が異なると、比較が歪みます。例えば作業は完了したが請求書がまだ届いていない場合、実施済み作業に対応する費用を財務担当と確認します。EVの測定根拠とACの計上範囲を揃え、未確定額にはその旨を記録します。</p>
 <p>A・B・Cも合わせるとPV=70、EV=55、AC=65 CUです。費用差異は−10 CU、日程差異は−15 CUです。SPI約0.79は計画価値に対する出来高の比率であって、21％の期間が遅れた、あるいは15日遅れたという意味ではありません。遅れの日数は残作業の期間と依存関係を再計算して判断します。これは第056話の実績報告とは区別した演習です。</p>
 <h2>実際の仕事では？</h2>
   <p>システム開発で予算消化率60％だけを報告しても完成度は分かりません。完了条件を満たした作業の予算価値を集計し、支出と進捗を比較すれば、遅れや超過の兆候を見つけられます。</p>
@@ -82,17 +82,9 @@ CSSは blog/css/blogger-dialogue.css をBloggerのテーマ追加CSSに設定。
   <p><strong>PMP（2026年7月版ECO）：</strong>指標の悪化を隠さず、原因を分析し適切な対応を関係者と検討する。</p>
   <p><strong>CAPM（2023年版ECO）：</strong>PV・EV・ACとSV・CV・SPI・CPIの計算を理解する。</p>
   <h2>理解度チェック</h2>
-  <div class="pmbok-quiz">
-    <p><strong>問題1：</strong>PV70、EV55、AC65のCVは？</p>
-    <ol type="A"><li>−15 CU</li><li>−10 CU</li><li>10 CU</li><li>5 CU</li></ol>
-    <details><summary>正解と解説を見る</summary><p><strong>正解：</strong>B</p><p>CV＝55−65＝−10です。AはSV、Cは符号が逆、DはPVとACの差です。</p></details>
-  </div>
-  <div class="pmbok-quiz">
-    <p><strong>問題2：</strong>SPIが約0.79の場合、適切な解釈は？</p>
-    <ol type="A"><li>計画価値に対する出来高が不足</li><li>費用効率が0.79</li><li>必ず21日遅延</li><li>予算を21％追加承認済み</li></ol>
-    <details><summary>正解と解説を見る</summary><p><strong>正解：</strong>A</p><p>Cは日数への誤変換、BはCPIと混同、Dは承認と指標を混同しています。Aが正解です。</p></details>
-  </div>
-  <div class="pmbok-quiz"><p><strong>問題3（応用）：</strong>PV50、EV40、AC45 CUのとき、最も適切な説明は？</p><ol type="A"><li>費用効率も日程効率も良好</li><li>日程効率は悪いが費用効率は良い</li><li>日程効率も費用効率も計画を下回る</li><li>5日遅れている</li></ol><details><summary>正解と解説を見る</summary><p><strong>正解：</strong>C</p><p>SPI＝0.8、CPI＝40÷45≒0.89。SVは−10 CUで、遅延日数ではありません。</p></details></div>
+  <div class="pmbok-quiz"><p><strong>問題1（基礎の適用）：</strong>PV70、EV55、AC65 CUのSVとCVは？</p><ol type="A"><li>−10、−15 CU</li><li>15、10 CU</li><li>−15、−10 CU</li><li>−5、−10 CU</li></ol><details><summary>正解と解説を見る</summary><p><strong>正解：</strong>C</p><p>SV=EV−PV、CV=EV−AC。どちらも費用単位です。</p></details></div>
+  <div class="pmbok-quiz"><p><strong>問題2（分析・比較）：</strong>作業予算25 CU、加重マイルストーン40％達成、AC17。EVは？</p><ol type="A"><li>17 CU</li><li>10 CU</li><li>6.8 CU</li><li>25 CU</li></ol><details><summary>正解と解説を見る</summary><p><strong>正解：</strong>B</p><p>EVは予算価値25×0.4です。</p></details></div>
+  <div class="pmbok-quiz"><p><strong>問題3（状況判断）：</strong>SPI0.79、CPI0.85で遅延日数を聞かれた。答えは？</p><ol type="A"><li>日程ネットワークと残期間で完了予測を計算</li><li>SVをそのまま日数にする</li><li>SPIを残日数に掛ければ必ず分かる</li><li>ACとPVの差から日数を出す</li></ol><details><summary>正解と解説を見る</summary><p><strong>正解：</strong>A</p><p>EVMのSVは金額単位であり直接の日数ではありません。</p></details></div>
 <h2>今回のまとめ</h2>
 <ul><li>PVは計画価値、EVは実施済み作業の予算価値、ACは実コスト。</li><li>本演習のCVは−10 CU、SVは−15 CU、CPIは約0.85、SPIは約0.79。</li><li>SVやSPIを直接日数へ変換せず、残作業と依存関係から完了見込みを計算する。</li></ul>
   <p>次回は「このままだと予算はいくら必要？」。EVM予測を学びます。</p>

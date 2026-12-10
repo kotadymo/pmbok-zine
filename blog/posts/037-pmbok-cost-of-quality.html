@@ -7,7 +7,7 @@ Bloggerタイトル: 【PMBOK】試験を省略すれば節約できますか？
 検索向け説明文: 馬木まきと支援AIが品質コストを火星救出の仮想ケースで解説。
 ラベル: PMBOK, PMP, CAPM, 品質コスト
 slug: 037-pmbok-cost-of-quality
-ステータス: drafted（第4稿・公開前確認待ち）
+ステータス: drafted（第5稿・公開前確認待ち）
 アイキャッチ案: 管制室の馬木まきと支援AI、COQ-01（別例）を題材にした横長16:9の独自イラスト。
 対応ECO: P-II-7,P-II-6,C1-2（編集上の対応、公式ECO照合）
 共通資料版: v1.1
@@ -70,7 +70,7 @@ CSSは blog/css/blogger-dialogue.css をBloggerのテーマ追加CSSに設定。
   <p>予防費と評価費を合計した適合コストは、要求を満たせるようにする活動の費用です。不適合コストは引渡し前後の欠陥対応を含みます。独立した例で予防2、評価3、内部失敗4、外部失敗6 CUなら合計15 CUです。改善後の予防費が3 CU、失敗費の合計が7 CU、評価費が3 CUなら総額13 CUとなります。ただし、この節約は仮定であり実績ではありません。利用者への影響、信用の低下、保守負担も評価し、必須の検証は費用削減候補にしません。対策の効果は実際の欠陥と費用の変化から確認します。</p>
   <div class="table-scroll" role="region" aria-label="実践の整理" tabindex="0"><table><caption>まきの確認メモ（教材用）</caption><tbody><tr><th scope="row">適合費</th><td>2＋3＝5 CU</td></tr><tr><th scope="row">不適合費</th><td>4＋6＝10 CU</td></tr><tr><th scope="row">改善仮定</th><td>3＋3＋7＝13 CU</td></tr><tr><th scope="row">判断</th><td>必須条件と効果測定</td></tr></tbody></table></div>
   <p>例えばレビューを減らすと1 CU節約できても、後の修正が2 CU増えるなら、対象費用は合計1 CU増えます。費用の発生時期だけを変えたことになります。もちろんこの例は仮定であり、過去の欠陥データなどから影響を評価し、実施後に確認します。必要な検証を省略することは節約案に含めません。</p><p>費用比較は同じ対象と期間で行います。</p><h2>見えにくい失敗費用も比較する</h2>
-<p>品質コストの独立例として予防2、評価3、内部失敗4、外部失敗6 CUなら、適合のための費用は5 CU、不適合に伴う費用は10 CU、合計15 CUです。改善案で予防3、評価3、失敗費合計7 CUと仮定すれば総額は13 CUです。予防費だけを見れば増加ですが、合計は2 CU小さくなる計算です。</p>
+<p>対策前後の品質コストを比較するときは、同じ期間と対象範囲を使います。例えば外部失敗費が減ったように見えても、公開後の観測期間が短くなっただけなら改善の証拠になりません。利用者側の負担も把握し、測定困難な損失は別途説明します。</p>
 <p>ただし対策によって失敗費が減るという前提は実測した結果ではありません。改善後に欠陥の数や影響、修正費用を測り、想定した効果を確認します。引渡し後の不具合では、問い合わせ対応、利用者の作業停止、信用低下など、直接の修正費用だけでは表せない影響もあり得ます。必要な検証を費用削減のため無断で取り除くという意味ではありません。</p>
 <h2>実際の仕事では？</h2>
   <p>ソフトウェア開発では設計レビューや自動テストの整備に費用がかかりますが、リリース後の障害対応や再作業を減らせる可能性があります。実績を測りながら改善策を選びます。</p>
@@ -80,17 +80,9 @@ CSSは blog/css/blogger-dialogue.css をBloggerのテーマ追加CSSに設定。
   <p><strong>PMP（2026年7月版ECO）：</strong>目先の節約だけでなく品質・価値・失敗の影響を比較する。</p>
   <p><strong>CAPM（2023年版ECO）：</strong>予防、評価、内部失敗、外部失敗コストの分類を理解する。</p>
   <h2>理解度チェック</h2>
-  <div class="pmbok-quiz">
-    <p><strong>問題1：</strong>引渡し前に発見した欠陥の再作業費は？</p>
-    <ol type="A"><li>予防</li><li>評価</li><li>外部失敗</li><li>内部失敗</li></ol>
-    <details><summary>正解と解説を見る</summary><p><strong>正解：</strong>D</p><p>Aは欠陥予防、Bは確認活動、Cは引渡し後の失敗です。Dが正解です。</p></details>
-  </div>
-  <div class="pmbok-quiz">
-    <p><strong>問題2：</strong>上の独立演習の適合コストは？</p>
-    <ol type="A"><li>5 CU</li><li>10 CU</li><li>13 CU</li><li>15 CU</li></ol>
-    <details><summary>正解と解説を見る</summary><p><strong>正解：</strong>A</p><p>2＋3＝5です。Bは不適合、Cは改善仮定の総額、Dは当初総額です。</p></details>
-  </div>
-  <div class="pmbok-quiz"><p><strong>問題3（応用）：</strong>予防費2、評価費3、内部失敗費4、外部失敗費6 CU。品質コストはいくら？</p><ol type="A"><li>5 CU</li><li>15 CU</li><li>10 CU</li><li>9 CU</li></ol><details><summary>正解と解説を見る</summary><p><strong>正解：</strong>B</p><p>適合コスト5 CUと不適合コスト10 CUの合計15 CUです。予防費だけを減らしても全体が下がるとは限りません。</p></details></div>
+  <div class="pmbok-quiz"><p><strong>問題1（基礎の適用）：</strong>予防2、評価3、内部失敗4、外部失敗6 CU。適合・不適合コストは？</p><ol type="A"><li>10、5 CU</li><li>5、10 CU</li><li>6、9 CU</li><li>2、13 CU</li></ol><details><summary>正解と解説を見る</summary><p><strong>正解：</strong>B</p><p>予防＋評価が適合、内部＋外部失敗が不適合です。</p></details></div>
+  <div class="pmbok-quiz"><p><strong>問題2（分析・比較）：</strong>レビュー費1 CU削減で後工程修正費が2 CU増える見込み。純影響は？</p><ol type="A"><li>1 CU増</li><li>1 CU減</li><li>3 CU増</li><li>変化なし</li></ol><details><summary>正解と解説を見る</summary><p><strong>正解：</strong>A</p><p>−1＋2＝1 CU増です。</p></details></div>
+  <div class="pmbok-quiz"><p><strong>問題3（状況判断）：</strong>予防策の導入後に外部失敗費が減ったが観測期間も短い。次に？</p><ol type="A"><li>減少額をそのまま効果とする</li><li>予防費を全廃</li><li>内部失敗費を外部失敗へ再分類</li><li>同じ観測条件で費用と欠陥影響を比較</li></ol><details><summary>正解と解説を見る</summary><p><strong>正解：</strong>D</p><p>比較条件を揃えて効果を検証します。</p></details></div>
 <h2>今回のまとめ</h2>
 <ul><li>品質コストは予防・評価・内部失敗・外部失敗の四分類で考えられる。</li><li>独立演習の当初総額は15 CU、改善仮定では13 CU。</li><li>費用の低下は仮定と測定結果を区別し、必須試験を無断で省かない。</li></ul>
   <p>次回は「次に何が起きるか予測しよう」。リスク特定を学びます。</p>

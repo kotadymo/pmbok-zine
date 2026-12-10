@@ -7,7 +7,7 @@ Bloggerタイトル: 【PMBOK】リスクを金額で考えてみよう！｜定
 検索向け説明文: 馬木まきと支援AIが定量的リスク分析を火星救出の仮想ケースで解説。
 ラベル: PMBOK, PMP, CAPM, 定量的リスク分析
 slug: 040-pmbok-quantitative-risk-analysis
-ステータス: drafted（第4稿・公開前確認待ち）
+ステータス: drafted（第5稿・公開前確認待ち）
 アイキャッチ案: 管制室の馬木まきと支援AI、RISK-QUANTを題材にした横長16:9の独自イラスト。
 対応ECO: P-II-6,P-III-5,C1-4（編集上の対応、公式ECO照合）
 共通資料版: v1.1
@@ -70,7 +70,7 @@ CSSは blog/css/blogger-dialogue.css をBloggerのテーマ追加CSSに設定。
   <p>期待金額価値は多数回の試行を想定した平均的な影響で、一度の案件でその金額になるとは限りません。独立した費用演習で、対策なしは確率25％・影響8 CUで期待費用2 CU、対策ありは対策費1 CUと確率10％・影響8 CUで期待費用1.8 CUです。対策ありの発生時費用は9 CUになり得るため、平均値が小さいことと最大負担が小さいことは別です。感度分析では確率や影響が変わると判断が逆転する境界を調べます。入力値の根拠、影響の重複、相関、許容度を確認してから予備の判断に使います。</p>
   <div class="table-scroll" role="region" aria-label="実践の整理" tabindex="0"><table><caption>まきの確認メモ（教材用）</caption><tbody><tr><th scope="row">対策なし</th><td>期待費用2 CU</td></tr><tr><th scope="row">対策あり</th><td>期待費用1.8 CU</td></tr><tr><th scope="row">発生時</th><td>対策費込み9 CU</td></tr><tr><th scope="row">予備</th><td>期待値以外も考慮</td></tr></tbody></table></div>
   <h2>期待値と最悪の場合の負担を分ける</h2>
-<p>期待値を理解するには、同じ条件の案件を多数実施した場合の平均的な費用影響を想像するとよいでしょう。例えばR-01が発生しなければ追加費用は0 CU、発生すれば8 CUとなる単純なモデルでは、期待値2 CUが実際の一案件の支払額になるとは限りません。確率を推定した根拠と、発生時の資金を確保できるかを併せて確認します。</p>
+<p>期待値が小さい案でも、最大損失が許容できない場合は採用できないことがあります。例えば損失の期待額が同じ二案でも、一方は小さな損失が頻繁に、他方は極めて大きな損失がまれに発生するなら、必要な備えは異なります。分布や資金上限も確認します。</p>
 <p>独立した対策例で対策なしの期待費用が2 CU、対策費1 CUと残る発生確率10％・影響8 CUなら期待費用は1+0.10×8=1.8 CUです。しかし対策後も事象が起きれば合計9 CUになる場合があります。期待値、最大影響、許容度を別々に考えます。感度分析は入力が変わったときに判断がどう変わるかを調べ、モンテカルロ法は分布を仮定して結果のばらつきを評価する方法の一つです。</p>
 <h2>実際の仕事では？</h2>
   <p>データ移行に再作業が発生する確率と費用を仮定し、対策を行う場合と行わない場合を比較できます。期待値だけでは大きな損失の可能性を表し切れないため、必要に応じて分布や最悪ケースも確認します。</p>
@@ -80,17 +80,9 @@ CSSは blog/css/blogger-dialogue.css をBloggerのテーマ追加CSSに設定。
   <p><strong>PMP（2026年7月版ECO）：</strong>定量評価の仮定を明示し、リスク対応と予備の意思決定を支援する。</p>
   <p><strong>CAPM（2023年版ECO）：</strong>確率×影響のEMV計算と定性・定量分析の違いを理解する。</p>
   <h2>理解度チェック</h2>
-  <div class="pmbok-quiz">
-    <p><strong>問題1：</strong>本ケースの純EMVは？</p>
-    <ol type="A"><li>−3 CU</li><li>3 CU</li><li>4 CU</li><li>5 CU</li></ol>
-    <details><summary>正解と解説を見る</summary><p><strong>正解：</strong>B</p><p>2＋2−1＝3です。Aは符号誤り、Cは脅威のみ、Dは予備費です。</p></details>
-  </div>
-  <div class="pmbok-quiz">
-    <p><strong>問題2：</strong>EMVが3 CUなら必要な予備費は必ず3 CUか？</p>
-    <ol type="A"><li>必ずそうなる</li><li>予備費は不要</li><li>最大損失も3 CU</li><li>他の不確実性や許容度も考慮して判断する</li></ol>
-    <details><summary>正解と解説を見る</summary><p><strong>正解：</strong>D</p><p>A・B・Cは期待値を確定額や最大損失と混同しています。Dが適切です。</p></details>
-  </div>
-  <div class="pmbok-quiz"><p><strong>問題3（応用）：</strong>30％の確率で10 CUの損失、20％の確率で5 CUの便益がある。費用増を正とした純EMVは？</p><ol type="A"><li>4 CU</li><li>−2 CU</li><li>3 CU</li><li>2 CU</li></ol><details><summary>正解と解説を見る</summary><p><strong>正解：</strong>D</p><p>損失期待値3 CUから便益期待値1 CUを引き2 CUです。EMVは実際に必ず発生する金額ではありません。</p></details></div>
+  <div class="pmbok-quiz"><p><strong>問題1（基礎の適用）：</strong>損失10 CUの確率30％、便益5 CUの確率20％。費用増を正とした純EMVは？</p><ol type="A"><li>2 CU</li><li>4 CU</li><li>3 CU</li><li>−2 CU</li></ol><details><summary>正解と解説を見る</summary><p><strong>正解：</strong>A</p><p>3−1＝2 CU。脅威と機会を符号付きで合算します。</p></details></div>
+  <div class="pmbok-quiz"><p><strong>問題2（分析・比較）：</strong>対策なし25％×8 CU、対策費1 CU＋残存10％×8 CU。期待費用は？</p><ol type="A"><li>2、0.8 CU</li><li>8、1 CU</li><li>2、2.8 CU</li><li>2、1.8 CU</li></ol><details><summary>正解と解説を見る</summary><p><strong>正解：</strong>D</p><p>対策後は対策費を加えます。</p></details></div>
+  <div class="pmbok-quiz"><p><strong>問題3（状況判断）：</strong>期待費用最小の案の最大損失が資金上限を超える。次に？</p><ol type="A"><li>期待値だけで採用</li><li>最大損失を平均値に置換</li><li>損失分布・許容度と対策を評価</li><li>予備費を期待値と同額に固定</li></ol><details><summary>正解と解説を見る</summary><p><strong>正解：</strong>C</p><p>平均的影響と資金不足の可能性は別です。</p></details></div>
 <h2>今回のまとめ</h2>
 <ul><li>EMVは確率と金額影響の積で求める。</li><li>本編の脅威EMVは合計4 CU、機会を含む純EMVは3 CU。</li><li>期待値は最大損失や必要予備費の確定額ではなく、対策を比較する判断材料。</li></ul>
   <p>次回は「危険を全部なくせますか？」。リスク対応と監視を学びます。</p>
