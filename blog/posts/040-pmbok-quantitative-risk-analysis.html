@@ -7,7 +7,7 @@ Bloggerタイトル: 【PMBOK】リスクを金額で考えてみよう！｜定
 検索向け説明文: 馬木まきと支援AIが定量的リスク分析を火星救出の仮想ケースで解説。
 ラベル: PMBOK, PMP, CAPM, 定量的リスク分析
 slug: 040-pmbok-quantitative-risk-analysis
-ステータス: drafted（第5稿・公開前確認待ち）
+ステータス: drafted（第6稿・公開前確認待ち）
 アイキャッチ案: 管制室の馬木まきと支援AI、RISK-QUANTを題材にした横長16:9の独自イラスト。
 対応ECO: P-II-6,P-III-5,C1-4（編集上の対応、公式ECO照合）
 共通資料版: v1.1
@@ -21,7 +21,7 @@ CSSは blog/css/blogger-dialogue.css をBloggerのテーマ追加CSSに設定。
   <!-- アイキャッチ挿入位置 -->
   <p>リスクが起きた場合の追加費用は分かっても、必ずその金額が必要になるとは限りません。確率を使って期待される影響を計算します。</p>
   <p class="pmbok-note"><small>映画『オデッセイ』の内容に触れます。馬木まきと支援AIの会話および管理資料は教材用の架空設定です。</small></p>
-  <p><strong>映画との接点：</strong>映画の救出という不確実な課題から、複数の案を数値で比較する考え方を学びます。ただし人命を期待金額だけで評価するものではありません。</p>
+  
   
   <h2>物語：リスクの費用を計算したら予備が決まる？</h2>
 <p class="pmbok-note"><strong>映画との接点：</strong>救出案の比較では、結果の大きさだけでなく、その結果が起きる確率も判断材料になります。以下は本連載の架空事例です。</p><p>まきは登録簿の確率と費用影響を見て、リスクが発生した場合の費用をすべて足そうとしました。技術担当者は、すべてが必ず発生するとは限らないと指摘します。一方で、確率を掛けて平均的な影響を求めても、実際に必要になる資金がその金額になるわけではありません。まきは、期待値と実際の負担の違いを理解するため、独立した計算演習を行います。</p>
@@ -81,7 +81,7 @@ CSSは blog/css/blogger-dialogue.css をBloggerのテーマ追加CSSに設定。
   <p><strong>CAPM（2023年版ECO）：</strong>確率×影響のEMV計算と定性・定量分析の違いを理解する。</p>
   <h2>理解度チェック</h2>
   <div class="pmbok-quiz"><p><strong>問題1（基礎の適用）：</strong>損失10 CUの確率30％、便益5 CUの確率20％。費用増を正とした純EMVは？</p><ol type="A"><li>4 CU</li><li>2 CU</li><li>3 CU</li><li>−2 CU</li></ol><details><summary>正解と解説を見る</summary><p><strong>正解：</strong>B</p><p>3−1＝2 CU。脅威と機会を符号付きで合算します。</p></details></div>
-  <div class="pmbok-quiz"><p><strong>問題2（分析・比較）：</strong>対策なし25％×8 CU、対策費1 CU＋残存10％×8 CU。期待費用は？</p><ol type="A"><li>2、0.8 CU</li><li>8、1 CU</li><li>2、1.8 CU</li><li>2、2.8 CU</li></ol><details><summary>正解と解説を見る</summary><p><strong>正解：</strong>C</p><p>対策後は対策費を加えます。</p></details></div>
+  <div class="pmbok-quiz"><p><strong>問題2（分析・比較）：</strong>脅威Aは30％で10 CUの費用増、機会Bは40％で5 CUの費用減。Aを軽減する対策費1 CUでAの確率を10％にできる。期待純費用は対策前後でどう変化する？</p><ol type="A"><li>5 CUから4 CUへ</li><li>1 CUから−1 CUへ</li><li>1 CUから0 CUへ</li><li>3 CUから2 CUへ</li></ol><details><summary>正解と解説を見る</summary><p><strong>正解：</strong>C</p><p>対策前0.3×10−0.4×5＝1 CU。対策後1＋0.1×10−0.4×5＝0 CUです。期待値の差は1 CUですが、損失分布と必須条件も確認します。</p></details></div>
   <div class="pmbok-quiz"><p><strong>問題3（応用計算・判断）：</strong>案Aは10％で30 CUの追加損失、案Bは50％で6 CUの追加損失。双方の期待損失は3 CUで、残る資金余力は10 CU。最も適切な評価は？</p><ol type="A"><li>期待損失が同じなので両案の資金不足リスクも同じ</li><li>案Aの発生確率が低いため、損失規模に関係なくAを採用する</li><li>案Bの期待損失3 CUを予備にすれば資金不足は起こらない</li><li>期待値は同じでも上限を超える可能性が異なるため、損失分布と許容度を比較する</li></ol><details><summary>正解と解説を見る</summary><p><strong>正解：</strong>D</p><p>Aは発生時に余力を超え、Bはこの単独の損失だけなら余力内です。期待値は実際の一回の損失額ではなく、資金上限との関係を別に検討します。</p></details></div>
 <h2>今回のまとめ</h2>
 <ul><li>EMVは確率と金額影響の積で求める。</li><li>本編の脅威EMVは合計4 CU、機会を含む純EMVは3 CU。</li><li>期待値は最大損失や必要予備費の確定額ではなく、対策を比較する判断材料。</li></ul>

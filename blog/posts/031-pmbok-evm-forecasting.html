@@ -7,7 +7,7 @@ Bloggerタイトル: 【PMBOK】このままだと予算はいくら必要？｜
 検索向け説明文: 馬木まきと支援AIがEVM予測を火星救出の仮想ケースで解説。
 ラベル: PMBOK, PMP, CAPM, EVM予測
 slug: 031-pmbok-evm-forecasting
-ステータス: drafted（第5稿・公開前確認待ち）
+ステータス: drafted（第6稿・公開前確認待ち）
 アイキャッチ案: 管制室の馬木まきと支援AI、FORECAST-TRAINを題材にした横長16:9の独自イラスト。
 対応ECO: P-II-6,P-II-9,C2-3（編集上の対応、公式ECO照合）
 共通資料版: v1.1
@@ -21,7 +21,7 @@ CSSは blog/css/blogger-dialogue.css をBloggerのテーマ追加CSSに設定。
   <!-- アイキャッチ挿入位置 -->
   <p>現在までに予算を超過しているとき、最終的にいくら必要になるでしょうか。残りの仕事がどのように進むかによって、完成時の予測は変わります。</p>
   <p class="pmbok-note"><small>映画『オデッセイ』の内容に触れます。馬木まきと支援AIの会話および管理資料は教材用の架空設定です。</small></p>
-  <p><strong>映画との接点：</strong>地球側が救出の見通しを考えるという映画の設定を手がかりに、予測には仮定が伴うことを学びます。</p>
+  
   
   <h2>物語：残りの仕事にいくら必要？</h2>
 <p class="pmbok-note"><strong>映画との接点：</strong>救出計画では、現状がこの先も続くか、対策で変わるかによって予測が異なります。以下は本連載の架空事例です。</p><p>前回の勉強会の数字を見たまきは、既に65 CUかかっているので、100 CUの作業予算から引けば残り35 CUだと考えました。ところが出来高は55 CUです。まだ45 CU分の予定作業が残っています。この先の効率が今までと同じか、問題を解消して改善するかによって必要な費用は変わります。まきは、同じ状況でも予測が一つとは限らないと知りました。</p>
@@ -82,7 +82,7 @@ CSSは blog/css/blogger-dialogue.css をBloggerのテーマ追加CSSに設定。
   <p><strong>CAPM（2023年版ECO）：</strong>EAC・ETC・VACの関係とTCPIの基本計算を理解する。</p>
   <h2>理解度チェック</h2>
   <div class="pmbok-quiz"><p><strong>問題1（基礎の適用）：</strong>BAC100、EV55、AC65。残作業は予算どおり進む。EACは？</p><ol type="A"><li>118.18 CU</li><li>100 CU</li><li>110 CU</li><li>132.69 CU</li></ol><details><summary>正解と解説を見る</summary><p><strong>正解：</strong>C</p><p>AC＋BAC−EV＝110。ほかは別の仮定または当初予算です。</p></details></div>
-  <div class="pmbok-quiz"><p><strong>問題2（分析・比較）：</strong>同じ実績で現在のCPIが継続すると仮定。EACは？</p><ol type="A"><li>110 CU</li><li>約132.69 CU</li><li>約53.18 CU</li><li>約118.18 CU</li></ol><details><summary>正解と解説を見る</summary><p><strong>正解：</strong>D</p><p>BAC÷CPI＝100÷(55/65)。53.18はETCです。</p></details></div>
+  <div class="pmbok-quiz"><p><strong>問題2（分析・比較）：</strong>独立例でBAC120、EV60、AC75 CU。費用効率が今後も続く仮定でEACとVACは？</p><ol type="A"><li>135 CU、−15 CU</li><li>120 CU、0 CU</li><li>150 CU、30 CU</li><li>150 CU、−30 CU</li></ol><details><summary>正解と解説を見る</summary><p><strong>正解：</strong>D</p><p>CPI＝60÷75＝0.8、EAC＝120÷0.8＝150、VAC＝120−150＝−30 CUです。残りが当初予算どおりなら135 CUとなり、仮定が異なります。</p></details></div>
   <div class="pmbok-quiz"><p><strong>問題3（応用計算・判断）：</strong>BAC100、EV55、AC65 CU。技術班が残作業を積み上げた結果、ETCは48 CU。資金上限は115 CU。PMの次の行動は？</p><ol type="A"><li>113 CUが上限内なので超過懸念を解消済みとし基準も113 CUへ変更する</li><li>積上げEAC113 CUの前提・リスクを確認し、CPI継続予測との違いと上限への余裕を報告する</li><li>CPI継続による118.18 CUの方が高いため、積上げ見積りを使用せず追加資金を確定する</li><li>残作業の見積りがBAC内の残予算35 CUを超えるため、48 CUを35 CUへ修正する</li></ol><details><summary>正解と解説を見る</summary><p><strong>正解：</strong>B</p><p>EACは65＋48＝113 CUです。上限内でも残る余裕は2 CUにすぎず、未反映リスクを確認します。異なる仮定の予測を比較し、予測を承認済み基準と混同しません。</p></details></div>
 <h2>今回のまとめ</h2>
 <ul><li>EACは総費用予測、ETCは残作業費用、VACはBACとの差。</li><li>残作業が予算どおりなら110 CU、現在のCPIが続くなら約118.18 CUとなる。</li><li>TCPIや残作業の見積りを確認し、資金不足の懸念を根拠とともに報告する。</li></ul>
