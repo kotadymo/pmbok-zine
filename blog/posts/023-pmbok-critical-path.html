@@ -7,7 +7,7 @@ Bloggerタイトル: 【PMBOK】火星までの時間が足りません！｜ク
 検索向け説明文: 馬木まきと支援AIがクリティカルパスを火星救出の仮想ケースで解説。
 ラベル: PMBOK, PMP, CAPM, クリティカルパス
 slug: 023-pmbok-critical-path
-ステータス: drafted（第4稿・公開前確認待ち）
+ステータス: drafted（第5稿・公開前確認待ち）
 アイキャッチ案: 管制室の馬木まきと支援AI、SCH-01（CPM）を題材にした横長16:9の独自イラスト。
 対応ECO: P-II-8,C2-2（編集上の対応、公式ECO照合）
 共通資料版: v1.1
@@ -73,7 +73,7 @@ CSSは blog/css/blogger-dialogue.css をBloggerのテーマ追加CSSに設定。
   <div class="table-scroll" role="region" aria-label="実践の整理" tabindex="0"><table><caption>まきの確認メモ（教材用）</caption><tbody><tr><th scope="row">最長経路</th><td>A・B・D・E・F、18日</td></tr><tr><th scope="row">並行経路</th><td>A・C・E・F、13日</td></tr><tr><th scope="row">EのES</th><td>max(7,12)=12</td></tr><tr><th scope="row">Cの自由余裕</th><td>12−7=5日</td></tr></tbody></table></div>
   <h2>余裕を使うと何が起こるか</h2>
 <p>総余裕と自由余裕の違いは、後続活動が複数つながるネットワークで特に重要です。例えば別の活動が2日後に始まる予定で、その先に3日の余裕があれば、先行活動を3日遅らせても全体の完了日は維持できる場合があります。しかし直後の活動は1日遅れるため、他の担当者との調整が必要です。本編ではCの両方の余裕が偶然同じ5日になっています。</p>
-<p>別の仮定としてCが当初より4日遅れ日11に終了しても、Dが日12に終わるならEの開始は日12を維持できます。Cが6日遅れて日13に終わるなら、EとFが同じ期間で進む場合、全体は日19終了となります。これは変更影響を説明する独立例であり基準の変更ではありません。余裕は全体で共有される場合があり、別の活動や資源制約が変われば経路の評価も変わります。</p>
+<p>独立例として、Cが当初より5日遅れて日12に終了すると、C経路とB・D経路が同じ18日になります。この状態では片方だけを短縮しても他方が全体期間を決めます。複数経路がクリティカルになったときは共通活動を短縮する案も検討します。</p>
 <h2>実際の仕事では？</h2>
   <p>社内システム導入で、調達と設計が並行し、両方の後に結合試験がある場合にも同じ計算ができます。余裕のある活動に人を追加しても、必ずしも全体期間は短縮しません。</p>
   <p>会社のシステム導入では、機器調達が早く終わってもデータ移行の準備が遅ければ切替はできない場合があります。日程短縮を考えるなら、まずどの依存関係が完了を決めているかを調べ、変更後に再計算します。</p>
@@ -82,17 +82,9 @@ CSSは blog/css/blogger-dialogue.css をBloggerのテーマ追加CSSに設定。
   <p><strong>PMP（2026年7月版ECO）：</strong>クリティカルパスと依存関係から遅延の影響を評価し、変更後は再計算する。</p>
   <p><strong>CAPM（2023年版ECO）：</strong>CPMの順方向・逆方向計算、総余裕・自由余裕を手計算できるようにする。</p>
   <h2>理解度チェック</h2>
-  <div class="pmbok-quiz">
-    <p><strong>問題1：</strong>本ケースの計画期間は？</p>
-    <ol type="A"><li>13日</li><li>16日</li><li>18日</li><li>22日</li></ol>
-    <details><summary>正解と解説を見る</summary><p><strong>正解：</strong>C</p><p>Aは短い経路、BはE終了、Dは正しい経路の合計ではありません。Cが正解です。</p></details>
-  </div>
-  <div class="pmbok-quiz">
-    <p><strong>問題2：</strong>Cの総余裕は？</p>
-    <ol type="A"><li>0日</li><li>2日</li><li>4日</li><li>5日</li></ol>
-    <details><summary>正解と解説を見る</summary><p><strong>正解：</strong>D</p><p>LS8−ES3＝5日です。A・B・Cはいずれも計算結果と一致しません。</p></details>
-  </div>
-  <div class="pmbok-quiz"><p><strong>問題3（応用）：</strong>Cが4日遅れ、Dは日12に完了する。他条件が同じ場合の全体完了予測は？</p><ol type="A"><li>日18のまま</li><li>日22</li><li>日14</li><li>日19</li></ol><details><summary>正解と解説を見る</summary><p><strong>正解：</strong>A</p><p>Cは日7から日11になります。Eは日12まで待つので全体は日18のままですが、Cの余裕は1日になります。</p></details></div>
+  <div class="pmbok-quiz"><p><strong>問題1（基礎の適用）：</strong>A3日、B5日、D4日、E4日、F2日。経路の期間は？</p><ol type="A"><li>16日</li><li>14日</li><li>13日</li><li>18日</li></ol><details><summary>正解と解説を見る</summary><p><strong>正解：</strong>D</p><p>経路上の活動期間を合計します。</p></details></div>
+  <div class="pmbok-quiz"><p><strong>問題2（分析・比較）：</strong>CのEFは7、EのESは12。Cの自由余裕は？</p><ol type="A"><li>7日</li><li>12日</li><li>5日</li><li>0日</li></ol><details><summary>正解と解説を見る</summary><p><strong>正解：</strong>C</p><p>後続の最早開始から自活動の最早終了を引きます。</p></details></div>
+  <div class="pmbok-quiz"><p><strong>問題3（状況判断）：</strong>Cが5日遅れ両経路が18日となった。Dだけ1日短縮すると全体は？</p><ol type="A"><li>17日</li><li>18日のまま</li><li>19日</li><li>13日</li></ol><details><summary>正解と解説を見る</summary><p><strong>正解：</strong>B</p><p>もう一方のクリティカル経路が18日のまま残ります。</p></details></div>
 <h2>今回のまとめ</h2>
 <ul><li>本編の最長経路A-B-D-E-Fは18日、並行経路は13日。</li><li>順方向計算と逆方向計算で活動Cの総余裕・自由余裕はともに5日と求められる。</li><li>依存関係、資源、期間が変われば再計算して完了見込みを評価する。</li></ul>
   <p>次回は「その見積り、信用できますか？」。期間・工数見積りを学びます。</p>

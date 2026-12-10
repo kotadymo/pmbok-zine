@@ -7,7 +7,7 @@ Bloggerタイトル: 【PMBOK】どの作業から始めればいい？｜活動
 検索向け説明文: 馬木まきと支援AIが活動定義と依存関係を火星救出の仮想ケースで解説。
 ラベル: PMBOK, PMP, CAPM, 活動定義と依存関係
 slug: 022-pmbok-activity-dependencies
-ステータス: drafted（第4稿・公開前確認待ち）
+ステータス: drafted（第5稿・公開前確認待ち）
 アイキャッチ案: 管制室の馬木まきと支援AI、SCH-01（依存図）を題材にした横長16:9の独自イラスト。
 対応ECO: P-II-8,C1-2,C2-1,C2-2（編集上の対応、公式ECO照合）
 共通資料版: v1.1
@@ -71,7 +71,7 @@ CSSは blog/css/blogger-dialogue.css をBloggerのテーマ追加CSSに設定。
   <p>スケジュール管理計画では日付の表記、見積り単位、進捗の測定方法、差異の報告方法を決めます。活動の依存関係は技術的に必要な順序、選択した手順、外部条件などに分けて根拠を記録します。例えば活動EはCとDの成果が揃ってから開始するため、どちらか一方の終了だけでは開始条件を満たしません。マイルストーンは承認や引渡しなど重要な時点であり、作業期間とは異なります。マイルストーン自体の期間は通常ゼロとして表します。計画を変えた際は依存関係も再確認します。</p>
   <div class="table-scroll" role="region" aria-label="実践の整理" tabindex="0"><table><caption>まきの確認メモ（教材用）</caption><tbody><tr><th scope="row">活動</th><td>期間のある仕事</td></tr><tr><th scope="row">マイルストーン</th><td>重要な時点</td></tr><tr><th scope="row">依存関係</th><td>開始・終了条件</td></tr><tr><th scope="row">管理計画</th><td>単位と更新方法</td></tr></tbody></table></div>
   <h2>依存関係を決めた理由を残そう</h2>
-<p>FSは先行活動の終了が後続活動の開始条件、SSは先行の開始が後続の開始条件、FFは先行の終了が後続の終了条件、SFは先行の開始が後続の終了条件です。いずれも二つの活動の時間関係を示し、同じ時刻に必ず始める・終わるという意味ではありません。ラグは関係に待ち時間を加え、リードは重なりを許す表現です。</p>
+<p>依存関係を登録したら、その矢印が技術上必須なのか、担当者が選んだ順序なのか、外部の都合なのかを記録します。例えば試験記録を実行と並行して作ることは可能でも、最後の試験が終わるまで記録を確定できません。開始と終了の条件を分けると、無理な並行化を防げます。</p>
 <p>本編のEはCとDの両方が終わってから始めます。外部データが入手できても試作が完成しなければ統合検証に必要なものが揃わず、反対も同じです。この理由が記録されていれば、後で順序を変える提案が出たとき、単なる慣習か技術的な前提かを判断できます。外部供給者の予定など、自チームだけでは制御できない依存も確認します。</p>
 <h2>実際の仕事では？</h2>
   <p>社内システムの移行でバックアップ完了後に切替を始める関係はFSの例です。教育資料の作成と操作画面の設計を並行する場合は、必要な情報が得られる条件を確認して関係を設定します。</p>
@@ -81,17 +81,9 @@ CSSは blog/css/blogger-dialogue.css をBloggerのテーマ追加CSSに設定。
   <p><strong>PMP（2026年7月版ECO）：</strong>依存関係と制約を把握し、日程短縮の提案が他作業に及ぼす影響を評価する。</p>
   <p><strong>CAPM（2023年版ECO）：</strong>活動リスト、マイルストーン、依存関係の種類とネットワーク図を理解する。</p>
   <h2>理解度チェック</h2>
-  <div class="pmbok-quiz">
-    <p><strong>問題1：</strong>先行作業の終了後に後続作業を開始する関係は？</p>
-    <ol type="A"><li>SS</li><li>FF</li><li>FS</li><li>SF</li></ol>
-    <details><summary>正解と解説を見る</summary><p><strong>正解：</strong>C</p><p>Aは開始同士、Bは終了同士、Dは開始と終了の関係です。Cが正解です。</p></details>
-  </div>
-  <div class="pmbok-quiz">
-    <p><strong>問題2：</strong>本ケースでEを開始できる条件は？</p>
-    <ol type="A"><li>CとDの両方完了</li><li>Aのみ完了</li><li>Bのみ完了</li><li>F完了</li></ol>
-    <details><summary>正解と解説を見る</summary><p><strong>正解：</strong>A</p><p>B・Cだけでは必要な先行成果が揃わず、Dは順序が逆です。Aが適切です。</p></details>
-  </div>
-  <div class="pmbok-quiz"><p><strong>問題3（応用）：</strong>BはAが開始した後に開始でき、Aの完了を待つ必要はない。どの依存関係か？</p><ol type="A"><li>FS</li><li>FF</li><li>SF</li><li>SS</li></ol><details><summary>正解と解説を見る</summary><p><strong>正解：</strong>D</p><p>SSは先行活動の開始が後続活動の開始条件です。</p></details></div>
+  <div class="pmbok-quiz"><p><strong>問題1（基礎の適用）：</strong>試験記録は試験が完了するまで終了できない。主要な関係は？</p><ol type="A"><li>FS</li><li>SS</li><li>FF</li><li>SF</li></ol><details><summary>正解と解説を見る</summary><p><strong>正解：</strong>C</p><p>先行の終了が後続の終了条件です。</p></details></div>
+  <div class="pmbok-quiz"><p><strong>問題2（分析・比較）：</strong>Aの開始2日後以降にBを開始できる。関係は？</p><ol type="A"><li>FS＋2日ラグ</li><li>SS＋2日ラグ</li><li>FF＋2日ラグ</li><li>SS−2日リード</li></ol><details><summary>正解と解説を見る</summary><p><strong>正解：</strong>B</p><p>開始同士の関係で、2日の待ちがあります。</p></details></div>
+  <div class="pmbok-quiz"><p><strong>問題3（状況判断）：</strong>EはCとDの完了が必要。Cだけ早く完了した。次に？</p><ol type="A"><li>Dの完了条件も満たすまでE開始を待つ</li><li>C完了をE開始の十分条件にする</li><li>Eの依存をSSに変更</li><li>Cの余裕をEの実績に加算</li></ol><details><summary>正解と解説を見る</summary><p><strong>正解：</strong>A</p><p>複数の先行条件をすべて満たす必要があります。</p></details></div>
 <h2>今回のまとめ</h2>
 <ul><li>活動リストはワークパッケージを実現する具体的な作業を示す。</li><li>FS、SS、FF、SFで先行・後続活動の時間関係を表す。</li><li>本編ではCとDの両方が終わってからEを開始する。</li></ul>
   <p>次回は「火星までの時間が足りません！」。クリティカルパスを学びます。</p>

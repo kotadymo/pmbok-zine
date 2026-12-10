@@ -7,7 +7,7 @@ Bloggerタイトル: 【PMBOK】作業日数が分からない！｜PERT・三�
 検索向け説明文: 馬木まきと支援AIがPERT・三点見積りを火星救出の仮想ケースで解説。
 ラベル: PMBOK, PMP, CAPM, PERT・三点見積り
 slug: 025-pmbok-pert
-ステータス: drafted（第4稿・公開前確認待ち）
+ステータス: drafted（第5稿・公開前確認待ち）
 アイキャッチ案: 管制室の馬木まきと支援AI、EST-02（D=4日）を題材にした横長16:9の独自イラスト。
 対応ECO: P-II-8,P-III-5,C2-2（編集上の対応、公式ECO照合）
 共通資料版: v1.1
@@ -72,7 +72,7 @@ CSSは blog/css/blogger-dialogue.css をBloggerのテーマ追加CSSに設定。
   <div class="table-scroll" role="region" aria-label="実践の整理" tabindex="0"><table><caption>まきの確認メモ（教材用）</caption><tbody><tr><th scope="row">O</th><td>好条件の想定</td></tr><tr><th scope="row">M</th><td>最も起こりやすい条件</td></tr><tr><th scope="row">P</th><td>不利な条件</td></tr><tr><th scope="row">評価</th><td>期待値は確約でない</td></tr></tbody></table></div>
   <p>例えば最可能値が同じ4日でも、OとPの差が広がれば標準偏差の近似は大きくなります。期待値だけではリスクの違いを伝えられないので、三つの値と仮定を一緒に示します。</p><h2>平均の意味を数式から理解する</h2>
 <p>最可能値が同じでも、悲観値が大きいほど期待値は長くなります。例えば別の演習でO=2、M=4、P=10なら、三角平均は16÷3≒5.33日、PERTの加重平均は28÷6≒4.67日です。見積りの差は、手法ごとの前提が異なることを示します。どの数字を採用するかは、見積りの根拠とリスクを確認して判断します。</p>
-<p>標準偏差を古典的PERTで近似する場合、本編は(6−2)÷6≒0.67日です。この数値は必ず4±0.67日の範囲に収まるという保証ではありません。見積りの分布や依存関係、資源制約が変われば全体の不確実性も変わります。各値にどの条件を想定したかを記録し、日程のリスクを分析する材料として使います。</p>
+<p>期待値が同じ二つの活動でも、担当者が挙げた悲観条件が異なると対策は異なります。外部承認の待ちなら期限と代替経路を確認し、未知技術なら試作を行います。見積りの更新では数値だけでなく、何が変化したかを記録します。</p>
 <h2>実際の仕事では？</h2>
   <p>システム改修の見積りで、正常に進んだ場合と未知の仕様が見つかった場合を技術者と話し合い、最可能値も設定します。単一の数字だけでなく不確実性の理由を報告します。</p>
   <p>社内システムの改修では、過去の類似機能を再利用できる場合、通常の実装が必要な場合、未知の仕様を調査する場合を分けて見積もると、関係者が数字の幅を理解できます。期待値だけを約束として扱わないことが大切です。</p>
@@ -81,17 +81,9 @@ CSSは blog/css/blogger-dialogue.css をBloggerのテーマ追加CSSに設定。
   <p><strong>PMP（2026年7月版ECO）：</strong>見積りの不確実性を把握し、日程とリスクの判断に活かす。</p>
   <p><strong>CAPM（2023年版ECO）：</strong>三点見積りの各値、PERTの期待値と標準偏差の計算を理解する。</p>
   <h2>理解度チェック</h2>
-  <div class="pmbok-quiz">
-    <p><strong>問題1：</strong>O=2、M=4、P=6のPERT期待値は？</p>
-    <ol type="A"><li>3日</li><li>4日</li><li>5日</li><li>6日</li></ol>
-    <details><summary>正解と解説を見る</summary><p><strong>正解：</strong>B</p><p>24÷6＝4日です。A・C・Dは計算結果と一致しません。</p></details>
-  </div>
-  <div class="pmbok-quiz">
-    <p><strong>問題2：</strong>同じ例の古典的PERT標準偏差は？</p>
-    <ol type="A"><li>0日</li><li>4日</li><li>約0.667日</li><li>2日</li></ol>
-    <details><summary>正解と解説を見る</summary><p><strong>正解：</strong>C</p><p>(6−2)÷6≒0.667日です。Aは不確実性なし、Bは範囲、Dは別の値です。</p></details>
-  </div>
-  <div class="pmbok-quiz"><p><strong>問題3（応用）：</strong>楽観2日、最可能5日、悲観14日。古典的PERTの期待値は？</p><ol type="A"><li>7日</li><li>6日</li><li>5日</li><li>9日</li></ol><details><summary>正解と解説を見る</summary><p><strong>正解：</strong>B</p><p>（2＋4×5＋14）÷6＝6日です。三角平均は7日。期待値は期限を保証しません。</p></details></div>
+  <div class="pmbok-quiz"><p><strong>問題1（基礎の適用）：</strong>O2、M5、P14日のPERT期待値は？</p><ol type="A"><li>7日</li><li>6日</li><li>5日</li><li>9日</li></ol><details><summary>正解と解説を見る</summary><p><strong>正解：</strong>B</p><p>（2＋4×5＋14）÷6＝6日です。</p></details></div>
+  <div class="pmbok-quiz"><p><strong>問題2（分析・比較）：</strong>O2、M4、P10日の三角平均とPERTは？</p><ol type="A"><li>約5.33日、約4.67日</li><li>約4.67日、約5.33日</li><li>両方4日</li><li>両方5.33日</li></ol><details><summary>正解と解説を見る</summary><p><strong>正解：</strong>A</p><p>三角平均は16÷3、PERTは28÷6です。</p></details></div>
+  <div class="pmbok-quiz"><p><strong>問題3（状況判断）：</strong>期待値は同じだがOとPの差が大きい活動。判断は？</p><ol type="A"><li>期待値が同じなのでリスクも同じ</li><li>標準偏差を必ず期限に加算</li><li>悲観値を除外して再計算</li><li>不確実性の原因を調べ対策と見積り更新を検討</li></ol><details><summary>正解と解説を見る</summary><p><strong>正解：</strong>D</p><p>幅と前提は不確実性を理解する手がかりです。</p></details></div>
 <h2>今回のまとめ</h2>
 <ul><li>楽観値O、最可能値M、悲観値Pを条件とともに整理する。</li><li>本編のPERT期待値は4日、古典的な標準偏差の近似値は約0.667日。</li><li>期待値は確約ではなく、リスクと依存関係を含めて計画に活用する。</li></ul>
   <p>次回は「人を増やせば早く終わりますか？」。スケジュール短縮を学びます。</p>

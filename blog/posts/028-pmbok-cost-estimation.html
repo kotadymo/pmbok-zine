@@ -7,7 +7,7 @@ Bloggerタイトル: 【PMBOK】救出にはいくら必要？｜コスト見積
 検索向け説明文: 馬木まきと支援AIがコスト見積りと財務を火星救出の仮想ケースで解説。
 ラベル: PMBOK, PMP, CAPM, コスト見積りと財務
 slug: 028-pmbok-cost-estimation
-ステータス: drafted（第4稿・公開前確認待ち）
+ステータス: drafted（第5稿・公開前確認待ち）
 アイキャッチ案: 管制室の馬木まきと支援AI、COST-01（見積）を題材にした横長16:9の独自イラスト。
 対応ECO: P-II-6,C1-2（編集上の対応、公式ECO照合）
 共通資料版: v1.1
@@ -71,7 +71,7 @@ CSSは blog/css/blogger-dialogue.css をBloggerのテーマ追加CSSに設定。
   <div class="table-scroll" role="region" aria-label="実践の整理" tabindex="0"><table><caption>まきの確認メモ（教材用）</caption><tbody><tr><th scope="row">見積り</th><td>数量・単価・前提</td></tr><tr><th scope="row">予算</th><td>承認された配賦</td></tr><tr><th scope="row">資金需要</th><td>支払時期</td></tr><tr><th scope="row">報告</th><td>実績・予測・予備</td></tr></tbody></table></div>
   <p>例えば共用試験環境の費用を按分する場合は、どの案件にどの程度割り当てるかを財務担当と合意しておきます。</p><p>費用を比較するときは税込・税抜、計上期間などの条件もそろえます。</p><h2>費用の範囲と発生時期をそろえる</h2>
 <p>例えば独立した例で機器の購入費8 CU、設定作業3 CU、受入試験2 CUなら、対象費用は合計13 CUです。購入費だけを他案の総費用と比較すると、条件がそろいません。直接費と間接費、固定費と変動費は別の分類軸であり、同じ費用が複数の性質を持つことがあります。計測の対象と組織の配賦方法を確認します。</p>
-<p>資金需要を考えるときにはいつ費用が発生し、いつ支払うかも重要です。契約の前払い、検収後払い、月ごとの人件費などでは必要時期が違います。本編Cの15 CUには具体的な支払条件を設定していないため、推測で確定しません。投資評価では将来の便益と費用を比較しますが、必須品質や安全の条件を金銭評価だけで取り除くことはできません。</p>
+<p>費用見積りを予算にまとめる前に、対象範囲と重複を確認します。例えば購入費に設定作業が含まれる契約なら、社内の設定見積りをそのまま足すと二重計上になる可能性があります。契約の対象と社内作業の境界を確認したうえで資金の必要時期も調べます。</p>
 <h2>実際の仕事では？</h2>
   <p>社内システム導入では、開発費に加えて移行、検証、教育、ライセンスなどを見積もります。見積りから漏れた作業があれば、安い見積りに見えても実際には予算超過を招きます。運用費も投資評価の際に別途把握します。</p>
   <p>例えば社内システムの見積りが別の会社より安い場合、開発だけなのか、データ移行、試験、教育、ライセンスも含むのかを確認してから比較します。</p>
@@ -80,17 +80,9 @@ CSSは blog/css/blogger-dialogue.css をBloggerのテーマ追加CSSに設定。
   <p><strong>PMP（2026年7月版ECO）：</strong>費用の根拠と制約を把握し、価値・日程・リスクとの整合性を評価する。</p>
   <p><strong>CAPM（2023年版ECO）：</strong>見積り技法と費用分類、作業費の積上げを理解する。</p>
   <h2>理解度チェック</h2>
-  <div class="pmbok-quiz">
-    <p><strong>問題1：</strong>本ケースの作業費合計は？</p>
-    <ol type="A"><li>90 CU</li><li>100 CU</li><li>105 CU</li><li>115 CU</li></ol>
-    <details><summary>正解と解説を見る</summary><p><strong>正解：</strong>B</p><p>Aは積算不足、Cは次回の予備費込み基準、Dは資金上限です。Bが正解です。</p></details>
-  </div>
-  <div class="pmbok-quiz">
-    <p><strong>問題2：</strong>案件専用の定額ライセンスはどの分類になり得る？</p>
-    <ol type="A"><li>直接費かつ固定費</li><li>必ず間接費</li><li>必ず変動費</li><li>費用ではない</li></ol>
-    <details><summary>正解と解説を見る</summary><p><strong>正解：</strong>A</p><p>Aは対象案件に帰属し定額という条件に合います。B・Cは分類を固定的に誤認し、Dは誤りです。</p></details>
-  </div>
-  <div class="pmbok-quiz"><p><strong>問題3（応用）：</strong>類似案件の費用は分かるが今回だけ新しい試験が必要。見積りは？</p><ol type="A"><li>類似案件と同額に固定</li><li>新しい試験を除外</li><li>類推の差分を確認し試験を積み上げる</li><li>上限を見積額とする</li></ol><details><summary>正解と解説を見る</summary><p><strong>正解：</strong>C</p><p>前提の違う項目を補正し、根拠と不確実性を記録します。</p></details></div>
+  <div class="pmbok-quiz"><p><strong>問題1（基礎の適用）：</strong>購入8、設定3、受入試験2 CUが重複なし。合計は？</p><ol type="A"><li>13 CU</li><li>11 CU</li><li>10 CU</li><li>8 CU</li></ol><details><summary>正解と解説を見る</summary><p><strong>正解：</strong>A</p><p>対象費用を合計します。</p></details></div>
+  <div class="pmbok-quiz"><p><strong>問題2（分析・比較）：</strong>現在100 CU支出、1年後110 CU受取、割引率5％。NPVは？</p><ol type="A"><li>10 CU</li><li>約5.24 CU</li><li>約104.76 CU</li><li>約4.76 CU</li></ol><details><summary>正解と解説を見る</summary><p><strong>正解：</strong>D</p><p>110÷1.05−100です。</p></details></div>
+  <div class="pmbok-quiz"><p><strong>問題3（状況判断）：</strong>類似案件の費用を使うが今回は検証条件が厳しい。対応は？</p><ol type="A"><li>類似案件の費用をそのまま採用</li><li>予算上限を見積りに置換</li><li>差分を補正し不確実な検証費を個別見積り</li><li>検証費を予備に全額移す</li></ol><details><summary>正解と解説を見る</summary><p><strong>正解：</strong>C</p><p>類推の適用条件を確認し見積り根拠を残します。</p></details></div>
 <h2>今回のまとめ</h2>
 <ul><li>直接費・間接費と固定費・変動費は異なる分類軸である。</li><li>本編の六つの作業費を合計すると100 CUになる。</li><li>見積りの範囲、支払時期、予備費、投資の価値を区別する。</li></ul>
   <p>次回は「予備のお金は自由に使えますか？」。予算とコスト基準を学びます。</p>
