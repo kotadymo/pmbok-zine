@@ -10,8 +10,8 @@ slug: 058-pmbok-integrated-change-control
 ステータス: drafted（第6稿・公開前確認待ち）
 アイキャッチ案: 管制室の馬木まきと支援AI、CR-01／B1を題材にした横長16:9の独自イラスト。
 対応ECO: P-III-3,P-II-9,C2-3,C4-5（編集上の対応、公式ECO照合）
-共通資料版: v1.1
-出典確認日: 2026-12-09（公式公開情報・ECO。原典本文の詳細照合は保留）
+共通資料版: v1.2
+出典確認日: 2026-12-09（PMI公式公開情報・ECO。PMBOK第8版原典本文の詳細照合は保留）
 有償原典との逐文照合は対象外。公開前に表示・画像・リンクを確認。
 CSSは blog/css/blogger-dialogue.css をBloggerのテーマ追加CSSに設定。
 吹き出しはITIL 5編のDOMを踏襲。画像URLは登録済みGitHub rawを試作用に採用、公開前にBlogger配信URLへ差替え可能。
@@ -51,16 +51,15 @@ CSSは blog/css/blogger-dialogue.css をBloggerのテーマ追加CSSに設定。
       <img class="dialogue-avatar" src="https://raw.githubusercontent.com/kotadymo/pmbok-zine/main/blog/assets/characters/ai-icon.png" alt="支援AIのアイコン" width="66" height="66" loading="lazy" decoding="async">
       <div class="dialogue-bubble"><p class="dialogue-message"><strong>支援AI：</strong>既発のDの遅れも消さず、実績と予測を別に報告します。</p></div></div>
 <div class="dialogue-line dialogue-line--maki"><img class="dialogue-avatar" src="https://raw.githubusercontent.com/kotadymo/pmbok-zine/main/blog/assets/characters/maki-icon.png" alt="馬木まきのアイコン" width="66" height="66" loading="lazy" decoding="async"><div class="dialogue-bubble"><p class="dialogue-message"><strong>馬木まき：</strong>B1を作ってもDの遅れは残りますね。旧基準と新基準、実績、予測を並べて説明します。</p></div></div>
-<div class="dialogue-line dialogue-line--ai"><img class="dialogue-avatar" src="https://raw.githubusercontent.com/kotadymo/pmbok-zine/main/blog/assets/characters/ai-icon.png" alt="支援AIのアイコン" width="66" height="66" loading="lazy" decoding="async"><div class="dialogue-bubble"><p class="dialogue-message"><strong>支援AI：</strong>それなら変更で増えた分と実行上の差異を区別できます。関連する試験証拠の更新も忘れずに。</p></div></div></div>
+<div class="dialogue-line dialogue-line--ai"><img class="dialogue-avatar" src="https://raw.githubusercontent.com/kotadymo/pmbok-zine/main/blog/assets/characters/ai-icon.png" alt="支援AIのアイコン" width="66" height="66" loading="lazy" decoding="async"><div class="dialogue-bubble"><p class="dialogue-message"><strong>支援AI：</strong>はい。今回はCR-01の承認とB1作成までです。RTMの実更新と証拠確認は059へ引き継ぎます。</p></div></div></div>
   <h2>統合変更管理とは？</h2>
   <p>統合変更管理（Integrated Change Control）は、変更要求を記録し、価値、範囲、日程、費用、品質、リスク、資源、契約などへの影響を評価して承認・却下・保留を決め、承認された変更を実施・追跡する考え方です。変更管理委員会（Change Control Board：CCB）を設ける組織もありますが、権限者や手続は組織と対象に応じて定めます。すべての細かな作業に同じ承認を要求する必要はありません。</p>
-  <h3>基本の考え方</h3>
-  <p>変更要求と承認結果、実施状況を区別します。承認された場合は影響を受ける基準、要求、試験、契約、関係者への通知を更新します。適応型ではバックログの順序や内容を継続的に調整できますが、予算や契約、必須条件など統制対象の変更は所定の権限に従います。承認済みの基準を変更しても過去の実績差異が消えるわけではありません。</p>
-  <h2>統合変更管理の役割</h2><p>統合変更管理（Integrated Change Control）は、変更の提案を受け付け、範囲、日程、費用、品質、資源、リスクなどへの影響を評価し、所定の権限者が判断する仕組みです。変更を拒否するためではなく、価値のある変更を適切な条件で実施するために行います。承認前の提案と承認済み変更を区別し、却下や保留も記録します。</p>
+  <h3>提案、決定、実施の状態を分ける</h3>
+  <p>変更要求の受付、影響評価、決定、実施確認は別の状態です。承認前の提案は基準を変更せず、決定後は承認された内容だけを反映します。適応型ではバックログを継続的に調整できますが、予算・契約・必須条件など統制対象の変更は所定の権限に従います。また、基準を変更しても過去の実績差異は消えません。</p>
 <h2>日程への純粋な変更影響</h2><p>B0ではEは4日、Fはその後2日で全体18日です。Eに2日を追加すると、他の基準上の条件が同じなら全体は20日になります。ただし現時点でDの作業は既に遅れているため、実際の終了見込みは別途計算します。基準を20日に変更したことは、日20に完了できると保証したことではありません。</p>
 <h2>費用の変更を計算する</h2><p>追加作業8 CUのうち5 CUはB0のコスト・ベースライン内にあったコンティンジェンシー予備から配賦します。残る3 CUは基準外のマネジメント予備から移す承認を得ます。作業BACは100＋8＝108 CU、コスト・ベースラインは105＋3＝108 CUです。マネジメント予備は10−3＝7 CUなので資金上限は108＋7＝115 CUのままです。既に基準に含まれていた5 CUをもう一度加えないようにします。</p>
-<h2>変更を実施した後の確認</h2><p>スポンサーがCR-01を承認したため、B1を作成します。まきはB0を保存し、変更理由、承認日、変更範囲、関連する要求と試験を記録します。変更が承認されても、追加作業が完了したとは言えません。次回は要求と試験の関係を更新し、その後の実行と確認を追跡します。</p>
-<figure style="padding:1em;border:1px solid currentColor;border-radius:8px;text-align:center"><figcaption>変更要求の判断と実施の流れ（予測型の例）</figcaption><div style="border:1px solid currentColor;padding:.5em;margin:.25em">変更要求の受付・記録</div><div>↓</div><div style="border:1px solid currentColor;padding:.5em;margin:.25em">影響分析：要求・日程・費用・品質・リスク</div><div>↓</div><div style="border:1px solid currentColor;padding:.5em;margin:.25em">権限者による審査：承認／却下／保留</div><div>↓ 承認された場合</div><div style="border:1px solid currentColor;padding:.5em;margin:.25em">関連基準・計画・要求を更新し実施</div><div>↓</div><div style="border:1px solid currentColor;padding:.5em;margin:.25em">検証・記録・関係者への通知</div><p>却下・保留も理由と状態を記録します。緊急時は事前に定めた経路に従います。</p></figure>
+<h2>CR-01の承認とB1作成</h2><p>スポンサーがCR-01を承認したため、まきはB0を保存してB1を作成します。変更理由、承認日、変更範囲、日程・費用の基準更新を記録します。ここまででは承認と基準更新が終わっただけで、追加作業や再検証が完了したことにはなりません。RTMの実更新と試験証拠の確認は059へ引き継ぎます。</p>
+<figure style="padding:1em;border:1px solid currentColor;border-radius:8px;text-align:center"><figcaption>変更要求の受付から実施後確認まで（予測型の例）</figcaption><div style="border:1px solid currentColor;padding:.5em;margin:.25em">受付時：変更要求を記録し影響を分析</div><div>↓</div><div style="border:1px solid currentColor;padding:.5em;margin:.25em">承認後：権限者が承認／却下／保留を決定し、承認時は基準を更新</div><div>↓</div><div style="border:1px solid currentColor;padding:.5em;margin:.25em">実施後：成果物・RTM・証拠を更新し検証</div><p>058ではB1作成まで、実施後のRTM更新と証拠確認は059で扱います。却下・保留も理由と状態を記録します。</p></figure>
 <h2>変更の承認と実績の差異を分ける</h2>
   <p>まきが作成した教材用の管理資料を、内容ごとに見てみましょう。</p>
   <div class="table-scroll" role="region" aria-label="CR-01／B1" tabindex="0">
@@ -69,10 +68,10 @@ CSSは blog/css/blogger-dialogue.css をBloggerのテーマ追加CSSに設定。
   <p>CR-01についてスポンサーが上記の変更と予備移管を承認したという架空設定でB1を作ります。5 CUはコスト・ベースライン内部の配賦変更、3 CUはマネジメント予備から基準への承認済み移管です。基準終了日20日はDの既発遅延を含む完成予測ではありません。残期間・費用を再見積りし、資金上限を超える懸念が残れば別の判断を求めます。</p>
   <h3>承認された変更と基準の履歴を管理する</h3>
   <p>変更の審査資料には採用案だけでなく、却下・延期・別の実施方法も含めます。例えば再検証の追加案について、必須の安全条件を維持できない案は候補外とし、利用可能な資源や費用、証拠を比較します。承認後は予備の配賦元と基準の更新範囲を記録し、別の変更が同じ予備を重複使用しないようにします。</p>
-  <div class="table-scroll" role="region" aria-label="実践の整理" tabindex="0"><table><caption>まきの確認メモ（教材用）</caption><tbody><tr><th scope="row">受付</th><td>CR-01、未承認</td></tr><tr><th scope="row">影響分析</th><td>Eに2日・8 CU</td></tr><tr><th scope="row">決定</th><td>スポンサー承認</td></tr><tr><th scope="row">実施</th><td>B1・RTM更新</td></tr><tr><th scope="row">確認</th><td>試験結果と変更履歴</td></tr></tbody></table></div>
-  <h2>基準内の配賦と基準外の移管を区別する</h2>
-<p>変更後に試験担当が旧版の受入基準で試験しないよう、まきは変更番号と要求・試験ケースの版を対応付けます。承認された金額を支払えることと、新しい成果物が受入条件を満たすことは別の確認です。変更を完了扱いにする前に、実装、証拠、通知のすべてを確認します。</p>
-<p>日程も同様に、承認した変更の純粋な影響としてEの期間を4日から6日にし、基準完了を日18から日20へ更新します。Dの既発遅延は別に予測へ反映し、承認済み基準と区別します。変更の受付、影響分析、承認、実施、証拠の確認、関係者への周知を一つの流れとして管理し、以前のB0も残します。</p>
+  <div class="table-scroll" role="region" aria-label="実践の整理" tabindex="0"><table><caption>まきの確認メモ（受付・承認後・実施後）</caption><thead><tr><th scope="col">時点</th><th scope="col">確認内容と状態</th></tr></thead><tbody><tr><th scope="row">受付時</th><td>CR-01を記録し、E＋2日・＋8 CUを分析。未承認でB0は変更しない。</td></tr><tr><th scope="row">承認後（058）</th><td>スポンサーがCR-01と予備移管を承認。B0を保存し、B1（日20・BAC108 CU）を作成。</td></tr><tr><th scope="row">実施後（059へ）</th><td>RTMを実更新し、再検証T-02Rと証拠・変更履歴を確認。058時点では未実施。</td></tr></tbody></table></div>
+  <h2>基準更新と完了確認を分ける</h2>
+<p>承認は変更作業の開始条件を整える判断であり、成果物が受入条件を満たした証拠ではありません。058ではB1と変更履歴を作成し、関連する要求・試験の更新候補を059へ引き継ぎます。</p>
+<p>日程も同様に、承認した変更の純粋な影響としてEの期間を4日から6日にし、基準完了を日18から日20へ更新します。Dの既発遅延は別に予測へ反映し、承認済み基準と区別します。以前のB0は変更履歴として保持します。</p>
 <h2>実際の仕事では？</h2>
   <p>社内システムで追加のセキュリティ確認が必要になった場合、作業範囲、費用、納期、契約への影響を整理して承認を受けます。承認結果を試験担当や利用者へ共有し、旧基準と履歴を保管します。</p>
   <p>実務でも、追加費用を認めること、基準を変更すること、最新見込みを承認することは同じとは限りません。変更の内容と権限を明確にして記録します。</p>
@@ -81,8 +80,8 @@ CSSは blog/css/blogger-dialogue.css をBloggerのテーマ追加CSSに設定。
   <p><strong>PMP（2026年7月版ECO）：</strong>変更の価値と影響を統合的に評価し、適切な承認と周知を行う。</p>
   <p><strong>CAPM（2023年版ECO）：</strong>変更要求・承認・実施・基準更新の関係を理解する。</p>
   <h2>理解度チェック</h2>
-  <div class="pmbok-quiz"><p><strong>問題1（基礎の適用）：</strong>独立例で、変更前の作業BAC80 CU、基準内予備6 CU、基準外予備9 CU。追加作業10 CUに基準内予備4 CU・基準外予備6 CUを正式配賦する。変更後の作業BAC、全体基準、残管理予備は？</p><ol type="A"><li>90、96、3 CU</li><li>90、90、9 CU</li><li>84、92、5 CU</li><li>90、92、3 CU</li></ol><details><summary>正解と解説を見る</summary><p><strong>正解：</strong>D</p><p>作業BACは80＋10＝90、基準内予備は6−4＝2、基準は92。管理予備は9−6＝3 CUで資金上限95 CUは変わりません。本編B1とは別の演習です。</p></details></div>
-  <div class="pmbok-quiz"><p><strong>問題2（分析・比較）：</strong>B0は最長経路A→B→D→E→Fで日18に終了する計画である。Eの期間を4日から6日に延長する変更が承認され、さらにクリティカルなDには既発の2日遅延がある。他条件は不変のとき、承認後の基準完了日と最新完了予測日は？</p><ol type="A"><li>日22、日22</li><li>日18、日20</li><li>日20、日22</li><li>日20、日20</li></ol><details><summary>正解と解説を見る</summary><p><strong>正解：</strong>C</p><p>承認変更の純粋な影響2日と実行上の遅延2日を分離します。</p></details></div>
+  <div class="pmbok-quiz"><p><strong>問題1（基礎）：</strong>変更要求を受け付けた直後で、まだ承認権者の判断がない。最初に行うべき対応はどれですか。</p><ol type="A"><li>新しい基準日へ予定表を書き換える</li><li>変更要求を記録し、範囲・日程・費用・品質・リスクへの影響を評価する</li><li>承認権者の判断を待たず追加作業を完了させる</li><li>影響分析を省き、以前の基準を破棄する</li></ol><details><summary>正解と解説を見る</summary><p><strong>正解：</strong>B</p><p>受付時点では提案であり、まず記録と影響評価を行います。基準変更や実施は、所定の権限者による決定後に進めます。</p></details></div>
+  <div class="pmbok-quiz"><p><strong>問題2（計算）：</strong>B0は最長経路A→B→D→E→Fで日18に終了する計画である。Eの期間を4日から6日に延長する変更が承認され、さらにクリティカルなDには既発の2日遅延がある。他条件は不変のとき、承認後の基準完了日と最新完了予測日は？</p><ol type="A"><li>日22、日22</li><li>日18、日20</li><li>日20、日22</li><li>日20、日20</li></ol><details><summary>正解と解説を見る</summary><p><strong>正解：</strong>C</p><p>承認変更の純粋な影響2日と実行上の遅延2日を分離するため、基準は18＋2＝20日、予測は20＋2＝22日です。</p></details></div>
   <div class="pmbok-quiz"><p><strong>問題3（状況判断）：</strong>CR-01で追加8 CUと基準日2日の延長が承認された。Dには既発の2日遅延がある。スポンサーから新しい完了日と予算を報告するよう求められた。適切な報告は？</p><ol type="A"><li>変更承認を理由にB1の日程基準を日22へ更新し、遅延差異を解消する</li><li>承認後のB1は日20・作業BAC108 CU。既発遅延を別に反映した日22の予測と最新費用見込みを示す</li><li>既発の遅延は承認対象外なので最新予測から除外し、日20を完了見込みとする</li><li>B0の日18・作業BAC100 CUを維持し、追加分は基準外の実績だけに計上する</li></ol><details><summary>正解と解説を見る</summary><p><strong>正解：</strong>B</p><p>承認済みの変更は基準に反映し、実行上の遅延は予測に反映します。承認していない既発差異を基準に吸収したり、予測から消したりしません。</p></details></div>
 <h2>今回のまとめ</h2>
 <ul><li>変更の価値・影響・実現可能性を評価し、所定の権限者へ判断を求める。</li><li>承認済みCR-01で基準は日20・108 CUとなり、資金上限115 CUは維持する。</li><li>旧基準B0と実績を保存し、最新予測は基準とは別に更新する。</li></ul>
@@ -92,7 +91,7 @@ CSSは blog/css/blogger-dialogue.css をBloggerのテーマ追加CSSに設定。
     <h3>参考資料</h3>
     <p>学習範囲の参考資料：<a href="https://www.pmi.org/-/media/pmi/documents/public/pdf/certifications/new-pmp-examination-content-outline-2026.pdf">PMP ECO 2026</a>、<a href="https://www.pmi.org/-/media/pmi/documents/public/pdf/certifications/capm-exam-content-outline-english.pdf">CAPM ECO 2023</a>（P-III-3,P-II-9,C2-3,C4-5、P=PMP、C=CAPM）。<a href="https://www.20thcenturystudios.com/movies/the-martian">映画公式紹介</a>。PMBOK第8版のプロセス詳細は原典を参照してください。</p>
     <ul><li><a href="https://www.pmi.org/standards/pmbok" target="_blank" rel="noopener noreferrer">PMI：PMBOK Guide</a></li><li><a href="https://www.pmi.org/certifications/project-management-pmp/new-exam" target="_blank" rel="noopener noreferrer">PMI：PMP試験</a></li><li><a href="https://www.pmi.org/certifications/certified-associate-capm" target="_blank" rel="noopener noreferrer">PMI：CAPM試験</a></li></ul>
-    <p>参照先は上記PMI公式資料。具体的な用語・ECO詳細は公開前に原典と照合し確認日を記録する。</p>
+    <p>出典状態：PMIの公式公開情報・ECOを参照。PMBOK第8版原典本文の詳細照合は保留し、有償原典との逐文照合は行っていません。確認日：2026-12-09。</p>
     <p><small>本記事は非公式の学習記事です。映画の権利者およびPMIによる公認・監修を受けたものではありません。</small></p>
   </aside>
 </article>

@@ -10,7 +10,7 @@ slug: 024-pmbok-duration-estimation
 ステータス: drafted（第6稿・公開前確認待ち）
 アイキャッチ案: 管制室の馬木まきと支援AI、EST-01を題材にした横長16:9の独自イラスト。
 対応ECO: P-II-1,P-II-8,C1-2（編集上の対応、公式ECO照合）
-共通資料版: v1.1
+共通資料版: v1.2
 出典確認日: 2026-12-09（公式公開情報・ECO。原典本文の詳細照合は保留）
 有償原典との逐文照合は対象外。公開前に表示・画像・リンクを確認。
 CSSは blog/css/blogger-dialogue.css をBloggerのテーマ追加CSSに設定。
@@ -24,17 +24,17 @@ CSSは blog/css/blogger-dialogue.css をBloggerのテーマ追加CSSに設定。
   
   
   <p><strong>映画との接点：</strong>火星での作業も設備や人員、環境によって期間が変わります。以下は本連載の架空事例です。</p>
-<h2>物語：同じ4日という見積りでも根拠が違う</h2>
-<p>技術班から試作・構築は4日という回答が届きました。まきは数字を入力しかけましたが、別の担当者は「前の案件なら4日でしたが、今回はデータ連携が違います」と話します。さらに二人で作業する予定でも、二人とも別案件を兼務しています。見積りの数字をそのまま予定表に入れてよいのか迷ったまきは、何を基に4日と考えたのかを聞くことにしました。</p>
-<p>同じ「四日」という回答でも、一人は四日間専念するつもりで、もう一人は兼務しながら四日で終えるつもりでした。まきは作業時間とカレンダー上の日数の違いを聞かずに、数字だけを並べていたことに気づきます。</p>
+<h2>物語：暫定の4日には、どんな根拠があるのか</h2>
+<p>前回のクリティカルパス計算で、試作・構築を表す活動Dは4日として扱っていました。これは今回の担当者と稼働条件を確定した正式見積りではなく、前の記事から引き継いだ暫定値です。担当予定の二人は別案件も持っており、技術者からは「前の案件では4日だったが、今回はデータ連携が違う」と説明がありました。</p>
+<p>まきは4日という数字をそのまま再利用すると、前回の計算を守るために都合のよい前提を置いたことになると気づきました。そこで、活動Dの作業量、担当者がこの案件に使える時間、並行できる範囲を分けて確認し、更新が必要ならPMへ根拠とともに報告することにします。</p>
   <div class="dialogue" role="group" aria-label="馬木まきと管制室の支援AIの会話">
     <div class="dialogue-line dialogue-line--maki">
       <img class="dialogue-avatar" src="https://raw.githubusercontent.com/kotadymo/pmbok-zine/main/blog/assets/characters/maki-icon.png" alt="馬木まきのアイコン" width="66" height="66" loading="lazy" decoding="async">
-      <div class="dialogue-bubble"><p class="dialogue-message"><strong>馬木まき：</strong>8人日なら、二人で作業すれば絶対4日ですね？</p></div>
+      <div class="dialogue-bubble"><p class="dialogue-message"><strong>馬木まき：</strong>別演習の8人日なら、二人で完全に分担して毎日全時間使えれば4日ですね？</p></div>
     </div>
     <div class="dialogue-line dialogue-line--ai">
       <img class="dialogue-avatar" src="https://raw.githubusercontent.com/kotadymo/pmbok-zine/main/blog/assets/characters/ai-icon.png" alt="支援AIのアイコン" width="66" height="66" loading="lazy" decoding="async">
-      <div class="dialogue-bubble"><p class="dialogue-message"><strong>支援AI：</strong>並行できる作業か、担当者が全時間使えるかを確認しましょう。</p></div>
+      <div class="dialogue-bubble"><p class="dialogue-message"><strong>支援AI：</strong>その条件なら4日です。ただし活動Dとは別の演習で、兼務なら各人の実稼働日数で再計算します。</p></div>
     </div>
     <div class="dialogue-line dialogue-line--maki">
       <img class="dialogue-avatar" src="https://raw.githubusercontent.com/kotadymo/pmbok-zine/main/blog/assets/characters/maki-icon.png" alt="馬木まきのアイコン" width="66" height="66" loading="lazy" decoding="async">
@@ -54,25 +54,23 @@ CSSは blog/css/blogger-dialogue.css をBloggerのテーマ追加CSSに設定。
 <div class="dialogue-line dialogue-line--maki"><img class="dialogue-avatar" src="https://raw.githubusercontent.com/kotadymo/pmbok-zine/main/blog/assets/characters/maki-icon.png" alt="馬木まきのアイコン" width="66" height="66" loading="lazy" decoding="async"><div class="dialogue-bubble"><p class="dialogue-message"><strong>馬木まき：</strong>専門家が二人いても、二人とも毎日8時間使えるとは限りませんね。稼働表を見てから期間を計算します。</p></div></div>
 <div class="dialogue-line dialogue-line--ai"><img class="dialogue-avatar" src="https://raw.githubusercontent.com/kotadymo/pmbok-zine/main/blog/assets/characters/ai-icon.png" alt="支援AIのアイコン" width="66" height="66" loading="lazy" decoding="async"><div class="dialogue-bubble"><p class="dialogue-message"><strong>支援AI：</strong>引継ぎや作業の分割可能性も確認してください。工数と期間は別の値です。</p></div></div></div>
   <h2>期間・工数見積りとは？</h2>
-  <p>工数（Effort）は作業に必要な労働量で、人時・人日などで表します。期間（Duration）は開始から終了までの時間です。8人日の作業を二人が完全に並行し、各人が毎日1人日働けるなら4日ですが、依存関係や待機、習熟、調整負荷があれば一致しません。資源の稼働率やカレンダーも確認します。</p>
-  <h3>基本の考え方</h3>
-  <p>類推見積り（Analogous Estimating）は過去の類似案件を参考にし、パラメトリック見積り（Parametric Estimating）は数量と単位当たりの実績値などの関係を使います。ボトムアップ見積り（Bottom-up Estimating）は細分化した要素を積み上げます。専門家判断は経験を活用しますが、根拠と偏りに注意します。精度はデータと前提に依存し、見積りと約束を区別します。</p>
-  <h2>工数と期間を混同しない</h2><p>工数は仕事に必要な労力で、人時や人日などで表します。期間は開始から終了までにかかる時間です。別の演習として、4人日の仕事を一人が毎日1人日ずつ行えば4日かかります。二人が作業を完全に分担でき、毎日二人分の稼働を確保できるなら2日になるかもしれません。しかし同じ環境を使う、先に設計が必要、引継ぎが発生するといった条件があれば単純には半分になりません。稼働率や休日、必要な技能を確認します。</p>
+  <p>工数（Effort）は作業に必要な労働量で、人時・人日などで表します。期間（Duration）は開始から終了までの時間です。工数を人数で割った値は、作業を並行でき、各人が予定した全時間を使え、待ち時間がない場合にだけ期間の単純な目安になります。精度はデータと前提に依存するため、見積りと約束は区別します。</p>
+  <h2>兼務条件を期間へ反映する</h2><p>別演習の8人日を、完全に分担できる二人が専任で進める場合は、1人1日あたり1人日として8÷2＝4日です。一方、一人が1日0.5人日、もう一人が1日0.3人日だけ案件に使えるなら、同条件では1日合計0.8人日で、8÷0.8＝10日が目安です。この計算は作業の独立性や引継ぎを考慮しておらず、活動Dの4日を導いた計算でもありません。実際の期間は休日、依存関係、必要な技能も確認して決めます。</p>
 <h2>類推見積りとパラメトリック見積り</h2><p>類推見積り（Analogous Estimating）は、過去の似た案件の実績を参考にして今回の違いを調整する方法です。初期段階で細部が分からない場合に便利ですが、過去の条件と違う点を見落とすと誤差が生じます。パラメトリック見積り（Parametric Estimating）は数量と単位当たりの工数などの関係を使います。例えば模擬項目10件に1件当たり0.2人日の確認工数を掛けると2人日です。ただし難しい項目も簡単な項目も同じ工数という仮定が妥当か確認します。</p>
 <h2>ボトムアップ見積りと専門家判断</h2><p>ボトムアップ見積り（Bottom-up Estimating）は、分解した仕事ごとに見積り、それらを集計します。設計、実装、確認を分ければ、何を含むか確認しやすくなります。ただし同じ作業を重複して数えないようにします。専門家判断は、知識と経験を持つ人の判断を活用する方法です。専門家の意見も前提や根拠を確認し、異なる専門家の見積りに差があれば理由を調べます。これらの方法は組み合わせることもできます。</p>
 <h2>見積りの更新とローリングウェーブ</h2><p>まだ詳細が分からない遠い作業を粗く計画し、近い仕事を具体化するローリングウェーブ計画は、不確実性を扱う一つの方法です。新しい情報を得たら見積りを更新しますが、承認済み基準を無断で変えるわけではありません。まきは見積りの対象、使用した実績、仮定、単位、含まない作業、確認日を記録してPMに渡します。</p>
 <h2>工数と稼働条件から期間を見積もる</h2>
   <p>まきが作成した教材用の管理資料を、内容ごとに見てみましょう。</p>
   <div class="table-scroll" role="region" aria-label="EST-01" tabindex="0">
-    <table><caption>EST-01（架空）</caption><thead><tr><th scope="col">項目</th><th scope="col">内容</th></tr></thead><tbody><tr><th scope="row">類推</th><td>類似した支援画面の実績を調整</td></tr><tr><th scope="row">パラメトリック</th><td>模擬項目10件×確認0.2人日＝2人日（別例）</td></tr><tr><th scope="row">ボトムアップ</th><td>設計・実装・確認の工数を積算</td></tr><tr><th scope="row">専門家判断</th><td>技術者が前提と不確実性を説明</td></tr><tr><th scope="row">教材計画</th><td>活動Dは4日を暫定採用</td></tr></tbody></table>
+    <table><caption>EST-01（架空）</caption><thead><tr><th scope="col">項目</th><th scope="col">内容</th></tr></thead><tbody><tr><th scope="row">類推</th><td>類似した支援画面の実績を調整</td></tr><tr><th scope="row">パラメトリック</th><td>模擬項目10件×確認0.2人日＝2人日（別例）</td></tr><tr><th scope="row">ボトムアップ</th><td>設計・実装・確認の工数を積算</td></tr><tr><th scope="row">専門家判断</th><td>技術者が前提と不確実性を説明</td></tr><tr><th scope="row">教材計画</th><td>活動Dは前記事から4日を暫定で引継ぎ</td></tr></tbody></table>
   </div>
-  <p>EST-01は見積りの根拠メモです。10件の確認工数例は期間Dの正式な計算ではありません。活動A〜Fの既存期間は維持し、次回はDについて三点見積りを行います。</p>
+  <p>EST-01は見積りの根拠メモです。活動Dの4日は前記事のクリティカルパス計算で置いた暫定値で、今回の10件・2人日、8人日、80人時などの例から求めた値ではありません。活動A〜Fの既存期間は維持し、次回はDについて三点見積りを行います。</p>
   <h3>見積りの前提を確認して更新する</h3>
-  <p>見積りの精度は要求の明確さ、過去データの適合性、実施者の経験、利用可能な資源によって変わります。例えば同じ10項目でも難易度が異なるなら、単純に同じ単価を掛けると誤差が大きくなります。見積りの根拠（Basis of Estimates）には参照した実績、単位、前提、範囲、信頼性、除外事項を記録します。ローリングウェーブ計画では近い作業を詳しく、遠い作業を粗く計画し、新しい情報に応じて具体化します。予測型でも不確実性が消えるわけではありません。見積り変更と承認済み基準の変更を区別します。</p>
+  <p>活動Dでは、参照した実績が今回の構成に合うか、担当者が使える日次の時間、設計と実装を並行できるか、テスト待ちを含むかを確認します。見積りの根拠（Basis of Estimates）にはこれらの実績、単位、前提、範囲、信頼性、除外事項を記録します。同じ見積り値でも前提が違えば比較できないため、前回の4日は検討済みの真実ではなく、検証して更新する入力として扱います。</p>
   <div class="table-scroll" role="region" aria-label="実践の整理" tabindex="0"><table><caption>まきの確認メモ（教材用）</caption><tbody><tr><th scope="row">実績データ</th><td>類似性を確認</td></tr><tr><th scope="row">積算</th><td>粒度と重複</td></tr><tr><th scope="row">期間</th><td>並行可能性と稼働率</td></tr><tr><th scope="row">更新</th><td>根拠と前提を保存</td></tr></tbody></table></div>
   <p>見積りには確認作業や手戻りを含むかを明示します。例えば1件当たり0.2人日という値が単純な確認だけを対象にするなら、データ調査や修正の工数は別に見積もる必要があります。単位が同じでも対象が異なる見積りをそのまま比較してはいけません。</p><h2>見積りの根拠を再現できる形にする</h2>
 <p>独立例として、24人時の実装が終わってから別担当による2日のレビューが必要だとします。実装担当が一日6時間働ける場合、実装は4日ですが、レビューを並行できなければ全体は6日です。作業工数と待ち・レビュー期間を別に扱うと日程の見落としを防げます。</p>
-<p>類推見積りなら過去案件と今回の違い、パラメトリック見積りなら単位当たりの工数と数量の関係、ボトムアップ見積りなら作業内訳と重複の有無を説明します。専門家判断は他の手法にも組み合わせられます。情報が不足している段階では幅のある見積りを示し、いつ根拠が増えて更新できるかを記録します。数字が変わっても、それだけで承認済み基準を書き換えることにはなりません。</p>
+<p>根拠メモには、採用した手法の名前だけでなく、使った実績、数量、適用条件、除外事項を記録します。活動Dなら兼務率や分割可能性を追える状態にし、更新時にどの前提が変わったかをPMが検証できるようにします。数字が変わっても、それだけで承認済み基準を書き換えることにはなりません。</p>
 <h2>実際の仕事では？</h2>
   <p>過去の社内システム改修で1画面平均2人日だったとき、画面数を掛けた値は初期見積りに使えます。ただし難易度やデータ連携が異なれば調整し、実績が増えるにつれて見直します。</p>
   <p>例えば画面数だけで見積もると、外部連携や試験の違いを見落とす場合があります。見積りに含む仕事を明確にし、実績が得られたら当初の仮定との差を確認します。</p>

@@ -64,12 +64,12 @@ CSSは blog/css/blogger-dialogue.css をBloggerのテーマ追加CSSに設定。
 <h2>管制員の困りごとから解決策を比較する</h2>
   <p>まきが作成した教材用の管理資料を、内容ごとに見てみましょう。</p>
   <div class="table-scroll" role="region" aria-label="NEED-01" tabindex="0">
-    <table><caption>NEED-01（架空）</caption><thead><tr><th scope="col">項目</th><th scope="col">内容</th></tr></thead><tbody><tr><th scope="row">現状</th><td>情報が分散し検索に手間がかかる</td></tr><tr><th scope="row">ニーズ</th><td>必要な状況情報を確認できること</td></tr><tr><th scope="row">将来像</th><td>模擬必須項目を一覧で確認できる</td></tr><tr><th scope="row">解決策候補</th><td>既存画面改善または新規画面</td></tr><tr><th scope="row">確認</th><td>利用者と要求・受入条件を合意</td></tr></tbody></table>
+    <table><caption>NEED-01（架空）</caption><thead><tr><th scope="col">項目</th><th scope="col">内容</th></tr></thead><tbody><tr><th scope="row">現状</th><td>情報が分散し検索に手間がかかる</td></tr><tr><th scope="row">ニーズ</th><td>必要な状況情報を確認できること</td></tr><tr><th scope="row">将来像</th><td>利用者が必要な状況情報を一つの一覧で、漏れなく確認できる</td></tr><tr><th scope="row">解決策候補</th><td>既存画面改善または新規画面</td></tr><tr><th scope="row">確認</th><td>利用者とニーズを確認し、権限者が提案を承認する</td></tr></tbody></table>
   </div>
-  <p>NEED-01は要求確定前の分析メモです。具体的な表示項目は次の聞き取りを経てREQ-01として定義します。まきはBAと協力し、機能の選定より先に問題を明確にします。</p>
-  <h3>ニーズを確かめるための役割分担</h3>
-  <p>業務プロセスオーナー（Process Owner）は業務全体の成果と改善に責任を持つ役割、プロセスマネジャー（Process Manager）は日常の業務プロセスの管理を担う役割として区別できます。プロダクトマネジャーは製品の方向性や市場・利用者の価値、プロダクトオーナー（PO）はスクラムで製品価値とバックログに責任を持ちます。実際の分担は組織によって異なります。BAは各役割の期待を結び付けます。まきは画面追加の要望に対して、まず業務上の情報探索の問題を聞き、既存資料の改善と新規画面という選択肢を比較します。</p>
-  <div class="table-scroll" role="region" aria-label="実践の整理" tabindex="0"><table><caption>まきの確認メモ（教材用）</caption><tbody><tr><th scope="row">業務責任</th><td>プロセスオーナー</td></tr><tr><th scope="row">日常管理</th><td>プロセスマネジャー</td></tr><tr><th scope="row">製品戦略</th><td>プロダクトマネジャー</td></tr><tr><th scope="row">バックログ</th><td>PO</td></tr><tr><th scope="row">ニーズ分析</th><td>BA</td></tr></tbody></table></div>
+  <p>NEED-01は要求確定前の分析メモです。具体的な表示項目は次の聞き取りを経てREQ-01として定義します。まきは機能の選定より先にニーズの確認を支援し、支援AIは調査結果や候補案の比較を支援します。</p>
+  <h3>NEED-01を進める役割分担</h3>
+  <p>ニーズの確認、解決策の提案、提案の承認は、それぞれ担当する人の権限を区別します。まきは利用者の話を整理し、支援AIは分析と比較案の提示を支援しますが、どちらもNEED-01を単独で承認しません。</p>
+  <div class="table-scroll" role="region" aria-label="NEED-01の役割分担" tabindex="0"><table><caption>NEED-01の確認から承認まで</caption><tbody><tr><th scope="row">ニーズ確認</th><td>利用者が困りごとと望ましい状態を説明し、まきが内容の確認を支援する</td></tr><tr><th scope="row">提案</th><td>まきが確認結果をまとめ、支援AIが選択肢の分析・提案を支援する</td></tr><tr><th scope="row">承認</th><td>権限者がニーズとの整合性、効果、実現可能性を確認して提案を承認する</td></tr></tbody></table></div>
   <h2>ニーズを聞き間違えないための具体例</h2><p>例えば別の演習として、利用者が「情報を探す時間が長い」と答えたとします。まきはその言葉をすぐに「検索機能の追加」と記録するのではなく、どんな情報が必要で、今はどの資料を見ているのかを確かめます。仮に必要な情報が一つの資料に集まっているのに、資料名が分かりにくいだけなら、資料の分類や命名規則を見直す案もあります。改善の効果は同じような探索課題で確認し、情報を発見できた割合やかかった時間を記録します。機能の数を成果とするのではなく、仕事の変化を観察します。</p>
 <h2>解決策を選ぶ前に、原因を切り分けよう</h2>
 <p>例えば検索結果が古い場合、検索機能の性能を上げても、元の情報が更新されなければ問題は残ります。更新責任を定める案、分類を改善する案、画面を改修する案では、対象となる問題が異なります。BAは利用者の発言を根拠に仮説を立て、実際の記録や作業を確認して、原因を区別します。</p>

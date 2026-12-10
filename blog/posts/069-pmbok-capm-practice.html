@@ -19,73 +19,87 @@ CSSは blog/css/blogger-dialogue.css をBloggerのテーマ追加CSSに設定。
 -->
 <article class="pmbok-series-article">
   <!-- アイキャッチ挿入位置 -->
-  <p>似た用語の違いを説明できるでしょうか。CAPMの四つの領域を、これまでの火星救出の事例や計算を使って振り返ります。</p>
-  <p class="pmbok-note"><small>映画『オデッセイ』の内容に触れます。馬木まきと支援AIの会話および管理資料は教材用の架空設定です。</small></p>
-  
-  
-  <h2>物語：まき、資料の名前と役割を説明する</h2>
-<p class="pmbok-note"><strong>映画との接点：</strong>救出準備を支える基礎知識は、用語だけでなく実際の使い方を理解して初めて役立ちます。以下は本連載の架空事例です。</p><p>支援AIが憲章、WBS、日程表、リスク登録簿、バックログ、要求トレーサビリティ表を並べました。まきはどれも見覚えがあります。しかし何のための資料か聞かれると、似たものを混同してしまいます。そこで、今まで経験した場面を使って一つずつ説明します。</p>
-<p>まきは用語のカードを並べながら、似た言葉の違いを説明できるかAIに確かめてもらいました。名前は覚えていても、どの場面で使うのか分からない用語があります。計算式も、数字の意味を理解していなければ使い分けられません。</p>
+  <p>CAPMの四領域を一つの火星救出ケースで使い分けられるでしょうか。今回は、分類、EVM、アジャイル、ビジネスアナリシスの追跡を一続きの演習として振り返ります。</p>
+  <p class="pmbok-note"><small>映画『オデッセイ』の内容に触れます。馬木まきと支援AIの会話、通信端末の数値と管理資料は教材用の架空設定です。</small></p>
+
+  <h2>物語：一つの事案を四領域で見る</h2>
+  <p class="pmbok-note"><strong>映画との接点：</strong>地球と火星を結ぶ通信の重要性を教材上の入口とし、以下の演習は本連載独自の設定です。</p>
+  <p>救出船との連絡を支える「通信端末A」の改修案件で、着信確認の遅れが報告されました。作業は小さな単位に分割されており、利用者の要求、全体費用、毎日の変更、試験結果が同時に動いています。まきは四種類の資料を別々に眺めるのをやめ、一つの状況票に結び付けて検討することにしました。</p>
+  <p>状況票には、案件の分類、期日までの作業、現時点の計画価値・出来高・実コスト、次の反復で確かめる価値、要求と設計・試験の対応を記録します。資料名を思い出す演習ではなく、どの判断に使うかまで説明するのが今回の課題です。</p>
   <div class="dialogue" role="group" aria-label="馬木まきと管制室の支援AIの会話">
     <div class="dialogue-line dialogue-line--maki">
       <img class="dialogue-avatar" src="https://raw.githubusercontent.com/kotadymo/pmbok-zine/main/blog/assets/characters/maki-icon.png" alt="馬木まきのアイコン" width="66" height="66" loading="lazy" decoding="async">
-      <div class="dialogue-bubble"><p class="dialogue-message"><strong>馬木まき：</strong>CAPMは用語だけ覚えればよいのでしょうか？</p></div>
+      <div class="dialogue-bubble"><p class="dialogue-message"><strong>馬木まき：</strong>四領域の用語を並べても、着信遅延をどう扱えばよいか分かりません。</p></div>
     </div>
     <div class="dialogue-line dialogue-line--ai">
       <img class="dialogue-avatar" src="https://raw.githubusercontent.com/kotadymo/pmbok-zine/main/blog/assets/characters/ai-icon.png" alt="支援AIのアイコン" width="66" height="66" loading="lazy" decoding="async">
-      <div class="dialogue-bubble"><p class="dialogue-message"><strong>支援AI：</strong>基礎知識に加えて、予測型、アジャイル、BAの適用を理解しましょう。</p></div>
+      <div class="dialogue-bubble"><p class="dialogue-message"><strong>支援AI：</strong>同じ案件を、分類、数値、適応、要求追跡の順で確認します。各資料には異なる判断があります。</p></div>
     </div>
     <div class="dialogue-line dialogue-line--maki">
       <img class="dialogue-avatar" src="https://raw.githubusercontent.com/kotadymo/pmbok-zine/main/blog/assets/characters/maki-icon.png" alt="馬木まきのアイコン" width="66" height="66" loading="lazy" decoding="async">
-      <div class="dialogue-bubble"><p class="dialogue-message"><strong>馬木まき：</strong>要求と解決策の違い、WBSと日程表の違いを説明できるようにします。</p></div>
+      <div class="dialogue-bubble"><p class="dialogue-message"><strong>馬木まき：</strong>まず「通信端末A改修」は期間と成果物が決まったプロジェクトです。</p></div>
     </div>
     <div class="dialogue-line dialogue-line--ai">
       <img class="dialogue-avatar" src="https://raw.githubusercontent.com/kotadymo/pmbok-zine/main/blog/assets/characters/ai-icon.png" alt="支援AIのアイコン" width="66" height="66" loading="lazy" decoding="async">
-      <div class="dialogue-bubble"><p class="dialogue-message"><strong>支援AI：</strong>計算では公式の意味と単位を確認してください。</p></div>
+      <div class="dialogue-bubble"><p class="dialogue-message"><strong>支援AI：</strong>その分類に対し、現在の費用と進捗は計画値と比較できます。ではEVMを計算してください。</p></div>
     </div>
     <div class="dialogue-line dialogue-line--maki">
       <img class="dialogue-avatar" src="https://raw.githubusercontent.com/kotadymo/pmbok-zine/main/blog/assets/characters/maki-icon.png" alt="馬木まきのアイコン" width="66" height="66" loading="lazy" decoding="async">
-      <div class="dialogue-bubble"><p class="dialogue-message"><strong>馬木まき：</strong>アジャイルでも受入基準や価値との関係を考えます。</p></div>
+      <div class="dialogue-bubble"><p class="dialogue-message"><strong>馬木まき：</strong>EVがPVより小さければ日程遅れです。ACもEVより大きいので費用超過です。</p></div>
     </div>
     <div class="dialogue-line dialogue-line--ai">
       <img class="dialogue-avatar" src="https://raw.githubusercontent.com/kotadymo/pmbok-zine/main/blog/assets/characters/ai-icon.png" alt="支援AIのアイコン" width="66" height="66" loading="lazy" decoding="async">
-      <div class="dialogue-bubble"><p class="dialogue-message"><strong>支援AI：</strong>はい。苦手な領域を公式ECOに照らして復習します。</p></div></div>
-<div class="dialogue-line dialogue-line--maki"><img class="dialogue-avatar" src="https://raw.githubusercontent.com/kotadymo/pmbok-zine/main/blog/assets/characters/maki-icon.png" alt="馬木まきのアイコン" width="66" height="66" loading="lazy" decoding="async"><div class="dialogue-bubble"><p class="dialogue-message"><strong>馬木まき：</strong>用語は覚えても似た言葉が混ざりそうです。具体例を自分で作って違いを説明します。</p></div></div>
-<div class="dialogue-line dialogue-line--ai"><img class="dialogue-avatar" src="https://raw.githubusercontent.com/kotadymo/pmbok-zine/main/blog/assets/characters/ai-icon.png" alt="支援AIのアイコン" width="66" height="66" loading="lazy" decoding="async"><div class="dialogue-bubble"><p class="dialogue-message"><strong>支援AI：</strong>理解が曖昧な領域を見つけて復習しましょう。公式ECOも使って学習範囲を確認してください。</p></div></div></div>
-  <h2>CAPM総合演習とは？</h2>
-  <p>CAPMはプロジェクトマネジメントの基礎知識を示す資格です。2023年版ECOではプロジェクトマネジメントの基礎と中核概念、予測型、アジャイル、ビジネスアナリシスの四領域を扱います。用語を区別し、どの資料や技法をどの目的で使うか考えます。特にBAでは関係者のニーズ、要求の引き出し、ロードマップ、追跡、受入などの関係を理解します。</p>
-  <h3>基本の考え方</h3>
-  <p>予測型ではWBS、依存関係、基準、進捗指標などを復習します。アジャイルでは反復・増分、バックログ、チームの責任、指標などを区別します。基礎ではプロジェクトと定常業務、役割、リスクと課題、倫理などを確認します。計算では単位と前提が重要です。例えばPV40、EV30、AC35 CUならSV＝−10 CU、CV＝−5 CU、SPI＝0.75、CPI≒0.86です。以下は独自の練習問題で、公式試験問題ではありません。</p>
-  <h2>基礎概念の整理</h2><p>2023年版CAPM試験内容アウトラインでは基礎36％、予測型17％、アジャイル20％、ビジネスアナリシス27％とされています。プロジェクトと定常業務、プログラムとポートフォリオ、役割、ライフサイクルなどを区別します。憲章はプロジェクトの開始と権限を示す文書であり、詳細な作業方法を定める計画とは役割が違います。前提条件は真であると想定したもの、制約は選択を制限する条件です。リスクは不確実な事象、課題は対応を要する発生済みの問題として考えます。</p>
-<h2>予測型の計算</h2><p>WBSはスコープの分解、依存関係図は活動の順序、ガントチャートは時間軸上の予定を示します。CPMでは最長経路を確認し、余裕時間を計算します。EVMでは計画価値PV、出来高EV、実コストACを区別し、CV＝EV−AC、SV＝EV−PVで差異を求めます。例えばEV55、AC65 CUならCVは−10 CUです。費用単位の差異と比率、日数を混同しません。</p>
-<h2>アジャイルを具体例で理解する</h2><p>反復は学習の周期、増分は完成した成果の追加です。スクラムでは各責任、イベント、作成物が何のためにあるか説明します。カンバンでは仕事を可視化し、仕掛かりを管理することで流れを改善します。ストーリーポイントを日数へ直接変換するなど、性質の異なる指標の混同に注意します。方式を覚えるだけでなく、どんな不確実性を扱うのに適しているか考えます。</p>
-<h2>BAの知識をつなげる</h2><p>ビジネスアナリシスでは、ニーズと要求、解決策の違い、要求引き出しの技法、受入基準、トレーサビリティ、ロードマップを理解します。例えば利用者へのインタビューでニーズを確かめ、具体的な要求に変換し、試験結果をRTMで追跡します。技術的な適合確認と正式受入は別の活動です。</p>
-<h2>復習の進め方</h2><p>CAPMの参考資料にはPMBOK第8版以外の資料や従来の用語も含まれます。最新の公式試験内容と参考資料を確認し、特定の版の体系だけに学習範囲を限定しないようにします。理解があいまいな用語は対になる概念と比較し、数値問題は式と単位を自分で書いて確かめましょう。</p>
-<h2>四領域の基礎を実例に結び付ける</h2>
-  <p>まきが作成した教材用の管理資料を、内容ごとに見てみましょう。</p>
-  <div class="table-scroll" role="region" aria-label="CAPM-REVIEW" tabindex="0">
-    <table><caption>CAPM-REVIEW（架空）</caption><thead><tr><th scope="col">項目</th><th scope="col">内容</th></tr></thead><tbody><tr><th scope="row">基礎（36％）</th><td>第001〜014話・038〜047話：概念、役割、リスク、チーム</td></tr><tr><th scope="row">予測型（17％）</th><td>第018〜034話・056〜058話：範囲、日程、費用、監視</td></tr><tr><th scope="row">アジャイル（20％）</th><td>第048〜055話：方式、反復、スクラム、指標</td></tr><tr><th scope="row">BA（27％）</th><td>第015〜021話・050〜051話・059話：ニーズ、要求、追跡、ロードマップ</td></tr></tbody></table>
+      <div class="dialogue-bubble"><p class="dialogue-message"><strong>支援AI：</strong>計算は状況を測ります。次は、変化への対応方法としてアジャイル領域と適応型方法を分けます。</p></div>
+    </div>
+    <div class="dialogue-line dialogue-line--maki">
+      <img class="dialogue-avatar" src="https://raw.githubusercontent.com/kotadymo/pmbok-zine/main/blog/assets/characters/maki-icon.png" alt="馬木まきのアイコン" width="66" height="66" loading="lazy" decoding="async">
+      <div class="dialogue-bubble"><p class="dialogue-message"><strong>馬木まき：</strong>アジャイル領域はCAPMの学習範囲、適応型方法は実案件で反復的に価値を出す選択ですね。</p></div>
+    </div>
+    <div class="dialogue-line dialogue-line--ai">
+      <img class="dialogue-avatar" src="https://raw.githubusercontent.com/kotadymo/pmbok-zine/main/blog/assets/characters/ai-icon.png" alt="支援AIのアイコン" width="66" height="66" loading="lazy" decoding="async">
+      <div class="dialogue-bubble"><p class="dialogue-message"><strong>支援AI：</strong>その理解です。最後に、遅延への対応が利用者要求と受入条件に結び付いているかを追跡し、人間が受入を承認します。</p></div>
+    </div>
   </div>
-  <p>CAPM-REVIEWの領域比率は2023年版ECOに記載された公式試験の領域別配分で、記事数や独自問題の配分と一致するものではありません。公式ECOのタスクや詳細項目、現行の受験要件を別途確認してください。まきは用語を説明できるか、簡単な計算ができるか、事例で技法を選べるかという三つの観点で復習します。</p>
-  <h3>公式四領域と関連する知識を復習する</h3>
-  <p>CAPMの4領域は相互に関連しています。基礎ではプロジェクトと定常業務、役割、前提と制約を区別し、予測型では作業分解と日程・費用の差異を計算します。アジャイルでは反復の目的、バックログ、作成物や流れの管理を理解します。BAでは要求の出典、利用者のニーズ、モデル、受入基準、製品ロードマップを結び付けます。例えば試験の合格記録が要求に対応していればRTMに証拠を記録できますが、正式受入には権限者の判断も必要です。公式ECOが第7版等を参照しているため、旧版の用語も区別して学び、第8版の体系だけに試験範囲を限定しません。</p>
-  <div class="table-scroll" role="region" aria-label="実践の整理" tabindex="0"><table><caption>まきの確認メモ（教材用）</caption><tbody><tr><th scope="row">基礎36％</th><td>用語・役割</td></tr><tr><th scope="row">予測型17％</th><td>日程・統制</td></tr><tr><th scope="row">アジャイル20％</th><td>反復・方式</td></tr><tr><th scope="row">BA27％</th><td>要求・価値・受入</td></tr></tbody></table></div>
-  <h2>四領域を一つの例で復習する</h2>
-<p>四領域を個別に覚えた後は一つの案件に適用してみましょう。例えば新しい画面を開発する際、BAが要求と受入条件を整理し、予測型の全体日程で必要な検証を計画し、適応型の内部開発で利用者から反応を得ることができます。どの資料が何を表すか説明できれば、用語の混同を減らせます。</p>
-<p>ビジネスアナリシスではニーズから要求を導き、受入条件と試験証拠を追跡します。例えばRTMに試験IDがあっても合格済みとは限らず、受入には必要な判断が伴います。公式ECOが参照する資料には従来の用語も含まれるため、第8版の体系だけに限定しないようにします。試験の領域配分36/17/20/27％は、記事数や独自問題数の割合ではありません。</p>
-<h2>実際の仕事では？</h2>
-  <p>職場で新しい仕事を任されたとき、要求を確認し、成果物を分解し、期限と費用を見積もる流れを説明できるようにします。アジャイルの活動でも必要な価値や受入条件を明確にします。</p>
-  <p>実際に職場で使用している資料を選び、その目的、作成者、確認者を説明してみましょう。独自の演習で理解を確認し、誤った問題は該当章を読み直します。</p>
-<p>復習では知らない用語だけでなく、知っているつもりの用語を具体例で説明します。誤答の理由を記録し、公式試験範囲に照らして弱点を補います。</p>
-<h2>PMP・CAPM試験のポイント</h2>
+  <h2>CAPM総合演習とは？</h2>
+  <p>CAPM（Certified Associate in Project Management）は、プロジェクトマネジメントの基礎を扱う資格です。2023年版CAPM試験内容アウトラインでは、基礎と中核概念36％、予測型17％、アジャイル領域20％、ビジネスアナリシス（BA）27％という四領域が示されています。領域比率は試験範囲の目安であり、この記事の問題数や連載内の記事数を表すものではありません。</p>
+  <p>総合演習では、一つの事案を次の順に確認します。まず案件を分類し、次に測定値から差異を計算し、変化への対応方法を選び、最後に要求から試験・受入までの証拠を追跡します。各領域は同じ事案の異なる側面を扱うため、答えが出ても資料を混ぜず、判断の根拠を区別します。</p>
+
+  <h2>火星救出ケース：通信端末A改修</h2>
+  <p>教材用の案件は、期限までに救出船との着信確認を確実にする改修です。現行の通信運用は毎日の定常業務ですが、通信端末Aへ通知遅延対策を入れる期間限定の改修はプロジェクトです。スポンサーは通信監督官、成果物は更新済み端末と試験記録、成功条件は「重要通知を受信後3秒以内に表示する」です。</p>
+  <div class="table-scroll" role="region" aria-label="通信端末A改修の状況票" tabindex="0">
+    <table><caption>通信端末A改修の状況票（教材用）</caption><thead><tr><th scope="col">確認面</th><th scope="col">情報</th><th scope="col">今回の判断</th></tr></thead><tbody><tr><th scope="row">基礎分類</th><td>期限と独自成果物を持つ改修</td><td>定常運用ではなくプロジェクト</td></tr><tr><th scope="row">予測型</th><td>PV=40 CU、EV=30 CU、AC=35 CU</td><td>日程と費用の差異を計算</td></tr><tr><th scope="row">適応型方法</th><td>利用者の反応を小さな反復で確認</td><td>次の反復の優先順位を調整</td></tr><tr><th scope="row">BA追跡</th><td>要求R-12、設計D-7、試験T-19</td><td>対応と合格状態、受入判断を分けて記録</td></tr></tbody></table>
+  </div>
+  <p>この状況票は、四領域の答えを一枚に集めるためのものです。例えば、EVMの数値が悪いからといって要求R-12を削除する根拠にはなりません。費用・日程の測定、価値判断、要求の正当化は、資料をつないだうえで担当者ごとの判断権限を保ちます。</p>
+
+  <h3>1. 基礎分類：対象と役割を決める</h3>
+  <p>通信端末を毎日監視する活動は、繰り返される業務です。一方、表示遅延を解消するための端末改修には、開始・完了、対象となる成果物、期限があり、独自の仕事です。したがって後者をプロジェクトとして扱います。スポンサーは投資と主要方針を判断し、プロジェクトマネージャーは合意した範囲内で実行を管理します。PMOのまきは分類や資料整合を支援し、独断で正式受入を承認しません。</p>
+  <p>「遅延が発生した」という事実は、不確実な将来の事象ではなく、対応を要する課題です。ただし、遅延が別の欠陥や打上げ延期を招く可能性はリスクとして別管理します。課題とリスクを同じ欄にしないことで、発生済みの対応と将来への備えを区別できます。</p>
+
+  <h3>2. 予測型の適用：EVMで位置を測る</h3>
+  <p>測定時点では、計画価値PVは40 CU、出来高EVは30 CU、実コストACは35 CUです。CUは教材用の費用単位で、日数とは別です。日程差異SVは <span aria-label="EV引くPV">EV−PV</span>＝30−40＝−10 CU、費用差異CVはEV−AC＝30−35＝−5 CUです。日程効率指数SPIは30÷40＝0.75、費用効率指数CPIは30÷35≒0.86です。</p>
+  <p>SPIが1未満なので計画より日程効率が低く、CPIが1未満なので実際の支出に比べ出来高が少ない状態です。EVMは遅れと超過の大きさを同じ費用尺度で示しますが、原因や改善策そのものを選ぶ計算ではありません。外部データの遅配、再試験の増加などを確認し、変更要求や再計画の要否を人が判断します。</p>
+
+  <h3>3. アジャイル領域と適応型方法を分ける</h3>
+  <p><strong>アジャイル領域</strong>はCAPMの学習・出題範囲の名称です。そこでは反復、増分、適応、価値、チームの責任などを理解します。<strong>適応型方法</strong>は実際の案件で選ぶ開発アプローチであり、短い反復、バックログの再優先付け、利用者からのフィードバックによって方向を調整します。資格の領域を知っているだけでは、今回の端末改修に適切な対応をしていることにはなりません。</p>
+  <p>外部データが遅れた場合、当初の作業一覧を固定せず、反復ゴールに必要な価値を守る選択を検討します。例えば、外部データがなくても行える表示検証を先に完成させ、依存する試験は事前条件と期限を明示して待ちます。これは作業量を消すことではなく、学びを得られる順序へ調整する行動です。</p>
+
+  <h3>4. BA追跡：要求から受入までをつなぐ</h3>
+  <p>利用者のニーズ「重要通知を見落とさない」から、要求R-12「受信後3秒以内に表示」を導きます。設計D-7は表示処理を、試験T-19は計測結果を表します。要求トレーサビリティ・マトリクス（RTM）にはR-12→D-7→T-19の対応と、試験の合否や最終判断の状態を記録します。</p>
+  <p>T-19が技術的に合格しても、ニーズへの適合、対象環境での検証、受入権限者の承認は別に確かめます。対応表があれば追跡できる一方、表の存在自体が要求の妥当性や正式受入を保証するわけではありません。BAは要求と証拠をつなぎ、スポンサーや指定された受入権限者が最終判断を行う関係にします。</p>
+
+  <h2>同じケースで判断をつなげる</h2>
+  <p>今回の順序を逆にしてはいけません。先にEVMの悪化だけを見て作業を削ると、重要通知の要求を落とす恐れがあります。分類で責任を確かめ、測定で差異を把握し、適応型方法で次の学習を得る順序を変え、RTMで要求と試験の整合を維持します。最後に人間が、変更内容、未解決事項、試験結果を確認して受入を判断します。</p>
+  <p>実務でも、会議資料を四領域の箱へ振り分けるだけで終わらせず、同じ案件番号で「何を判断する資料か」「誰が確認・承認するか」を並べます。これにより、同じ数値を見ても測定担当、改善提案者、承認者の役割を混同しにくくなります。</p>
+
+  <h2>PMP・CAPM試験のポイント</h2>
   <p><strong>PMP（2026年7月版ECO）：</strong>基礎知識を実務の状況判断につなげる。</p>
   <p><strong>CAPM（2023年版ECO）：</strong>四領域を横断し、用語・技法・計算の理解を確認する。</p>
   <h2>理解度チェック</h2>
-  <div class="pmbok-quiz"><p><strong>問題1（基礎の適用）：</strong>PV40、EV30、AC35 CU。SPIとCPIは？</p><ol type="A"><li>約0.86、0.75</li><li>1.33、1.17</li><li>0.75、約0.86</li><li>−10、−5</li></ol><details><summary>正解と解説を見る</summary><p><strong>正解：</strong>C</p><p>SPI=30÷40、CPI=30÷35。−10、−5はそれぞれSVとCVです。</p></details></div>
-  <div class="pmbok-quiz"><p><strong>問題2（分析・比較）：</strong>BAが利用者のニーズを機能要求へ具体化し、その要求を設計と試験へ対応付けた。要求の妥当性確認と追跡のために必要な行動は？</p><ol type="A"><li>設計が完了したら利用者確認を省き、WBSだけで試験を管理する</li><li>ニーズへの適合を利用者と確認し、RTMで要求・設計・試験の対応と状態を管理する</li><li>試験IDがあれば妥当性確認も受入も完了とする</li><li>要求の優先度を費用だけで決め、対応関係は完成時に記録する</li></ol><details><summary>正解と解説を見る</summary><p><strong>正解：</strong>B</p><p>BAはニーズに合う要求か確認し、成果物や試験との対応を追跡します。対応表の存在は試験合格や正式受入の証拠ではありません。</p></details></div>
-  <div class="pmbok-quiz"><p><strong>問題3（アジャイルの適用）：</strong>スプリント途中で、ある作業の前提となる外部データの提供が遅れると判明した。スプリントゴール自体はまだ有効で、ほかの作業で達成できる可能性がある。スクラムチームの対応として最も適切なのは？</p><ol type="A"><li>スクラムマスターが開発者の作業割当を変更し、当初の作業一覧を必ず完了させる</li><li>外部依存が発生したため、スプリントゴールが有効かどうかを問わず直ちにスプリントを中止する</li><li>次回のスプリントレビューまで計画を固定し、未完了の作業を完成した増分に含める</li><li>開発者がPOと協議し、ゴールを損なわない範囲でスプリントバックログの計画を適応させる</li></ol><details><summary>正解と解説を見る</summary><p><strong>正解：</strong>D</p><p>開発者は状況に応じて計画を適応させ、必要に応じてPOとスコープを再交渉します。スプリントゴールが無効になった場合にはPOが中止を判断できますが、障害の発生だけで自動的に中止する必要はありません。スクラムマスターは自己管理を支援する役割であり、完成の定義を満たさない作業は完成した増分に含めません。</p></details></div>
+  <div class="pmbok-quiz"><p><strong>問題1（基礎分類）：</strong>通信端末Aを毎日監視する反復作業と、期限までに表示遅延対策を完成させる改修を比較した。どの分類が最も適切か？</p><ol type="A"><li>毎日監視はプロジェクト、改修も定常業務である</li><li>毎日監視は定常業務、改修は期限と独自成果物を持つプロジェクトである</li><li>どちらも成果物があるため、必ずプログラムとして分類する</li><li>スポンサーがいるため、監視と改修の両方をポートフォリオとする</li></ol><details><summary>正解と解説を見る</summary><p><strong>正解：</strong>B</p><p>反復される運用は定常業務ですが、開始と完了、期限、独自成果物を持つ改修はプロジェクトです。成果物の有無やスポンサーの存在だけで分類は変わりません。</p></details></div>
+  <div class="pmbok-quiz"><p><strong>問題2（適用計算）：</strong>通信端末A改修の測定値はPV40、EV30、AC35 CU。SPIとCPIとして正しい組合せは？</p><ol type="A"><li>SPI＝約0.86、CPI＝0.75</li><li>SPI＝1.33、CPI＝1.17</li><li>SPI＝0.75、CPI＝約0.86</li><li>SPI＝−10、CPI＝−5</li></ol><details><summary>正解と解説を見る</summary><p><strong>正解：</strong>C</p><p>SPI＝EV÷PV＝30÷40＝0.75、CPI＝EV÷AC＝30÷35≒0.86です。どちらも1未満で、−10 CUと−5 CUはSPI・CPIではなくSVとCVです。</p></details></div>
+  <div class="pmbok-quiz"><p><strong>問題3（状況判断）：</strong>外部データの遅配で次の反復が難しくなったが、通信端末Aの重要通知を見落とさないというゴールは有効です。最も適切な次の行動は？</p><ol type="A"><li>当初作業を必ず完了させ、RTMの対応関係は受入後に作る</li><li>遅配時点で要求R-12を取り消し、表示までの3秒という受入条件も削除する</li><li>価値を損なわない範囲でバックログの順序を適応させ、R-12・設計・試験の対応と状態を更新して人間に受入判断材料を示す</li><li>アジャイル領域の名称を使えば方法の選択は終わったため、数値や要求の再確認は不要とする</li></ol><details><summary>正解と解説を見る</summary><p><strong>正解：</strong>C</p><p>アジャイル領域はCAPMの学習領域で、実案件では適応型方法として価値を守りながら計画を調整します。BA追跡で変更後もR-12、設計、試験、判断状態を結び、最終的な受入は権限を持つ人間が確認します。</p></details></div>
   <h2>今回のまとめ</h2>
-<ul><li>CAPMの公式ECOは基礎36％、予測型17％、アジャイル20％、BA27％。</li><li>用語を区別し、計算式の意味と手法の使い方を説明できるようにする。</li><li>公式試験範囲と学習資料も確認し、弱点を補う。</li></ul>
+<ul><li>同じ通信端末Aの案件を、基礎分類、EVM、適応型方法、BA追跡の順で判断する。</li><li>アジャイル領域はCAPMの学習領域、適応型方法は案件で変化に応じる実践であり、同義ではない。</li><li>EVMで差異を測り、RTMで証拠を追い、人間が最終判断する役割を分ける。</li></ul>
   <p>次回は「火星で学んだPMを地球で使おう」。総復習と実務応用を学びます。</p>
   <!-- 前後記事・目次へのリンクは公開URL確定後に追加 -->
   <aside>

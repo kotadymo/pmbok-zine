@@ -9,10 +9,10 @@ Bloggerタイトル: 【PMBOK】作業を増やしたら逆に遅い！｜Kanban
 slug: 055-pmbok-kanban-xp
 ステータス: drafted（第6稿・公開前確認待ち）
 アイキャッチ案: 管制室の馬木まきと支援AI、FLOW-01を題材にした横長16:9の独自イラスト。
-対応ECO: P-I-3,P-III-4,C3-4,C3-5（編集上の対応、公式ECO照合）
+対応ECO: P-I-3,P-III-4,C3-4,C3-5（編集上の対応、詳細照合は未実施）
 共通資料版: v1.1
-出典確認日: 2026-12-09（公式公開情報・ECO。原典本文の詳細照合は保留）
-有償原典との逐文照合は対象外。公開前に表示・画像・リンクを確認。
+出典確認状態: 公式公開情報の掲載先と概要は2026-12-09確認済み。ECO詳細対応とPMBOK第8版有償原典の逐文照合は未実施（公開前確認対象）。
+公開前に表示・画像・リンクを確認。
 CSSは blog/css/blogger-dialogue.css をBloggerのテーマ追加CSSに設定。
 吹き出しはITIL 5編のDOMを踏襲。画像URLは登録済みGitHub rawを試作用に採用、公開前にBlogger配信URLへ差替え可能。
 アイキャッチは完成後にfigureを挿入。未確定リンクや画像URLを公開しない。
@@ -24,8 +24,8 @@ CSSは blog/css/blogger-dialogue.css をBloggerのテーマ追加CSSに設定。
   
   
   <h2>物語：仕事を増やしたら、完了が遅くなった！</h2>
-<p class="pmbok-note"><strong>映画との接点：</strong>限られた専門家が同時に多くの準備を抱えると、完了までの流れが滞ることがあります。以下は本連載の架空事例です。</p><p>開発者は次々と新しい項目に着手していますが、レビュー待ちの作業が増え、利用者に見せられる成果はなかなか完成しません。まきは作業中の項目が多いほど進んでいると思っていました。しかし一人が複数の仕事を抱え、確認の順番を待つ時間も増えています。チームは仕事の流れを見えるようにし、完了を妨げる条件を調べることにしました。</p>
-<p>まきが作業ボードを見ると、確認待ちの欄に付箋が溜まり、着手中の欄にも次々と仕事が追加されています。新しい仕事を始めた件数は多いのに、完成したものは増えません。どこで流れが止まっているのでしょうか。</p>
+<p class="pmbok-note"><strong>映画との接点：</strong>限られた専門家が同時に多くの準備を抱えると、完了までの流れが滞ることがあります。以下は本連載の架空事例です。</p><p>火星救出の地上支援システムでは、開発者が次々と新しい項目へ着手し、レビュー待ちの付箋が増えています。教材用の作業ボードFLOW-01の測定開始時点では、作業中5件・レビュー中3件で合計WIPは8件なのに、週4件しか完了していません。まきは、項目を多く始めれば進捗も増えると考えていましたが、確認を待つ時間が全体を遅らせている可能性に気づきます。</p>
+<p>まきは着手と完了の差を測る案を整理し、支援AIの分析を添えて、運用変更を承認できる地上支援チームのプロジェクトマネジャーへ示すことにしました。どの工程で待ちが生じ、どの上限を試し、どう再測定するのかを同じFLOW-01で追います。</p>
   <div class="dialogue" role="group" aria-label="馬木まきと管制室の支援AIの会話">
     <div class="dialogue-line dialogue-line--maki">
       <img class="dialogue-avatar" src="https://raw.githubusercontent.com/kotadymo/pmbok-zine/main/blog/assets/characters/maki-icon.png" alt="馬木まきのアイコン" width="66" height="66" loading="lazy" decoding="async">
@@ -37,53 +37,45 @@ CSSは blog/css/blogger-dialogue.css をBloggerのテーマ追加CSSに設定。
     </div>
     <div class="dialogue-line dialogue-line--maki">
       <img class="dialogue-avatar" src="https://raw.githubusercontent.com/kotadymo/pmbok-zine/main/blog/assets/characters/maki-icon.png" alt="馬木まきのアイコン" width="66" height="66" loading="lazy" decoding="async">
-      <div class="dialogue-bubble"><p class="dialogue-message"><strong>馬木まき：</strong>WIP制限を設けてレビュー待ちを減らします。</p></div>
+      <div class="dialogue-bubble"><p class="dialogue-message"><strong>馬木まき：</strong>WIPの候補上限、レビュー支援、再測定日を案として整理します。</p></div>
     </div>
     <div class="dialogue-line dialogue-line--ai">
       <img class="dialogue-avatar" src="https://raw.githubusercontent.com/kotadymo/pmbok-zine/main/blog/assets/characters/ai-icon.png" alt="支援AIのアイコン" width="66" height="66" loading="lazy" decoding="async">
-      <div class="dialogue-bubble"><p class="dialogue-message"><strong>支援AI：</strong>はい。流れと時間を測り、改善しましょう。</p></div>
+      <div class="dialogue-bubble"><p class="dialogue-message"><strong>支援AI：</strong>前後値を同じ定義で比較します。承認できるのは運用権限を持つPMです。</p></div>
     </div>
     <div class="dialogue-line dialogue-line--maki">
       <img class="dialogue-avatar" src="https://raw.githubusercontent.com/kotadymo/pmbok-zine/main/blog/assets/characters/maki-icon.png" alt="馬木まきのアイコン" width="66" height="66" loading="lazy" decoding="async">
-      <div class="dialogue-bubble"><p class="dialogue-message"><strong>馬木まき：</strong>XPの技術的な実践も品質向上に役立ちますか？</p></div>
+      <div class="dialogue-bubble"><p class="dialogue-message"><strong>馬木まき：</strong>XPの技術実践と、仕事の流れを整えるカンバンは別の目的に使えるのですね。</p></div>
     </div>
     <div class="dialogue-line dialogue-line--ai">
       <img class="dialogue-avatar" src="https://raw.githubusercontent.com/kotadymo/pmbok-zine/main/blog/assets/characters/ai-icon.png" alt="支援AIのアイコン" width="66" height="66" loading="lazy" decoding="async">
-      <div class="dialogue-bubble"><p class="dialogue-message"><strong>支援AI：</strong>必要な実践を選び、チームの制約に合わせます。</p></div></div>
-<div class="dialogue-line dialogue-line--maki"><img class="dialogue-avatar" src="https://raw.githubusercontent.com/kotadymo/pmbok-zine/main/blog/assets/characters/maki-icon.png" alt="馬木まきのアイコン" width="66" height="66" loading="lazy" decoding="async"><div class="dialogue-bubble"><p class="dialogue-message"><strong>馬木まき：</strong>作業がたくさん始まっていても、レビュー待ちが増えるなら完了は早まりませんね。</p></div></div>
-<div class="dialogue-line dialogue-line--ai"><img class="dialogue-avatar" src="https://raw.githubusercontent.com/kotadymo/pmbok-zine/main/blog/assets/characters/ai-icon.png" alt="支援AIのアイコン" width="66" height="66" loading="lazy" decoding="async"><div class="dialogue-bubble"><p class="dialogue-message"><strong>支援AI：</strong>新規着手を抑え、詰まっている工程の支援を考えましょう。効果は待ち時間や完了率で確認します。</p></div></div></div>
-  <h2>Kanban・XP・方式比較とは？</h2>
-  <p>Kanban（カンバン）は仕事の流れを可視化し、仕掛作業（Work in Progress：WIP）を管理して流れを改善する考え方です。ボードに未着手、作業中、レビュー中、完了などの状態を示し、WIP制限によって過剰な着手を抑えます。制限の目的は作業者を遊ばせないことではなく、流れと完成を改善することです。ボトルネックで作業が滞れば、チームで原因を調べます。</p>
-  <h3>基本の考え方</h3>
-  <p>リードタイム（Lead Time）は要求受付から提供まで、サイクルタイム（Cycle Time）は着手から完了までなど、測定区間を定義して使います。スループットは一定期間の完了件数です。XP（Extreme Programming）はテスト駆動開発、ペアプログラミング、継続的インテグレーション、リファクタリングなど技術的実践を重視します。Scrumは期間を区切った経験的な管理、Kanbanは流れの改善、XPは技術実践、SAFeは複数チームを含む組織規模の調整を扱う枠組みとして比較できます。互いに排他的な選択とは限りません。</p>
-  <h2>カンバンで仕事を見える化する</h2><p>カンバン（Kanban）は仕事の流れを可視化し、仕掛かりを制限しながら改善する考え方です。例えば未着手、作業中、レビュー中、完了という状態をボードに示します。各状態へ移る条件と完了条件も合意します。WIP（Work in Progress）は途中の仕事で、上限を設定すると仕事を始めすぎて滞留する状態を発見しやすくなります。上限に達した場合は新規着手より、既存の仕事を完了させるための支援を検討します。</p>
-<h2>リードタイムとサイクルタイム</h2><p>リードタイムは依頼を受けてから成果が提供されるまでの時間、サイクルタイムは作業を開始してから完了するまでの時間として扱うことがあります。定義は組織で合意します。別演習で日0受付、日2着手、日5完了ならリードタイム5日、サイクルタイム3日です。二つの差2日は着手前の待ち時間です。どこで時間がかかっているかを理解すると改善点を探せます。</p>
-<h2>XPとSAFeの違い</h2><p>XP（Extreme Programming）はテスト駆動開発、ペアプログラミング、継続的統合、リファクタリングなど技術的な品質を高める実践を重視します。SAFe（Scaled Agile Framework）は複数チームや組織規模の価値提供を調整する枠組みです。スクラムは反復と検査・適応、カンバンは流れと仕掛管理に重点があります。これらは同じ目的の排他的な方式とは限らず、状況に応じて技術実践や可視化を組み合わせられます。</p>
-<h2>流れを改善する</h2><p>レビュー中のWIP上限が1なら、既に1件あるときに別の仕事を無理に移しません。レビューが滞る原因は担当者不足か、資料不足か、判断待ちかを調べます。品質確認を省いて完了件数を増やすのではなく、必要な確認を行える条件を整えます。</p>
-<h2>仕掛かりと品質を改善する</h2>
-  <p>まきが作成した教材用の管理資料を、内容ごとに見てみましょう。</p>
-  <div class="table-scroll" role="region" aria-label="FLOW-01" tabindex="0">
-    <table><caption>FLOW-01（架空）</caption><thead><tr><th scope="col">項目</th><th scope="col">内容</th></tr></thead><tbody><tr><th scope="row">未着手</th><td>順序付けした項目</td></tr><tr><th scope="row">作業中</th><td>WIP上限2の仮定</td></tr><tr><th scope="row">レビュー中</th><td>WIP上限1の仮定</td></tr><tr><th scope="row">完了</th><td>合意した完成条件を満たした項目</td></tr><tr><th scope="row">改善</th><td>レビュー滞留の原因を調べ、新規着手より完了を優先</td></tr></tbody></table>
+      <div class="dialogue-bubble"><p class="dialogue-message"><strong>支援AI：</strong>はい。方式を比べ、必要な実践を組み合わせます。効果は人間が承認後に再測定して判断します。</p></div>
+    </div>
   </div>
-  <p>FLOW-01は別のボード演習です。例えば日0に要求受付、日2に着手、日5に完了なら、この定義でリードタイム5日、サイクルタイム3日です。実際の本編日程を意味しません。WIP上限に達した場合はレビュー支援や障害解消を検討し、品質確認を省いて数だけ減らしません。</p>
-  <h3>滞留を観察して流れを改善する</h3>
-  <p>カンバンでは作業状態、仕掛上限、作業を移動する条件を明示し、流れを観察して改善します。レビュー待ちが上限に達したら新規着手より完了支援を検討します。XPはテスト駆動開発、ペア作業、継続的統合、リファクタリングなど技術実践に重点を置きます。SAFeは複数チームやポートフォリオの整合など大規模な適応型開発の調整を扱います。これらは目的と適用規模が異なり、排他的な選択とは限りません。例えばスクラムで管理しつつカンバンの可視化やXPの技術実践を採用できます。組織の権限と必須品質条件を確認して選択します。</p>
-  <div class="table-scroll" role="region" aria-label="実践の整理" tabindex="0"><table><caption>まきの確認メモ（教材用）</caption><tbody><tr><th scope="row">Scrum</th><td>反復と検査・適応</td></tr><tr><th scope="row">Kanban</th><td>流れと仕掛管理</td></tr><tr><th scope="row">XP</th><td>技術的品質</td></tr><tr><th scope="row">SAFe</th><td>複数チームの調整</td></tr></tbody></table></div>
-  <p>改善後には、待ち時間や完成した成果物の品質を確認し、仕掛上限や仕事の進め方を見直します。</p><p>例えばレビュー待ちの仕事が増えているとき、新しい作業を始める人数を増やしても、待ち行列が長くなるだけかもしれません。ボトルネックに着目し、レビューを支援できる条件を整えて、仕事全体の流れを改善します。</p>
-<h2>仕掛かりを減らし、完成につなげる</h2>
-<p>WIP制限を変える前に、どの工程で待ちが発生するか観察します。例えばレビュー担当が不足しているなら、新規着手を増やすよりレビューできる人を増やす教育や自動検証を検討します。変更後にサイクルタイム、完了率、品質を測って効果を確認します。</p>
-<p>XPはテスト駆動開発、継続的インテグレーション、ペア作業、リファクタリングなど技術的な実践を重視します。スクラムは反復的な管理と検査・適応、SAFeは複数チームなどの大規模な調整を扱う枠組みの例です。これらは排他的な選択とは限りません。カンバンの可視化をスクラムに組み合わせるなど、目的、チームの特性、品質条件に合わせて選びます。</p>
+  <h2>Kanban・XP・方式比較とは？</h2>
+  <p>Kanban（カンバン）は、未着手・作業中・レビュー中・完了という状態を可視化し、仕掛作業（Work in Progress：WIP）の上限で仕事の流れを改善する考え方です。上限の目的は人を常に埋めることではなく、過剰な着手による待ちと切替えを減らし、完成へ進みやすくすることです。工程が上限に達したら、新規着手を増やす前に滞留理由と完了支援を検討します。</p>
+  <h3>同じ定義で流れを測る</h3>
+  <p>リードタイム（Lead Time）は要求受付から提供まで、サイクルタイム（Cycle Time）は着手から完了まで、スループットは一定期間の完了件数といったように測定区間を定義して使います。例えば日0受付・日2着手・日5完了なら、リードタイム5日、サイクルタイム3日です。定義をそろえなければ、WIP制限の前後を正しく比べられません。</p>
+  <h3>方式は目的で選び、必要なら組み合わせる</h3>
+  <p>XP（Extreme Programming）は、テスト駆動開発、ペアプログラミング、継続的インテグレーション、リファクタリングなど、技術的な品質と短いフィードバックを重視します。スクラムは反復による検査・適応、Kanbanは流れと仕掛管理、SAFe（Scaled Agile Framework）は複数チームや組織規模の調整に重点があります。これらは排他的とは限らず、例えばScrumで作業時間を区切りながらKanbanの可視化とXPの自動テストを使えます。</p>
+<h2>FLOW-01で仕掛かりと品質を改善する</h2>
+  <p>まきは冒頭で測った滞留をもとに、作業中WIP2件・レビュー中WIP1件を暫定上限にする案を整理しました。併せて、レビュー担当への知識共有と自動テストを支援案に加えています。</p>
+  <div class="table-scroll" role="region" aria-label="FLOW-01" tabindex="0">
+    <table><caption>FLOW-01（架空、同じ週を基準）</caption><thead><tr><th scope="col">観測項目</th><th scope="col">変更前</th><th scope="col">承認した試行・変更後</th></tr></thead><tbody><tr><th scope="row">作業中WIP</th><td>5件</td><td>上限2件／再測定2件</td></tr><tr><th scope="row">レビュー中WIP</th><td>3件</td><td>上限1件／再測定1件</td></tr><tr><th scope="row">合計WIP</th><td>8件</td><td>3件</td></tr><tr><th scope="row">完了件数</th><td>4件／週</td><td>7件／週</td></tr><tr><th scope="row">平均レビュー待ち</th><td>4日</td><td>1日</td></tr><tr><th scope="row">品質</th><td>新規欠陥6件／週</td><td>新規欠陥3件／週</td></tr></tbody></table>
+  </div>
+  <p>数値の改善だけを見て即座に恒久化するのではありません。支援AIは前後の測定定義、WIP推移、滞留原因、品質結果を比較資料に整理します。まきは利点・副作用・再測定日を説明し、運用方針を変更する権限を持つプロジェクトマネジャーが2週間の試行を承認します。緊急作業で上限を超える場合も、例外理由、期限、復帰条件を記録します。</p>
+  <h3>承認後の再測定で次の判断をする</h3>
+  <p>2週間後、担当者が同じ定義で計測し、上表の再測定結果を確認しました。合計WIPは8件から3件へ減り、完了件数は週4件から7件へ増えました。レビュー待ちも4日から1日、新規欠陥は週6件から3件になっています。新規欠陥の減少には、自動テストの早期フィードバックも関係するため、WIP制限だけの効果と断定せず、次も指標を観察します。品質確認を省いて完了件数を増やしたのではないため、チームとPMは試行を継続するか、どの上限を見直すかを判断できます。</p>
+  <p>WIP2やWIP1はこの事例の暫定値で、常に正しい上限ではありません。次回測定で別工程に滞留が移った場合は、その工程の原因、チーム能力、緊急作業を確認して、まきが見直し案をまとめ直し、権限者が承認する必要があります。</p>
 <h2>実際の仕事では？</h2>
-  <p>社内の問い合わせ対応では作業中の件数を可視化して、回答待ちの滞留を調べます。開発では自動テストや継続的インテグレーションを導入し、短いフィードバックと品質を両立する方法を検討します。</p>
-  <p>社内の問い合わせ対応でも受付から完了までの流れを可視化し、未処理件数だけでなく待ち時間や滞留原因を調べると改善に役立ちます。</p>
-<p>ボードを作るだけでなく、何日も止まっている項目と停止理由を確認しましょう。WIP上限を守る仕組みと、緊急事項を扱う際のルールも合意します。</p>
+  <p>社内の問い合わせ対応では、受付から完了までの流れを可視化し、未処理件数だけでなく待ち時間と停止理由を確認します。開発では、自動テストや継続的インテグレーションによる早いフィードバックを加えられます。ボード作成を目的にせず、WIP上限、緊急事項の例外、変更承認者、再測定日を明示し、品質を落とさず流れが改善したかを確認しましょう。</p>
 <h2>PMP・CAPM試験のポイント</h2>
   <p><strong>PMP（2026年7月版ECO）：</strong>状況に合わせた方式と実践を選び、流れと品質を改善する。</p>
   <p><strong>CAPM（2023年版ECO）：</strong>WIP、リードタイム、サイクルタイム、XPなどの特徴を理解する。</p>
   <h2>理解度チェック</h2>
   <div class="pmbok-quiz"><p><strong>問題1（基礎の適用）：</strong>同じ測定定義で、作業Aは日0受付・日2着手・日5完了、Bは日1受付・日4着手・日8完了。二件の平均リードタイムと平均サイクルタイムは？</p><ol type="A"><li>3.5日、6日</li><li>6日、3.5日</li><li>5日、4日</li><li>12日、7日</li></ol><details><summary>正解と解説を見る</summary><p><strong>正解：</strong>B</p><p>Aは5日・3日、Bは7日・4日です。平均はそれぞれ6日と3.5日。受付から着手までの待ちを含むかどうかが異なります。</p></details></div>
-  <div class="pmbok-quiz"><p><strong>問題2（分析・比較）：</strong>レビュー待ちがWIP上限に達した。次に？</p><ol type="A"><li>新規着手を抑えレビューの障害解消を支援</li><li>開発中のWIP上限だけ増やす</li><li>レビュー待ち項目を完了に移す</li><li>新規着手の人数を増やす</li></ol><details><summary>正解と解説を見る</summary><p><strong>正解：</strong>A</p><p>流れ全体の完了を重視します。</p></details></div>
-  <div class="pmbok-quiz"><p><strong>問題3（状況判断）：</strong>開発班の着手を増やした結果、レビュー待ちがWIP上限に達した。品質欠陥も増えている。チームの最初の対応として適切なのは？</p><ol type="A"><li>新規着手を抑え、レビューの障害と欠陥原因を調べ、完了支援や自動検証を試す</li><li>WIP上限を引き上げ、待ちを許容して開発班の稼働率を維持する</li><li>レビュー工程を一時的に省略し、公開後の障害件数で品質を評価する</li><li>開発者の着手目標を下げずに、レビュー担当の処理件数目標だけを増やす</li></ol><details><summary>正解と解説を見る</summary><p><strong>正解：</strong>A</p><p>仕掛かりと品質の問題を流れ全体として扱います。上限引き上げや個人目標だけではボトルネックを解消せず、必要な品質確認を省略できません。</p></details></div>
+  <div class="pmbok-quiz"><p><strong>問題2（XP・方式比較）：</strong>一つの開発チームでレビュー滞留と欠陥の発見遅れが起きている。方式の選択として最も適切なのは？</p><ol type="A"><li>SAFeを導入し、複数チーム調整を最優先にする</li><li>XPを選んだため、仕事の流れを可視化するKanbanの実践は使わない</li><li>Scrumに置き換えれば、WIPと技術品質は追加で測定しなくてよい</li><li>Kanbanで流れとWIPを見える化し、必要なXP実践で早い技術的フィードバックを補う</li></ol><details><summary>正解と解説を見る</summary><p><strong>正解：</strong>D</p><p>KanbanとXPは異なる改善点に重点があり、目的が合えば組み合わせられます。SAFeの複数チーム調整や方式名だけでは、このチーム固有の滞留と品質問題を解決できません。</p></details></div>
+  <div class="pmbok-quiz"><p><strong>問題3（条件付きWIP判断）：</strong>FLOW-01でレビュー中のWIP上限は1件、現在すでに1件あり、その項目は受入条件の不足で止まっている。別の緊急変更もあり、上限を超える例外はまだ承認されていない。最初の対応として適切なのは？</p><ol type="A"><li>緊急変更なので上限を恒久的に2件へ増やす</li><li>停止中の項目を品質確認なしで完了に移す</li><li>新規の流入を止め、受入条件を明確化する。例外が必要なら期限と再測定を添えて権限者へ承認依頼する</li><li>上限は参考値なので、承認を待たず緊急変更をレビュー中へ移す</li></ol><details><summary>正解と解説を見る</summary><p><strong>正解：</strong>C</p><p>未承認の例外を自己判断で実行せず、滞留原因を解消するのが先です。緊急性が真に例外を必要とする場合も、権限者の承認、期限、復帰条件、再測定を明示します。</p></details></div>
 <h2>今回のまとめ</h2>
 <ul><li>カンバンは仕掛かりを管理して仕事の流れを改善する。</li><li>リードタイムとサイクルタイムは測定の起点と終点を合意して使う。</li><li>XPなどの手法は目的に合わせて選び、品質条件を維持する。</li></ul>
   <p>次回は「計画が本当に進んでいるか？」。実行監視と統合報告を学びます。</p>
@@ -92,7 +84,7 @@ CSSは blog/css/blogger-dialogue.css をBloggerのテーマ追加CSSに設定。
     <h3>参考資料</h3>
     <p>学習範囲の参考資料：<a href="https://www.pmi.org/-/media/pmi/documents/public/pdf/certifications/new-pmp-examination-content-outline-2026.pdf">PMP ECO 2026</a>、<a href="https://www.pmi.org/-/media/pmi/documents/public/pdf/certifications/capm-exam-content-outline-english.pdf">CAPM ECO 2023</a>（P-I-3,P-III-4,C3-4,C3-5、P=PMP、C=CAPM）。<a href="https://www.20thcenturystudios.com/movies/the-martian">映画公式紹介</a>。PMBOK第8版のプロセス詳細は原典を参照してください。</p>
     <ul><li><a href="https://www.pmi.org/standards/pmbok" target="_blank" rel="noopener noreferrer">PMI：PMBOK Guide</a></li><li><a href="https://www.pmi.org/certifications/project-management-pmp/new-exam" target="_blank" rel="noopener noreferrer">PMI：PMP試験</a></li><li><a href="https://www.pmi.org/certifications/certified-associate-capm" target="_blank" rel="noopener noreferrer">PMI：CAPM試験</a></li><li><a href="https://agilemanifesto.org/iso/en/principles.html">アジャイル宣言の原則</a></li><li><a href="https://scrumguides.org/scrum-guide">Scrum Guide 2020</a></li><li><a href="https://www.pmi.org/microsites/disciplined-agile/use-whatever-agile-method-works">PMI：アジャイル方式の比較</a></li></ul>
-    <p>PMI原典・ECO詳細との照合は公開前に実施。アジャイル宣言・スクラムガイドの公開情報を参照。</p>
+    <p>出典確認状態：公式公開情報の掲載先と概要は2026-12-09確認済みです。ECO詳細対応とPMBOK第8版有償原典の逐文照合は未実施で、公開前の確認対象です。</p>
     <p><small>本記事は非公式の学習記事です。映画の権利者およびPMIによる公認・監修を受けたものではありません。</small></p>
   </aside>
 </article>

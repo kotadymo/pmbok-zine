@@ -8,7 +8,7 @@ Bloggerタイトル: 【PMBOK】作業日数が分からない！｜PERT・三�
 ラベル: PMBOK, PMP, CAPM, PERT・三点見積り
 slug: 025-pmbok-pert
 ステータス: drafted（第6稿・公開前確認待ち）
-アイキャッチ案: 管制室の馬木まきと支援AI、EST-02（D=4日）を題材にした横長16:9の独自イラスト。
+アイキャッチ案: 管制室の馬木まきと支援AI、EST-02（D=4日案）を題材にした横長16:9の独自イラスト。
 対応ECO: P-II-8,P-III-5,C2-2（編集上の対応、公式ECO照合）
 共通資料版: v1.1
 出典確認日: 2026-12-09（公式公開情報・ECO。原典本文の詳細照合は保留）
@@ -19,14 +19,14 @@ CSSは blog/css/blogger-dialogue.css をBloggerのテーマ追加CSSに設定。
 -->
 <article class="pmbok-series-article">
   <!-- アイキャッチ挿入位置 -->
-  <p>予定は4日と言われても、条件がよければ2日、悪ければ6日かもしれません。見積りの幅を扱う三点見積りを学びます。</p>
+  <p>条件がよければ2日、通常なら4日、悪ければ6日かもしれません。三点見積りで4日の算定案を作り、PMが何を根拠に採否を判断するのかを学びます。</p>
   <p class="pmbok-note"><small>映画『オデッセイ』の内容に触れます。馬木まきと支援AIの会話および管理資料は教材用の架空設定です。</small></p>
   
   
   <p><strong>映画との接点：</strong>火星の状況には予測できない要素があるという作品の前提から、単一の見積りだけでなく幅を考える練習をします。以下は本連載の架空事例です。</p>
 <h2>物語：技術者の答えが2日、4日、6日に分かれた！</h2>
 <p>試作・構築Dの期間を決めるため、まきは技術者に話を聞きました。すべて順調なら2日でできるという人もいれば、通常は4日、問題が見つかれば6日程度かかるという人もいます。まきは一番短い2日を予定表に入れたくなりましたが、好条件ばかりがそろうとは限りません。一方で6日と決めても、どのような想定に基づいているか説明できなければ、判断の材料にはなりにくいでしょう。</p>
-<p>まきは三人の回答のうち、真ん中の四日だけを採用しようとしました。ところが技術者は、二日は環境がすぐ利用できる場合、六日は調整に時間がかかる場合と説明します。同じ作業でも条件が変われば所要期間も変わるのです。</p>
+<p>まきは4日をそのまま採用せず、2日・4日・6日をそれぞれの条件と結び付け、計算した結果をPMへの判断案としてまとめることにしました。PMが承認して初めて、4日は計画上扱う期間になります。</p>
   <div class="dialogue" role="group" aria-label="馬木まきと管制室の支援AIの会話">
     <div class="dialogue-line dialogue-line--maki">
       <img class="dialogue-avatar" src="https://raw.githubusercontent.com/kotadymo/pmbok-zine/main/blog/assets/characters/maki-icon.png" alt="馬木まきのアイコン" width="66" height="66" loading="lazy" decoding="async">
@@ -46,34 +46,33 @@ CSSは blog/css/blogger-dialogue.css をBloggerのテーマ追加CSSに設定。
     </div>
     <div class="dialogue-line dialogue-line--maki">
       <img class="dialogue-avatar" src="https://raw.githubusercontent.com/kotadymo/pmbok-zine/main/blog/assets/characters/maki-icon.png" alt="馬木まきのアイコン" width="66" height="66" loading="lazy" decoding="async">
-      <div class="dialogue-bubble"><p class="dialogue-message"><strong>馬木まき：</strong>今回は(2＋16＋6)÷6＝4日ですね。</p></div>
+      <div class="dialogue-bubble"><p class="dialogue-message"><strong>馬木まき：</strong>今回は(2＋16＋6)÷6＝4日なので、4日を算定案として出します。</p></div>
     </div>
     <div class="dialogue-line dialogue-line--ai">
       <img class="dialogue-avatar" src="https://raw.githubusercontent.com/kotadymo/pmbok-zine/main/blog/assets/characters/ai-icon.png" alt="支援AIのアイコン" width="66" height="66" loading="lazy" decoding="async">
-      <div class="dialogue-bubble"><p class="dialogue-message"><strong>支援AI：</strong>その通りです。前提を記録し、不確実性を管理しましょう。</p></div></div>
+      <div class="dialogue-bubble"><p class="dialogue-message"><strong>支援AI：</strong>前提とばらつきも添えてください。計画期間として採用するかはPMが判断します。</p></div></div>
 <div class="dialogue-line dialogue-line--maki"><img class="dialogue-avatar" src="https://raw.githubusercontent.com/kotadymo/pmbok-zine/main/blog/assets/characters/maki-icon.png" alt="馬木まきのアイコン" width="66" height="66" loading="lazy" decoding="async"><div class="dialogue-bubble"><p class="dialogue-message"><strong>馬木まき：</strong>悲観値が大きいのは、試験設備の順番待ちがあるからかもしれません。予約を確保できたら見積りも見直せますね。</p></div></div>
 <div class="dialogue-line dialogue-line--ai"><img class="dialogue-avatar" src="https://raw.githubusercontent.com/kotadymo/pmbok-zine/main/blog/assets/characters/ai-icon.png" alt="支援AIのアイコン" width="66" height="66" loading="lazy" decoding="async"><div class="dialogue-bubble"><p class="dialogue-message"><strong>支援AI：</strong>そのとおりです。平均を出すだけでなく、悲観的な条件を減らせないか考えましょう。</p></div></div></div>
   <h2>PERT・三点見積りとは？</h2>
-  <p>三点見積り（Three-point Estimating）は楽観値O（Optimistic）、最可能値M（Most Likely）、悲観値P（Pessimistic）を使います。三角分布に基づく単純平均は(O＋M＋P)/3です。PERT（Program Evaluation and Review Technique）でよく用いられる加重平均は(O＋4M＋P)/6で、最可能値を重くします。どの式を使うかは前提と目的によります。</p>
-  <h3>基本の考え方</h3>
-  <p>古典的なPERTの近似では標準偏差を(P−O)/6と計算します。今回は(6−2)/6＝約0.667日です。分散はその二乗で約0.444日²です。これらは特定の分布仮定による近似であり、実際の完了確率を自動的に保証しません。経路の期間を評価する場合、活動間の相関やクリティカルパスの変化も影響します。</p>
-  <h2>三つの数字に意味を持たせる</h2><p>楽観値Oは順調に進む条件、最可能値Mは最も起こりやすい条件、悲観値Pは不利な条件を想定した期間です。例えば必要な資料がそろい、既存部品を再利用できる場合と、通常の確認が必要な場合、想定外の修正が必要な場合を区別します。ただし本ケースでは2日、4日、6日という教材上の数値を用い、実際の宇宙工学上の見積りを示すものではありません。数字だけを決めるより、どういう条件を表しているのかを記録することが大切です。</p>
-<h2>三角平均とPERTの違い</h2><p>三角平均は（O＋M＋P）÷3で、三つの値を同じ重みで平均します。PERT（Program Evaluation and Review Technique）の古典的な加重平均では（O＋4M＋P）÷6と計算し、最可能値に4倍の重みを置きます。Dでは（2＋4＋6）÷3＝4日、（2＋4×4＋6）÷6＝4日です。値が対称なので同じ結果になりますが、一般に一致するわけではありません。別の例としてO2、M3、P10なら三角平均は15÷3＝5日、PERTは24÷6＝4日です。</p>
-<h2>標準偏差は何を意味する？</h2><p>古典的PERTの標準偏差の近似は（P−O）÷6です。本ケースでは（6−2）÷6＝0.667日程度です。標準偏差は不確実性の広がりを表す一つの目安で、期待値が同じでも悲観値と楽観値の差が大きければ値が大きくなります。これだけで必ず何日以内に完了するかは判断できません。活動間の相関や資源制約、経路の変化を考慮する必要があり、分布の仮定なしに確率を断定しないようにします。</p>
-<h2>見積りを計画にどう使う？</h2><p>まきはDの計画期間として4日を暫定採用し、三つの想定と計算の根拠を残します。悲観的な条件が現れた場合には、残作業の見積りを更新して関連作業への影響を確認します。余裕や予備を設定する場合は、不確実性の性質に応じて検討し、同じリスクを重複して計上しないようにします。</p>
+  <p>三点見積り（Three-point Estimating）は楽観値O（Optimistic）、最可能値M（Most Likely）、悲観値P（Pessimistic）を使います。三角平均（O＋M＋P）/3は三つを同じ重みで扱い、PERT（Program Evaluation and Review Technique）の加重平均（O＋4M＋P）/6は最可能値を重くします。どちらを使うかは、三点の分布や目的に合う前提を選ぶ必要があります。</p>
+  <h3>期待値とばらつきの使い分け</h3>
+  <p>期待値は複数の値を一つの代表値にまとめたもので、確約ではありません。PERTの古典的近似では標準偏差を（P−O）/6、分散をその二乗として、結果のばらつきの目安を示します。本ケースでは期待値が4日、標準偏差は（6−2）/6≒0.667日、分散は約0.444日²です。期待値で中心の見込みを示し、標準偏差で幅の広さを示しますが、活動間の相関、資源制約、経路の変化を考慮しなければ完了確率を断定できません。</p>
+  <h2>三つの数字に意味を持たせる</h2><p>楽観値Oは順調に進む条件、最可能値Mは最も起こりやすい条件、悲観値Pは不利な条件を想定した期間です。例えば必要な資料がそろい、既存部品を再利用できる場合と、通常の確認が必要な場合、想定外の修正が必要な場合を区別します。ただし本ケースの2日、4日、6日は教材上の数値であり、実際の宇宙工学上の見積りを示すものではありません。数字を決めるだけでなく、条件と対応策を記録します。</p>
+<h2>同じ期待値でも判断は変わる</h2><p>期待値が同じ4日でも、O2・M4・P6とO1・M4・P7では後者の方がばらつきが大きくなります。したがって、代表値だけを期限として扱わず、三点の幅、悲観条件の原因、依存関係を併せて見ることが必要です。対照例のO2・M3・P10では三角平均は5日、PERT期待値は4日となり、選ぶ分布の前提で結果も変わります。</p>
+<h2>見積りを計画にどう使う？</h2><p>まきはDの4日を「算定案」として提示し、三つの想定、期待値、ばらつき、計算根拠を残します。PMは納期、依存関係、必要な予備との整合を確認し、採用、再見積り、追加対応のいずれかを判断します。悲観的な条件が現れた場合には残作業の見積りを更新し、同じリスクを重複して予備計上しないようにします。</p>
 <div class="table-scroll" role="region" aria-label="悲観値による期待値の変化" tabindex="0"><table><caption>悲観値による期待値の変化</caption><thead><tr><th scope="col">O・M・P（日）</th><th scope="col">三角平均（日）</th><th scope="col">PERT（日）</th></tr></thead><tbody><tr><th scope="row">2・4・6</th><td>4.00</td><td>4.00</td></tr><tr><th scope="row">2・4・10</th><td>5.33</td><td>4.67</td></tr><tr><th scope="row">2・4・16</th><td>7.33</td><td>5.67</td></tr></tbody></table></div>
 <h2>見積りの前提を救出準備に使う</h2>
   <p>まきが作成した教材用の管理資料を、内容ごとに見てみましょう。</p>
-  <div class="table-scroll" role="region" aria-label="EST-02（D=4日）" tabindex="0">
-    <table><caption>EST-02（D=4日）（架空）</caption><thead><tr><th scope="col">項目</th><th scope="col">内容</th></tr></thead><tbody><tr><th scope="row">楽観値O</th><td>2日</td></tr><tr><th scope="row">最可能値M</th><td>4日</td></tr><tr><th scope="row">悲観値P</th><td>6日</td></tr><tr><th scope="row">三角平均</th><td>(2＋4＋6)/3＝4日</td></tr><tr><th scope="row">PERT期待値</th><td>(2＋4×4＋6)/6＝4日</td></tr><tr><th scope="row">標準偏差</th><td>(6−2)/6≒0.667日</td></tr></tbody></table>
+  <div class="table-scroll" role="region" aria-label="EST-02（D=4日案）" tabindex="0">
+    <table><caption>EST-02（D=4日案）（架空）</caption><thead><tr><th scope="col">項目</th><th scope="col">内容</th></tr></thead><tbody><tr><th scope="row">楽観値O</th><td>2日</td></tr><tr><th scope="row">最可能値M</th><td>4日</td></tr><tr><th scope="row">悲観値P</th><td>6日</td></tr><tr><th scope="row">三角平均</th><td>(2＋4＋6)/3＝4日</td></tr><tr><th scope="row">PERT期待値</th><td>(2＋4×4＋6)/6＝4日</td></tr><tr><th scope="row">標準偏差</th><td>(6−2)/6≒0.667日</td></tr><tr><th scope="row">判断状態</th><td>まきの算定案。PM判断後に計画へ反映</td></tr></tbody></table>
   </div>
-  <p>EST-02にDの見積りを記録します。この例では対称な値なので三角平均とPERTが一致します。別例O=2、M=3、P=10なら三角平均5日、PERT4日となります。この別例は本編の18日計画を変更しません。</p>
+  <p>この例では対称な値なので三角平均とPERT期待値が一致します。EST-02は計算結果とその状態を記録し、4日を承認済みの計画期間として扱わないことが重要です。</p>
   <h3>三点見積りから不確実性を読む</h3>
   <p>まきは技術者に「何が起きたら悲観値になりますか」と尋ねます。試験環境の予約待ちなら先に確保し、未知の技術なら短い試作を行います。不確実性を小さくできれば、見積りを更新する根拠になります。</p>
   <div class="table-scroll" role="region" aria-label="実践の整理" tabindex="0"><table><caption>まきの確認メモ（教材用）</caption><tbody><tr><th scope="row">O</th><td>好条件の想定</td></tr><tr><th scope="row">M</th><td>最も起こりやすい条件</td></tr><tr><th scope="row">P</th><td>不利な条件</td></tr><tr><th scope="row">評価</th><td>期待値は確約でない</td></tr></tbody></table></div>
-  <p>例えば最可能値が同じ4日でも、OとPの差が広がれば標準偏差の近似は大きくなります。期待値だけではリスクの違いを伝えられないので、三つの値と仮定を一緒に示します。</p><h2>平均の意味を数式から理解する</h2>
-<p>最可能値が同じでも、悲観値が大きいほど期待値は長くなります。例えば別の演習でO=2、M=4、P=10なら、三角平均は16÷3≒5.33日、PERTの加重平均は28÷6≒4.67日です。見積りの差は、手法ごとの前提が異なることを示します。どの数字を採用するかは、見積りの根拠とリスクを確認して判断します。</p>
-<p>期待値が同じ二つの活動でも、担当者が挙げた悲観条件が異なると対策は異なります。外部承認の待ちなら期限と代替経路を確認し、未知技術なら試作を行います。見積りの更新では数値だけでなく、何が変化したかを記録します。</p>
+  <p>例えば最可能値が同じ4日でも、OとPの差が広がれば標準偏差の近似は大きくなります。期待値だけではリスクの違いを伝えられないので、三つの値と仮定を一緒に示します。</p><h2>4日の案をPMが判断する</h2>
+<p>PMはまきの報告を受け、期待値4日は中心の見込み、標準偏差約0.667日は幅の目安として分けて読みます。その上で、納期への影響、試験設備の予約、別作業との依存関係を確認し、4日を採用するか、対策後に再見積りするかを決めます。まきは算定と根拠整理、PMは計画上の採否判断という役割です。</p>
+<p>条件が変化すれば、数値だけでなく変更理由とPMの判断も更新します。外部承認待ちなら代替経路を、未知技術なら試作を検討し、対策の効果が三点の更新に反映されるかを確認します。</p>
 <h2>実際の仕事では？</h2>
   <p>システム改修の見積りで、正常に進んだ場合と未知の仕様が見つかった場合を技術者と話し合い、最可能値も設定します。単一の数字だけでなく不確実性の理由を報告します。</p>
   <p>社内システムの改修では、過去の類似機能を再利用できる場合、通常の実装が必要な場合、未知の仕様を調査する場合を分けて見積もると、関係者が数字の幅を理解できます。期待値だけを約束として扱わないことが大切です。</p>

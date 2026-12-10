@@ -25,7 +25,7 @@ CSSは blog/css/blogger-dialogue.css をBloggerのテーマ追加CSSに設定。
   
   <h2>物語：費用が予定より少ないから順調？</h2>
 <p class="pmbok-note"><strong>映画との接点：</strong>映画の救出準備でも、時間や費用を使ったことと成果が得られたことは同じではありません。以下は本連載の架空事例です。</p><p>まきは勉強会で日12の架空データを受け取りました。予定では70 CU分の作業が終わるはずですが、実コストは65 CUです。「5 CUも節約できました！」と書きかけたまきに、技術者がDはまだ40％しか完成していないと伝えます。費用が少なく見えるのは、予定していた作業が終わっていないためかもしれません。何を比較すれば、仕事の状態が分かるのでしょうか。</p>
-<p>まきは費用の一覧で65 CUという数字を見て、予定していた70 CUより少ないと喜びました。ところが、担当者からは構築がまだ途中だと報告されています。費用だけ少なく見えるのは、予定していた仕事が終わっていないためかもしれません。</p>
+<p>この演習でEVMが測る範囲は、作業へ配賦したBAC（Budget at Completion：完成時総予算）100 CUです。別に、コスト・ベースライン105 CUには未配賦のコンティンジェンシー予備5 CUが含まれ、基準外のマネジメント予備10 CUを加えた資金上限は115 CUです。PV・EV・ACは、同じ承認済みのパフォーマンス測定基準と作業範囲で比較し、予備を勝手に混ぜません。</p>
   <div class="dialogue" role="group" aria-label="馬木まきと管制室の支援AIの会話">
     <div class="dialogue-line dialogue-line--maki">
       <img class="dialogue-avatar" src="https://raw.githubusercontent.com/kotadymo/pmbok-zine/main/blog/assets/characters/maki-icon.png" alt="馬木まきのアイコン" width="66" height="66" loading="lazy" decoding="async">
@@ -53,12 +53,10 @@ CSSは blog/css/blogger-dialogue.css をBloggerのテーマ追加CSSに設定。
 <div class="dialogue-line dialogue-line--maki"><img class="dialogue-avatar" src="https://raw.githubusercontent.com/kotadymo/pmbok-zine/main/blog/assets/characters/maki-icon.png" alt="馬木まきのアイコン" width="66" height="66" loading="lazy" decoding="async"><div class="dialogue-bubble"><p class="dialogue-message"><strong>馬木まき：</strong>費用が計画より少なくても、出来高がもっと少なければ安心できませんね。どの活動で差が出たか調べます。</p></div></div>
 <div class="dialogue-line dialogue-line--ai"><img class="dialogue-avatar" src="https://raw.githubusercontent.com/kotadymo/pmbok-zine/main/blog/assets/characters/ai-icon.png" alt="支援AIのアイコン" width="66" height="66" loading="lazy" decoding="async"><div class="dialogue-bubble"><p class="dialogue-message"><strong>支援AI：</strong>数値は原因そのものではありません。出来高の測定根拠と実コストの計上時期も確認しましょう。</p></div></div></div>
   <h2>EVM基礎とは？</h2>
-  <p>アーンド・バリュー・マネジメント（Earned Value Management：EVM）は、スコープ、日程、費用の情報を統合して進捗を評価する手法です。PV（Planned Value：計画価値）は評価時点までに予定された作業の予算額、EV（Earned Value：出来高）は実施した作業を承認済み予算で評価した額、AC（Actual Cost：実コスト）はその作業に実際にかかった費用です。EVは売上や支出額ではありません。</p>
+  <p>アーンド・バリュー・マネジメント（Earned Value Management：EVM）は、スコープ、日程、費用の情報を統合して進捗を評価する手法です。PV（Planned Value：計画価値）は評価時点までに予定された作業の予算額、EV（Earned Value：出来高）は実施した作業を承認済みパフォーマンス測定基準で評価した額、AC（Actual Cost：実コスト）はその作業に実際にかかった費用です。EVは売上や支出額ではありません。</p>
   <h3>基本の考え方</h3>
-  <p>スケジュール差異SV＝EV−PV、コスト差異CV＝EV−ACです。効率指標SPI＝EV/PV、CPI＝EV/ACは1を下回ればそれぞれ計画に対する出来高不足、コスト効率の悪化を示します（分母が正の場合）。SVは金額単位であり、遅延日数ではありません。EVの計上ルールは事前に決めます。評価時点をそろえ、数値だけでなく原因、残作業、クリティカルパスへの影響を調べます。</p>
-  <h2>三つの値は何を数えている？</h2><p>PV（Planned Value、計画価値）は評価時点までに予定していた仕事の予算価値です。EV（Earned Value、出来高）は評価時点までに実施した仕事を、当初の予算価値で表したものです。AC（Actual Cost、実コスト）は実施した仕事に対して実際に発生した費用です。例えばDの予算が25 CUで、事前に決めた加重マイルストーンで40％完了ならEVは10 CUです。17 CUかかったからEVを17とするわけではありません。完成量と費用を分けて測ります。</p>
-<h2>計算を順番に行う</h2><p>A、B、Cは完了しているので予算価値は10＋20＋15＝45 CUです。Dの出来高10 CUを加えるとEV55 CU。予定ではDまで完了しているためPV70 CU。実コストは11＋22＋15＋17＝65 CUです。スケジュール差異SV＝EV−PV＝−15 CU、コスト差異CV＝EV−AC＝−10 CU。いずれも負の値なので、予定した仕事の価値に届かず、完成した仕事の予算価値より多くの費用が発生しています。</p>
-<h2>比率を使うと何が分かる？</h2><p>SPI（Schedule Performance Index）はEV÷PV＝55÷70≒0.79。CPI（Cost Performance Index）はEV÷AC＝55÷65≒0.85です。1より小さい値は、それぞれ計画価値に対する出来高不足、実コストに対する出来高不足を示します。ただしSPIが0.79だから21％の日数遅延と断定できません。実際の日程は残作業と依存関係を用いて再計算します。</p>
+  <p>スケジュール差異SV＝EV−PV、コスト差異CV＝EV−ACです。効率指標SPI＝EV/PV、CPI＝EV/ACは1を下回ればそれぞれ計画に対する出来高不足、コスト効率の悪化を示します（分母が正の場合）。SVは金額単位であり、遅延日数ではありません。EVの計上ルールは事前に決め、同じ時点・範囲で比較します。</p>
+  <h2>一つの測定から三つの値を比べる</h2><p>例えばDの承認済み予算が25 CUで、事前に決めた加重マイルストーンを40％達成した場合、EVは25×0.4＝10 CUです。ACが17 CUでもEVを17 CUにはしません。完成量を測るEVと、費用を測るACを分けてから、前半の作業A〜Cの実績も含めてPV70、EV55、AC65 CUとして集計します。</p>
 <h2>数字から判断へ</h2><p>悪化した指標は原因を調べるきっかけです。Dの未完了の理由が一時的な障害なのか、見積りの不足なのか、必要な担当者が確保できなかったのかを確認します。原因によって対応案が違います。ここは練習の場面で、日12の本編実績は第056話で扱います。</p>
 <div class="table-scroll" role="region" aria-label="別演習：時点別のPV・EV・AC（CU）" tabindex="0"><table><caption>別演習：時点別のPV・EV・AC（CU）</caption><thead><tr><th scope="col">時点</th><th scope="col">PV</th><th scope="col">EV</th><th scope="col">AC</th><th scope="col">判断</th></tr></thead><tbody><tr><th scope="row">日5</th><td>20</td><td>20</td><td>22</td><td>費用効率低下</td></tr><tr><th scope="row">日10</th><td>50</td><td>40</td><td>45</td><td>日程・費用効率低下</td></tr><tr><th scope="row">日15</th><td>80</td><td>75</td><td>82</td><td>日程差は縮小、費用超過</td></tr></tbody></table></div><p>上表は本編の基準や日12のデータを変更しない独立例です。累積値を同じ時点で比較します。</p><figure style="margin:1em 0"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 330 205" role="img" aria-label="独立演習のPV、EV、ACの推移。日5は20、20、22。日10は50、40、45。日15は80、75、82。" style="width:100%;height:auto;max-width:620px"><g fill="none" stroke="currentColor" stroke-width=".7" opacity=".55"><path d="M45 170 H280"/><path d="M45 138 H280"/><path d="M45 106 H280"/><path d="M45 74 H280"/><path d="M45 42 H280"/><path d="M45 10 H280"/></g><g fill="currentColor" font-size="10" text-anchor="end"><text x="39" y="174">0</text><text x="39" y="142">20</text><text x="39" y="110">40</text><text x="39" y="78">60</text><text x="39" y="46">80</text><text x="39" y="14">100</text></g><g fill="currentColor" font-size="10" text-anchor="middle"><text x="65" y="187">日5</text><text x="165" y="187">日10</text><text x="265" y="187">日15</text><text x="18" y="9">CU</text></g><g fill="none" stroke-width="2.5"><polyline points="65,138 165,90 265,42" stroke="#64748b" stroke-dasharray="5 3"/><polyline points="65,138 165,106 265,50" stroke="#0284c7"/><polyline points="65,134.8 165,98 265,38.79999999999998" stroke="#c2410c" stroke-dasharray="2 2"/></g></svg><figcaption>PV＝灰色の破線、EV＝青色の実線、AC＝橙色の点線。日10以降はEVがACより小さい状態が続いています。正確な数値は直前の表で確認できます。</figcaption></figure>
 <h2>出来高と実コストから差異を見つける</h2>
@@ -69,15 +67,11 @@ CSSは blog/css/blogger-dialogue.css をBloggerのテーマ追加CSSに設定。
   <p>STAT-TRAINは日12を想定した勉強会の架空データです。A・B・C完了、Dは事前定義した加重マイルストーンで40％、E・F未着手とします。ACがPVより小さくても、EVがACを下回るため費用効率は悪化しています。ACは実施した作業の実コストであり、現金の支払額と一致するとは限りません。SVとCVの単位はCU、SPIとCPIは無次元の比率です。SVを遅延日数と解釈してはいけません。実際の物語上の日12実績は第056話で扱い、ここではB0を変更しません。</p>
   <figure class="pmbok-visual"><figcaption>日12のEVM練習データ（CU）</figcaption><div class="pmbok-visual-row"><span class="pmbok-visual-label">PV</span><div class="pmbok-track" aria-hidden="true"><span class="pmbok-meter " style="margin-left:0.000%;width:70.000%"></span></div><span class="pmbok-visual-value">70</span></div><div class="pmbok-visual-row"><span class="pmbok-visual-label">EV</span><div class="pmbok-track" aria-hidden="true"><span class="pmbok-meter pmbok-meter--alt" style="margin-left:0.000%;width:55.000%"></span></div><span class="pmbok-visual-value">55</span></div><div class="pmbok-visual-row"><span class="pmbok-visual-label">AC</span><div class="pmbok-track" aria-hidden="true"><span class="pmbok-meter pmbok-meter--reserve" style="margin-left:0.000%;width:65.000%"></span></div><span class="pmbok-visual-value">65</span></div><p>SV＝55−70＝−15 CU、CV＝55−65＝−10 CU。横棒は作業BAC100 CUを基準にした値で、日数ではありません。</p></figure>
   <h3>EVMを使うために計測条件をそろえる</h3>
-  <p>例えば日12の演習で活動Dの実コストが17 CUでも、完成条件を満たした作業の予算価値は25×0.4＝10 CUです。実コストをそのままEVに置き換えると、実際の完成量が見えなくなります。EVは事前合意したマイルストーンなどの測定規則に従い、同じ時点と範囲でPV・ACを比較します。SPIが1未満なら計画価値に対する出来高が不足していますが、クリティカルパスが何日遅れたかは日程を再計算して判断します。ACは評価時点までに実施した作業に対する実コストで、現金の支払額と一致するとは限りません。未請求費用の扱いも財務担当と確認します。</p>
-  <div class="table-scroll" role="region" aria-label="実践の整理" tabindex="0"><table><caption>まきの確認メモ（教材用）</caption><tbody><tr><th scope="row">予定した仕事</th><td>PV 70 CU</td></tr><tr><th scope="row">実施済みの仕事</th><td>EV 55 CU</td></tr><tr><th scope="row">実際の費用</th><td>AC 65 CU</td></tr><tr><th scope="row">差異</th><td>SV −15、CV −10 CU</td></tr></tbody></table></div>
-  <h2>三つの金額を一つの作業で考える</h2>
-<p>出来高を測る時点と会計の締め日が異なると、比較が歪みます。例えば作業は完了したが請求書がまだ届いていない場合、実施済み作業に対応する費用を財務担当と確認します。EVの測定根拠とACの計上範囲を揃え、未確定額にはその旨を記録します。</p>
-<p>A・B・Cも合わせるとPV=70、EV=55、AC=65 CUです。費用差異は−10 CU、日程差異は−15 CUです。SPI約0.79は計画価値に対する出来高の比率であって、21％の期間が遅れた、あるいは15日遅れたという意味ではありません。遅れの日数は残作業の期間と依存関係を再計算して判断します。これは第056話の実績報告とは区別した演習です。</p>
+  <p>EVは事前合意したマイルストーンなどの測定規則に従い、同じ時点と範囲でPV・ACを比較します。出来高の計測日と会計の締め日が異なる場合、請求済みかにかかわらず実施済み作業へ対応する実コストを財務担当と確認し、未確定額にはその旨を記録します。SPIが1未満でも、クリティカルパスの遅延日数は残作業と依存関係を再計算して判断します。</p>
+  <p>AC65 CUは作業費だけで評価し、未配賦のコンティンジェンシー予備5 CUと基準外のマネジメント予備10 CUは含めません。予備を使う承認があれば、変更後の測定範囲も記録してから次回以降の比較へ反映します。</p>
 <h2>実際の仕事では？</h2>
-  <p>システム開発で予算消化率60％だけを報告しても完成度は分かりません。完了条件を満たした作業の予算価値を集計し、支出と進捗を比較すれば、遅れや超過の兆候を見つけられます。</p>
-  <p>実務では完成条件を満たした仕事だけを合意した方法で計測し、未請求の費用も財務担当と確認します。進捗率を主観だけで決めると、指標が実態を表さなくなります。</p>
-<p>進捗率を尋ねるだけでなく、何をもって完了と数えるかを先に決めます。測定時点、計測対象、実コストの認識方法をそろえると、報告の数字を比較できます。</p>
+  <p>システム開発で予算消化率60％だけを報告しても完成度は分かりません。何をもって完了と数えるか、いつ測るか、どの実コストを含めるかを先に決め、完成条件を満たした作業だけを合意した方法で計測します。</p>
+  <p>進捗率を主観だけで決めず、完成した作業の承認済み測定基準上の価値と実コストを対応させます。未請求費用も財務担当と確認し、未確定額にはその旨を記録すれば、遅れや超過の兆候を比較できます。</p>
 <h2>PMP・CAPM試験のポイント</h2>
   <p><strong>PMP（2026年7月版ECO）：</strong>指標の悪化を隠さず、原因を分析し適切な対応を関係者と検討する。</p>
   <p><strong>CAPM（2023年版ECO）：</strong>PV・EV・ACとSV・CV・SPI・CPIの計算を理解する。</p>
@@ -86,7 +80,7 @@ CSSは blog/css/blogger-dialogue.css をBloggerのテーマ追加CSSに設定。
   <div class="pmbok-quiz"><p><strong>問題2（分析・比較）：</strong>作業予算25 CU、加重マイルストーン40％達成、AC17。EVは？</p><ol type="A"><li>10 CU</li><li>17 CU</li><li>6.8 CU</li><li>25 CU</li></ol><details><summary>正解と解説を見る</summary><p><strong>正解：</strong>A</p><p>EVは予算価値25×0.4です。</p></details></div>
   <div class="pmbok-quiz"><p><strong>問題3（応用計算・判断）：</strong>PV70、EV55、AC65 CU。財務担当が、同じ作業範囲に属する未請求の実績費用5 CUを追加計上する必要があると確認した。EVとPVが変わらない場合、修正後の評価は？</p><ol type="A"><li>SV−20、CV−10 CU、SPI約0.73、CPI約0.85</li><li>SV−15、CV−15 CU、SPI約0.79、CPI約0.79</li><li>SV−15、CV−10 CU、SPI約0.79、CPI約0.85</li><li>SV−10、CV−15 CU、SPI約0.86、CPI約0.79</li></ol><details><summary>正解と解説を見る</summary><p><strong>正解：</strong>B</p><p>ACは70 CUとなります。SV=55−70、CV=55−70、SPI=55/70、CPI=55/70です。費用の訂正はPVやEVを自動的に変更しません。</p></details></div>
 <h2>今回のまとめ</h2>
-<ul><li>PVは計画価値、EVは実施済み作業の予算価値、ACは実コスト。</li><li>本演習のCVは−10 CU、SVは−15 CU、CPIは約0.85、SPIは約0.79。</li><li>SVやSPIを直接日数へ変換せず、残作業と依存関係から完了見込みを計算する。</li></ul>
+<ul><li>PVは計画価値、EVは実施済み作業を承認済み測定基準で評価した額、ACは実コスト。</li><li>本演習の作業BAC100 CU、コスト・ベースライン105 CU、資金上限115 CUを同じものとして扱わない。</li><li>SVやSPIを直接日数へ変換せず、残作業と依存関係から完了見込みを計算する。</li></ul>
   <p>次回は「このままだと予算はいくら必要？」。EVM予測を学びます。</p>
   <!-- 前後記事・目次へのリンクは公開URL確定後に追加 -->
   <aside>

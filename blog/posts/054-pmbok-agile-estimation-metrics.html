@@ -9,9 +9,11 @@ Bloggerタイトル: 【PMBOK】次の反復でどこまでできますか？｜
 slug: 054-pmbok-agile-estimation-metrics
 ステータス: drafted（第6稿・公開前確認待ち）
 アイキャッチ案: 管制室の馬木まきと支援AI、AG-METRIC（別演習）を題材にした横長16:9の独自イラスト。
-対応ECO: P-II-8,P-II-9,C3-2,C3-3（編集上の対応、公式ECO照合）
+対応ECO: P-II-8,P-II-9,C3-2,C3-3（編集上の対応。公開ECO資料との照合範囲）
 共通資料版: v1.1
-出典確認日: 2026-12-09（公式公開情報・ECO。原典本文の詳細照合は保留）
+公開情報確認日: 2026-12-09（PMIの公開ECO・試験紹介、アジャイル宣言、Scrum Guideの確認）
+原典・画像・表示の確認範囲: PMBOK第8版の有償原典詳細、アイキャッチ、Blogger実機表示、外部リンクの到達性は未確認。
+画像方針: 新規画像を捏造・生成せず、未挿入のアイキャッチを保留。既存のキャラクターURLのみ参照。
 有償原典との逐文照合は対象外。公開前に表示・画像・リンクを確認。
 CSSは blog/css/blogger-dialogue.css をBloggerのテーマ追加CSSに設定。
 吹き出しはITIL 5編のDOMを踏襲。画像URLは登録済みGitHub rawを試作用に採用、公開前にBlogger配信URLへ差替え可能。
@@ -56,43 +58,38 @@ CSSは blog/css/blogger-dialogue.css をBloggerのテーマ追加CSSに設定。
   <p>ストーリーポイント（Story Points）は作業の規模、複雑さ、不確実性などを相対的に見積もる方法です。プランニングポーカーはチームで見積りの差を議論する一例です。ベロシティ（Velocity）は反復内で完成した項目のポイント合計などを表す指標です。チームごとに尺度が異なるため、別チームの数値を直接比較したり、個人にノルマを課したりしません。</p>
   <h3>基本の考え方</h3>
   <p>バーンダウンチャート（Burndown Chart）は残作業量の推移、バーンアップチャート（Burnup Chart）は完了作業量と総範囲の推移などを表します。後者は範囲増減の影響を把握しやすい場合があります。どちらも実際の完成条件とデータの正確さが重要です。予測は過去実績が今後も参考になるという仮定に依存し、要求変更やチーム構成、障害によって変わります。スクラムでこれらの指標が必須というわけではありません。</p>
-  <h2>相対見積りの目的</h2><p>ストーリーポイント（Story Point）は仕事の規模、複雑さ、不確実性などを相対的に評価する方法です。例えば以前の小さな項目を基準に、別の項目がどの程度大きいかをチームで話し合います。プランニングポーカーなどの手法では見積りの違いを議論し、前提を確認できます。ポイントは時間の単位ではなく、チームによって評価の基準が異なることがあります。</p>
-<h2>ベロシティから予測する</h2><p>ベロシティ（Velocity）は反復で完成した作業量をポイントなどで表す指標です。独立した演習で6、8、10ptなら平均は（6＋8＋10）÷3＝8ptです。残作業24ptなら24÷8＝3反復が概算になります。ただし過去の幅は6〜10ptで、今後も同じ条件とは限りません。必要な技能、利用可能な時間、作業の性質を確認し、予測を更新します。</p>
-<h2>バーンダウンとバーンアップ</h2><p>バーンダウンチャートは残作業量の推移、バーンアップチャートは完成量と総範囲の推移を表します。総範囲24ptで6pt完成すると残り18pt、累計14ptなら残り10pt、24pt完成で残り0ptです。途中で範囲が増えた場合は、残量が増えた理由が遅れなのか追加要求なのか確認します。バーンアップでは総範囲の変化も示すことで区別しやすくなります。</p>
-<h2>指標を目標にしすぎない</h2><p>ポイントを増やすことを個人の評価に使うと、見積りを大きくするだけで数字が改善するかもしれません。完成の定義を満たした成果だけを計測し、品質、利用者の価値、障害も確認します。EVMのCUとストーリーポイントを直接足し合わせることはできません。本編の16ptと、この独立演習の24ptも区別します。</p>
-<h2>チーム固有の尺度から予測する</h2>
-  <p>まきが作成した教材用の管理資料を、内容ごとに見てみましょう。</p>
-  <div class="table-scroll" role="region" aria-label="AG-METRIC（別演習）" tabindex="0">
-    <table><caption>AG-METRIC（別演習）（架空）</caption><thead><tr><th scope="col">項目</th><th scope="col">内容</th></tr></thead><tbody><tr><th scope="row">別演習の過去3反復</th><td>6pt、8pt、10pt完成</td></tr><tr><th scope="row">平均ベロシティ</th><td>(6＋8＋10)/3＝8pt/反復</td></tr><tr><th scope="row">残量</th><td>24ptなら概算3反復</td></tr><tr><th scope="row">バーンダウン例</th><td>24→18→10→0pt</td></tr><tr><th scope="row">バーンアップ例</th><td>0→6→14→24pt、総範囲24pt</td></tr></tbody></table>
+  <h2>相対見積りを使ってよい判断、避ける判断</h2>
+  <p>8ptを8日へ機械的に換算することはしません。プランニングポーカーなどで数字の違いを話し合う目的は、数値を一致させることではなく、実装方法や前提の認識差を明らかにすることです。比較できるのは、同じチームで見積り基準と作業条件が十分に近い場合だけです。</p>
+  <p>別チームの生産性比較、個人評価、固定期限の保証には、この尺度を使いません。ベロシティを予測材料として使うなら、完了の定義を満たした項目だけを数え、実績の幅、チーム変更、休暇、作業の性質、範囲変更を併記します。EVMのCUとも単位と目的が異なるため、直接合算や換算はしません。</p>
+  <h2>チーム固有の尺度から予測する</h2>
+  <p>AG-METRICは本編BL-01の16ptやDの4日とは別の教材用演習で、基準データを置き換えません。まきは同じチームの実績と計画対象を確認し、計算結果だけでなく、その結果をいつ更新すべきかも記録します。</p>
+  <div class="table-scroll" role="region" aria-label="AG-METRIC（別演習）の計算と判断" tabindex="0">
+    <table><caption>AG-METRIC（別演習）（架空）</caption><thead><tr><th scope="col">確認項目</th><th scope="col">計算・判断</th></tr></thead><tbody><tr><th scope="row">過去3反復</th><td>6pt、8pt、10pt完成</td></tr><tr><th scope="row">平均ベロシティ</th><td>（6＋8＋10）÷3＝8pt/反復</td></tr><tr><th scope="row">残量と概算期間</th><td>24pt÷8pt/反復＝3反復</td></tr><tr><th scope="row">不確実性</th><td>実績幅は6〜10pt。3反復は確約ではなく、条件が続く場合の見通し</td></tr><tr><th scope="row">更新条件</th><td>チーム構成、作業内容、休暇、障害、完了条件、要求範囲が変わったら再計算</td></tr></tbody></table>
   </div>
-  <p>AG-METRICは独立した追加演習であり本編BL-01の16ptやDの4日を変更しません。平均8ptで残り24ptなら3反復という概算ですが、過去に6〜10ptの幅があり確約ではありません。まきは範囲変更や未完了項目を確認し、必要に応じて予測を更新します。</p>
-  <figure class="pmbok-visual"><figcaption>バーンアップ／バーンダウンの推移（別演習・24pt）</figcaption><div class="table-scroll" tabindex="0" role="region" aria-label="反復ごとの完了量と残量"><table><thead><tr><th scope="col">反復</th><th scope="col">完了量（pt）</th><th scope="col">残量（pt）</th></tr></thead><tbody><tr><th scope="row">開始</th><td>0<div class="pmbok-track" aria-hidden="true"><span class="pmbok-meter" style="width:0%"></span></div></td><td>24<div class="pmbok-track" aria-hidden="true"><span class="pmbok-meter pmbok-meter--alt" style="width:100%"></span></div></td></tr><tr><th scope="row">1</th><td>6<div class="pmbok-track" aria-hidden="true"><span class="pmbok-meter" style="width:25%"></span></div></td><td>18<div class="pmbok-track" aria-hidden="true"><span class="pmbok-meter pmbok-meter--alt" style="width:75%"></span></div></td></tr><tr><th scope="row">2</th><td>14<div class="pmbok-track" aria-hidden="true"><span class="pmbok-meter" style="width:58.333333333333336%"></span></div></td><td>10<div class="pmbok-track" aria-hidden="true"><span class="pmbok-meter pmbok-meter--alt" style="width:41.66666666666667%"></span></div></td></tr><tr><th scope="row">3</th><td>24<div class="pmbok-track" aria-hidden="true"><span class="pmbok-meter" style="width:100%"></span></div></td><td>0<div class="pmbok-track" aria-hidden="true"><span class="pmbok-meter pmbok-meter--alt" style="width:0%"></span></div></td></tr></tbody></table></div><p>総範囲が24ptのままなら、完了量と残量の合計は常に24ptです。</p></figure>
-  <h3>ベロシティを予測に使う際の前提</h3>
-  <p>バーンダウンは残作業量、バーンアップは完了量と総範囲の推移を示します。独立演習で総量24pt、完了量が6、14、24ptと推移すれば残量は18、10、0ptです。途中で範囲を追加するとバーンダウンだけでは遅れと追加要求を区別しにくい場合があります。ベロシティは同一チームの条件が近いときに予測材料となりますが、他チームとの生産性比較には適しません。完了の定義を満たした項目のみを数え、変動幅や障害も示します。予測型のEVMと適応型のポイントは単位・計測目的が異なるため、直接合算しません。</p>
-  <div class="table-scroll" role="region" aria-label="実践の整理" tabindex="0"><table><caption>まきの確認メモ（教材用）</caption><tbody><tr><th scope="row">初期</th><td>完了0・残24</td></tr><tr><th scope="row">反復1</th><td>完了6・残18</td></tr><tr><th scope="row">反復2</th><td>完了14・残10</td></tr><tr><th scope="row">反復3</th><td>完了24・残0</td></tr></tbody></table></div>
-  <p>ポイントでの見積りは実施するチームが理解した前提を共有し、他チームとの数値比較に使わないようにします。</p><h2>完了量と総量の両方を見る</h2>
-<p>範囲が変化する場合、残量だけのグラフでは作業が進んでいないように見えることがあります。例えば完了量が増えたのと同時に新しい要求も追加されたなら、バーンアップで総範囲と累積完了量の双方を確認すると原因を説明しやすくなります。</p>
-<p>ベロシティは同じチームが一定の条件で一反復に完成させた作業量を、今後の予測に使う材料です。チーム間のポイントの基準は異なるため、単純に生産性を比較しません。DoDを満たした項目を数え、未完了の仕事を完了として計上しないことも大切です。ptを日数やCUと直接換算することはできず、EVMの金額と合算することもしません。</p>
-<h2>実際の仕事では？</h2>
-  <p>社内システム開発では、同じチームの過去の完成量と残作業を比較して見通しを示せます。品質を犠牲にしてポイントを増やすことを避け、顧客価値や障害の解消と併せて確認します。</p>
-  <p>職場で反復の実績を比較するときは、メンバーの変更や休暇、作業内容の変化も確認します。平均値だけで将来の納期を約束しないことが重要です。</p>
-<p>グラフを読む会議では、総範囲、完了条件、測定時点、途中の変更を確認します。目標値を達成するためにポイントを増やすと、指標の意味を失います。</p>
+  <p>平均8ptという値を「速さの正解」にしてはいけません。例えば同じチームでも、複雑な認証項目が増えれば直近の反復より遅くなる可能性があります。予測には平均だけでなく6〜10ptという幅を添え、次の反復で計測して差を更新します。</p>
+  <figure class="pmbok-visual"><figcaption>バーンアップ／バーンダウンの推移（別演習・総範囲24pt）</figcaption><div class="table-scroll" tabindex="0" role="region" aria-label="反復ごとの完了量と残量"><table><thead><tr><th scope="col">反復</th><th scope="col">完了量（pt）</th><th scope="col">残量（pt）</th></tr></thead><tbody><tr><th scope="row">開始</th><td>0<div class="pmbok-track" aria-hidden="true"><span class="pmbok-meter" style="width:0%"></span></div></td><td>24<div class="pmbok-track" aria-hidden="true"><span class="pmbok-meter pmbok-meter--alt" style="width:100%"></span></div></td></tr><tr><th scope="row">1</th><td>6<div class="pmbok-track" aria-hidden="true"><span class="pmbok-meter" style="width:25%"></span></div></td><td>18<div class="pmbok-track" aria-hidden="true"><span class="pmbok-meter pmbok-meter--alt" style="width:75%"></span></div></td></tr><tr><th scope="row">2</th><td>14<div class="pmbok-track" aria-hidden="true"><span class="pmbok-meter" style="width:58.333333333333336%"></span></div></td><td>10<div class="pmbok-track" aria-hidden="true"><span class="pmbok-meter pmbok-meter--alt" style="width:41.66666666666667%"></span></div></td></tr><tr><th scope="row">3</th><td>24<div class="pmbok-track" aria-hidden="true"><span class="pmbok-meter" style="width:100%"></span></div></td><td>0<div class="pmbok-track" aria-hidden="true"><span class="pmbok-meter pmbok-meter--alt" style="width:0%"></span></div></td></tr></tbody></table></div><p>範囲が固定なら、完了量＋残量＝総範囲24ptです。</p></figure>
+  <h2>完了量と範囲変化を分けて読む</h2>
+  <p>残量の増減だけでは、作業の遅れと要求の追加を区別できません。累積完了量が増えたのと同時に総範囲も増えた場合は、チームの進捗低下ではなく範囲追加が原因かもしれません。そこでまきは「総範囲」「累積完了量」「完了条件を満たしたか」「変更の理由」の4点を並べます。</p>
+  <p>バーンアップチャートは総範囲と完了量の両方を示しやすく、バーンダウンチャートは残量の推移を短く把握しやすいという違いがあります。どちらを使っても、未完了の項目を完了として数えたり、目標達成のために見積り値を上げたりしてはいけません。</p>
+  <h2>実際の仕事では？</h2>
+  <p>反復会議では、まず過去の完成量、次に条件の変化、その後に残量の順で見ます。品質を犠牲にしてポイントを増やすのではなく、障害、顧客価値、再作業も合わせて判断します。見通しが悪化したときは、チームを責める前に要求追加、外部待ち、技能不足、完成条件の変更のどれが起きたかを確認します。</p>
+  <p>報告では「平均8ptなので3反復」のような一点予測ではなく、「現時点の残量24pt、同条件なら平均で3反復、実績幅を使うと必要期間は約2.4〜4反復」といった根拠を示します。これは約束ではなく、次の情報で更新する判断材料です。</p>
 <h2>PMP・CAPM試験のポイント</h2>
   <p><strong>PMP（2026年7月版ECO）：</strong>指標の限界を理解し、予測・価値・継続改善に活用する。</p>
   <p><strong>CAPM（2023年版ECO）：</strong>相対見積り、ベロシティ、バーンダウン・バーンアップを理解する。</p>
   <h2>理解度チェック</h2>
-  <div class="pmbok-quiz"><p><strong>問題1（基礎の適用）：</strong>総量24pt、累積完了14pt。残量は？</p><ol type="A"><li>14pt</li><li>24pt</li><li>38pt</li><li>10pt</li></ol><details><summary>正解と解説を見る</summary><p><strong>正解：</strong>D</p><p>総量から累積完了量を引きます。</p></details></div>
-  <div class="pmbok-quiz"><p><strong>問題2（分析・比較）：</strong>同一チームの直近4反復の完成量は5、9、6、12pt。残り32ptで範囲は不変と仮定する。平均完成量に基づく概算は？</p><ol type="A"><li>最高12ptを使って必ず3反復以内</li><li>最低5ptを使って必ず7反復必要</li><li>平均8ptで約4反復。変動と前提を併記する</li><li>合計32ptを使って次の1反復で完了確定</li></ol><details><summary>正解と解説を見る</summary><p><strong>正解：</strong>C</p><p>平均は（5＋9＋6＋12）÷4＝8pt、32÷8＝4反復です。過去実績には幅があるので約束ではなく、見通しとして報告します。</p></details></div>
-  <div class="pmbok-quiz"><p><strong>問題3（応用計算・判断）：</strong>総範囲24pt、累積完了14ptの時点で、新しい要求6ptが追加され、次反復で8pt完了した。残量と報告として正しいものは？</p><ol type="A"><li>残り2pt。当初24ptから累積22ptを引く</li><li>残り16pt。追加要求を未完了に加えるが今回の完成8ptは次回計上する</li><li>残り8pt。残量の減少が2ptなのでベロシティは2ptと報告する</li><li>残り8pt。総範囲30ptと累積完了22ptを分けて示す</li></ol><details><summary>正解と解説を見る</summary><p><strong>正解：</strong>D</p><p>総範囲は30、累積完了は22なので残り8です。残量は10から8へ2だけ減りましたが、完成量は8であり、範囲の変化と進捗を区別します。</p></details></div>
+  <div class="pmbok-quiz"><p><strong>問題1（概念・適用限界）：</strong>チームAは8pt、チームBは20ptを同じ反復で完成した。PMが生産性を比較してよい場合はどれか。</p><ol type="A"><li>同じ期間ならBの生産性が2.5倍と判断できる</li><li>両チームが同じ尺度・同じ条件を使い、相対比較の妥当性を確認した場合だけ</li><li>両チームのポイント基準が不明でも、数字の大きいBを高評価する場合</li><li>両チームのポイントを時間へ換算し、個人別のノルマへ使う場合</li></ol><details><summary>正解と解説を見る</summary><p><strong>正解：</strong>B</p><p>ストーリーポイントは通常チーム固有の相対尺度です。基準や条件が一致することを確認できない限り、単純な順位や生産性比較には使いません。</p></details></div>
+  <div class="pmbok-quiz"><p><strong>問題2（計算）：</strong>同じチームの直近4反復の完成量は5、9、6、12pt。残り32ptで範囲・条件が変わらないと仮定する。平均完成量に基づく概算はどれか。</p><ol type="A"><li>最高12ptを使い、必ず3反復以内</li><li>最低5ptを使い、必ず7反復必要</li><li>平均8ptで約4反復。変動と前提を併記する</li><li>過去の合計32ptなので、次の1反復で完了確定</li></ol><details><summary>正解と解説を見る</summary><p><strong>正解：</strong>C</p><p>平均は（5＋9＋6＋12）÷4＝8pt/反復、32÷8＝4反復です。実績幅があり、仮定が続く場合の見通しなので確約とはしません。</p></details></div>
+  <div class="pmbok-quiz"><p><strong>問題3（状況判断）：</strong>総範囲24pt、累積完了14pt、残量10ptから反復を始め、8ptを完了した一方、新しい要求6ptが承認された。反復末の残量が8ptで、残量は2ptしか減っていない。最も適切な次の行動はどれか。</p><ol type="A"><li>残量が2ptしか減らないため、ベロシティは2ptと報告する</li><li>要求追加を無視し、当初総範囲24ptから8ptを引いた残量16ptとして報告する</li><li>完成量8ptを範囲追加6ptと相殺し、変更は進捗に影響しなかったと結論する</li><li>総範囲と累積完了量を分けて示し、要求追加と実作業の進捗を区別して予測を更新する</li></ol><details><summary>正解と解説を見る</summary><p><strong>正解：</strong>D</p><p>この反復では8ptを完了し、別に総範囲へ6ptが追加されています。残量だけで遅れと判断せず、総範囲30pt、累積完了22pt、残量8ptと変更理由を分けて報告します。</p></details></div>
 <h2>今回のまとめ</h2>
 <ul><li>ストーリーポイントは作業規模の相対見積りで、日数や費用とは異なる。</li><li>平均ベロシティ8ptなら24ptは概算3反復だが、確約ではない。</li><li>バーンダウンは残量、バーンアップは完了量と総範囲の変化を確認できる。</li></ul>
   <p>次回は「作業を増やしたら逆に遅い！」。Kanban・XP・方式比較を学びます。</p>
   <!-- 前後記事・目次へのリンクは公開URL確定後に追加 -->
   <aside>
     <h3>参考資料</h3>
-    <p>学習範囲の参考資料：<a href="https://www.pmi.org/-/media/pmi/documents/public/pdf/certifications/new-pmp-examination-content-outline-2026.pdf">PMP ECO 2026</a>、<a href="https://www.pmi.org/-/media/pmi/documents/public/pdf/certifications/capm-exam-content-outline-english.pdf">CAPM ECO 2023</a>（P-II-8,P-II-9,C3-2,C3-3、P=PMP、C=CAPM）。<a href="https://www.20thcenturystudios.com/movies/the-martian">映画公式紹介</a>。PMBOK第8版のプロセス詳細は原典を参照してください。</p>
+    <p><strong>確認済みの公開資料：</strong><a href="https://www.pmi.org/-/media/pmi/documents/public/pdf/certifications/new-pmp-examination-content-outline-2026.pdf">PMP ECO 2026</a>、<a href="https://www.pmi.org/-/media/pmi/documents/public/pdf/certifications/capm-exam-content-outline-english.pdf">CAPM ECO 2023</a>、アジャイル宣言の原則、Scrum Guide 2020。この記事は相対見積り、進捗指標、予測の限界という学習範囲に使用しています。</p>
+    <p><strong>別途確認が必要：</strong>PMBOK第8版の有償原典本文との逐文照合、ECOへの試験範囲の最終同期、外部リンクの到達性、アイキャッチ、Blogger上の表示です。映画との接点は<a href="https://www.20thcenturystudios.com/movies/the-martian">映画公式紹介</a>を参照し、AG-METRICの数値と判断は本教材の架空設定です。</p>
     <ul><li><a href="https://www.pmi.org/standards/pmbok" target="_blank" rel="noopener noreferrer">PMI：PMBOK Guide</a></li><li><a href="https://www.pmi.org/certifications/project-management-pmp/new-exam" target="_blank" rel="noopener noreferrer">PMI：PMP試験</a></li><li><a href="https://www.pmi.org/certifications/certified-associate-capm" target="_blank" rel="noopener noreferrer">PMI：CAPM試験</a></li><li><a href="https://agilemanifesto.org/iso/en/principles.html">アジャイル宣言の原則</a></li><li><a href="https://scrumguides.org/scrum-guide">Scrum Guide 2020</a></li><li><a href="https://www.pmi.org/microsites/disciplined-agile/use-whatever-agile-method-works">PMI：アジャイル方式の比較</a></li></ul>
-    <p>PMI原典・ECO詳細との照合は公開前に実施。アジャイル宣言・スクラムガイドの公開情報を参照。</p>
     <p><small>本記事は非公式の学習記事です。映画の権利者およびPMIによる公認・監修を受けたものではありません。</small></p>
   </aside>
 </article>

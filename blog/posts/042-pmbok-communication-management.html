@@ -9,9 +9,9 @@ Bloggerタイトル: 【PMBOK】地球と火星で情報が伝わらない！｜
 slug: 042-pmbok-communication-management
 ステータス: drafted（第6稿・公開前確認待ち）
 アイキャッチ案: 管制室の馬木まきと支援AI、COM-01を題材にした横長16:9の独自イラスト。
-対応ECO: P-I-8,P-I-4,P-I-6,C4-2,C1-4（編集上の対応、公式ECO照合）
+対応ECO: P-I-8,P-I-4,P-I-6,C4-2,C1-4（公式公開ECOとの対応を照合済み）
 共通資料版: v1.1
-出典確認日: 2026-12-09（公式公開情報・ECO。原典本文の詳細照合は保留）
+出典確認日: 2026-12-09（公式公開ECOを確認。原典本文の詳細照合は保留）
 有償原典との逐文照合は対象外。公開前に表示・画像・リンクを確認。
 CSSは blog/css/blogger-dialogue.css をBloggerのテーマ追加CSSに設定。
 吹き出しはITIL 5編のDOMを踏襲。画像URLは登録済みGitHub rawを試作用に採用、公開前にBlogger配信URLへ差替え可能。
@@ -53,19 +53,19 @@ CSSは blog/css/blogger-dialogue.css をBloggerのテーマ追加CSSに設定。
 <div class="dialogue-line dialogue-line--maki"><img class="dialogue-avatar" src="https://raw.githubusercontent.com/kotadymo/pmbok-zine/main/blog/assets/characters/maki-icon.png" alt="馬木まきのアイコン" width="66" height="66" loading="lazy" decoding="async"><div class="dialogue-bubble"><p class="dialogue-message"><strong>馬木まき：</strong>重要な変更をメールで送っただけでは、読んだかどうか分かりません。確認方法も決めておきます。</p></div></div>
 <div class="dialogue-line dialogue-line--ai"><img class="dialogue-avatar" src="https://raw.githubusercontent.com/kotadymo/pmbok-zine/main/blog/assets/characters/ai-icon.png" alt="支援AIのアイコン" width="66" height="66" loading="lazy" decoding="async"><div class="dialogue-bubble"><p class="dialogue-message"><strong>支援AI：</strong>情報の重要度に応じて手段と受信・理解の確認を選ぶとよいでしょう。</p></div></div></div>
   <h2>コミュニケーションとは？</h2>
-  <p>コミュニケーションマネジメントは、関係者の情報ニーズを把握し、必要な情報を適切な時期と方法で届け、伝達の効果を確認する活動です。プッシュ型（Push）はメールや通知のように情報を送る方式、プル型（Pull）は共有サイトなどから受け手が取得する方式、双方向型（Interactive）は会話や会議で相互に理解を確認する方式です。機密性、緊急性、複雑さ、時差、アクセシビリティを考慮して選びます。</p>
+  <p>コミュニケーションマネジメントは、関係者の情報ニーズを把握し、必要な情報を適切な時期と方法で届け、伝達の効果を確認する活動です。機密性、緊急性、複雑さ、時差、アクセシビリティを考慮して選びます。</p>
   <h3>基本の考え方</h3>
-  <p>n人が互いに一対一で連絡できる場合、潜在的な経路数はn(n−1)/2です。5人なら10経路、6人なら15経路です。これは潜在的な組合せであり、実際のメッセージ数や必要な会議数ではありません。人数増加に伴う調整負荷を理解する目安です。情報の送信者、受信者、目的、頻度、版、保管場所、受領確認を計画に記載します。緊急報告は日次会議まで待たず、定められた経路を使用します。</p>
+  <p>情報の送信者、受信者、目的、頻度、版、保管場所、理解確認を計画に記載します。送信記録だけで伝達が完了したとは判断しません。緊急報告は日次会議まで待たず、定められた経路を使用します。</p>
   <h2>コミュニケーションを計画する理由</h2><p>コミュニケーション管理は情報の作成、共有、保管、理解の確認などを目的に合わせて行う活動です。まず誰が、何を、何のために、いつ必要とするのかを調べます。例えばスポンサーには重要な差異と判断依頼、技術担当には設計や試験に必要な情報、利用者には操作の確認に必要な資料が求められます。全員に同じ詳細資料を送ることは、必ずしも効果的ではありません。機密性や利用権限、正本の所在も考えます。</p>
-<h2>三つのコミュニケーション方法</h2><p>プッシュ型（Push）はメールや通知のように情報を送り届ける方式です。プル型（Pull）は共有場所などに情報を置き、必要な人が取りに行く方式です。双方向型（Interactive）は会議や会話のように互いに情報をやり取りする方式です。最新版の所在を共有場所で示し、更新を通知するならプルとプッシュを組み合わせられます。要求の解釈が違うときは双方向の確認が適しています。重要な判断は話し合いだけでなく結果を記録します。</p>
+<h2>三つのコミュニケーション方法</h2><p>プッシュ型（Push）はメールや通知のように情報を送り届ける方式です。プル型（Pull）は共有場所などに情報を置き、必要な人が取りに行く方式です。双方向型（Interactive）は会議や会話のように互いに情報をやり取りする方式です。方式は組み合わせられます。例えば正本の更新先を共有し、更新通知はプッシュ型、解釈の食い違いは双方向型で確認します。重要な判断は対話の結果を記録し、正本に反映します。</p>
 <h2>情報が伝わる過程を考える</h2><p>送信者が意図した内容と受信者が理解した内容は一致しないことがあります。専門用語、時間差、言葉の曖昧さ、情報量の多さなどが影響します。例えば「確認済み」という表現が、技術的確認なのか正式承認なのか明確でなければ、受信者は異なる行動を取るかもしれません。必要な場合は受け手に内容を要約してもらい、質問と回答を記録します。フィードバックによって認識の違いを発見できます。</p>
 <h2>情報共有の負担も管理する</h2><p>関係者が増えると直接の連絡の組合せも増えます。全員が全員と連絡する単純なモデルでは人数nに対してn(n−1)÷2です。5人なら10、6人なら15の組合せになります。実際にすべての経路を使うわけではありませんが、共通の情報源と連絡責任を明確にする理由になります。まきは旧版の利用や同じ質問の繰返しを監視し、連絡方法を改善します。</p>
 <h2>相手が行動できる情報伝達を設計する</h2>
   <p>まきが作成した教材用の管理資料を、内容ごとに見てみましょう。</p>
   <div class="table-scroll" role="region" aria-label="COM-01" tabindex="0">
-    <table><caption>COM-01（架空）</caption><thead><tr><th scope="col">項目</th><th scope="col">内容</th></tr></thead><tbody><tr><th scope="row">日次の進捗</th><td>PMOがPMへ、共有表と短い確認</td></tr><tr><th scope="row">基準文書</th><td>承認版を共有場所で管理、更新時に通知</td></tr><tr><th scope="row">要求の不一致</th><td>BAと利用者の双方向確認</td></tr><tr><th scope="row">安全上の懸念</th><td>指定の独立報告経路へ速やかに連絡</td></tr><tr><th scope="row">スポンサー報告</th><td>差異・選択肢・判断事項を明示</td></tr></tbody></table>
+    <table><caption>COM-01（架空）コミュニケーション計画の抜粋</caption><thead><tr><th scope="col">情報</th><th scope="col">受け手</th><th scope="col">目的</th><th scope="col">頻度</th><th scope="col">媒体</th><th scope="col">正本</th><th scope="col">理解確認</th></tr></thead><tbody><tr><th scope="row">日次の進捗</th><td>PM</td><td>差異と支援要否の把握</td><td>毎営業日</td><td>共有表と短い会話</td><td>進捗ダッシュボード</td><td>PMが支援要否を復唱または記録</td></tr><tr><th scope="row">基準文書</th><td>技術班・検証班</td><td>承認版の利用をそろえる</td><td>更新時</td><td>共有場所へのリンク通知</td><td>承認版置場</td><td>版番号と影響を受ける作業を確認</td></tr><tr><th scope="row">要求の不一致</th><td>BA・利用者・関係担当</td><td>解釈を合意する</td><td>発生時</td><td>双方向会議</td><td>要求管理資料</td><td>合意内容を要約し、修正後の要求を承認</td></tr><tr><th scope="row">安全上の懸念</th><td>PM・安全責任者</td><td>迅速な評価と対応判断</td><td>即時</td><td>指定の独立報告経路と短時間の対話</td><td>インシデント記録</td><td>受領時刻と対応責任者を相互確認</td></tr><tr><th scope="row">スポンサー報告</th><td>スポンサー</td><td>差異に対する判断を得る</td><td>週次、重大時は即時</td><td>要約資料と会議</td><td>承認済み報告書</td><td>判断事項・選択肢・期限への理解と承認を確認</td></tr></tbody></table>
   </div>
-  <p>COM-01では送信記録だけで完了とせず、重要な判断事項に受領・理解の確認を設けます。共有場所には版番号、更新日、承認状態を記載します。火星との実際の通信手順ではなく、地上組織内の教材用コミュニケーション計画です。</p>
+  <p>COM-01では送信記録だけで完了とせず、情報ごとに受け手、目的、頻度、媒体、正本、理解確認を定めます。共有場所には版番号、更新日、承認状態を記載します。火星との実際の通信手順ではなく、地上組織内の教材用コミュニケーション計画です。</p>
   <h3>伝達経路と理解確認を計画する</h3>
   <p>コミュニケーション計画では目的、受け手、必要な情報、頻度、媒体、機密性、確認方法を決めます。例えば資料の更新通知だけならプッシュ型が使えますが、要求の解釈に食い違いがあれば双方向の確認が適しています。情報を送信して終わらず、受領確認、質問への回答、訂正の反映を追跡してフィードバックループをつくります。監視では報告の遅れ、同じ質問の繰返し、旧版の利用などを調べます。スポンサー向けには判断事項と選択肢、技術担当向けには必要な証拠というように報告を調整し、正本の保管先を統一します。</p>
   <div class="table-scroll" role="region" aria-label="実践の整理" tabindex="0"><table><caption>まきの確認メモ（教材用）</caption><tbody><tr><th scope="row">計画</th><td>情報ニーズと方法</td></tr><tr><th scope="row">実行</th><td>配信と対話</td></tr><tr><th scope="row">監視</th><td>理解・滞留・満足</td></tr><tr><th scope="row">改善</th><td>媒体や頻度を調整</td></tr></tbody></table></div>
@@ -81,7 +81,7 @@ CSSは blog/css/blogger-dialogue.css をBloggerのテーマ追加CSSに設定。
   <p><strong>CAPM（2023年版ECO）：</strong>プッシュ・プル・双方向と経路数の計算を理解する。</p>
   <h2>理解度チェック</h2>
   <div class="pmbok-quiz"><p><strong>問題1（基礎の適用）：</strong>相互連絡できるチームが8人から11人に増える。潜在的な一対一の連絡経路は何本増える？</p><ol type="A"><li>3本</li><li>27本</li><li>55本</li><li>28本</li></ol><details><summary>正解と解説を見る</summary><p><strong>正解：</strong>B</p><p>増員前8×7÷2＝28本、増員後11×10÷2＝55本、差は27本です。潜在的な経路数であり、実際にすべて連絡が発生するという意味ではありません。</p></details></div>
-  <div class="pmbok-quiz"><p><strong>問題2（分析・比較）：</strong>重要な要求の解釈が担当間で食い違う。適した手段は？</p><ol type="A"><li>共有場所に資料を置くだけ</li><li>一方向メールを再送するだけ</li><li>双方向の対話で認識を確認</li><li>定例報告に件数のみ追加</li></ol><details><summary>正解と解説を見る</summary><p><strong>正解：</strong>C</p><p>認識の差をその場で検査・調整できます。</p></details></div>
+  <div class="pmbok-quiz"><p><strong>問題2（分析・比較）：</strong>重要な要求の解釈が担当間で食い違う。適した手段は？</p><ol type="A"><li>共有場所に資料を置くだけ</li><li>一方向メールを再送するだけ</li><li>双方向の対話で認識を確認</li><li>定例報告に件数のみ追加</li></ol><details><summary>正解と解説を見る</summary><p><strong>正解：</strong>C</p><p>双方向の対話なら、認識の差をその場で検査し、質問と回答で合意内容を調整できます。Aは参照可能にはしても受け手の解釈を確かめません。Bは同じ内容を繰り返すだけで、誤解の原因を確認できません。Dは件数を可視化しても、要求の意味の食い違いを解消できません。</p></details></div>
   <div class="pmbok-quiz"><p><strong>問題3（状況判断）：</strong>変更承認を全員にメールで通知したが、外部の試験担当は旧版で作業を続けている。次に何をする？</p><ol type="A"><li>全員に同じメールを再送し開封通知を必須とする</li><li>影響先と正本のアクセス・版を確認し、必要な担当者と変更内容・次の行動を相互確認する</li><li>試験担当の責任として旧版での結果を破棄し再試験を指示する</li><li>共有場所に新しい資料を置き、次の定例で更新件数を報告する</li></ol><details><summary>正解と解説を見る</summary><p><strong>正解：</strong>B</p><p>通知、受領、理解、実行は異なります。まずアクセスや版の問題を調べ、影響する試験結果の扱いを確認します。再送や資料配置だけでは理解を保証しません。</p></details></div>
 <h2>今回のまとめ</h2>
 <ul><li>プッシュ型、プル型、双方向型を情報の性質に応じて選ぶ。</li><li>重要な情報には理解確認、担当、期限、正本の所在を設定する。</li><li>潜在的な一対一の経路数はn(n−1)/2だが、すべてを実際に使うとは限らない。</li></ul>
@@ -91,7 +91,7 @@ CSSは blog/css/blogger-dialogue.css をBloggerのテーマ追加CSSに設定。
     <h3>参考資料</h3>
     <p>学習範囲の参考資料：<a href="https://www.pmi.org/-/media/pmi/documents/public/pdf/certifications/new-pmp-examination-content-outline-2026.pdf">PMP ECO 2026</a>、<a href="https://www.pmi.org/-/media/pmi/documents/public/pdf/certifications/capm-exam-content-outline-english.pdf">CAPM ECO 2023</a>（P-I-8,P-I-4,P-I-6,C4-2,C1-4、P=PMP、C=CAPM）。<a href="https://www.20thcenturystudios.com/movies/the-martian">映画公式紹介</a>。PMBOK第8版のプロセス詳細は原典を参照してください。</p>
     <ul><li><a href="https://www.pmi.org/standards/pmbok" target="_blank" rel="noopener noreferrer">PMI：PMBOK Guide</a></li><li><a href="https://www.pmi.org/certifications/project-management-pmp/new-exam" target="_blank" rel="noopener noreferrer">PMI：PMP試験</a></li><li><a href="https://www.pmi.org/certifications/certified-associate-capm" target="_blank" rel="noopener noreferrer">PMI：CAPM試験</a></li></ul>
-    <p>参照先は上記PMI公式資料。具体的な用語・ECO詳細は公開前に原典と照合し確認日を記録する。</p>
+    <p>参照先は上記PMI公式公開資料です。ECOとの対応は確認済みですが、有償原典の詳細な逐文照合は対象外のため保留です。</p>
     <p><small>本記事は非公式の学習記事です。映画の権利者およびPMIによる公認・監修を受けたものではありません。</small></p>
   </aside>
 </article>
