@@ -7,7 +7,7 @@ Bloggerタイトル: 【PMBOK】馬木まき、救出計画を再設計する！
 検索向け説明文: 馬木まきと支援AIが総合ケース演習を火星救出の仮想ケースで解説。
 ラベル: PMBOK, PMP, CAPM, 総合ケース演習
 slug: 067-pmbok-integrated-case-exercise
-ステータス: drafted（第5稿・公開前確認待ち）
+ステータス: drafted（第6稿・公開前確認待ち）
 アイキャッチ案: 馬木まきと支援AI、CASE-02（別シナリオ）を題材にした横長16:9の独自イラスト。
 対応ECO: P-II-1,P-II-2,P-II-6,P-II-8,P-III-5,C2-2,C2-3（編集上の対応、公式ECO照合）
 共通資料版: v1.2（終結実績を追加）
@@ -21,7 +21,7 @@ CSSは blog/css/blogger-dialogue.css をBloggerのテーマ追加CSSに設定。
   <!-- アイキャッチ挿入位置 -->
   <p>これまでの学びを、別の架空の案件で使ってみましょう。前の答えを覚えるだけでなく、新しい条件から日程や費用の判断を組み立てます。</p>
   <p class="pmbok-note"><small>映画『オデッセイ』の内容に触れます。馬木まきと支援AIの会話および管理資料は教材用の架空設定です。</small></p>
-  <p><strong>映画との接点：</strong>映画から得た発想を別の架空案件に移し、学んだ管理方法を自分で組み立てる練習です。</p>
+  
   
   <h2>物語：新しい案件を任されたまき</h2>
 <p class="pmbok-note"><strong>映画との接点：</strong>映画の救出という複雑な目的を、複数領域の知識を組み合わせる独立演習として振り返ります。以下は本連載の架空事例です。</p><p>地上準備が終了した後、支援AIは別の架空案件CASE-02を提示しました。まきは今度こそ一人で計画を読み解こうとします。Aが終了したらBとCを並行して実施し、両方の完了後にDを開始する計画です。日7の実績を見ると費用と日程の両方に懸念があります。資金上限に収まりそうだから大丈夫、と結論を出しかけたまきは、残作業の不確実性に気づきます。</p>
@@ -82,7 +82,7 @@ CSSは blog/css/blogger-dialogue.css をBloggerのテーマ追加CSSに設定。
   <p><strong>CAPM（2023年版ECO）：</strong>クリティカルパス、EVM、EMV、要求と受入の基本を横断的に復習する。</p>
   <h2>理解度チェック</h2>
   <div class="pmbok-quiz"><p><strong>問題1（基礎の適用）：</strong>A2日、B5日、C3日、D2日。B/C並行。Cが2日遅れた後にBを1日短縮すると全体は？</p><ol type="A"><li>9日のまま</li><li>8日</li><li>10日</li><li>7日</li></ol><details><summary>正解と解説を見る</summary><p><strong>正解：</strong>A</p><p>C経路が9日になり、Bだけ短縮してもCが完了を決めます。</p></details></div>
-  <div class="pmbok-quiz"><p><strong>問題2（分析・比較）：</strong>PV45、EV35、AC38、BAC55。現在のCPI継続ならEACは？</p><ol type="A"><li>約58 CU</li><li>約70.71 CU</li><li>約55 CU</li><li>約59.71 CU</li></ol><details><summary>正解と解説を見る</summary><p><strong>正解：</strong>D</p><p>55÷(35/38)≒59.71です。58は残作業が予算通りの仮定です。</p></details></div>
+  <div class="pmbok-quiz"><p><strong>問題2（分析・比較）：</strong>独立した総合演習でPV45、EV35、AC38 CU。未完了の活動の見積りに、20％で5 CUのリスクが含まれるか確認できていない。状況報告の数値と注意点は？</p><ol type="A"><li>SV−3、CV−10 CU。期待追加費5 CUを必ず加える</li><li>SV7、CV3 CU。リスク費1 CUは実績に計上する</li><li>SV−10、CV−3 CU。費用差異にリスク発生額5 CUを自動加算する</li><li>SV−10、CV−3 CU。期待追加費1 CUの重複を確認する</li></ol><details><summary>正解と解説を見る</summary><p><strong>正解：</strong>D</p><p>SV＝35−45、CV＝35−38、期待追加費＝0.2×5です。実績差異と将来のリスクを区別し、予測との二重計上を避けます。</p></details></div>
   <div class="pmbok-quiz"><p><strong>問題3（応用計算・判断）：</strong>CASE-02のBAC55、EV35、AC38 CU。CPI継続予測は約59.71 CU。残りの作業を担当者と積み上げると19 CUと判明した。資金上限60 CU、期待追加費用1 CUはまだ見積りに含まれるか不明。PMは？</p><ol type="A"><li>積上げEAC57 CUの根拠を確認し、リスク費の含有・損失の幅と他の予測を比較する</li><li>期待追加費用を必ず足し58 CUを正式基準に改訂する</li><li>CPI継続予測が高いので積上げ予測を棄却し、59.71 CUを承認額とする</li><li>積上げ予測は上限内なのでリスクを解消済みとして登録簿を閉じる</li></ol><details><summary>正解と解説を見る</summary><p><strong>正解：</strong>A</p><p>積上げEACは38＋19＝57 CUです。リスク費の二重計上を防ぎ、最大損失や予測の仮定を確認します。見込みは正式基準ではなく、上限内の予測だけでリスクが消えるわけでもありません。</p></details></div>
   <h2>今回のまとめ</h2>
 <ul><li>独立ケースのクリティカルパスはA-B-D、9日。</li><li>日7のCVは−3 CU、SVは−10 CU、CPI継続時のEACは約59.71 CU。</li><li>資金上限60 CUに近いため、リスクと残作業の見積りを確認して判断を求める。</li></ul>
