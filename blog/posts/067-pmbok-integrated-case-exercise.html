@@ -7,7 +7,7 @@ Bloggerタイトル: 【PMBOK】馬木まき、救出計画を再設計する！
 検索向け説明文: 馬木まきと支援AIが総合ケース演習を火星救出の仮想ケースで解説。
 ラベル: PMBOK, PMP, CAPM, 総合ケース演習
 slug: 067-pmbok-integrated-case-exercise
-ステータス: drafted（第4稿・公開前確認待ち）
+ステータス: drafted（第5稿・公開前確認待ち）
 アイキャッチ案: 馬木まきと支援AI、CASE-02（別シナリオ）を題材にした横長16:9の独自イラスト。
 対応ECO: P-II-1,P-II-2,P-II-6,P-II-8,P-III-5,C2-2,C2-3（編集上の対応、公式ECO照合）
 共通資料版: v1.2（終結実績を追加）
@@ -71,7 +71,7 @@ CSSは blog/css/blogger-dialogue.css をBloggerのテーマ追加CSSに設定。
   <p>別シナリオCASE-02では活動Aの終了後にBとCを並行し、両方が終わってからDを開始します。A-B-Dは2＋5＋2＝9日、A-C-Dは2＋3＋2＝7日なのでCの総余裕は2日です。日7時点ではPV45、EV35、AC38 CUで、CPIは約0.92、SPIは約0.78です。同じCPIが続く仮定のEACは約59.71 CUで、資金上限60 CUに近づきます。リスクの期待費用1 CUを単純に加える前に、予測に含まれていない影響か確認します。日程差異の−10 CUは日数ではないため、残作業と依存関係を再計算して判断します。</p>
   <div class="table-scroll" role="region" aria-label="実践の整理" tabindex="0"><table><caption>まきの確認メモ（教材用）</caption><tbody><tr><th scope="row">CP</th><td>A-B-D、9日</td></tr><tr><th scope="row">Cの総余裕</th><td>2日</td></tr><tr><th scope="row">CV・SV</th><td>−3・−10 CU</td></tr><tr><th scope="row">EAC</th><td>約59.71 CU</td></tr><tr><th scope="row">判断</th><td>再見積りとリスク確認</td></tr></tbody></table></div>
   <h2>CASE-02の数値から判断を組み立てる</h2>
-<p>独立ケースではAの終了後にBとCを並行し、両方が終わってからDを始めます。A-B-Dは2+5+2=9日、A-C-Dは2+3+2=7日で、Cの総余裕は2日です。日7のPV45、EV35、AC38 CUからSV=−10 CU、CV=−3 CU、SPI=35÷45≒0.78、CPI=35÷38≒0.92と求めます。</p>
+<p>この独立ケースでは資金上限と日程の余裕を同時に確認します。C経路が遅れて総余裕を使い切ると、Bの短縮だけでは完了日を早められなくなります。また費用見込みが上限に近い状態で追加の短縮費用を承認するなら、残作業の見積りやリスク対応費との重複を確認する必要があります。</p>
 <p>BAC55 CUで現在のCPIが続く仮定ならEAC=55÷(35/38)≒59.71 CUです。資金上限60 CUに近いため、残作業の再見積りとリスクの確認が必要です。期待追加費用1 CUが既に予測に含まれていないかを確かめず単純に足してはいけません。SVは日数ではないため、残作業の期間と依存関係から完了日を再計算します。元のB0/B1とは別のケースとして扱います。</p>
 <h2>実際の仕事では？</h2>
   <p>職場の小さな改善案件でも、目的と成功条件を先に合意し、作業を分解し、日程・費用・リスクを確認します。全部の手法を無条件に適用するのではなく、案件の規模や不確実性に合わせて選びます。</p>
@@ -81,17 +81,9 @@ CSSは blog/css/blogger-dialogue.css をBloggerのテーマ追加CSSに設定。
   <p><strong>PMP（2026年7月版ECO）：</strong>複数領域の知識を統合し、指標から適切な行動を判断する。</p>
   <p><strong>CAPM（2023年版ECO）：</strong>クリティカルパス、EVM、EMV、要求と受入の基本を横断的に復習する。</p>
   <h2>理解度チェック</h2>
-  <div class="pmbok-quiz">
-    <p><strong>問題1：</strong>CASE-02の基準期間は？</p>
-    <ol type="A"><li>7日</li><li>9日</li><li>12日</li><li>5日</li></ol>
-    <details><summary>正解と解説を見る</summary><p><strong>正解：</strong>B</p><p>A-B-D＝2＋5＋2＝9です。Aは短い経路、Cは並行作業まで直列加算、DはBのみです。</p></details>
-  </div>
-  <div class="pmbok-quiz">
-    <p><strong>問題2：</strong>日7のCVは？</p>
-    <ol type="A"><li>−10 CU</li><li>−3 CU</li><li>＋3 CU</li><li>7 CU</li></ol>
-    <details><summary>正解と解説を見る</summary><p><strong>正解：</strong>B</p><p>35−38＝−3です。AはSV、Cは符号逆、DはPVとACの差です。</p></details>
-  </div>
-  <div class="pmbok-quiz"><p><strong>問題3：</strong>本演習の脅威の期待追加費用は？</p><ol type="A"><li>1 CU</li><li>0.2 CU</li><li>5 CU</li><li>60 CU</li></ol><details><summary>正解と解説を見る</summary><p><strong>正解：</strong>A</p><p>0.20×5＝1 CUです。Bは確率の数値、Cは発生時の影響、Dは資金上限です。</p></details></div>
+  <div class="pmbok-quiz"><p><strong>問題1（基礎の適用）：</strong>A2日、B5日、C3日、D2日。B/C並行。Cが2日遅れた後にBを1日短縮すると全体は？</p><ol type="A"><li>8日</li><li>10日</li><li>7日</li><li>9日のまま</li></ol><details><summary>正解と解説を見る</summary><p><strong>正解：</strong>D</p><p>C経路が9日になり、Bだけ短縮してもCが完了を決めます。</p></details></div>
+  <div class="pmbok-quiz"><p><strong>問題2（分析・比較）：</strong>PV45、EV35、AC38、BAC55。現在のCPI継続ならEACは？</p><ol type="A"><li>約58 CU</li><li>約70.71 CU</li><li>約59.71 CU</li><li>約55 CU</li></ol><details><summary>正解と解説を見る</summary><p><strong>正解：</strong>C</p><p>55÷(35/38)≒59.71です。58は残作業が予算通りの仮定です。</p></details></div>
+  <div class="pmbok-quiz"><p><strong>問題3（状況判断）：</strong>EAC59.71、上限60 CU。20％で5 CU増えるリスクがある。判断は？</p><ol type="A"><li>期待費1 CUを必ず足して増額を確定</li><li>リスク費が予測に含まれるか確認し資金不足の可能性を評価</li><li>上限以内なのでリスクを受容済みとする</li><li>EACを55 CUへ戻す</li></ol><details><summary>正解と解説を見る</summary><p><strong>正解：</strong>B</p><p>期待値と予測の範囲・二重計上、損失の幅を確認します。</p></details></div>
   <h2>今回のまとめ</h2>
 <ul><li>独立ケースのクリティカルパスはA-B-D、9日。</li><li>日7のCVは−3 CU、SVは−10 CU、CPI継続時のEACは約59.71 CU。</li><li>資金上限60 CUに近いため、リスクと残作業の見積りを確認して判断を求める。</li></ul>
   <p>次回は「PMPの判断問題に挑戦！」。PMP総合演習を学びます。</p>
