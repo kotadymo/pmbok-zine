@@ -7,7 +7,7 @@ Bloggerタイトル: 【PMBOK】リスクを金額で考えてみよう！｜定
 検索向け説明文: 馬木まきと支援AIが定量的リスク分析を火星救出の仮想ケースで解説。
 ラベル: PMBOK, PMP, CAPM, 定量的リスク分析
 slug: 040-pmbok-quantitative-risk-analysis
-ステータス: drafted（第6稿・公開前確認待ち）
+ステータス: drafted（第7稿・公開前確認待ち）
 アイキャッチ案: 管制室の馬木まきと支援AI、RISK-QUANTを題材にした横長16:9の独自イラスト。
 対応ECO: P-II-6,P-III-5,C1-4（編集上の対応、公式ECO照合）
 共通資料版: v1.1
@@ -26,9 +26,8 @@ CSSは blog/css/blogger-dialogue.css をBloggerのテーマ追加CSSに設定。
   <p class="pmbok-note"><small>ここから第041話までは、第029話の予備費承認前に検討したリスク計画を振り返ります。学習順の都合で後から説明するもので、承認済みのB0をさかのぼって変更するわけではありません。</small></p>
   <div class="separator" style="clear: both;"><a href="https://raw.githubusercontent.com/kotadymo/blog-img/main/pmbok/images/040-pmbok-eyecatch.webp" style="display: block; padding: 1em 0; text-align: center;"><img alt="PMBOK 第040話のアイキャッチ画像" border="0" width="600" src="https://raw.githubusercontent.com/kotadymo/blog-img/main/pmbok/images/040-pmbok-eyecatch.webp"/></a></div>
   <h2>物語：リスクの費用を計算したら予備が決まる？</h2>
-<p class="pmbok-note"><strong>映画との接点：</strong>救出案の比較では、結果の大きさだけでなく、その結果が起きる確率も判断材料になります。以下は本連載の架空事例です。</p><p>まきは登録簿の確率と費用影響を見て、リスクが発生した場合の費用をすべて足そうとしました。技術担当者は、すべてが必ず発生するとは限らないと指摘します。一方で、確率を掛けて平均的な影響を求めても、実際に必要になる資金がその金額になるわけではありません。まきは、期待値と実際の負担の違いを理解するため、独立した計算演習を行います。</p>
-<p>まきはリスク表を見ながら、発生した場合の最大費用をすべて足そうとしました。財務担当者は、発生確率を考えた期待値も比較できると説明します。ただし平均的な影響と、一度の案件で実際に必要になる金額は同じではありません。</p>
-  <div class="dialogue" role="group" aria-label="馬木まきと管制室の支援AIの会話">
+<p class="pmbok-note"><strong>映画との接点：</strong>救出案の比較では、結果の大きさだけでなく、その結果が起きる確率も判断材料になります。以下は本連載の架空事例です。</p><p>財務担当者が二つの案を見せた。「小さな損失がよく起こる案」と「めったに起きないが大きな損失が出る案」。期待値だけを見ると同じ数字になる。まきは『同じならどちらでも良いですね』と笑いかけて、資金上限の表示を見た。万一大きな損失が出れば、用意した資金では足りないかもしれない。火星の救出準備は、平均的な日に実行するものではない。まきは電卓を置き、確率を掛けた値と、一度起きた場合の負担を別々に示した。</p>
+<div class="dialogue" role="group" aria-label="馬木まきと管制室の支援AIの会話">
     <div class="dialogue-line dialogue-line--maki">
       <img class="dialogue-avatar" src="https://raw.githubusercontent.com/kotadymo/pmbok-zine/main/blog/assets/characters/maki-icon.png" alt="馬木まきのアイコン" width="66" height="66" loading="lazy" decoding="async">
       <div class="dialogue-bubble"><p class="dialogue-message"><strong>馬木まき：</strong>25％の確率で8 CUかかるなら、期待値は2 CUですね。</p></div>
@@ -54,7 +53,8 @@ CSSは blog/css/blogger-dialogue.css をBloggerのテーマ追加CSSに設定。
       <div class="dialogue-bubble"><p class="dialogue-message"><strong>支援AI：</strong>期待値は実際の支出額でも必要予備費の確定額でもありません。</p></div></div>
 <div class="dialogue-line dialogue-line--maki"><img class="dialogue-avatar" src="https://raw.githubusercontent.com/kotadymo/pmbok-zine/main/blog/assets/characters/maki-icon.png" alt="馬木まきのアイコン" width="66" height="66" loading="lazy" decoding="async"><div class="dialogue-bubble"><p class="dialogue-message"><strong>馬木まき：</strong>期待損失が4 CUでも、実際に4 CUだけ失うわけではないんですね。大きな損失への備えも確認します。</p></div></div>
 <div class="dialogue-line dialogue-line--ai"><img class="dialogue-avatar" src="https://raw.githubusercontent.com/kotadymo/pmbok-zine/main/blog/assets/characters/ai-icon.png" alt="支援AIのアイコン" width="66" height="66" loading="lazy" decoding="async"><div class="dialogue-bubble"><p class="dialogue-message"><strong>支援AI：</strong>期待値と最悪の結果、許容可能な範囲を分けて評価しましょう。</p></div></div></div>
-  <h2>定量的リスク分析とは？</h2>
+  <h3>まきが選んだ次の一手</h3><p>まきはEMVの計算と、資金不足に陥る可能性を分けて説明した。平均値を出すだけで予備の金額が自動的に決まるわけではない。選んだ対策も、本当に実施されなければリスクは残る。</p>
+<h2>定量的リスク分析とは？</h2>
   <p>定量的リスク分析（Quantitative Risk Analysis）は不確実性の影響を数値で評価する活動です。期待金額価値（Expected Monetary Value：EMV）は確率と金額影響の積で計算します。複数の事象について費用影響が加算できるモデルなら期待値を合計できますが、相関や相互排他、影響の重複は分布や意思決定に影響するため、モデルの前提を確認します。</p>
   <h3>基本の考え方</h3>
   <p>決定木（Decision Tree）は選択肢とその後の不確実な結果を分岐で表し、期待値等を比較します。感度分析（Sensitivity Analysis）は入力条件の変化が結果に与える影響を調べます。モンテカルロ・シミュレーション（Monte Carlo Simulation）は仮定した確率分布から多数の試行を行い、結果の分布を推定します。いずれも入力の品質と仮定に依存し、安全上の必須条件を金銭的期待値で相殺するための手法ではありません。</p>

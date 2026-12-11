@@ -7,7 +7,7 @@ Bloggerタイトル: 【PMBOK】担当者の予定が重なっています！｜
 検索向け説明文: 馬木まきと支援AIが資源最適化を火星救出の仮想ケースで解説。
 ラベル: PMBOK, PMP, CAPM, 資源最適化
 slug: 033-pmbok-resource-optimization
-ステータス: drafted（第6稿・公開前確認待ち）
+ステータス: drafted（第7稿・公開前確認待ち）
 アイキャッチ案: 管制室の馬木まきと支援AI、RES-ALT（別案）を題材にした横長16:9の独自イラスト。
 対応ECO: P-II-4,P-II-8,C2-1（編集上の対応、公式ECO照合）
 共通資料版: v1.1
@@ -25,9 +25,8 @@ CSSは blog/css/blogger-dialogue.css をBloggerのテーマ追加CSSに設定。
   
   <div class="separator" style="clear: both;"><a href="https://raw.githubusercontent.com/kotadymo/blog-img/main/pmbok/images/033-pmbok-eyecatch.webp" style="display: block; padding: 1em 0; text-align: center;"><img alt="PMBOK 第033話のアイキャッチ画像" border="0" width="600" src="https://raw.githubusercontent.com/kotadymo/blog-img/main/pmbok/images/033-pmbok-eyecatch.webp"/></a></div>
   <h2>物語：二つの予定に同じ担当者がいる！</h2>
-<p class="pmbok-note"><strong>映画との接点：</strong>限られた設備を複数の作業で使う場合、計算上の予定がそのまま実行できるとは限りません。以下は本連載の架空事例です。</p><p>まきは日程表と資源カレンダーを見比べていました。外部調達の担当者が別の仕事にも割り当てられていることが判明します。調達Cは日3〜7に行う予定ですが、この期間に別の仕事が重なっています。まきはその場で調達の終了日を延ばそうとしましたが、後続の統合検証Eは日12までに構築Dと調達Cの両方を必要とします。余裕の範囲に収まるなら、完了日は変わらないかもしれません。</p>
-<p>まきは二つの予定表を重ねました。技術者の名前が同じ日に二か所にあります。別々の班の予定表では空きがあるように見えても、本人にはその時間に一つの仕事しかできません。そこで全体の負荷と余裕を調べることにします。</p>
-  <div class="dialogue" role="group" aria-label="馬木まきと管制室の支援AIの会話">
+<p class="pmbok-note"><strong>映画との接点：</strong>限られた設備を複数の作業で使う場合、計算上の予定がそのまま実行できるとは限りません。以下は本連載の架空事例です。</p><p>朝の管制室に、二つの予定表が同時に届いた。調達担当者の名前が、どちらにも同じ日付で書かれている。「一人の人を二か所に配置していました」。まきは顔を覆う。調達Cには余裕があると聞いていたが、開始を遅らせたら本当に地上準備の完了日は変わらないのか。後続の統合検証Eは、調達と構築の双方が終わらなければ始まらない。まきは表の色を変えるだけで済ませず、担当者本人の稼働予定を聞き、経路をもう一度たどる。</p>
+<div class="dialogue" role="group" aria-label="馬木まきと管制室の支援AIの会話">
     <div class="dialogue-line dialogue-line--maki">
       <img class="dialogue-avatar" src="https://raw.githubusercontent.com/kotadymo/pmbok-zine/main/blog/assets/characters/maki-icon.png" alt="馬木まきのアイコン" width="66" height="66" loading="lazy" decoding="async">
       <div class="dialogue-bubble"><p class="dialogue-message"><strong>馬木まき：</strong>調達Cは日3から始める予定でした。日5開始では遅れますか？</p></div>
@@ -53,7 +52,8 @@ CSSは blog/css/blogger-dialogue.css をBloggerのテーマ追加CSSに設定。
       <div class="dialogue-bubble"><p class="dialogue-message"><strong>支援AI：</strong>その場合は全体日程にも影響します。正式な基準変更とは区別しましょう。</p></div></div>
 <div class="dialogue-line dialogue-line--maki"><img class="dialogue-avatar" src="https://raw.githubusercontent.com/kotadymo/pmbok-zine/main/blog/assets/characters/maki-icon.png" alt="馬木まきのアイコン" width="66" height="66" loading="lazy" decoding="async"><div class="dialogue-bubble"><p class="dialogue-message"><strong>馬木まき：</strong>余裕がある活動を後ろにずらせば、専門家の取り合いを減らせそうです。全体終了日も再計算します。</p></div></div>
 <div class="dialogue-line dialogue-line--ai"><img class="dialogue-avatar" src="https://raw.githubusercontent.com/kotadymo/pmbok-zine/main/blog/assets/characters/ai-icon.png" alt="支援AIのアイコン" width="66" height="66" loading="lazy" decoding="async"><div class="dialogue-bubble"><p class="dialogue-message"><strong>支援AI：</strong>はい。制約の解消と日程への影響を分けて検証し、必要な承認を得てください。</p></div></div></div>
-  <h2>資源最適化とは？</h2>
+  <h3>まきが選んだ次の一手</h3><p>まきは資源平準化で期間が変わる案と、余裕の範囲に作業を収める案を区別して示した。人員の数を合わせるだけではなく、誰がいつ動けるかを確かめた。次は外部の協力が本当に届くかという問題が待っていた。</p>
+<h2>資源最適化とは？</h2>
   <p>資源平準化（Resource Leveling）は資源の利用可能性や上限を満たすよう活動の開始・終了を調整する技法です。クリティカルパスや全体期間が変わることがあります。資源山崩し（Resource Smoothing）は、活動の余裕の範囲内で負荷を調整し、通常クリティカルパスや完了日を変えないようにする技法です。用語の訳は教材によって異なるため英語名も確認します。</p>
   <h3>基本の考え方</h3>
   <p>資源カレンダーと依存関係を使い、調整前後の負荷と日程を比較します。余裕だけを見て調整しても、別の活動と同じ資源を使うなら再度競合する可能性があります。平準化で期間が延びる場合は、代替資源、優先順位、費用、納期を検討します。山崩しで全ての資源制約を解消できるとは限りません。</p>

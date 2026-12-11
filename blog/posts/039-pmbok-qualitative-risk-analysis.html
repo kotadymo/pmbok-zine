@@ -7,7 +7,7 @@ Bloggerタイトル: 【PMBOK】どのリスクから対応しますか？｜定
 検索向け説明文: 馬木まきと支援AIが定性的リスク分析を火星救出の仮想ケースで解説。
 ラベル: PMBOK, PMP, CAPM, 定性的リスク分析
 slug: 039-pmbok-qualitative-risk-analysis
-ステータス: drafted（第6稿・公開前確認待ち）
+ステータス: drafted（第7稿・公開前確認待ち）
 アイキャッチ案: 管制室の馬木まきと支援AI、RISK-QUALを題材にした横長16:9の独自イラスト。
 対応ECO: P-III-5,C1-4（編集上の対応、公式ECO照合）
 共通資料版: v1.1
@@ -26,9 +26,8 @@ CSSは blog/css/blogger-dialogue.css をBloggerのテーマ追加CSSに設定。
   <p class="pmbok-note"><small>ここから第041話までは、第029話の予備費承認前に検討したリスク計画を振り返ります。学習順の都合で後から説明するもので、承認済みのB0をさかのぼって変更するわけではありません。</small></p>
 <div class="separator" style="clear: both;"><a href="https://raw.githubusercontent.com/kotadymo/blog-img/main/pmbok/images/039-pmbok-eyecatch.webp" style="display: block; padding: 1em 0; text-align: center;"><img alt="PMBOK 第039話のアイキャッチ画像" border="0" width="600" src="https://raw.githubusercontent.com/kotadymo/blog-img/main/pmbok/images/039-pmbok-eyecatch.webp"/></a></div>
 <h2>物語：すべてのリスクを同じ順番で調べる？</h2>
-<p class="pmbok-note"><strong>映画との接点：</strong>火星ではあらゆる可能性に同じ資源を割くことはできません。教材でも優先度をつけて評価します。以下は本連載の架空事例です。</p><p>まきは三つのリスクを登録しました。どれも重要そうに見えるため、同じ時間をかけて調査しようとします。しかし技術担当者から、確認が必要な時期や影響が異なると教えられました。調達遅延の追加費用は大きく、模擬通信試験の再実施は費用だけでなく品質にも影響するかもしれません。資料再利用は望ましい機会ですが、必須条件を守ることが前提です。限られた時間をどこに使うかを決めなければなりません。</p>
-<p>三つのリスクを表に並べたまきは、発生確率の高い順に対応を決めようとします。しかし安全担当者は、確率が低くても影響が大きければ後回しにできない場合があると指摘しました。</p>
-  <div class="dialogue" role="group" aria-label="馬木まきと管制室の支援AIの会話">
+<p class="pmbok-note"><strong>映画との接点：</strong>火星ではあらゆる可能性に同じ資源を割くことはできません。教材でも優先度をつけて評価します。以下は本連載の架空事例です。</p><p>まきのリスク表には色とりどりの警告が並んだ。調達遅延は費用に響き、通信試験の不確実性は検証の結果に影響するかもしれない。まきは確率の高いものを一番上に置いたが、安全担当者から質問される。「低確率でも必須確認ができなくなる案は、後回しにできますか」。会議室の空気が変わった。『高い』『低い』の意味も、担当者によって違う。まきは一つの数字で危険を片付けず、確率・影響・緊急性と、その判断の根拠を確認し始めた。</p>
+<div class="dialogue" role="group" aria-label="馬木まきと管制室の支援AIの会話">
     <div class="dialogue-line dialogue-line--maki">
       <img class="dialogue-avatar" src="https://raw.githubusercontent.com/kotadymo/pmbok-zine/main/blog/assets/characters/maki-icon.png" alt="馬木まきのアイコン" width="66" height="66" loading="lazy" decoding="async">
       <div class="dialogue-bubble"><p class="dialogue-message"><strong>馬木まき：</strong>全部大事なので、全部「高」にしました！</p></div>
@@ -54,7 +53,8 @@ CSSは blog/css/blogger-dialogue.css をBloggerのテーマ追加CSSに設定。
       <div class="dialogue-bubble"><p class="dialogue-message"><strong>支援AI：</strong>緊急度や許容度も考慮し、必須安全条件は別に判断しましょう。</p></div></div>
 <div class="dialogue-line dialogue-line--maki"><img class="dialogue-avatar" src="https://raw.githubusercontent.com/kotadymo/pmbok-zine/main/blog/assets/characters/maki-icon.png" alt="馬木まきのアイコン" width="66" height="66" loading="lazy" decoding="async"><div class="dialogue-bubble"><p class="dialogue-message"><strong>馬木まき：</strong>点数が同じでも、安全に関わるものと小さな費用増では扱いが違うことがありますね。</p></div></div>
 <div class="dialogue-line dialogue-line--ai"><img class="dialogue-avatar" src="https://raw.githubusercontent.com/kotadymo/pmbok-zine/main/blog/assets/characters/ai-icon.png" alt="支援AIのアイコン" width="66" height="66" loading="lazy" decoding="async"><div class="dialogue-bubble"><p class="dialogue-message"><strong>支援AI：</strong>組織の許容基準や必須の安全審査も確認してください。マトリックスは判断を助ける道具です。</p></div></div></div>
-  <h2>定性的リスク分析とは？</h2>
+  <h3>まきが選んだ次の一手</h3><p>まきは尺度を揃え、数字の同点が同じ対応を意味しないことを報告した。優先順位が見えたところで、財務担当から『費用の影響を数字でも示せないか』と頼まれる。</p>
+<h2>定性的リスク分析とは？</h2>
   <p>定性的リスク分析（Qualitative Risk Analysis）は、個別リスクを確率や影響などの特性で評価し、対応や追加分析の優先順位を定める活動です。確率・影響マトリクスでは、組織が定義した共通の尺度と分類を使います。同じ「高」でも担当者ごとの想定が異なると比較できないため、費用、日程、品質、安全、価値などの各基準の境界を評価前に合意します。単純な点数の積は便利ですが、順序尺度の点数を精密な金額と同じようには扱えません。</p>
   <h3>基本の考え方</h3>
   <p>本教材の追加例では確率を低（20％未満）、中（20％以上50％未満）、高（50％以上）とし、費用影響の絶対値を低（5 CU未満）、中（5 CU以上10 CU未満）、高（10 CU以上）とします。便益のある機会は脅威とは区別します。これは教育用の尺度であり、PMIが一律に指定するものではありません。リスク許容度、対応までの時間、情報の信頼性も確認します。</p>

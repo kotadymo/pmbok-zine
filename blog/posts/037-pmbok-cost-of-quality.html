@@ -7,7 +7,7 @@ Bloggerタイトル: 【PMBOK】試験を省略すれば節約できますか？
 検索向け説明文: 馬木まきと支援AIが品質コストを火星救出の仮想ケースで解説。
 ラベル: PMBOK, PMP, CAPM, 品質コスト
 slug: 037-pmbok-cost-of-quality
-ステータス: drafted（第6稿・公開前確認待ち）
+ステータス: drafted（第7稿・公開前確認待ち）
 アイキャッチ案: 管制室の馬木まきと支援AI、COQ-01（別例）を題材にした横長16:9の独自イラスト。
 対応ECO: P-II-7,P-II-6,C1-2（編集上の対応、公式ECO照合）
 共通資料版: v1.1
@@ -25,9 +25,8 @@ CSSは blog/css/blogger-dialogue.css をBloggerのテーマ追加CSSに設定。
   
   <div class="separator" style="clear: both;"><a href="https://raw.githubusercontent.com/kotadymo/blog-img/main/pmbok/images/037-pmbok-eyecatch.webp" style="display: block; padding: 1em 0; text-align: center;"><img alt="PMBOK 第037話のアイキャッチ画像" border="0" width="600" src="https://raw.githubusercontent.com/kotadymo/blog-img/main/pmbok/images/037-pmbok-eyecatch.webp"/></a></div>
   <h2>物語：確認を減らせば費用は安くなる？</h2>
-<p class="pmbok-note"><strong>映画との接点：</strong>救出準備では、予防に費用をかけることと、失敗後に負担する費用の違いが重要です。以下は本連載の架空事例です。</p><p>費用の見直しを考える会議で、ある担当者がレビューの時間を減らせば節約できると提案しました。まきは短期的な費用が減ることに魅力を感じます。しかし運用担当者は、引渡し後に問題が見つかれば、問い合わせ対応や修正、再説明が必要になると話しました。検証担当者も、早い段階で気づければ小さな修正で済む問題があると言います。費用をどこで使うかによって、その後の負担が変わることを考える必要があります。</p>
-<p>費用を減らす案として、レビューを一回減らす提案が出ました。まきはその分の工数が節約できると考えます。しかし、以前の修正記録を見ると、早めの確認で見つけられたはずの誤りに多くの時間が使われていました。</p>
-  <div class="dialogue" role="group" aria-label="馬木まきと管制室の支援AIの会話">
+<p class="pmbok-note"><strong>映画との接点：</strong>救出準備では、予防に費用をかけることと、失敗後に負担する費用の違いが重要です。以下は本連載の架空事例です。</p><p>財務会議で『レビューの回数を減らせば費用が浮きます』という提案が出た。まきは節約できる額を書き始めたが、検証担当が一枚の記録を差し出した。以前、見落とされた単位の誤りを後工程で修正するため、設計だけでなく試験と説明資料まで直したという。別の担当者は『顧客に渡した後なら、もっと大きな負担になる』とつぶやいた。目先のレビュー費を減らせば本当に得なのか。まきは予防と検査、作り直しと引渡し後の対応を、それぞれ違う欄に分けて費用を比べた。</p>
+<div class="dialogue" role="group" aria-label="馬木まきと管制室の支援AIの会話">
     <div class="dialogue-line dialogue-line--maki">
       <img class="dialogue-avatar" src="https://raw.githubusercontent.com/kotadymo/pmbok-zine/main/blog/assets/characters/maki-icon.png" alt="馬木まきのアイコン" width="66" height="66" loading="lazy" decoding="async">
       <div class="dialogue-bubble"><p class="dialogue-message"><strong>馬木まき：</strong>試験を減らせば、その分だけ安くなりますね？</p></div>
@@ -53,7 +52,8 @@ CSSは blog/css/blogger-dialogue.css をBloggerのテーマ追加CSSに設定。
       <div class="dialogue-bubble"><p class="dialogue-message"><strong>支援AI：</strong>そのうえで重複した作業など改善可能な範囲を検討しましょう。</p></div></div>
 <div class="dialogue-line dialogue-line--maki"><img class="dialogue-avatar" src="https://raw.githubusercontent.com/kotadymo/pmbok-zine/main/blog/assets/characters/maki-icon.png" alt="馬木まきのアイコン" width="66" height="66" loading="lazy" decoding="async"><div class="dialogue-bubble"><p class="dialogue-message"><strong>馬木まき：</strong>検査を減らして費用を節約しても、公開後の障害対応が増えたら逆効果ですね。</p></div></div>
 <div class="dialogue-line dialogue-line--ai"><img class="dialogue-avatar" src="https://raw.githubusercontent.com/kotadymo/pmbok-zine/main/blog/assets/characters/ai-icon.png" alt="支援AIのアイコン" width="66" height="66" loading="lazy" decoding="async"><div class="dialogue-bubble"><p class="dialogue-message"><strong>支援AI：</strong>そのため品質コストを全体で比較します。必須の安全条件を費用削減のために省くことはできません。</p></div></div></div>
-  <h2>定義：品質コストの四つの分類</h2>
+  <h3>まきが選んだ次の一手</h3><p>まきは単に『品質に費用をかける』のではなく、どの失敗を先に防げるかを説明した。節約策を採るかどうかは数字の範囲と前提を揃えて判断する。次はまだ起きていない問題への備えだ。</p>
+<h2>定義：品質コストの四つの分類</h2>
   <p>品質コスト（Cost of Quality：COQ）は、品質を確保する活動の費用と、不適合によって生じる費用を同じ枠で捉える考え方です。予防コストは教育、手順整備、早期の設計レビューなど、問題の発生を防ぐ活動に使う費用です。評価コストは検査や試験など、成果物が要求に適合しているかを確認する費用です。この二つを合わせて、適合コスト（Cost of Conformance）と呼びます。</p>
   <p>一方、内部失敗コストは、引渡し前に見つかった欠陥の修正、再試験、廃棄などに使う費用です。外部失敗コストは、引渡し後の修正、問い合わせ、契約上の対応などです。この二つを合わせて、不適合コスト（Cost of Nonconformance）と呼びます。分類するときは、費用が発生した時点だけでなく、予防・確認・欠陥対応のどの目的に使われたかを見ます。</p>
   <h2>計算：15 CUから13 CUへの比較</h2>

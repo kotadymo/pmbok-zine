@@ -7,7 +7,7 @@ Bloggerタイトル: 【PMBOK】このままだと予算はいくら必要？｜
 検索向け説明文: 馬木まきと支援AIがEVM予測を火星救出の仮想ケースで解説。
 ラベル: PMBOK, PMP, CAPM, EVM予測
 slug: 031-pmbok-evm-forecasting
-ステータス: drafted（第6稿・公開前確認待ち）
+ステータス: drafted（第7稿・公開前確認待ち）
 アイキャッチ案: 管制室の馬木まきと支援AI、FORECAST-TRAINを題材にした横長16:9の独自イラスト。
 対応ECO: P-II-6,P-II-9,C2-3（編集上の対応、公式ECO照合）
 共通資料版: v1.1
@@ -25,9 +25,8 @@ CSSは blog/css/blogger-dialogue.css をBloggerのテーマ追加CSSに設定。
   
   <div class="separator" style="clear: both;"><a href="https://raw.githubusercontent.com/kotadymo/blog-img/main/pmbok/images/031-pmbok-eyecatch.webp" style="display: block; padding: 1em 0; text-align: center;"><img alt="PMBOK 第031話のアイキャッチ画像" border="0" width="600" src="https://raw.githubusercontent.com/kotadymo/blog-img/main/pmbok/images/031-pmbok-eyecatch.webp"/></a></div>
   <h2>物語：残りの仕事にいくら必要？</h2>
-<p class="pmbok-note"><strong>映画との接点：</strong>救出計画では、現状がこの先も続くか、対策で変わるかによって予測が異なります。以下は本連載の架空事例です。</p><p>前回の勉強会の数字を見たまきは、既に65 CUかかっているので、100 CUの作業予算から引けば残り35 CUだと考えました。ところが出来高は55 CUです。まだ45 CU分の予定作業が残っています。この先の効率が今までと同じか、問題を解消して改善するかによって必要な費用は変わります。まきは、同じ状況でも予測が一つとは限らないと知りました。</p>
-<p>まきは電卓に現在の超過額を入力し、残りの費用も同じように超過すると予想しました。財務担当者からは、原因が一時的か継続的かによって見込みは変わると指摘されます。一つの予測式で将来を断定するわけにはいきません。</p>
-  <div class="dialogue" role="group" aria-label="馬木まきと管制室の支援AIの会話">
+<p class="pmbok-note"><strong>映画との接点：</strong>救出計画では、現状がこの先も続くか、対策で変わるかによって予測が異なります。以下は本連載の架空事例です。</p><p>日12の数字が管制室に残ったまま、スポンサーからメッセージが届いた。「このままなら、最後はいくらかかるのですか」。まきはBACから実コストを引こうとして手を止める。すでに費用は65 CU、しかし完成した仕事は55 CU分。残りは45 CU分ある。技術班は『初期の不具合が解消すれば効率は戻る』と言い、財務担当者は『同じ非効率が続く可能性』を示した。どちらもまだ確定していない。まきは一つの予測値で安心させる代わりに、異なる前提を並べて説明することを選んだ。</p>
+<div class="dialogue" role="group" aria-label="馬木まきと管制室の支援AIの会話">
     <div class="dialogue-line dialogue-line--maki">
       <img class="dialogue-avatar" src="https://raw.githubusercontent.com/kotadymo/pmbok-zine/main/blog/assets/characters/maki-icon.png" alt="馬木まきのアイコン" width="66" height="66" loading="lazy" decoding="async">
       <div class="dialogue-bubble"><p class="dialogue-message"><strong>馬木まき：</strong>残りは100−65＝35 CUです。それで必ず終わりますか？</p></div>
@@ -53,7 +52,8 @@ CSSは blog/css/blogger-dialogue.css をBloggerのテーマ追加CSSに設定。
       <div class="dialogue-bubble"><p class="dialogue-message"><strong>支援AI：</strong>TCPIで必要な効率を示し、実現可能性を検討しましょう。</p></div></div>
 <div class="dialogue-line dialogue-line--maki"><img class="dialogue-avatar" src="https://raw.githubusercontent.com/kotadymo/pmbok-zine/main/blog/assets/characters/maki-icon.png" alt="馬木まきのアイコン" width="66" height="66" loading="lazy" decoding="async"><div class="dialogue-bubble"><p class="dialogue-message"><strong>馬木まき：</strong>もし遅れの原因がもう解消しているなら、今までのCPIをそのまま使う必要はないんですね。</p></div></div>
 <div class="dialogue-line dialogue-line--ai"><img class="dialogue-avatar" src="https://raw.githubusercontent.com/kotadymo/pmbok-zine/main/blog/assets/characters/ai-icon.png" alt="支援AIのアイコン" width="66" height="66" loading="lazy" decoding="async"><div class="dialogue-bubble"><p class="dialogue-message"><strong>支援AI：</strong>そうです。担当者に残作業を再見積りしてもらい、各予測の前提と比較してください。</p></div></div></div>
-  <h2>EVM予測とは？</h2>
+  <h3>まきが選んだ次の一手</h3><p>まきは複数のEACと、その数字が正しくなる条件を添えて報告した。厳しい予測も隠さず示したことで、次の判断に必要な情報がそろう。だが数字の上の計画だけでは、担当者の時間を確保できない。</p>
+<h2>EVM予測とは？</h2>
   <p>EAC（Estimate at Completion：完成時総コスト見積り）は完成までの総費用予測です。ETC（Estimate to Complete：残作業コスト見積り）は残りに必要な費用、VAC（Variance at Completion：完成時差異）はBAC−EACです。既発差異が一時的で残作業が予算どおり進むならEAC＝AC＋(BAC−EV)、現在のコスト効率が継続するならEAC＝BAC/CPIが一つの近似です。日程効率も残作業費用へ影響するという仮定ならAC＋(BAC−EV)/(CPI×SPI)も検討できます。</p>
   <h3>基本の考え方</h3>
   <p>TCPI（To-Complete Performance Index：残作業効率指数）は目標達成に必要な残作業のコスト効率です。BACを目標とする場合は(BAC−EV)/(BAC−AC)、承認されたEACを目標に使う場合は(BAC−EV)/(EAC−AC)です。分母が正であることなどを確認し、実行可能性を判断します。CPIやSPIは途中で丸めず、最終値だけを丸めます。数式で得た予測は、残作業の再見積りやリスク評価を置き換えるものではありません。</p>
