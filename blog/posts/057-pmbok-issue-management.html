@@ -7,7 +7,7 @@ Bloggerタイトル: 【PMBOK】トラブル発生！ これはリスク？｜�
 検索向け説明文: 馬木まきと支援AIが課題管理を火星救出の仮想ケースで解説。
 ラベル: PMBOK, PMP, CAPM, 課題管理
 slug: 057-pmbok-issue-management
-ステータス: drafted（第6稿・公開前確認待ち）
+ステータス: drafted（第7稿・公開前確認待ち）
 アイキャッチ案: 管制室の馬木まきと支援AI、I-01を題材にした横長16:9の独自イラスト。
 対応ECO: P-III-4,P-III-5,C1-1,C1-5（編集上の対応、公式ECO照合）
 共通資料版: v1.2
@@ -25,9 +25,8 @@ CSSは blog/css/blogger-dialogue.css をBloggerのテーマ追加CSSに設定。
   
   <div class="separator" style="clear: both;"><a href="https://raw.githubusercontent.com/kotadymo/blog-img/main/pmbok/images/057-pmbok-eyecatch.webp" style="display: block; padding: 1em 0; text-align: center;"><img alt="PMBOK 第057話のアイキャッチ画像" border="0" width="600" src="https://raw.githubusercontent.com/kotadymo/blog-img/main/pmbok/images/057-pmbok-eyecatch.webp"/></a></div>
   <h2>物語：E開始前の事前試験で、不足が判明した！</h2>
-<p class="pmbok-note"><strong>映画との接点：</strong>火星との通信が途絶えるなど、既に起きた問題は将来の不確実性とは異なる扱いが必要です。以下は本連載の架空事例です。</p>
-<p>統合検証Eの開始前日、技術チームが地上局と飛行端末をつないだ事前模擬試験を行いました。送信した時刻同期コマンドへの応答は返りましたが、保存ログには時刻だけが記録され、どの端末が受信したかを示す識別子が欠けていました。Eの開始条件には「試験経路を端末単位で追跡できること」があるため、安全確認の前提を満たしません。R-01として想定していた「模擬通信試験の再実施」はこの時点で必要な状態となり、欠落の原因確認と設定修正後の再試験が、E開始前に実施すべき現在の対応になりました。</p>
-  <div class="dialogue" role="group" aria-label="馬木まきと管制室の支援AIの会話">
+<p class="pmbok-note"><strong>映画との接点：</strong>火星との通信が途絶えるなど、既に起きた問題は将来の不確実性とは異なる扱いが必要です。以下は本連載の架空事例です。</p><p>統合検証Eを始める前日、管制室の試験端末に赤い警告が出た。模擬通信の応答は返っている。だがログには、どの端末が受信したかを示す識別子が残っていない。技術者が黙って画面を指した。「この状態では、安全確認に必要な経路を追跡できません」。まきのリスク表には、以前から『模擬試験の再実施が必要になる可能性』と書かれていた。可能性だったものが、いま目の前の障害になっている。まきは進捗欄に完了の印を付ける手を止め、課題I-01として事実、影響、再試験の条件を記録し始めた。</p>
+<div class="dialogue" role="group" aria-label="馬木まきと管制室の支援AIの会話">
     <div class="dialogue-line dialogue-line--maki">
       <img class="dialogue-avatar" src="https://raw.githubusercontent.com/kotadymo/pmbok-zine/main/blog/assets/characters/maki-icon.png" alt="馬木まきのアイコン" width="66" height="66" loading="lazy" decoding="async">
       <div class="dialogue-bubble"><p class="dialogue-message"><strong>馬木まき：</strong>R-01の発生確率を100％にすれば終わりですか？</p></div>
@@ -52,7 +51,8 @@ CSSは blog/css/blogger-dialogue.css をBloggerのテーマ追加CSSに設定。
       <img class="dialogue-avatar" src="https://raw.githubusercontent.com/kotadymo/pmbok-zine/main/blog/assets/characters/ai-icon.png" alt="支援AIのアイコン" width="66" height="66" loading="lazy" decoding="async">
       <div class="dialogue-bubble"><p class="dialogue-message"><strong>支援AI：</strong>必要な検証を続けるため、正式な変更の要否を評価します。</p></div></div>
   </div>
-  <h2>課題管理とは？</h2>
+  <h3>まきが選んだ次の一手</h3><p>まきは復旧を急ぐ一方、必要な再試験を省かないと決めた。発生済みの課題と、まだ残る不確実性を分ける。追加の時間と費用を要するため、承認済みの基準にも影響する可能性が生まれた。</p>
+<h2>課題管理とは？</h2>
   <p>課題（Issue）は既に発生している問題や、現在対応を必要とする事項です。リスクは将来の不確実な事象や状態を扱います。課題ログ（Issue Log）ではID、発生日、内容、影響、優先度、所有者、対応期限、状態、関連する決定などを管理します。記録だけでなく解消の進捗を追い、権限外の事項は所定の経路でエスカレーションします。</p>
   <h3>基本の考え方</h3>
   <p>適応型チームでも障害の除去が重要です。チームが解決できるものと、組織の資源や契約の判断が必要なものを分けます。暫定対応は影響の拡大を抑えるための行動であり、恒久対応は原因や再発防止に焦点を当てます。課題に関連する新たな不確実性があればリスクとして識別します。リスク登録簿と課題ログをリンクして同じ影響を重複計上しないようにします。</p>
