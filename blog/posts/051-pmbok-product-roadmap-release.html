@@ -7,7 +7,7 @@ Bloggerタイトル: 【PMBOK】何をどの順番で届けますか？｜ロー
 検索向け説明文: 馬木まきと支援AIがロードマップとリリースを火星救出の仮想ケースで解説。
 ラベル: PMBOK, PMP, CAPM, ロードマップとリリース
 slug: 051-pmbok-product-roadmap-release
-ステータス: drafted（第6稿・公開前確認待ち）
+ステータス: drafted（第7稿・公開前確認待ち）
 アイキャッチ案: 管制室の馬木まきと支援AI、ROAD-01を題材にした横長16:9の独自イラスト。
 対応ECO: P-II-3,C1-2,C4-4,C4-5（編集上の対応、公式ECO照合）
 共通資料版: v1.2
@@ -26,9 +26,8 @@ CSSは blog/css/blogger-dialogue.css をBloggerのテーマ追加CSSに設定。
   
   <div class="separator" style="clear: both;"><a href="https://raw.githubusercontent.com/kotadymo/blog-img/main/pmbok/images/051-pmbok-eyecatch.webp" style="display: block; padding: 1em 0; text-align: center;"><img alt="PMBOK 第051話のアイキャッチ画像" border="0" width="600" src="https://raw.githubusercontent.com/kotadymo/blog-img/main/pmbok/images/051-pmbok-eyecatch.webp"/></a></div>
   <h2>物語：いつ、何が利用できるようになる？</h2>
-<p class="pmbok-note"><strong>映画との接点：</strong>救出に必要な準備を段階的に届けると、早期に学べることがあります。以下は本連載の架空事例です。</p><p>利用者がまきに、画面をいつ使えるのか尋ねました。まきは活動Dが終わる日12を答えようとしますが、Dの内部試作はまだEの統合検証やFの引渡しを終えていません。利用者が試作を見られる時点と、正式に使える時点を混同すれば、期待の食い違いが起きます。まきは提供する成果を段階ごとに整理することにしました。</p>
-<p>まきは試作品を見せる日を「正式提供日」と記載しました。利用者はその日に業務で使えると思い、運用担当者はまだ引継ぎがないと困っています。試作を確認すること、提供すること、正式に受け入れることには違いがあります。</p>
-  <div class="dialogue" role="group" aria-label="馬木まきと管制室の支援AIの会話">
+<p class="pmbok-note"><strong>映画との接点：</strong>救出に必要な準備を段階的に届けると、早期に学べることがあります。以下は本連載の架空事例です。</p><p>管制担当者がまきに聞いた。「その試作、いつから夜勤でも使えますか」。まきは構築Dの予定日を口にしかけて止まる。内部試作を見せる日と、統合検証を終えて正式に引き渡す日は違う。もし試作を『使える』と伝えたら、担当者は本番の当直で利用する準備を始めてしまうかもしれない。まきは『試せる』『限定的に利用する』『正式に引き渡す』を分けたロードマップを用意し、利用対象と必要な確認を説明した。</p>
+<div class="dialogue" role="group" aria-label="馬木まきと管制室の支援AIの会話">
     <div class="dialogue-line dialogue-line--maki">
       <img class="dialogue-avatar" src="https://raw.githubusercontent.com/kotadymo/pmbok-zine/main/blog/assets/characters/maki-icon.png" alt="馬木まきのアイコン" width="66" height="66" loading="lazy" decoding="async">
       <div class="dialogue-bubble"><p class="dialogue-message"><strong>馬木まき：</strong>バックログを全部見せれば将来の計画が伝わりますか？</p></div>
@@ -54,7 +53,8 @@ CSSは blog/css/blogger-dialogue.css をBloggerのテーマ追加CSSに設定。
       <div class="dialogue-bubble"><p class="dialogue-message"><strong>支援AI：</strong>対象者と受入条件を明示しましょう。</p></div></div>
 <div class="dialogue-line dialogue-line--maki"><img class="dialogue-avatar" src="https://raw.githubusercontent.com/kotadymo/pmbok-zine/main/blog/assets/characters/maki-icon.png" alt="馬木まきのアイコン" width="66" height="66" loading="lazy" decoding="async"><div class="dialogue-bubble"><p class="dialogue-message"><strong>馬木まき：</strong>試作品で学んだ結果、次の機能が不要になることもありますね。ロードマップも見直します。</p></div></div>
 <div class="dialogue-line dialogue-line--ai"><img class="dialogue-avatar" src="https://raw.githubusercontent.com/kotadymo/pmbok-zine/main/blog/assets/characters/ai-icon.png" alt="支援AIのアイコン" width="66" height="66" loading="lazy" decoding="async"><div class="dialogue-bubble"><p class="dialogue-message"><strong>支援AI：</strong>方向性を関係者と共有し、正式な受入条件や変更の権限と整合させてください。</p></div></div></div>
-  <h2>ロードマップとリリースとは？</h2>
+  <h3>まきが選んだ次の一手</h3><p>利用者は試作品への意見を出しやすくなり、運用担当者も正式な引継ぎに備えられた。まきは『早く見せる』ことと『早く使わせる』ことを混同しなくなった。</p>
+<h2>ロードマップとリリースとは？</h2>
   <p>製品ロードマップ（Product Roadmap）は、製品が目指す価値や方向性、主要な提供段階を示す資料です。細かな作業の順序ではなく、何を実現するためにどの成果を届けるのかを共有します。将来の不確実性があるため、記載した機能や時期がすべて確約されるものではありません。</p>
   <h3>マイルストーンとリリースの違い</h3>
   <p>マイルストーンは「活動の完了」や「承認を得た」など、進捗や意思決定を示す重要な時点です。対してリリースは、利用者が実際に使える成果を提供可能な状態へ移すことです。したがって、Dの完了マイルストーンが日12にあっても、その時点が正式リリースになるとは限りません。Eの統合検証とFの引渡し準備、受入などの提供条件を別途満たす必要があります。</p>

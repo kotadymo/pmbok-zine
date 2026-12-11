@@ -7,7 +7,7 @@ Bloggerタイトル: 【PMBOK】計画が本当に進んでいるか？｜実行
 検索向け説明文: 馬木まきと支援AIが実行監視と統合報告を火星救出の仮想ケースで解説。
 ラベル: PMBOK, PMP, CAPM, 実行監視と統合報告
 slug: 056-pmbok-integrated-performance-reporting
-ステータス: drafted（第6稿・公開前確認待ち）
+ステータス: drafted（第7稿・公開前確認待ち）
 アイキャッチ案: 管制室の馬木まきと支援AI、STAT-01（日12）を題材にした横長16:9の独自イラスト。
 対応ECO: P-I-8,P-II-6,P-II-8,P-II-9,C2-3,C3-2（編集上の対応、公式ECO照合）
 共通資料版: v1.2
@@ -25,9 +25,8 @@ CSSは blog/css/blogger-dialogue.css をBloggerのテーマ追加CSSに設定。
   
   <div class="separator" style="clear: both;"><a href="https://raw.githubusercontent.com/kotadymo/blog-img/main/pmbok/images/056-pmbok-eyecatch.webp" style="display: block; padding: 1em 0; text-align: center;"><img alt="PMBOK 第056話のアイキャッチ画像" border="0" width="600" src="https://raw.githubusercontent.com/kotadymo/blog-img/main/pmbok/images/056-pmbok-eyecatch.webp"/></a></div>
   <h2>物語：日12、数字が示す二つの問題</h2>
-<p class="pmbok-note"><strong>映画との接点：</strong>映画で地上側が救出の状況を判断するには、個々の班の報告をつなげる必要があります。以下は本連載の架空事例です。</p><p>日12の管制室。まきは予定表と財務担当から届いた費用資料を並べました。要求合意A、支援設計B、外部調達Cは完了しています。しかし、予定では今日までに完了するはずの試作・構築Dは、合意した測定方法で40％の出来高しかありません。統合検証Eと引渡し準備Fにはまだ着手できていません。実コストは65 CU、予定した仕事の価値は70 CU。以前の勉強会の数字が、いよいよこの架空の物語で実績として登場します。</p>
-<p>日12の管制室でまきは状況報告書を開きました。構築担当者は忙しく作業していますが、完成条件を満たした部分はまだ40％です。財務の実コストだけを見ても、日程表だけを見ても、全体の見通しは分かりません。</p>
-  <div class="dialogue" role="group" aria-label="馬木まきと管制室の支援AIの会話">
+<p class="pmbok-note"><strong>映画との接点：</strong>映画で地上側が救出の状況を判断するには、個々の班の報告をつなげる必要があります。以下は本連載の架空事例です。</p><p>日12。管制室の壁には『構築D：40％』が赤く表示された。技術者たちは忙しく、費用も既に65 CU発生している。しかし完成した仕事の価値は55 CUで、予定は70 CU分だった。まきは費用表を見せるべきか、日程表を見せるべきか迷う。どちらか一つだけを選べば、救出準備の実態を隠してしまう。スポンサーは追加の資金を求められるかもしれず、検証班は開始日の見通しを待っている。まきは三つの数字と未完成の仕事、予測の条件を同じ報告書に載せる決心をした。</p>
+<div class="dialogue" role="group" aria-label="馬木まきと管制室の支援AIの会話">
     <div class="dialogue-line dialogue-line--maki">
       <img class="dialogue-avatar" src="https://raw.githubusercontent.com/kotadymo/pmbok-zine/main/blog/assets/characters/maki-icon.png" alt="馬木まきのアイコン" width="66" height="66" loading="lazy" decoding="async">
       <div class="dialogue-bubble"><p class="dialogue-message"><strong>馬木まき：</strong>支出は65 CU、予定70 CUより少ないです。でも完成した仕事は55 CU分ですね。</p></div>
@@ -53,7 +52,8 @@ CSSは blog/css/blogger-dialogue.css をBloggerのテーマ追加CSSに設定。
       <div class="dialogue-bubble"><p class="dialogue-message"><strong>支援AI：</strong>はい。反復の完成量も別の観点として使いましょう。</p></div></div>
 <div class="dialogue-line dialogue-line--maki"><img class="dialogue-avatar" src="https://raw.githubusercontent.com/kotadymo/pmbok-zine/main/blog/assets/characters/maki-icon.png" alt="馬木まきのアイコン" width="66" height="66" loading="lazy" decoding="async"><div class="dialogue-bubble"><p class="dialogue-message"><strong>馬木まき：</strong>日程の遅れだけでは判断できません。費用、品質、リスクと一緒に、何を決めてほしいか示します。</p></div></div>
 <div class="dialogue-line dialogue-line--ai"><img class="dialogue-avatar" src="https://raw.githubusercontent.com/kotadymo/pmbok-zine/main/blog/assets/characters/ai-icon.png" alt="支援AIのアイコン" width="66" height="66" loading="lazy" decoding="async"><div class="dialogue-bubble"><p class="dialogue-message"><strong>支援AI：</strong>基準、実績、予測、原因を区別すると、権限者が選択肢を比較しやすくなります。</p></div></div></div>
-  <h2>実行監視と統合報告とは？</h2>
+  <h3>まきが選んだ次の一手</h3><p>まきは『大丈夫です』という一言を使わず、分かったこと・まだ分からないこと・判断が必要なことを示した。厳しい報告になったが、そのおかげで次の問題への備えが始まる。ここから先は、計画が実際に揺さぶられる。</p>
+<h2>実行監視と統合報告とは？</h2>
   <p>実行監視は、承認済みの計画に対して実績を確かめ、差異の原因と今後の見込みを判断材料に変える活動です。日程、費用、範囲、品質、リスク、資源は連動します。例えば試作・構築Dの遅れは、統合検証Eの開始日と検証担当者の配置を動かし、追加費用や品質リスクも生み得ます。統合報告では各数値を並べるだけでなく、どの問題が後続作業にどう影響し、誰に何を決めてほしいかをつなげます。</p>
   <h3>指標解釈：PV・EV・ACは別の問いに答える</h3>
   <p>アーンド・バリュー・マネジメント（Earned Value Management、EVM）では、PV（Planned Value、計画価値）が「同じ時点までに予定した作業の予算価値」、EV（Earned Value、出来高）が「完成を証明できた作業の予算価値」、AC（Actual Cost、実コスト）が測定範囲に対する実際の発生コストを表します。ACは必ずしも現金支払額ではありません。EVの計上ルール、測定範囲、評価日を先にそろえないと、効率を示すCPIやSPIの比較基準もずれます。</p>

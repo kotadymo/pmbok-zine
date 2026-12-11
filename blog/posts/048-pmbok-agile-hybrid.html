@@ -7,7 +7,7 @@ Bloggerタイトル: 【PMBOK】計画通りに進めるべき？｜アジャイ
 検索向け説明文: 馬木まきと支援AIがアジャイルとハイブリッドを火星救出の仮想ケースで解説。
 ラベル: PMBOK, PMP, CAPM, アジャイルとハイブリッド
 slug: 048-pmbok-agile-hybrid
-ステータス: drafted（第6稿・公開前確認待ち）
+ステータス: drafted（第7稿・公開前確認待ち）
 アイキャッチ案: 管制室の馬木まきと支援AI、PLAN-01（方式具体化）を題材にした横長16:9の独自イラスト。
 対応ECO: P-II-1,C2-1,C3-1,C4-5（編集上の対応、公式ECO照合）
 共通資料版: v1.1
@@ -25,9 +25,8 @@ CSSは blog/css/blogger-dialogue.css をBloggerのテーマ追加CSSに設定。
   
   <div class="separator" style="clear: both;"><a href="https://raw.githubusercontent.com/kotadymo/blog-img/main/pmbok/images/048-pmbok-eyecatch.webp" style="display: block; padding: 1em 0; text-align: center;"><img alt="PMBOK 第048話のアイキャッチ画像" border="0" width="600" src="https://raw.githubusercontent.com/kotadymo/blog-img/main/pmbok/images/048-pmbok-eyecatch.webp"/></a></div>
   <h2>物語：すべての仕様を最初に決める？</h2>
-<p class="pmbok-note"><strong>映画との接点：</strong>映画では新しい情報が得られるたびに救出案を見直します。教材では不確実な画面開発と固定された安全審査を組み合わせます。以下は本連載の架空事例です。</p><p>画面の表示方法を検討する会議で、利用者から実際に操作してみなければ判断できないという意見が出ました。技術班は早く試作を見せたいと考えます。一方、検証班は日程と必要な条件を先に把握したいと言います。まきは、一方の方式を採用すればもう一方の希望を諦めなければならないと思いました。しかし、仕事の種類ごとに適した方法を組み合わせることもできます。</p>
-<p>利用者が試作を見て「必要な情報が見つかりにくい」と話しました。画面の詳しい配置を最初に固定すると変更が難しくなります。一方、引渡しに必要な検証条件は曖昧なままにできません。まきは、この二つの仕事に合う進め方を考えます。</p>
-  <div class="dialogue" role="group" aria-label="馬木まきと管制室の支援AIの会話">
+<p class="pmbok-note"><strong>映画との接点：</strong>映画では新しい情報が得られるたびに救出案を見直します。教材では不確実な画面開発と固定された安全審査を組み合わせます。以下は本連載の架空事例です。</p><p>画面の操作性について、利用者の意見が分かれた。技術班は『短い周期で試して直しましょう』と提案し、検証班は『必要な安全確認は最初に決めてください』と訴えた。まきは二つの希望を前に、どちらかを選ぶ二択だと思い込む。救出準備の日程は動かせないのに、画面の使いやすさは試さなければ分からない。まきは壁の予定表を指し、変えてよい部分と守るべき条件を色分けした。内部試作は学びながら進め、全体の統合と正式受入は共通の管理へつなぐ案が見えてきた。</p>
+<div class="dialogue" role="group" aria-label="馬木まきと管制室の支援AIの会話">
     <div class="dialogue-line dialogue-line--maki">
       <img class="dialogue-avatar" src="https://raw.githubusercontent.com/kotadymo/pmbok-zine/main/blog/assets/characters/maki-icon.png" alt="馬木まきのアイコン" width="66" height="66" loading="lazy" decoding="async">
       <div class="dialogue-bubble"><p class="dialogue-message"><strong>馬木まき：</strong>計画が承認されたら画面の細部も絶対に変えてはいけないんですか？</p></div>
@@ -53,7 +52,8 @@ CSSは blog/css/blogger-dialogue.css をBloggerのテーマ追加CSSに設定。
       <div class="dialogue-bubble"><p class="dialogue-message"><strong>支援AI：</strong>方式を変えても必須要求と承認条件を守ります。</p></div></div>
 <div class="dialogue-line dialogue-line--maki"><img class="dialogue-avatar" src="https://raw.githubusercontent.com/kotadymo/pmbok-zine/main/blog/assets/characters/maki-icon.png" alt="馬木まきのアイコン" width="66" height="66" loading="lazy" decoding="async"><div class="dialogue-bubble"><p class="dialogue-message"><strong>馬木まき：</strong>画面は短く試して直せますが、安全審査の条件は勝手に変えられません。両方を計画に入れます。</p></div></div>
 <div class="dialogue-line dialogue-line--ai"><img class="dialogue-avatar" src="https://raw.githubusercontent.com/kotadymo/pmbok-zine/main/blog/assets/characters/ai-icon.png" alt="支援AIのアイコン" width="66" height="66" loading="lazy" decoding="async"><div class="dialogue-bubble"><p class="dialogue-message"><strong>支援AI：</strong>管理方法を混ぜること自体が目的ではありません。どこで何を確認し、誰が判断するかを明確にしましょう。</p></div></div></div>
-  <h2>アジャイルとハイブリッドとは？</h2>
+  <h3>まきが選んだ次の一手</h3><p>まきは『全部を先に固定する』か『全部を後で決める』かではなく、仕事の性質に合わせて方式を選んだ。次の課題は、利用者が本当に試せる小さな成果を作ることだった。</p>
+<h2>アジャイルとハイブリッドとは？</h2>
   <p>アジャイル（Agile）は、変化への適応、利用者との協働、短い間隔で成果を確認することを重視する考え方です。アジャイルソフトウェア開発宣言は、プロセスやツールより個人と対話、包括的な文書より動くソフトウェア、契約交渉より顧客との協調、計画に従うことより変化への対応を重視します。ただし、前者に価値がないとする宣言ではありません。計画を不要にする考えではありません。予測型（Predictive）は比較的安定した要求をもとに計画を具体化し、適応型（Adaptive）は学びに応じて計画を更新します。ハイブリッド（Hybrid）は両者を意図的に組み合わせる方式です。</p>
   <h3>基本の考え方</h3>
   <p>方式選択では要求の変動、技術的不確実性、契約、規制、チーム能力、品質条件を評価します。ビジネス・アナリシス専門家（BA）は、予測型では要求合意・追跡を支援し、適応型では継続的な要求の明確化や順序付け、利用者の反応の分析を支援します。方式の違う作業を統合する場合は、引渡し条件、責任、報告の頻度を明示します。例えばソフト班が試作品を完成と呼んでも、全体の独立検証に合格したことにはなりません。</p>

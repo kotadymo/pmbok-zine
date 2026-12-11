@@ -7,7 +7,7 @@ Bloggerタイトル: 【PMBOK】作業を増やしたら逆に遅い！｜Kanban
 検索向け説明文: 馬木まきと支援AIがKanban・XP・方式比較を火星救出の仮想ケースで解説。
 ラベル: PMBOK, PMP, CAPM, Kanban・XP・方式比較
 slug: 055-pmbok-kanban-xp
-ステータス: drafted（第6稿・公開前確認待ち）
+ステータス: drafted（第7稿・公開前確認待ち）
 アイキャッチ案: 管制室の馬木まきと支援AI、FLOW-01を題材にした横長16:9の独自イラスト。
 対応ECO: P-I-3,P-III-4,C3-4,C3-5（編集上の対応、詳細照合は未実施）
 共通資料版: v1.1
@@ -25,9 +25,8 @@ CSSは blog/css/blogger-dialogue.css をBloggerのテーマ追加CSSに設定。
   
   <div class="separator" style="clear: both;"><a href="https://raw.githubusercontent.com/kotadymo/blog-img/main/pmbok/images/055-pmbok-eyecatch.webp" style="display: block; padding: 1em 0; text-align: center;"><img alt="PMBOK 第055話のアイキャッチ画像" border="0" width="600" src="https://raw.githubusercontent.com/kotadymo/blog-img/main/pmbok/images/055-pmbok-eyecatch.webp"/></a></div>
   <h2>物語：仕事を増やしたら、完了が遅くなった！</h2>
-<p class="pmbok-note"><strong>映画との接点：</strong>限られた専門家が同時に多くの準備を抱えると、完了までの流れが滞ることがあります。以下は本連載の架空事例です。</p><p>火星救出の地上支援システムでは、開発者が次々と新しい項目へ着手し、レビュー待ちの付箋が増えています。教材用の作業ボードFLOW-01の測定開始時点では、作業中5件・レビュー中3件で合計WIPは8件なのに、週4件しか完了していません。まきは、項目を多く始めれば進捗も増えると考えていましたが、確認を待つ時間が全体を遅らせている可能性に気づきます。</p>
-<p>まきは着手と完了の差を測る案を整理し、支援AIの分析を添えて、運用変更を承認できる地上支援チームのプロジェクトマネジャーへ示すことにしました。どの工程で待ちが生じ、どの上限を試し、どう再測定するのかを同じFLOW-01で追います。</p>
-  <div class="dialogue" role="group" aria-label="馬木まきと管制室の支援AIの会話">
+<p class="pmbok-note"><strong>映画との接点：</strong>限られた専門家が同時に多くの準備を抱えると、完了までの流れが滞ることがあります。以下は本連載の架空事例です。</p><p>作業ボードの『着手中』の列が、机からはみ出すほど広がっていた。五件が作業中、三件がレビュー中。週に完了するのは四件しかない。まきは『もっとたくさん着手しましょう』と励ましたが、レビュー担当は険しい顔をした。「終わらない仕事を増やされても、確認する時間がありません」。付箋を動かす指が止まる。火星救出の準備は忙しさの競争ではない。まきは新規着手を抑えて滞留の原因を確認し、運用権限のあるPMへWIP上限とレビュー支援を提案することにした。</p>
+<div class="dialogue" role="group" aria-label="馬木まきと管制室の支援AIの会話">
     <div class="dialogue-line dialogue-line--maki">
       <img class="dialogue-avatar" src="https://raw.githubusercontent.com/kotadymo/pmbok-zine/main/blog/assets/characters/maki-icon.png" alt="馬木まきのアイコン" width="66" height="66" loading="lazy" decoding="async">
       <div class="dialogue-bubble"><p class="dialogue-message"><strong>馬木まき：</strong>作業をたくさん始めれば早く終わると思ったのですが。</p></div>
@@ -53,7 +52,8 @@ CSSは blog/css/blogger-dialogue.css をBloggerのテーマ追加CSSに設定。
       <div class="dialogue-bubble"><p class="dialogue-message"><strong>支援AI：</strong>はい。方式を比べ、必要な実践を組み合わせます。効果は人間が承認後に再測定して判断します。</p></div>
     </div>
   </div>
-  <h2>Kanban・XP・方式比較とは？</h2>
+  <h3>まきが選んだ次の一手</h3><p>まきは改善前後の完了量と待ち時間、品質を測る約束をした。仕掛かりを減らすことは怠けることではなく、終わらせることに集中する方法だった。その成果も次の全体報告につなげる必要がある。</p>
+<h2>Kanban・XP・方式比較とは？</h2>
   <p>Kanban（カンバン）は、未着手・作業中・レビュー中・完了という状態を可視化し、仕掛作業（Work in Progress：WIP）の上限で仕事の流れを改善する考え方です。上限の目的は人を常に埋めることではなく、過剰な着手による待ちと切替えを減らし、完成へ進みやすくすることです。工程が上限に達したら、新規着手を増やす前に滞留理由と完了支援を検討します。</p>
   <h3>同じ定義で流れを測る</h3>
   <p>リードタイム（Lead Time）は要求受付から提供まで、サイクルタイム（Cycle Time）は着手から完了まで、スループットは一定期間の完了件数といったように測定区間を定義して使います。例えば日0受付・日2着手・日5完了なら、リードタイム5日、サイクルタイム3日です。定義をそろえなければ、WIP制限の前後を正しく比べられません。</p>

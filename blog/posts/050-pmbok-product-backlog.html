@@ -7,7 +7,7 @@ Bloggerタイトル: 【PMBOK】次に何を作るべきですか？｜バック
 検索向け説明文: 馬木まきと支援AIがバックログとユーザーストーリーを火星救出の仮想ケースで解説。
 ラベル: PMBOK, PMP, CAPM, バックログとユーザーストーリー
 slug: 050-pmbok-product-backlog
-ステータス: drafted（第6稿・公開前確認待ち）
+ステータス: drafted（第7稿・公開前確認待ち）
 アイキャッチ案: 管制室の馬木まきと支援AI、BL-01を題材にした横長16:9の独自イラスト。
 対応ECO: P-II-2,P-II-3,C3-3,C3-5,C4-3（編集上の対応、公式ECO照合）
 共通資料版: v1.1
@@ -25,9 +25,8 @@ CSSは blog/css/blogger-dialogue.css をBloggerのテーマ追加CSSに設定。
   
   <div class="separator" style="clear: both;"><a href="https://raw.githubusercontent.com/kotadymo/blog-img/main/pmbok/images/050-pmbok-eyecatch.webp" style="display: block; padding: 1em 0; text-align: center;"><img alt="PMBOK 第050話のアイキャッチ画像" border="0" width="600" src="https://raw.githubusercontent.com/kotadymo/blog-img/main/pmbok/images/050-pmbok-eyecatch.webp"/></a></div>
   <h2>物語：要望が増えたら、全部を同時に作る？</h2>
-<p class="pmbok-note"><strong>映画との接点：</strong>限られた時間で救出を支えるため、どの機能が最も重要かを考えます。以下は本連載の架空事例です。</p><p>まきは利用者から届いた要望をすべて紙に書きました。状況一覧、通知、データ連携のほか、新しい表示方法の提案もあります。全員を満足させようと一斉に着手する案を考えましたが、開発者は作業を途中のまま増やすと、利用者が確認できる成果がなかなか完成しないと説明します。まきは順序を付けることと、必要な要求を取り除くことを区別する必要があると考えます。</p>
-<p>利用者からの要望が増えるたび、まきの一覧は長くなっていきます。どれも便利そうですが、一度に全部を作れば確認も難しくなります。まきは、単なる希望の一覧ではなく、何から取り組むかを考えるための資料にしようと思いました。</p>
-  <div class="dialogue" role="group" aria-label="馬木まきと管制室の支援AIの会話">
+<p class="pmbok-note"><strong>映画との接点：</strong>限られた時間で救出を支えるため、どの機能が最も重要かを考えます。以下は本連載の架空事例です。</p><p>利用者から届いた要望の付箋が、また増えた。状況一覧、通知、データ連携。どれも必要そうで、まきは全部を『最優先』にした。すると開発者が尋ねる。「最初に何を完成させ、誰に見せるのですか」。返事ができない。しかも外部データの仕様には未確認の点があり、価値の高い機能をすぐ作っても手戻りになるかもしれなかった。まきはPOと開発者を呼び、価値と依存関係、技術調査が必要な部分を並べ直した。重要な仕事を後回しにするのではなく、完成に近づく順番を考えるためだった。</p>
+<div class="dialogue" role="group" aria-label="馬木まきと管制室の支援AIの会話">
     <div class="dialogue-line dialogue-line--maki">
       <img class="dialogue-avatar" src="https://raw.githubusercontent.com/kotadymo/pmbok-zine/main/blog/assets/characters/maki-icon.png" alt="馬木まきのアイコン" width="66" height="66" loading="lazy" decoding="async">
       <div class="dialogue-bubble"><p class="dialogue-message"><strong>馬木まき：</strong>全部必須なら全部同時に始めるべきですか？</p></div>
@@ -53,7 +52,8 @@ CSSは blog/css/blogger-dialogue.css をBloggerのテーマ追加CSSに設定。
       <div class="dialogue-bubble"><p class="dialogue-message"><strong>支援AI：</strong>POが順序に責任を持ち、チームと継続的に明確化します。</p></div></div>
 <div class="dialogue-line dialogue-line--maki"><img class="dialogue-avatar" src="https://raw.githubusercontent.com/kotadymo/pmbok-zine/main/blog/assets/characters/maki-icon.png" alt="馬木まきのアイコン" width="66" height="66" loading="lazy" decoding="async"><div class="dialogue-bubble"><p class="dialogue-message"><strong>馬木まき：</strong>頼まれた順に並べるより、重要な警報を早く確認できるようにした方が価値がありそうです。</p></div></div>
 <div class="dialogue-line dialogue-line--ai"><img class="dialogue-avatar" src="https://raw.githubusercontent.com/kotadymo/pmbok-zine/main/blog/assets/characters/ai-icon.png" alt="支援AIのアイコン" width="66" height="66" loading="lazy" decoding="async"><div class="dialogue-bubble"><p class="dialogue-message"><strong>支援AI：</strong>依存関係や不確実性も含めてPOと相談し、目標に近づく順序を考えましょう。</p></div></div></div>
-  <h2>バックログとユーザーストーリーとは？</h2>
+  <h3>まきが選んだ次の一手</h3><p>まきはバックログを単なる要望箱ではなく、価値と学習の順序を示す資料として扱った。長い項目は利用者が確認できる単位へ分ける。次は『いつ使えるのか』という期待に答えなければならない。</p>
+<h2>バックログとユーザーストーリーとは？</h2>
   <p>プロダクトバックログ（Product Backlog）は、製品を改善するために必要な作業を順序付けた、変化し続ける一覧です。価値、依存関係、リスク、学習の必要性、新たな利用者意見を踏まえて、内容と順序を調整します。スクラムではプロダクトオーナー（Product Owner：PO）が効果的なバックログ管理に責任を持ち、開発者やビジネスアナリスト（BA）と協力して項目を理解・実施できる状態にします。PMOは全体計画との整合を支援します。作業項目がすべて同じ大きさである必要はありません。</p>
   <h3>基本の考え方</h3>
   <p>ユーザーストーリー（User Story）は利用者の視点で必要な能力と目的を表す方法です。例えば「管制担当として必要な状況を一覧で確認したい。情報探索の負担を減らすためだ」と表現できます。受入基準は個別要求を満たすための条件です。リファインメント（Refinement）は項目を細分化し、説明、順序、規模などを明確にする継続的活動です。ユーザーストーリーやポイントはスクラムの必須書式ではありません。項目の順序は固定的な重要度とは異なり、新しい情報に応じて変わります。</p>
