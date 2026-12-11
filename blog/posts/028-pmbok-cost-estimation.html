@@ -7,7 +7,7 @@ Bloggerタイトル: 【PMBOK】救出にはいくら必要？｜コスト見積
 検索向け説明文: 馬木まきと支援AIがコスト見積りと財務を火星救出の仮想ケースで解説。
 ラベル: PMBOK, PMP, CAPM, コスト見積りと財務
 slug: 028-pmbok-cost-estimation
-ステータス: drafted（第6稿・公開前確認待ち）
+ステータス: drafted（第7稿・公開前確認待ち）
 アイキャッチ案: 管制室の馬木まきと支援AI、COST-01（見積）を題材にした横長16:9の独自イラスト。
 対応ECO: P-II-6,C1-2（編集上の対応、公式ECO照合）
 共通資料版: v1.1
@@ -26,9 +26,8 @@ CSSは blog/css/blogger-dialogue.css をBloggerのテーマ追加CSSに設定。
   <p><strong>映画との接点：</strong>救出に必要な資金と設備を、教材では根拠を示せる費用見積りに置き換えます。以下は本連載の架空事例です。</p>
 <div class="separator" style="clear: both;"><a href="https://raw.githubusercontent.com/kotadymo/blog-img/main/pmbok/images/028-pmbok-eyecatch.webp" style="display: block; padding: 1em 0; text-align: center;"><img alt="PMBOK 第028話のアイキャッチ画像" border="0" width="600" src="https://raw.githubusercontent.com/kotadymo/blog-img/main/pmbok/images/028-pmbok-eyecatch.webp"/></a></div>
 <h2>物語：見積書に載っていない仕事</h2>
-<p>地上準備の日程案がまとまり、まきは費用を集計し始めました。ソフト班の見積りを受け取ると、画面の構築費だけが書かれています。検証担当者に尋ねると、試験環境の利用や外部データの手配にも費用が必要とのこと。引渡し資料も誰かが作らなければなりません。予定表の活動を一つずつたどると、金額に含まれていない仕事があると分かります。</p>
-<p>見積書の購入費にまきが丸を付けると、技術担当者から設定と接続試験の工数も必要だと伝えられました。さらに運用担当者は利用開始時の教育について尋ねます。購入する金額だけでは、成果物を提供するための費用を表せません。</p>
-  <div class="dialogue" role="group" aria-label="馬木まきと管制室の支援AIの会話">
+<p>日程案が固まり、まきは届いた見積書を並べた。機器の購入価格が安い案を選ぼうとすると、技術班から『設定と接続試験は含まれていません』と言われる。運用担当は教育資料の費用を尋ねた。まきが表を開き直すたび、空白の費用欄が増えていく。『安い』と思った案が本当に安いのか、もう分からない。火星への救出準備では、一つの買い物の金額より、使える成果物を届けるまでの総額が重要なのだ。</p>
+<div class="dialogue" role="group" aria-label="馬木まきと管制室の支援AIの会話">
     <div class="dialogue-line dialogue-line--maki">
       <img class="dialogue-avatar" src="https://raw.githubusercontent.com/kotadymo/pmbok-zine/main/blog/assets/characters/maki-icon.png" alt="馬木まきのアイコン" width="66" height="66" loading="lazy" decoding="async">
       <div class="dialogue-bubble"><p class="dialogue-message"><strong>馬木まき：</strong>100 CUあれば足りると思います！</p></div>
@@ -54,7 +53,8 @@ CSSは blog/css/blogger-dialogue.css をBloggerのテーマ追加CSSに設定。
       <div class="dialogue-bubble"><p class="dialogue-message"><strong>支援AI：</strong>はい。まず見積りを積み上げ、次回は資金需要と基準を整理します。</p></div></div>
 <div class="dialogue-line dialogue-line--maki"><img class="dialogue-avatar" src="https://raw.githubusercontent.com/kotadymo/pmbok-zine/main/blog/assets/characters/maki-icon.png" alt="馬木まきのアイコン" width="66" height="66" loading="lazy" decoding="async"><div class="dialogue-bubble"><p class="dialogue-message"><strong>馬木まき：</strong>似た案件の金額があっても、今回だけ必要な検査や設備は別に調べます。</p></div></div>
 <div class="dialogue-line dialogue-line--ai"><img class="dialogue-avatar" src="https://raw.githubusercontent.com/kotadymo/pmbok-zine/main/blog/assets/characters/ai-icon.png" alt="支援AIのアイコン" width="66" height="66" loading="lazy" decoding="async"><div class="dialogue-bubble"><p class="dialogue-message"><strong>支援AI：</strong>よいですね。比較の前提と差分を説明できれば、後で見積りを更新する理由も明確になります。</p></div></div></div>
-  <h2>コスト見積りと財務とは？</h2>
+  <h3>まきが選んだ次の一手</h3><p>まきは見積りの対象範囲を揃え、購入費と設定・試験・引継ぎ費を分けて整理した。合計額だけでなくいつ資金が必要になるかを調べ、次の費用基準の検討に備えた。</p>
+<h2>コスト見積りと財務とは？</h2>
   <p>コスト見積り（Cost Estimating）は、必要な資源にかかる費用を予測する活動です。直接費は対象作業に直接帰属できる費用、間接費は共通管理費など複数の活動にまたがる費用です。固定費は活動量の一定範囲で変わらない費用、変動費は活動量に応じて変わる費用です。これらは異なる分類軸であり、例えば特定案件専用の定額ライセンスは直接費かつ固定費になり得ます。分類の目的は、費用の発生源と、条件変更時に変わる費目を分けることです。</p>
   <h3>基本の考え方</h3>
   <p>ボトムアップ見積りではWBSの下位要素ごとの費用を積算します。単価、数量、稼働率、調達条件、見積り時点を記録し、共通費の二重計上を避けます。類推やパラメトリック見積りは初期の概算にも使えますが、比較対象との差や精度の限界も記録します。財務領域では費用に加え、資金の利用可能時期と投資価値を扱います。</p>

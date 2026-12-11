@@ -7,7 +7,7 @@ Bloggerタイトル: 【PMBOK】何をもって合格ですか？｜受入基準
 検索向け説明文: 馬木まきと支援AIが受入基準と妥当性確認を火星救出の仮想ケースで解説。
 ラベル: PMBOK, PMP, CAPM, 受入基準と妥当性確認
 slug: 019-pmbok-acceptance-criteria
-ステータス: drafted（第6稿・公開前確認待ち）
+ステータス: drafted（第7稿・公開前確認待ち）
 アイキャッチ案: 管制室の馬木まきと支援AI、QA-01/T-01〜04（計画）を題材にした横長16:9の独自イラスト。
 対応ECO: P-II-7,P-II-10,C4-6（編集上の対応、公式ECO照合）
 共通資料版: v1.1
@@ -26,9 +26,8 @@ CSSは blog/css/blogger-dialogue.css をBloggerのテーマ追加CSSに設定。
   <p><strong>映画との接点：</strong>帰還という重要な目的を考えると、準備ができたという報告には明確な証拠が必要です。以下は本連載の架空事例です。</p>
 <div class="separator" style="clear: both;"><a href="https://raw.githubusercontent.com/kotadymo/blog-img/main/pmbok/images/019-pmbok-eyecatch.webp" style="display: block; padding: 1em 0; text-align: center;"><img alt="PMBOK 第019話のアイキャッチ画像" border="0" width="600" src="https://raw.githubusercontent.com/kotadymo/blog-img/main/pmbok/images/019-pmbok-eyecatch.webp"/></a></div>
 <h2>物語：画面が表示されたのに、合格ではない？</h2>
-
-<p>支援画面の見本を前に、設計担当者は「表示できました」と完成を報告しました。しかし利用者は資料を照合すると「必要な項目が見つかりません」と答えます。画面が開くことを確認した設計担当者と、目的の情報がすべて確認できることを期待した利用者では、合格とする条件が異なっていました。まきは正式な検証の前に、完成の意味をそろえる必要があると気づきました。</p>
-  <div class="dialogue" role="group" aria-label="馬木まきと管制室の支援AIの会話">
+<p>試作画面が大きなモニターに映った瞬間、技術班から拍手が起こった。「表示できました、成功です」。まきも思わず頷いたが、運用担当者は画面の前で動かない。「火星側から来た情報のうち、確認したい項目が一つ見当たりません」。画面は確かに開く。しかし必要な情報がそろっていない。技術者は『画面表示』を合格とし、利用者は『必要な情報の確認』を合格と考えていた。まきの手元にある試験票には、前者しか書かれていない。成功を祝った直後だけに、今さら『まだです』とは言いづらかった。</p>
+<div class="dialogue" role="group" aria-label="馬木まきと管制室の支援AIの会話">
     <div class="dialogue-line dialogue-line--maki">
       <img class="dialogue-avatar" src="https://raw.githubusercontent.com/kotadymo/pmbok-zine/main/blog/assets/characters/maki-icon.png" alt="馬木まきのアイコン" width="66" height="66" loading="lazy" decoding="async">
       <div class="dialogue-bubble"><p class="dialogue-message"><strong>馬木まき：</strong>完成の意味が人によって違いますね。</p></div>
@@ -54,7 +53,8 @@ CSSは blog/css/blogger-dialogue.css をBloggerのテーマ追加CSSに設定。
       <div class="dialogue-bubble"><p class="dialogue-message"><strong>支援AI：</strong>検証と妥当性確認、正式な受入を区別して考えましょう。</p></div></div>
 <div class="dialogue-line dialogue-line--maki"><img class="dialogue-avatar" src="https://raw.githubusercontent.com/kotadymo/pmbok-zine/main/blog/assets/characters/maki-icon.png" alt="馬木まきのアイコン" width="66" height="66" loading="lazy" decoding="async"><div class="dialogue-bubble"><p class="dialogue-message"><strong>馬木まき：</strong>『速い』だけでは試験担当と利用者の合格判定が違ってしまいますね。測る条件まで決めます。</p></div></div>
 <div class="dialogue-line dialogue-line--ai"><img class="dialogue-avatar" src="https://raw.githubusercontent.com/kotadymo/pmbok-zine/main/blog/assets/characters/ai-icon.png" alt="支援AIのアイコン" width="66" height="66" loading="lazy" decoding="async"><div class="dialogue-bubble"><p class="dialogue-message"><strong>支援AI：</strong>その条件を要求と対応付け、結果を記録しましょう。合意した基準なら第三者も確認できます。</p></div></div></div>
-  <h2>受入基準と妥当性確認とは？</h2>
+  <h3>まきが選んだ次の一手</h3><p>まきは拍手の余韻が残る会議室で、技術班と利用者に同じ試験票を見てもらった。必須項目、期待結果、確認者を合意してから正式に試す。『動いた』という喜びを、受入できる成果へ変えるための一歩だった。</p>
+<h2>受入基準と妥当性確認とは？</h2>
   <p>受入基準（Acceptance Criteria）は成果物を受け入れるために満たすべき条件です。曖昧な表現では担当者ごとに判断が変わるため、具体的で確認可能な条件を関係者と合意します。検証（Verification）は仕様や要求に適合しているかを確認する活動、妥当性確認（Validation）は利用目的やニーズを満たすかを確認する活動として理解できます。用語の使い分けは適用する標準や対象に従います。</p>
   <h3>基本の考え方</h3>
   <p>要求自体も明確性、整合性、実現可能性、検証可能性を確認します。適合した成果物を得るための検査と、権限を持つ関係者による正式な受入は同じではありません。受入基準、試験ケース、結果、承認者をつなげ、未実施の確認は未実施と記録します。必須の独立安全確認は利用者レビューだけでは代替できません。</p>

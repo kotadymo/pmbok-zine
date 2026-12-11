@@ -7,7 +7,7 @@ Bloggerタイトル: 【PMBOK】人を増やせば早く終わりますか？｜
 検索向け説明文: 馬木まきと支援AIがスケジュール短縮を火星救出の仮想ケースで解説。
 ラベル: PMBOK, PMP, CAPM, スケジュール短縮
 slug: 026-pmbok-schedule-compression
-ステータス: drafted（第6稿・公開前確認待ち）
+ステータス: drafted（第7稿・公開前確認待ち）
 アイキャッチ案: 管制室の馬木まきと支援AI、SCH-ALT（別案）を題材にした横長16:9の独自イラスト。
 対応ECO: P-II-8,P-II-4,P-III-5（編集上の対応、公式ECO照合）
 共通資料版: v1.2
@@ -26,9 +26,8 @@ CSSは blog/css/blogger-dialogue.css をBloggerのテーマ追加CSSに設定。
   <p><strong>映画との接点：</strong>救出を急ぐという作品の緊張感から、納期短縮と品質・費用のバランスを考えます。以下は本連載の架空事例です。</p>
 <div class="separator" style="clear: both;"><a href="https://raw.githubusercontent.com/kotadymo/blog-img/main/pmbok/images/026-pmbok-eyecatch.webp" style="display: block; padding: 1em 0; text-align: center;"><img alt="PMBOK 第026話のアイキャッチ画像" border="0" width="600" src="https://raw.githubusercontent.com/kotadymo/blog-img/main/pmbok/images/026-pmbok-eyecatch.webp"/></a></div>
 <h2>物語：人を増やせば予定が短くなる？</h2>
-<p>まきのもとに、地上準備の期間を1日短くできないかという相談が届きました。調達担当者は外部データの手配を早められると言い、技術班は試作・構築に追加の支援者がいれば短縮できるかもしれないと話します。別の担当者は設計が終わる前に構築を始める案を提案しました。まきはどれも早くなりそうだと思いましたが、全体の完了日や追加費用、手戻りの可能性は案によって違います。</p>
-<p>会議では「担当を一人増やす案」と「設計完了前に一部の構築を始める案」が出ました。まきはどちらも一日短くなると書きましたが、技術担当は追加人員の教育時間や設計変更時の再作業が必要になる可能性を指摘します。</p>
-  <div class="dialogue" role="group" aria-label="馬木まきと管制室の支援AIの会話">
+<p>管制室の会議でスポンサーが尋ねた。「地上準備を一日早められませんか」。調達班は急ぎの手配を、技術班は増員を提案する。まきはすぐに『短縮可能』と書きかけたが、検証担当から『設計が固まる前に作れば、手戻りが増える』との声が上がった。安い短縮案が全体の完了を一日早めるとは限らず、人を増やしても教育時間が必要だ。まきは気まずい沈黙の中、二つの経路と追加費用を画面に映した。</p>
+<div class="dialogue" role="group" aria-label="馬木まきと管制室の支援AIの会話">
     <div class="dialogue-line dialogue-line--maki">
       <img class="dialogue-avatar" src="https://raw.githubusercontent.com/kotadymo/pmbok-zine/main/blog/assets/characters/maki-icon.png" alt="馬木まきのアイコン" width="66" height="66" loading="lazy" decoding="async">
       <div class="dialogue-bubble"><p class="dialogue-message"><strong>馬木まき：</strong>外部調達Cに人を増やせば全体も早くなりますか？</p></div>
@@ -54,7 +53,8 @@ CSSは blog/css/blogger-dialogue.css をBloggerのテーマ追加CSSに設定。
       <div class="dialogue-bubble"><p class="dialogue-message"><strong>支援AI：</strong>安全確認を省略せず、選択肢として比較しましょう。</p></div></div>
 <div class="dialogue-line dialogue-line--maki"><img class="dialogue-avatar" src="https://raw.githubusercontent.com/kotadymo/pmbok-zine/main/blog/assets/characters/maki-icon.png" alt="馬木まきのアイコン" width="66" height="66" loading="lazy" decoding="async"><div class="dialogue-bubble"><p class="dialogue-message"><strong>馬木まき：</strong>早める方法を提案するとき、短縮できる日数だけでなく、手戻りや費用も並べて報告します。</p></div></div>
 <div class="dialogue-line dialogue-line--ai"><img class="dialogue-avatar" src="https://raw.githubusercontent.com/kotadymo/pmbok-zine/main/blog/assets/characters/ai-icon.png" alt="支援AIのアイコン" width="66" height="66" loading="lazy" decoding="async"><div class="dialogue-bubble"><p class="dialogue-message"><strong>支援AI：</strong>全体の完了日への効果も確認しましょう。短縮する活動がクリティカルでなければ目的を達成できない場合があります。</p></div></div></div>
-  <h2>スケジュール短縮とは？</h2>
+  <h3>まきが選んだ次の一手</h3><p>まきは『一日早くなる案』と『一部の仕事だけが早くなる案』を分けて示した。短縮には品質と費用の条件も付く。採用するか決める前に、基準と予測を分けて記録する必要を感じた。</p>
+<h2>スケジュール短縮とは？</h2>
   <p>スケジュール短縮（Schedule Compression）は範囲を減らさずに期間を短くするための技法です。クラッシング（Crashing）は追加資源などで期間を短縮して追加費用と効果を比べる方法、ファストトラッキング（Fast Tracking）は本来順番に行う活動を一部並行させる方法です。後者は再作業や調整のリスクを伴うことがあります。</p>
   <h3>基本の考え方</h3>
   <p>短縮案ではクリティカルパス上の活動を確認し、実現可能な短縮量、追加費用、リスク、品質への影響を評価します。短縮後には別経路がクリティカルになる可能性があるため再計算が必要です。複数のクリティカルパスがあれば一つだけ短縮しても全体が短くならないことがあります。安全や承認の必須条件は保持します。</p>

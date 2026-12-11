@@ -7,7 +7,7 @@ Bloggerタイトル: 【PMBOK】巨大な計画を小さく分ける！｜WBS【
 検索向け説明文: 馬木まきと支援AIがWBSを火星救出の仮想ケースで解説。
 ラベル: PMBOK, PMP, CAPM, WBS
 slug: 020-pmbok-wbs
-ステータス: drafted（第6稿・公開前確認待ち）
+ステータス: drafted（第7稿・公開前確認待ち）
 アイキャッチ案: 管制室の馬木まきと支援AI、WP成果物と活動A〜Fを分けた構造を題材にした横長16:9の独自イラスト。
 対応ECO: P-II-2,C2-2（編集上の対応、公式ECO照合）
 共通資料版: v1.2
@@ -26,10 +26,8 @@ CSSは blog/css/blogger-dialogue.css をBloggerのテーマ追加CSSに設定。
   <p><strong>映画との接点：</strong>救出には複数の成果が必要です。教材では地上準備の成果物を階層的に分けます。以下は本連載の架空事例です。</p>
 <div class="separator" style="clear: both;"><a href="https://raw.githubusercontent.com/kotadymo/blog-img/main/pmbok/images/020-pmbok-eyecatch.webp" style="display: block; padding: 1em 0; text-align: center;"><img alt="PMBOK 第020話のアイキャッチ画像" border="0" width="600" src="https://raw.githubusercontent.com/kotadymo/blog-img/main/pmbok/images/020-pmbok-eyecatch.webp"/></a></div>
 <h2>物語：大きな仕事をそのまま渡しても進まない！</h2>
-
-<p>まきは予定表に地上支援成果物を準備する、と書きました。しかし技術班は何を見積もればよいか分からず、調達班はいつ何を手配するのか尋ねています。検証担当者も、何を受け取って試験するのかが見えません。一行で表せる目標でも、実際の仕事は多くの成果物からできています。まきは大きな仕事を小さなまとまりに分けることを考えます。</p>
-<p>机には大きな付箋が一枚だけ貼られていました。「地上準備を完了」。まきはその下に小さな付箋を貼り始めます。設計担当と調達担当が同じデータ仕様の確認をそれぞれ見積もろうとしていた一方、操作説明を準備する人はまだ決まっていませんでした。</p>
-  <div class="dialogue" role="group" aria-label="馬木まきと管制室の支援AIの会話">
+<p>地上準備の担当者がそろった会議。まきは意気込んで予定表の一行を指した。『救出支援システムを完成させる』。ところが設計班も調達班も沈黙した。「どこまでが私たちの仕事ですか」。検証担当は受け取るものが分からず、運用担当は手順書が見当たらないと言う。まきが付箋を分けていくと、同じデータ仕様確認を二つの班が予算に入れていた一方、引継ぎ資料には誰も名前を書いていなかった。大きな仕事を一行で表すと、漏れも重複も見えなくなっていた。</p>
+<div class="dialogue" role="group" aria-label="馬木まきと管制室の支援AIの会話">
     <div class="dialogue-line dialogue-line--maki">
       <img class="dialogue-avatar" src="https://raw.githubusercontent.com/kotadymo/pmbok-zine/main/blog/assets/characters/maki-icon.png" alt="馬木まきのアイコン" width="66" height="66" loading="lazy" decoding="async">
       <div class="dialogue-bubble"><p class="dialogue-message"><strong>馬木まき：</strong>作業を思いついた順に並べればWBSになりますか？</p></div>
@@ -55,7 +53,8 @@ CSSは blog/css/blogger-dialogue.css をBloggerのテーマ追加CSSに設定。
       <div class="dialogue-bubble"><p class="dialogue-message"><strong>支援AI：</strong>はい。WBSとスケジュールは別の役割です。</p></div></div>
 <div class="dialogue-line dialogue-line--maki"><img class="dialogue-avatar" src="https://raw.githubusercontent.com/kotadymo/pmbok-zine/main/blog/assets/characters/maki-icon.png" alt="馬木まきのアイコン" width="66" height="66" loading="lazy" decoding="async"><div class="dialogue-bubble"><p class="dialogue-message"><strong>馬木まき：</strong>枝を眺めると、画面だけでなく利用準備も必要だと気づきます。先に作業順を決めなくてよかったです。</p></div></div>
 <div class="dialogue-line dialogue-line--ai"><img class="dialogue-avatar" src="https://raw.githubusercontent.com/kotadymo/pmbok-zine/main/blog/assets/characters/ai-icon.png" alt="支援AIのアイコン" width="66" height="66" loading="lazy" decoding="async"><div class="dialogue-bubble"><p class="dialogue-message"><strong>支援AI：</strong>WBSで範囲を確認してから、必要な活動と依存関係を計画します。</p></div></div></div>
-  <h2>WBSとは？</h2>
+  <h3>まきが選んだ次の一手</h3><p>まきは成果物ごとに責任者と完了条件を付け、重複した見積りを調整した。壁に広がった付箋は複雑に見えたが、誰もが自分の仕事を説明できるようになった。次は、その仕事をどの順番で進めるかが問題になる。</p>
+<h2>WBSとは？</h2>
   <p>WBS（Work Breakdown Structure：作業分解構成図）はプロジェクトスコープを成果物志向で階層的に分解したものです。100％ルールは、下位要素の合計が親要素の作業範囲全体を表し、対象外の作業を含まないという考え方です。管理できる粒度に分解した最下位要素をワークパッケージ（Work Package）と呼びます。分解の深さはプロジェクトに合わせます。</p>
   <h3>基本の考え方</h3>
   <p>WBS辞書（WBS Dictionary）には要素の説明、成果物、責任者、受入条件、関連する制約などを必要に応じて記載します。WBSそのものは成果物の階層を示し、活動IDや日付は別の資料で管理します。</p>

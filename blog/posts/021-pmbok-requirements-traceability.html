@@ -7,7 +7,7 @@ Bloggerタイトル: 【PMBOK】要求がどこかへ消えました！｜要求
 検索向け説明文: 馬木まきと支援AIが要求トレーサビリティを火星救出の仮想ケースで解説。
 ラベル: PMBOK, PMP, CAPM, 要求トレーサビリティ
 slug: 021-pmbok-requirements-traceability
-ステータス: drafted（第6稿・公開前確認待ち）
+ステータス: drafted（第7稿・公開前確認待ち）
 アイキャッチ案: 管制室の馬木まきと支援AI、RTM-01（初版）を題材にした横長16:9の独自イラスト。
 対応ECO: P-I-6,P-II-2,P-III-3,C4-3,C4-6（編集上の対応、公式ECO照合）
 共通資料版: v1.1
@@ -26,10 +26,8 @@ CSSは blog/css/blogger-dialogue.css をBloggerのテーマ追加CSSに設定。
   <p><strong>映画との接点：</strong>離れた関係者が同じ目的に向かうためには、要求の意図と成果物のつながりを見失わないことが大切です。以下は本連載の架空事例です。</p>
 <div class="separator" style="clear: both;"><a href="https://raw.githubusercontent.com/kotadymo/blog-img/main/pmbok/images/021-pmbok-eyecatch.webp" style="display: block; padding: 1em 0; text-align: center;"><img alt="PMBOK 第021話のアイキャッチ画像" border="0" width="600" src="https://raw.githubusercontent.com/kotadymo/blog-img/main/pmbok/images/021-pmbok-eyecatch.webp"/></a></div>
 <h2>物語：要求を決めたはずなのに、試験表にない！</h2>
-
-<p>まきは要求一覧と検証計画を机に並べました。状況一覧や通知の確認は見つかりますが、引継ぎ文書の利用者レビューは別資料にあり、何を確認する仕事かすぐに分かりません。技術者に通知の要求が変わったらどの設計と試験を修正するのかと尋ねられても、資料を何枚もめくることになります。要求が資料に埋もれていると、変更や受入のとき影響を追えません。</p>
-<p>まきは通知の仕様書に新しい付箋を貼りました。ところが、試験担当が持っている一覧には前の版が残っています。どちらが正しい要求なのか、変更が承認されたのか分からないまま作業を始めれば、別々の条件で設計と試験を行うことになります。</p>
-  <div class="dialogue" role="group" aria-label="馬木まきと管制室の支援AIの会話">
+<p>要求表を見せたとき、検証担当者の顔が曇った。「この通知の仕様、試験票と番号が違います」。まきが設計資料を開くと、同じ通知を指すはずの三つの書類が別々の版になっていた。しかも引継ぎレビューの要求は、試験一覧に見当たらない。数日前、まき自身が変更内容をメールで送っていたが、誰がどの資料を直すかは決めていなかった。火星への通信なら確認できることを願って送るだけでは済まない。地上の情報も同じだと、まきは冷たい汗をかいた。</p>
+<div class="dialogue" role="group" aria-label="馬木まきと管制室の支援AIの会話">
     <div class="dialogue-line dialogue-line--maki">
       <img class="dialogue-avatar" src="https://raw.githubusercontent.com/kotadymo/pmbok-zine/main/blog/assets/characters/maki-icon.png" alt="馬木まきのアイコン" width="66" height="66" loading="lazy" decoding="async">
       <div class="dialogue-bubble"><p class="dialogue-message"><strong>馬木まき：</strong>要求IDがあれば追跡できていると思っていました。</p></div>
@@ -55,7 +53,8 @@ CSSは blog/css/blogger-dialogue.css をBloggerのテーマ追加CSSに設定。
       <div class="dialogue-bubble"><p class="dialogue-message"><strong>支援AI：</strong>はい。変更を承認するのは定められた権限者で、まきさんは分析結果と記録をその判断に渡します。</p></div></div>
 <div class="dialogue-line dialogue-line--maki"><img class="dialogue-avatar" src="https://raw.githubusercontent.com/kotadymo/pmbok-zine/main/blog/assets/characters/maki-icon.png" alt="馬木まきのアイコン" width="66" height="66" loading="lazy" decoding="async"><div class="dialogue-bubble"><p class="dialogue-message"><strong>馬木まき：</strong>試験が合格していても、要求が変わったらどの証拠を見直すか分かるようにしておきます。</p></div></div>
 <div class="dialogue-line dialogue-line--ai"><img class="dialogue-avatar" src="https://raw.githubusercontent.com/kotadymo/pmbok-zine/main/blog/assets/characters/ai-icon.png" alt="支援AIのアイコン" width="66" height="66" loading="lazy" decoding="async"><div class="dialogue-bubble"><p class="dialogue-message"><strong>支援AI：</strong>要求番号だけでは足りません。版と関連する設計・検証結果も追えるようにしましょう。</p></div></div></div>
-  <h2>要求トレーサビリティとは？</h2>
+  <h3>まきが選んだ次の一手</h3><p>まきは要求IDから設計、試験、証拠までたどれる表を作り、版の食い違いを担当者と突き合わせた。抜けた関係を見えるようにすることで、変更が次の工程にどう響くかを説明できるようになった。</p>
+<h2>要求トレーサビリティとは？</h2>
   <p>要求トレーサビリティ（Requirements Traceability）は、要求の出所から実装・検証・受入までの関係を追える仕組みです。要求トレーサビリティマトリクス（RTM）は、その関係を一覧で管理する方法の一つです。</p>
   <h2>双方向で追跡する</h2>
   <p>前向き追跡では、要求から設計・作業・試験へ進み、実現先や確認漏れを探します。逆向き追跡では、機能、成果物、試験から元の要求やニーズへ戻り、その仕事の根拠を確かめます。目的と結びつかない項目は、記録漏れ、既存要求の詳細化、未承認の追加のいずれかを関係者と確認し、推測だけで処置しません。</p>

@@ -7,7 +7,7 @@ Bloggerタイトル: 【PMBOK】予定表を基準案にまとめます！｜ス
 検索向け説明文: 馬木まきと支援AIがスケジュール基準と監視を火星救出の仮想ケースで解説。
 ラベル: PMBOK, PMP, CAPM, スケジュール基準と監視
 slug: 027-pmbok-schedule-baseline
-ステータス: drafted（第6稿・公開前確認待ち）
+ステータス: drafted（第7稿・公開前確認待ち）
 アイキャッチ案: 管制室の馬木まきと支援AI、SCH-01（基準案）を題材にした横長16:9の独自イラスト。
 対応ECO: P-II-8,P-II-9,C2-2,C2-3（編集上の対応、公式ECO照合）
 共通資料版: v1.1
@@ -26,9 +26,8 @@ CSSは blog/css/blogger-dialogue.css をBloggerのテーマ追加CSSに設定。
   <p><strong>映画との接点：</strong>映画のように条件が変わっても、以前の計画と現在の予測を区別します。以下は本連載の架空事例です。</p>
 <div class="separator" style="clear: both;"><a href="https://raw.githubusercontent.com/kotadymo/blog-img/main/pmbok/images/027-pmbok-eyecatch.webp" style="display: block; padding: 1em 0; text-align: center;"><img alt="PMBOK 第027話のアイキャッチ画像" border="0" width="600" src="https://raw.githubusercontent.com/kotadymo/blog-img/main/pmbok/images/027-pmbok-eyecatch.webp"/></a></div>
 <h2>物語：予定表を更新したら遅れが消えてしまった？</h2>
-<p>まきは各活動の期間と依存関係をもとに、日0から日18までの予定表を作りました。技術者から作業に時間がかかる可能性を聞き、最新の終了見込みを記入する場所を用意します。しかし一つの予定日欄しかなければ、予定を更新するたびに最初の計画が消えてしまいます。後でスポンサーから、どの活動が当初より遅れたのかを尋ねられたら説明できません。まきは予定表の使い方そのものを考えることにしました。</p>
-<p>まきの画面には先週の予定表と今日の予定表が並んでいました。最新の終了見込みを当初計画の欄に書き込むと、遅れがなくなったように見えます。しかし仕事そのものが早くなったわけではありません。何と比べて進捗を判断するのかが分からなくなります。</p>
-  <div class="dialogue" role="group" aria-label="馬木まきと管制室の支援AIの会話">
+<p>月曜の朝、まきは最新の予定を見やすくするため日程表を更新した。するとスポンサーから連絡が来る。「先週の報告では遅れていたはずなのに、今日は差がゼロなのですか」。まきは画面を見て凍りついた。元の予定日を新しい見込み日に上書きしてしまい、比較する相手を消していたのだ。作業が早くなったわけではないのに、数字の上では遅れが消えてしまった。彼女はバックアップの予定表を探し、承認済みの日程と最新予測を別の列へ戻した。</p>
+<div class="dialogue" role="group" aria-label="馬木まきと管制室の支援AIの会話">
     <div class="dialogue-line dialogue-line--maki">
       <img class="dialogue-avatar" src="https://raw.githubusercontent.com/kotadymo/pmbok-zine/main/blog/assets/characters/maki-icon.png" alt="馬木まきのアイコン" width="66" height="66" loading="lazy" decoding="async">
       <div class="dialogue-bubble"><p class="dialogue-message"><strong>馬木まき：</strong>最新の予測で予定表を上書きしてもいいですか？</p></div>
@@ -54,7 +53,8 @@ CSSは blog/css/blogger-dialogue.css をBloggerのテーマ追加CSSに設定。
       <div class="dialogue-bubble"><p class="dialogue-message"><strong>支援AI：</strong>次は予算や資源との整合を確認しましょう。</p></div></div>
 <div class="dialogue-line dialogue-line--maki"><img class="dialogue-avatar" src="https://raw.githubusercontent.com/kotadymo/pmbok-zine/main/blog/assets/characters/maki-icon.png" alt="馬木まきのアイコン" width="66" height="66" loading="lazy" decoding="async"><div class="dialogue-bubble"><p class="dialogue-message"><strong>馬木まき：</strong>遅れを報告するときは、基準の予定と今日の予測を同じ表に残します。勝手に基準を直さないようにしますね。</p></div></div>
 <div class="dialogue-line dialogue-line--ai"><img class="dialogue-avatar" src="https://raw.githubusercontent.com/kotadymo/pmbok-zine/main/blog/assets/characters/ai-icon.png" alt="支援AIのアイコン" width="66" height="66" loading="lazy" decoding="async"><div class="dialogue-bubble"><p class="dialogue-message"><strong>支援AI：</strong>承認済みの変更があった場合も、旧版を残せば判断の経緯を追えます。</p></div></div></div>
-  <h2>スケジュール基準と監視とは？</h2>
+  <h3>まきが選んだ次の一手</h3><p>まきは会議で自分の誤りを説明し、基準版と予測版の両方を示した。差異が見える報告は、見た目に厳しい。しかし対策を選ぶために必要な情報だ。次は、その計画にいくら必要かを問われる。</p>
+<h2>スケジュール基準と監視とは？</h2>
   <p>スケジュール基準（Schedule Baseline）は承認されたスケジュールで、実績と比較するための基準です。ガントチャートは活動を時間軸に沿って可視化し、ネットワーク図は依存関係を示すのに適しています。マイルストーンは承認や引渡しなどの重要な時点を示します。どの図も目的に合わせて用い、基準の版と状態を管理します。</p>
   <h3>基本の考え方</h3>
   <p>監視では進捗日（Status Date）を明示し、実績開始・終了、残期間、依存関係の変化を確認します。予測を更新することと、承認済み基準を変更することは別です。差異の原因と影響を報告し、必要な変更を所定の手続で承認します。承認後も旧基準と変更理由を残し、遅延を隠すための上書きを避けます。</p>

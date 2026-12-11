@@ -7,7 +7,7 @@ Bloggerタイトル: 【PMBOK】火星までの時間が足りません！｜ク
 検索向け説明文: 馬木まきと支援AIがクリティカルパスを火星救出の仮想ケースで解説。
 ラベル: PMBOK, PMP, CAPM, クリティカルパス
 slug: 023-pmbok-critical-path
-ステータス: drafted（第6稿・公開前確認待ち）
+ステータス: drafted（第7稿・公開前確認待ち）
 アイキャッチ案: 管制室の馬木まきと支援AI、SCH-01（CPM）を題材にした横長16:9の独自イラスト。
 対応ECO: P-II-8,C2-2（編集上の対応、公式ECO照合）
 共通資料版: v1.1
@@ -26,9 +26,8 @@ CSSは blog/css/blogger-dialogue.css をBloggerのテーマ追加CSSに設定。
   <p><strong>映画との接点：</strong>映画の救出には時間的な制約があります。ここでは架空の18日計画で、どの作業が全体の完了日に影響するかを計算します。以下は本連載の架空事例です。</p>
 <div class="separator" style="clear: both;"><a href="https://raw.githubusercontent.com/kotadymo/blog-img/main/pmbok/images/023-pmbok-eyecatch.webp" style="display: block; padding: 1em 0; text-align: center;"><img alt="PMBOK 第023話のアイキャッチ画像" border="0" width="600" src="https://raw.githubusercontent.com/kotadymo/blog-img/main/pmbok/images/023-pmbok-eyecatch.webp"/></a></div>
 <h2>物語：一番遅れてはいけない作業はどれ？</h2>
-<p>まきは依存図を眺め、外部調達Cが4日、支援設計Bが5日という数字を見比べています。調達担当者が早く終えられそうだと聞き、これなら地上準備も早く終わると思いました。しかし検証担当者は、外部データが届いても構築Dが終わらなければ試験できないと説明します。まきは作業を短くすることと、全体の完了を早めることが別だと気づき、二つの経路を紙に書き出しました。</p>
-<p>二つの経路を指でたどるうち、まきは六つの作業をすべて足す必要はないと気づきました。しかし設計と調達は並行できます。統合検証が始められるのは、早く終わった班の報告が来たときではなく、必要な成果が両方そろったときです。</p>
-  <div class="dialogue" role="group" aria-label="馬木まきと管制室の支援AIの会話">
+<p>まきの予定表に『調達C、予定どおり完了』の緑色の通知が点灯した。彼女は思わず小さく拍手する。「これで救出準備も早く終わりますね」。しかし検証担当者は首を振った。「構築Dが終わらなければ、統合検証Eは始められません」。管制室の壁には二本の経路が並んでいる。片方は順調でも、もう片方が全体の完了を決めていた。まきは、忙しい班を助ければ必ず全体が早くなると思っていた自分に気づく。救出準備の期限に本当に影響する道筋を、初めて自分の手で計算し始めた。</p>
+<div class="dialogue" role="group" aria-label="馬木まきと管制室の支援AIの会話">
     <div class="dialogue-line dialogue-line--maki">
       <img class="dialogue-avatar" src="https://raw.githubusercontent.com/kotadymo/pmbok-zine/main/blog/assets/characters/maki-icon.png" alt="馬木まきのアイコン" width="66" height="66" loading="lazy" decoding="async">
       <div class="dialogue-bubble"><p class="dialogue-message"><strong>馬木まき：</strong>一番長い活動はBの5日だから、そこがクリティカルパスですか？</p></div>
@@ -54,7 +53,8 @@ CSSは blog/css/blogger-dialogue.css をBloggerのテーマ追加CSSに設定。
       <div class="dialogue-bubble"><p class="dialogue-message"><strong>支援AI：</strong>この条件での総余裕です。資源や制約が変われば再計算します。</p></div></div>
 <div class="dialogue-line dialogue-line--maki"><img class="dialogue-avatar" src="https://raw.githubusercontent.com/kotadymo/pmbok-zine/main/blog/assets/characters/maki-icon.png" alt="馬木まきのアイコン" width="66" height="66" loading="lazy" decoding="async"><div class="dialogue-bubble"><p class="dialogue-message"><strong>馬木まき：</strong>Cの担当者が4日遅れると言っても、すぐ全体が4日遅れるわけではないんですね。ただし残る余裕は1日です。</p></div></div>
 <div class="dialogue-line dialogue-line--ai"><img class="dialogue-avatar" src="https://raw.githubusercontent.com/kotadymo/pmbok-zine/main/blog/assets/characters/ai-icon.png" alt="支援AIのアイコン" width="66" height="66" loading="lazy" decoding="async"><div class="dialogue-bubble"><p class="dialogue-message"><strong>支援AI：</strong>その判断です。Dの予定も確認し、余裕を使った影響と今後のリスクを共有しましょう。</p></div></div></div>
-  <h2>クリティカルパスとは？</h2>
+  <h3>まきが選んだ次の一手</h3><p>全体を決めるのは作業数でも担当者の声の大きさでもない。まきは二つの経路を計算し、遅らせられない活動を特定した。ただし数値の前提が確かでなければ、正しい計算でも誤った日程になる。次は期間の根拠を問われる。</p>
+<h2>クリティカルパスとは？</h2>
   <p>クリティカルパス法（Critical Path Method：CPM）は、ネットワークの依存関係と期間から最早・最遅時点を求め、計画期間を決める経路を特定する方法です。順方向計算ではES（最早開始）を先行活動のEF（最早終了）の最大値とし、EF＝ES＋期間で計算します。逆方向計算ではLF（最遅終了）を後続活動のLS（最遅開始）の最小値とし、LS＝LF−期間とします。</p>
   <h3>基本の考え方</h3>
   <p>総余裕（Total Float）はLS−ESまたはLF−EF、自由余裕（Free Float）は後続活動の最早開始を遅らせずに使える余裕です。今回の全FS・制約なしモデルでは、Cの自由余裕も12−7＝5日です。複数のクリティカルパスが存在する場合もあり、資源制約や期限の設定によって余裕が負になることもあります。クリティカルパスを固定的なものと考えず更新します。</p>
